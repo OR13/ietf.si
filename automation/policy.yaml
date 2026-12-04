@@ -1,0 +1,34 @@
+version: 1
+mode: collect-only
+publication:
+  siteMode: placeholder
+  automaticPromotion: false
+  emailSending: false
+  socialPosting: false
+  licenses: undecided
+runtime:
+  provider: unconfigured
+  model: null
+  maxModelCallsPerRun: 0
+fetch:
+  timeoutMs: 15000
+  maxAttempts: 2
+  maxBytesPerSource: 2000000
+  maxSourcesPerRun: 25
+  maxRedirects: 3
+  maxRunSeconds: 600
+  userAgent: ietf-si-research/0.1 (+https://github.com/OR13/ietf.si)
+review:
+  missingEvidence: quarantine
+  unresolvedStatus: quarantine
+  unsupportedMapping: quarantine
+  sourceFailure: retain-last-good-and-mark-unconfirmed
+  humanReviewRequired: false
+  independentEvidenceAssessmentRequired: true
+  allowResearchToModifyPolicy: false
+release:
+  consumerSkillFamily: reader
+  publicKnowledgeDirectories: [policy, ietf, mappings]
+  includeRawSources: false
+  requireCleanTreeForPublication: true
+  rollback: not-yet-implemented

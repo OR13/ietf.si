@@ -1,6 +1,6 @@
 # Publish with GitHub Pages
 
-The remote is `OR13/ietf.si`, the default branch is `main`, and the initial address is https://or13.github.io/ietf.si/. This setup uses GitHub Actions, not branch-folder publishing.
+The remote is `OR13/ietf.si` and the default branch is `main`. The custom domain is configured as https://ietf.si/; the original project address is https://or13.github.io/ietf.si/. This setup uses GitHub Actions, not branch-folder publishing.
 
 ## First publication
 
@@ -25,7 +25,7 @@ Configure the domain only if you control it. Follow [GitHub's current custom-dom
 
 In the repository's Pages settings, set the custom domain to `ietf.si`. Configure DNS at the domain provider, wait for DNS and certificate provisioning, then enable **Enforce HTTPS**. For Actions deployments, configure the domain in Pages settings; a source `CNAME` file is not the domain configuration mechanism.
 
-Change `site/config.json` → `url` to `https://ietf.si/` so local builds match production. Rerun the deployment after the domain change: CI obtains the configured base URL from `configure-pages`, which regenerates canonical URLs, JSON-LD identifiers, image URLs, robots, and sitemap together. Verify both the new URL and any old-URL redirect before sharing broadly.
+`site/config.json` already uses `https://ietf.si/` so local builds match the configured domain. Rerun the deployment after the domain change: CI obtains the configured base URL from `configure-pages`, which regenerates canonical URLs, JSON-LD identifiers, image URLs, robots, and sitemap together. Verify both the new URL and any old-URL redirect before sharing broadly.
 
 ## Search and sharing checks
 

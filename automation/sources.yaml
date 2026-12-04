@@ -1,0 +1,62 @@
+version: 1
+sources:
+  - id: aipref-documents
+    url: https://datatracker.ietf.org/api/v1/doc/document/?group__acronym=aipref&limit=100&order_by=-id&format=json
+    format: json
+    lookbackDays: 14
+    allowedHosts: [datatracker.ietf.org]
+  - id: wimse-documents
+    url: https://datatracker.ietf.org/api/v1/doc/document/?group__acronym=wimse&limit=100&order_by=-id&format=json
+    format: json
+    lookbackDays: 14
+    allowedHosts: [datatracker.ietf.org]
+  - id: oauth-documents
+    url: https://datatracker.ietf.org/api/v1/doc/document/?group__acronym=oauth&limit=100&order_by=-id&format=json
+    format: json
+    lookbackDays: 14
+    allowedHosts: [datatracker.ietf.org]
+  - id: scitt-documents
+    url: https://datatracker.ietf.org/api/v1/doc/document/?group__acronym=scitt&limit=100&order_by=-id&format=json
+    format: json
+    lookbackDays: 14
+    allowedHosts: [datatracker.ietf.org]
+  - id: fann-charter
+    url: https://datatracker.ietf.org/group/fann/about/
+    format: html
+    allowedHosts: [datatracker.ietf.org]
+  - id: hpwan-status
+    url: https://datatracker.ietf.org/group/hpwan/about/
+    format: html
+    allowedHosts: [datatracker.ietf.org]
+  - id: ietf-meetings
+    url: https://www.ietf.org/meeting/upcoming/
+    format: html
+    allowedHosts: [www.ietf.org, ietf.org]
+  - id: nist-agent-comments
+    url: https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html
+    format: html
+    allowedHosts: [pages.nist.gov]
+  - id: nist-ai-rmf
+    url: https://www.nist.gov/itl/ai-risk-management-framework
+    format: html
+    allowedHosts: [www.nist.gov, nist.gov]
+  - id: omb-memoranda
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/
+    format: html
+    allowedHosts: [www.whitehouse.gov, whitehouse.gov]
+  - id: omb-ai-acquisition
+    url: https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf
+    format: pdf
+    allowedHosts: [www.whitehouse.gov, whitehouse.gov]
+  - id: omb-pqc-migration
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf
+    format: pdf
+    allowedHosts: [www.whitehouse.gov, whitehouse.gov]
+  - id: omb-software-assurance
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf
+    format: pdf
+    allowedHosts: [www.whitehouse.gov, whitehouse.gov]
+  - id: federal-register-ai
+    url: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=artificial%20intelligence&order=newest&per_page=20
+    format: json
+    allowedHosts: [www.federalregister.gov, federalregister.gov]

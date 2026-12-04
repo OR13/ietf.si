@@ -1,0 +1,40 @@
+name: Collect research sources
+on:
+  schedule:
+    - cron: '23 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: research-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache/restore@v4
+        with:
+          path: .state/index.json
+          key: research-index-${{ github.run_id }}
+          restore-keys: research-index-
+      - run: npm run refresh
+      - uses: actions/cache/save@v4
+        with:
+          path: .state/index.json
+          key: research-index-${{ github.run_id }}
+      - name: Keep metadata report, never raw source bodies
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-report-${{ github.run_id }}
+          path: .state/report.json
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: warn

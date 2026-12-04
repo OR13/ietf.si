@@ -1,5 +1,5 @@
 ---
-name: policy-ietf-bridge
+name: ietf-si-reader-map
 description: Map US AI policy objectives to IETF mechanisms with evidence, gaps, and explanations for engineers and policymakers.
 ---
 
@@ -17,4 +17,4 @@ For each mapping, cite exact sections on both sides, provide a short engineer-fa
 
 Return a compact mapping table or brief with policy provision, IETF document/version, relationship class, mechanism, limitations, as-of date, and sources. Recommend next research or discussion questions without claiming institutional endorsement or consensus. Do not contact stakeholders or publish comments without authorization.
 
-When asked to persist findings in this repository, read `AGENTS.md`, `knowledge/index.md`, and `docs/knowledge.md`. Save evidence concepts first, then link them from `knowledge/mappings/`; use OKF claim footnotes and update indexes/log. Outside this repository, keep the skill usable without repository-local files and deliver the requested format.
+Start from https://ietf.si/resources.json and the published knowledge records. Respect as-of dates and stale flags. If the index is unavailable or empty, explain that limitation and use primary sources. Label any new mapping you derive as your own analysis rather than as an ietf.si finding. This reader skill does not maintain the publication repository.

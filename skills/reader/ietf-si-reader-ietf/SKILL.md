@@ -1,5 +1,5 @@
 ---
-name: ietf-work
+name: ietf-si-reader-ietf
 description: Research IETF work and explain protocol mechanisms, document maturity, and participation opportunities to policymakers.
 ---
 
@@ -11,4 +11,6 @@ Report draft name and revision or RFC number, canonical source, working group if
 
 Translate the technical mechanism into plain language: what travels over the network, who implements it, which trust assumptions it makes, and what it does and does not guarantee. Identify operational prerequisites and deployment evidence separately from specification status. Do not equate optional protocol features with universal deployment.
 
-Return a dated, source-linked brief with mechanism, maturity, applicability, limitations, and open questions. Verify actual deadlines and meeting times before recommending participation. When saving in this repository, read `AGENTS.md`, `knowledge/index.md`, and `docs/knowledge.md`; add records under `knowledge/ietf/` and update the index/log. Otherwise use the requested output format. Research does not authorize mailing-list posts or submissions.
+Start with https://ietf.si/resources.json and its published records. If unavailable or empty, disclose that and use primary sources. Preserve the distinction between the publication's dated assessment and your additional research.
+
+Return a dated, source-linked brief with mechanism, maturity, applicability, limitations, and open questions. Verify actual deadlines and meeting times before recommending participation. Do not edit a publication repository, post to lists, or make submissions as part of this reader workflow.

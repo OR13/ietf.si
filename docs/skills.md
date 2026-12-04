@@ -1,27 +1,39 @@
-# Portable skill pack
+# Operations and reader skills
 
-The canonical skills are self-contained folders in `skills/`:
+The audience is part of every folder name, frontmatter name, and invocation.
 
-| Skill | Purpose |
-| --- | --- |
-| `us-ai-policy` | Explain policy status, provisions, and engineering implications |
-| `ietf-work` | Explain IETF mechanisms, maturity, and participation context |
-| `policy-ietf-bridge` | Build evidence-backed mappings with gaps and uncertainty |
+| Family | Skill | Purpose |
+| --- | --- | --- |
+| Internal | `ietf-si-ops-refresh` | Collect sources and research candidate OKF changes |
+| Internal | `ietf-si-ops-review` | Assess evidence, status, mappings, and uncertainty |
+| Internal | `ietf-si-ops-site` | Maintain static rendering, brand, accessibility, and metadata |
+| Internal | `ietf-si-ops-release` | Package artifacts and verify release provenance |
+| Consumer | `ietf-si-reader-policy` | Explain policy provisions and engineering implications |
+| Consumer | `ietf-si-reader-ietf` | Explain IETF mechanisms, maturity, and participation |
+| Consumer | `ietf-si-reader-map` | Build evidence-backed crosswalks and identify gaps |
 
-This checkout exposes them through `.agents/skills/` for Codex and `.claude/skills/` for Claude Code. `CLAUDE.md` imports `AGENTS.md` so repository rules have a single source. Git clones should preserve the relative symlinks; on systems that do not, copy the corresponding skill folders into those directories.
+Canonical folders live in `skills/ops/` and `skills/reader/`. `.agents/skills/` and `.claude/skills/` link to them for this checkout. `CLAUDE.md` imports `AGENTS.md`. Edit canonical sources, not duplicate copies.
 
-To use in another project, copy the complete folders from this checkout (run from this repository, replace `/path/to/project`):
+The original names `us-ai-policy`, `ietf-work`, and `policy-ietf-bridge` have been replaced by the corresponding reader names. Remove old installations when upgrading to avoid duplicate discovery. Reader skills no longer carry repository-writing procedures.
+
+## Install reader skills in another project
+
+From this repository, replace `/path/to/project` with the target project:
 
 ```sh
 mkdir -p /path/to/project/.agents/skills /path/to/project/.claude/skills
-cp -R skills/us-ai-policy skills/ietf-work skills/policy-ietf-bridge /path/to/project/.agents/skills/
-cp -R skills/us-ai-policy skills/ietf-work skills/policy-ietf-bridge /path/to/project/.claude/skills/
+cp -R skills/reader/ietf-si-reader-* /path/to/project/.agents/skills/
+cp -R skills/reader/ietf-si-reader-* /path/to/project/.claude/skills/
 ```
 
-Review any existing same-named skills before copying over them. Restart the agent session after installation. These skills can research and return briefs without this repository; repository-specific OKF writes apply only when requested here. They need access to primary sources for current research and explicitly disclose when that access is unavailable.
+Inspect existing same-named folders before overwriting them. Restart the agent session after installation. On systems that do not preserve repository symlinks, copy the canonical folders into the discovery directories instead.
 
-Example Codex request: “Use $policy-ietf-bridge to assess whether this policy provision has an evidenced relationship to this IETF draft, as of today.”
+For a portable local archive, run `npm run release:prepare` and inspect `release/reader-skills.zip`. It includes actual files, not repository-relative symlinks. This preview is not yet a licensed public release.
 
-Example Claude Code request: `/policy-ietf-bridge Assess this policy provision against this IETF draft, with sources and gaps.`
+Example Codex request: “Use $ietf-si-reader-map to assess this provision against this draft, with sources and gaps.”
 
-Skill discovery follows [OpenAI's project skill locations](https://developers.openai.com/api/reference/cli) and [Claude Code's skill documentation](https://code.claude.com/docs/en/skills). Automatic discovery is enabled; the descriptions scope when each skill applies. None of the skills grants permission to send messages or submit public comments.
+Example Claude Code request: `/ietf-si-reader-map Assess this policy provision against this IETF draft.`
+
+Reader skills first try the planned public resource index at `https://ietf.si/resources.json`. The placeholder does not publish that index yet, so they explicitly fall back to primary sources and distinguish new analysis from published ietf.si findings. A source lookup is not permission to edit the publication, contact people, or post messages.
+
+Operations skills use repository configuration and scripts. They do not by themselves start background execution or create an autonomous runtime. See [automation status](automation.md) for the implemented collector and remaining model/release integration.

@@ -1,0 +1,59 @@
+# Autonomous delivery: current implementation
+
+The accepted direction is in `knowledge/project/autonomous-delivery.md`. The operating policy is `automation/policy.yaml`. It deliberately reports the current capabilities rather than implying a full unattended publishing system already exists.
+
+| Stage | Current behavior |
+| --- | --- |
+| Skill separation | Four operations skills and three reader skills, discoverable by Codex and Claude Code |
+| Source collection | Working bounded HTTPS collector, hashes, last-good observation, change/failure report |
+| Scheduling | Daily GitHub Actions workflow at 08:23 UTC, active once this workflow is pushed to the default branch |
+| Research corpus | Source-linked initial research drafts checked December 4, 2026; no fabricated human verification |
+| Semantic generation/review | Skills specify the procedure; model runtime and execution adapter are not configured |
+| Automatic promotion | Disabled; collection does not accept or publish claims |
+| Release packaging | Local website ZIP, reader skill ZIP, OKF ZIP, JSON resource index, and checksum manifest |
+| Website | Existing Pages workflow; public placeholder retained |
+| Live verification/rollback | Not implemented; do not claim recovery automation is active |
+| Email/social distribution | Not configured or authorized for sending |
+
+## Run collection
+
+```sh
+npm ci
+npm run refresh
+```
+
+The allowlist is `automation/sources.yaml`. Each URL has an allowed redirect-host list and an expected representation. Redirects outside the allowlist, excessive payloads, malformed JSON, and unexpected response types fail closed. Fetch attempts, timeouts, response sizes, source count, and overall run time are bounded by policy. The collector fetches sequentially; it does not execute downloaded content.
+
+`.state/index.json` retains the last successfully fetched hash and timestamp. A failure sets `confirmed: false` and preserves that prior evidence. `.state/report.json` records each outcome, including incomplete collection coverage. `.state/raw/` holds local temporary source bytes and is ignored by Git. A `changed` hash is a research lead, not proof of a semantic change. HTML navigation, generated dates, or a bot-challenge page can change independently of the underlying instrument; model review must inspect the source rather than trust a hash.
+
+Datatracker queries request up to 100 documents changed within a rolling 14-day window per tracked group, ordered by descending document ID (the API does not support ordering by modification time). They are bounded discovery windows, not full historical inventories. A nonempty API next-page field is reported as `partial-collection`; deeper research must explicitly retrieve further pages within a separately defined budget. Federal Register queries are discovery aids; fetch the operative document and confirm legal status before relying on a result.
+
+The workflow caches only observation metadata and uploads only the report, not raw third-party document bodies. Cache eviction can produce a fresh baseline. It has read-only repository permissions and cannot merge, publish research, or alter operating policy. Partial source failure yields a completed report with unconfirmed entries; it does not renew knowledge freshness.
+
+## Prepare a local release preview
+
+```sh
+npm test
+npm run release:prepare
+```
+
+The ignored `release/` directory contains:
+
+- `website.zip`: the static placeholder build.
+- `reader-skills.zip`: only the three portable reader skill folders and a notice.
+- `knowledge.zip`: policy, IETF, and mapping records with a self-contained OKF root index.
+- `resources.json`: local resource paths, status, freshness, relationships, and sources.
+- `manifest.json`: release ID, source commit, dirty-tree flag, license status, artifact sizes, and SHA-256 hashes.
+- `knowledge/`: the same unpacked bundle, so relative paths in the local index resolve.
+
+Internal project plans, operations skills, raw sources, credentials, and automation policy are excluded from the consumer artifacts. Archives contain real files, never symlinks. The manifest is validated against `automation/release-manifest.schema.json`.
+
+Every package is currently a **preview**, including when the working tree is clean. Research drafts have not passed an independent acceptance pipeline, and licenses have not been selected. Packaging does not publish a release or grant a reuse license. The source commit and dirty flag are both necessary: a dirty preview includes working-tree changes beyond the named commit. Artifact hashes identify the actual bytes.
+
+## Remaining activation inputs
+
+Choose the model provider, model, API credentials, maximum spend, and research/review execution adapter. Store provider credentials as GitHub repository secrets, never source files. Keep research execution separate from the future publisher's write permissions. Select code/skill and original-knowledge licenses before release distribution.
+
+Then implement hash-bound independent review, deterministic promotion gates, a publication path, live verification, and a tested rollback mechanism. A routine uncertain item must quarantine or skip automatically. The system should not wait indefinitely for approval, fabricate a positive review, or change its own acceptance criteria to make a run pass.
+
+The first automated collection run needs no model credentials. It will not incur model API charges. GitHub Actions still uses the account's configured runner allowance and policy. No claim is made that GitHub's scheduled runner provides an exact-time or uninterrupted service guarantee.

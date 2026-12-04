@@ -1,5 +1,5 @@
 ---
-name: us-ai-policy
+name: ietf-si-reader-policy
 description: Research US AI policy instruments and explain their status, scope, and technical implications for Internet engineers.
 ---
 
@@ -11,4 +11,6 @@ Record the instrument identifier, version, issuer, publication/effective dates, 
 
 Explain to engineers what objective or obligation is stated, who it applies to, and which implementation details remain unspecified. Separate source facts from interpretation and recommendations. Do not infer that a policy's reference to “standards” means IETF standards, or that satisfying one technical control establishes compliance.
 
-Return a concise source-linked brief with status as of a date, relevant provisions, engineering questions, and uncertainties. When asked to save into this repository, read `AGENTS.md`, `knowledge/index.md`, and `docs/knowledge.md`; add an OKF concept under `knowledge/policy/` and update the index/log. Outside this repository, deliver the brief in the user's requested format. Do not submit comments or contact anyone without explicit authorization.
+Start with the published ietf.si resource index at https://ietf.si/resources.json and follow the cited records. If the index is unavailable or empty, say so and research primary sources directly. Check each record's as-of date and stale status; distinguish published analysis from new research.
+
+Return a concise source-linked brief with status as of a date, relevant provisions, engineering questions, and uncertainties. Do not edit a publication repository, submit comments, or contact anyone as part of this reader workflow.

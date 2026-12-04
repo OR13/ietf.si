@@ -1,0 +1,20 @@
+/* ietf.si brand v0.1 — original implementation informed by si.gov, 2026-12-04. */
+:root {
+  --ink: #0b1652;
+  --deep: #070e3a;
+  --paper: #f5f6fa;
+  --mist: #eef1f8;
+  --signal: #ff3347;
+  --link: #244cc1;
+  --sky: #8fb4ff;
+  --muted: #4b5678;
+  --line: #ccd2e2;
+  --on-dark: #c7d2ee;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --max-width: 76rem;
+  --reading-width: 66ch;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-space: clamp(3.5rem, 7vw, 7rem);
+}

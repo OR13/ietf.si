@@ -6,8 +6,10 @@ This independent project connects emerging US AI policy with work at the IETF fo
 
 - `site/` is the public website source; `dist/` is generated and ignored. Keep the visible launch page exactly `coming soon...` until the user requests more content.
 - `knowledge/` is an Open Knowledge Format (OKF) 0.3 bundle. Start with its `index.md`; follow `docs/knowledge.md` when adding concepts.
-- `skills/` is the canonical, portable skill pack. `.agents/skills/` and `.claude/skills/` link to it. Edit the canonical files, not copies.
+- `skills/ops/` contains internal `ietf-si-ops-*` skills; `skills/reader/` contains portable `ietf-si-reader-*` skills. Only the reader family ships to consumers. `.agents/skills/` and `.claude/skills/` link to it. Edit the canonical files, not copies.
 - `site/config.json` owns the fallback production URL. CI uses the URL returned by GitHub Pages so metadata follows the configured domain.
+- `brand/guide.html` is a local visual specimen; `brand/tokens.css` and `knowledge/project/brand-guide.md` define the publication identity. Keep government and IETF institutional assets out of the brand.
+- `automation/policy.yaml` records actual activation state. Source collection is not semantic review or permission to publish. Never fabricate verification or advance freshness after a failed source check.
 - Run `npm ci` and `npm test` before shipping. Build artifacts must contain only public site files, not the knowledge bundle, skills, or repository documentation.
 
 ## Evidence and editorial rules

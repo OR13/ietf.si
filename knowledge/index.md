@@ -6,7 +6,7 @@ description: Evidence and analysis connecting US AI policy objectives to Interne
 
 # Knowledge bundle
 
-This bundle is initialized but contains no substantive policy claims or mappings yet.
+This bundle contains initial research drafts, evidence-backed crosswalks, and project plans. Research records are dated assessments, not legal advice or proof of compliance; they are not yet published on the placeholder website.
 
 - [US AI policy](policy/index.md) — primary-source policy records.
 - [IETF work](ietf/index.md) — working groups, documents, and technical mechanisms.

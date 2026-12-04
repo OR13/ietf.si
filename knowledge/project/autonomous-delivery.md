@@ -9,7 +9,7 @@ generated:
   at: "2026-12-04T16:50:54Z"
 x-ietf-si-as-of: "2026-12-04"
 x-ietf-si-decision-status: accepted
-x-ietf-si-implementation-status: planned
+x-ietf-si-implementation-status: partially-implemented
 sources:
   - id: planning-conversation
     resource: "Repository planning conversation on 2026-12-04 about autonomous delivery and internal versus consumer skills"
@@ -65,7 +65,7 @@ scripts/                    # Deterministic automation
 AGENTS.md                   # Shared operating contract
 ```
 
-Only `skills/reader/` is included in the consumer skill pack. Repository-local Codex and Claude Code discovery directories expose internal skills for maintenance. Update their links, installation documentation, and checks when the layout changes; the current flat layout remains in place until that migration is implemented.
+Only `skills/reader/` is included in the consumer skill pack. Repository-local Codex and Claude Code discovery directories expose internal skills for maintenance. Update their links, installation documentation, and checks when the layout changes; the namespace migration is now implemented.
 
 `automation/sources.yaml` will identify approved sources. `automation/policy.yaml` will define operational permissions, acceptance gates, budgets, and retry limits. The release manifest schema will define the contract linking published artifacts to their source snapshot.
 
@@ -109,3 +109,7 @@ At each stage, preserve the current public placeholder until a content launch is
 The accepted plan does not yet select the execution provider, credentials, schedule, research budget, initial source list, source-specific freshness rules, acceptance thresholds, artifact versioning scheme, or licenses for distribution. Define these as explicit implementation inputs without treating this plan as evidence that they are already configured.
 
 [^planning-conversation]: On 2026-12-04, the user requested a fully autonomous process and clear names for internal management and consumer skills, then accepted the proposed plan with “Good plan, lets commit this to our okf.” This source is a conversation scope descriptor, not a publicly retrievable URL.
+
+# Implementation update: December 4, 2026
+
+Implemented the operations/reader namespaces, repository discovery links, local consumer packaging and manifest, bounded source collection, and a daily collection workflow. Added research drafts and the [brand guide](brand-guide.md). The public page remains the placeholder. Collection is read-only; semantic generation/review, automatic promotion, live release verification, and rollback still require implementation. Provider credentials and distribution licenses remain unresolved.

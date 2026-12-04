@@ -69,10 +69,18 @@ async function checkKnowledge(dir) {
   }
 }
 await checkKnowledge(bundle);
-for (const skill of await readdir('skills')) {
-  const data = frontmatter(await read(`skills/${skill}/SKILL.md`), skill);
-  assert.equal(data.name, skill);
-  assert(data.description && /^[a-z0-9-]{1,64}$/.test(skill));
-  for (const agent of ['.agents', '.claude']) assert.equal(await realpath(`${agent}/skills/${skill}`), await realpath(`skills/${skill}`));
+const names = [];
+for (const family of ['ops', 'reader']) {
+  for (const skill of await readdir(`skills/${family}`)) {
+    const path = `skills/${family}/${skill}`;
+    const data = frontmatter(await read(`${path}/SKILL.md`), skill);
+    assert.equal(data.name, skill);
+    assert(data.description && new RegExp(`^ietf-si-${family}-[a-z0-9-]+$`).test(skill));
+    assert(skill.length <= 64);
+    names.push(skill);
+    for (const agent of ['.agents', '.claude']) assert.equal(await realpath(`${agent}/skills/${skill}`), await realpath(path));
+  }
 }
+assert.equal(new Set(names).size, names.length, 'Duplicate skill names');
+for (const agent of ['.agents', '.claude']) assert.deepEqual((await readdir(`${agent}/skills`)).sort(), [...names].sort(), 'Stale skill discovery links');
 console.log('Checked launch content, metadata, PNG, sitemap, deployment boundary, OKF structure, and skill discovery links.');

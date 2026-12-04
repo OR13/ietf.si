@@ -7,9 +7,18 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
-    "test": "npm run build && npm run check",
-    "preview": "python3 -m http.server 8080 --directory dist"
+    "test": "npm run build && npm run check && node --test",
+    "preview": "python3 -m http.server 8080 --directory dist",
+    "refresh": "node scripts/refresh.mjs",
+    "release:prepare": "npm run build && node scripts/release.mjs",
+    "brand:preview": "python3 -m http.server 8081 --directory ."
   },
-  "engines": { "node": ">=22" },
-  "devDependencies": { "yaml": "^2.8.2" }
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "fflate": "^0.8.3",
+    "yaml": "^2.8.2"
+  }
 }
