@@ -1,0 +1,78 @@
+import assert from 'node:assert/strict';
+import { readFile, readdir, realpath } from 'node:fs/promises';
+import { resolve, dirname, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseDocument } from 'yaml';
+process.chdir(fileURLToPath(new URL('..', import.meta.url)));
+const read = p => readFile(p, 'utf8');
+const config = JSON.parse(await read('site/config.json'));
+const base = new URL(process.env.SITE_URL || config.url);
+base.pathname = base.pathname.replace(/\/?$/, '/');
+const html = await read('dist/index.html');
+assert(!html.includes('{{'), 'Unexpanded template');
+assert.equal(html.match(/<body>([\s\S]*?)<\/body>/)[1].replace(/<[^>]*>/g, '').trim(), 'coming soon...');
+const canonical = html.match(/rel="canonical" href="([^"]+)"/)[1];
+assert.equal(canonical, base.href);
+const meta = new Map([...html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]*)">/g)].map(m => [m[1], m[2]]));
+for (const key of ['description', 'og:title', 'og:type', 'og:url', 'og:image', 'og:image:alt', 'twitter:card', 'twitter:image']) assert(meta.get(key), `Missing ${key}`);
+assert.equal(meta.get('og:url'), canonical);
+assert.equal(meta.get('og:image'), new URL('assets/social-card.png', base).href);
+assert.equal(meta.get('twitter:image'), meta.get('og:image'));
+const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+assert.equal(graph['@context'], 'https://schema.org');
+for (const item of graph['@graph']) assert.equal(item.url, canonical);
+assert.equal(graph['@graph'][1].isPartOf['@id'], graph['@graph'][0]['@id']);
+const png = await readFile('dist/assets/social-card.png');
+assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+assert.equal(png.readUInt32BE(16), 1200);
+assert.equal(png.readUInt32BE(20), 630);
+assert((await read('dist/sitemap.xml')).includes(`<loc>${canonical}</loc>`));
+assert((await read('dist/robots.txt')).includes(`Sitemap: ${canonical}sitemap.xml`));
+assert((await read('dist/404.html')).includes('content="noindex"'));
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'index.html', 'robots.txt', 'sitemap.xml']);
+function frontmatter(text, file) {
+  const match = text.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
+  assert(match, `Missing frontmatter: ${file}`);
+  const doc = parseDocument(match[1], { uniqueKeys: true, schema: 'core' });
+  assert.equal(doc.errors.length, 0, `${file}: ${doc.errors.join(', ')}`);
+  const data = doc.toJS();
+  assert(data && typeof data === 'object' && !Array.isArray(data), `${file}: expected mapping`);
+  return data;
+}
+const bundle = resolve('knowledge');
+async function checkKnowledge(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith('.')) continue;
+    const path = resolve(dir, entry.name);
+    if (entry.isDirectory()) { await checkKnowledge(path); continue; }
+    if (!entry.name.endsWith('.md')) continue;
+    const text = await read(path);
+    if (path === resolve(bundle, 'index.md')) assert.equal(frontmatter(text, path).okf_version, '0.3');
+    else if (['index.md', 'log.md'].includes(entry.name)) assert(!text.startsWith('---\n'), `${path}: reserved file frontmatter`);
+    else {
+      const data = frontmatter(text, path);
+      assert(typeof data.type === 'string' && data.type.trim(), `${path}: concept type required`);
+      const ids = new Set();
+      for (const source of data.sources || []) {
+        assert(typeof source.resource === 'string' && source.resource.trim(), `${path}: source resource required`);
+        if (source.id) { assert(!ids.has(source.id), `${path}: duplicate source id`); ids.add(source.id); }
+      }
+      for (const footnote of text.matchAll(/\[\^([^\]]+)\]/g)) assert(ids.has(footnote[1]), `${path}: footnote missing source`);
+    }
+    for (const link of text.matchAll(/\[[^\]]*\]\(([^)]+)\)/g)) {
+      if (/^[a-z][a-z\d+.-]*:/i.test(link[1]) || link[1].startsWith('#')) continue;
+      const target = decodeURIComponent(link[1].split('#')[0]);
+      const resolved = resolve(target.startsWith('/') ? bundle : dirname(path), target.replace(/^\//, ''));
+      assert(!relative(bundle, resolved).startsWith('..'), `${path}: link leaves bundle`);
+      await realpath(resolved);
+    }
+  }
+}
+await checkKnowledge(bundle);
+for (const skill of await readdir('skills')) {
+  const data = frontmatter(await read(`skills/${skill}/SKILL.md`), skill);
+  assert.equal(data.name, skill);
+  assert(data.description && /^[a-z0-9-]{1,64}$/.test(skill));
+  for (const agent of ['.agents', '.claude']) assert.equal(await realpath(`${agent}/skills/${skill}`), await realpath(`skills/${skill}`));
+}
+console.log('Checked launch content, metadata, PNG, sitemap, deployment boundary, OKF structure, and skill discovery links.');

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+# Ship Claude skill discovery even when a global ignore excludes .claude.
+!.claude/
+.claude/*
+!.claude/skills/
+!.claude/skills/**

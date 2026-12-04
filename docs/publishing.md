@@ -1,0 +1,37 @@
+# Publish with GitHub Pages
+
+The remote is `OR13/ietf.si`, the default branch is `main`, and the initial address is https://or13.github.io/ietf.si/. This setup uses GitHub Actions, not branch-folder publishing.
+
+## First publication
+
+1. Run `npm ci` and `npm test` locally.
+2. Open https://github.com/OR13/ietf.si/settings/pages. Under **Build and deployment → Source**, select **GitHub Actions**. If GitHub requires an initial commit before enabling Pages, push first, enable it, then rerun the workflow.
+3. Review and commit the scaffold, then push:
+
+   ```sh
+   git add .
+   git commit -m "Initialize static site, OKF knowledge bundle, and agent skills"
+   git push -u origin main
+   ```
+
+4. Open https://github.com/OR13/ietf.si/actions. Watch **Deploy GitHub Pages** complete. If necessary, select the workflow and **Run workflow → main**. The deployment job links to the published URL.
+5. Open the URL and verify HTTPS, the single “coming soon...” message, `/assets/social-card.png`, and `/sitemap.xml` beneath the site's base path. View page source to confirm canonical, `og:url`, image URLs, and JSON-LD all use the published address.
+
+PRs validate without deploying. Pushes to `main` build and deploy. Pages permissions are scoped to the deployment job; only `dist/` is uploaded. No personal access token is required for this workflow. See [GitHub's custom workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Optional custom domain: ietf.si
+
+Configure the domain only if you control it. Follow [GitHub's current custom-domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), including domain verification and the apex DNS records specified there. Do not point an apex CNAME at a repository path.
+
+In the repository's Pages settings, set the custom domain to `ietf.si`. Configure DNS at the domain provider, wait for DNS and certificate provisioning, then enable **Enforce HTTPS**. For Actions deployments, configure the domain in Pages settings; a source `CNAME` file is not the domain configuration mechanism.
+
+Change `site/config.json` → `url` to `https://ietf.si/` so local builds match production. Rerun the deployment after the domain change: CI obtains the configured base URL from `configure-pages`, which regenerates canonical URLs, JSON-LD identifiers, image URLs, robots, and sitemap together. Verify both the new URL and any old-URL redirect before sharing broadly.
+
+## Search and sharing checks
+
+- Use https://validator.schema.org/ to inspect the live Schema.org graph. WebSite/WebPage markup does not promise a Google rich result.
+- Inspect live OpenGraph metadata using the target platform's sharing debugger (for example https://developers.facebook.com/tools/debug/). The PNG is 1200 × 630 with explicit type, dimensions, and alternative text. Platforms decide whether and when to show previews and may cache them.
+- Verify the site in Google Search Console and submit the absolute sitemap URL after deployment. On a project URL, `robots.txt` under `/ietf.si/` is not origin-level robots policy; Google reads `/robots.txt` at the host root. A custom domain removes this limitation.
+- Future resources should get stable paths, unique titles/descriptions and share images, relevant Schema.org types, citations, and truthful dates. Add only real published URLs to the sitemap, keep missing paths as 404s, and arrange redirects when paths change.
+
+The scaffold checks metadata consistency locally. Live crawling, platform previews, DNS, and indexing must be checked after publication. Ranking and preview appearance cannot be guaranteed by markup.
