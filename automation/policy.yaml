@@ -32,3 +32,10 @@ release:
   includeRawSources: false
   requireCleanTreeForPublication: true
   rollback: not-yet-implemented
+
+editorial:
+  briefMaxWords: 150
+  maxSourcesPerBrief: 5
+  currentWindowDays: 14
+  olderSources: only-if-operative-and-needed
+  sourceBudgetScope: per-brief-context-and-citations

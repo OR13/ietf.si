@@ -40,7 +40,7 @@ No project license has been selected yet. Choose code, skill, and knowledge-cont
 
 ## Brand and delivery setup
 
-Open [the local brand guide](brand/guide.html) directly, or run `npm run brand:preview` and visit `http://localhost:8081/brand/guide.html`. The specimen follows [the brand specification](knowledge/project/brand-guide.md), informed by si.gov's visual language with a distinct independent-publication identity. The preview server serves the repository locally; it is not the public Pages artifact.
+For the animated [local brand guide](brand/guide.html), run `npm run brand:preview` and visit `http://localhost:8081/brand/guide.html`. The specimen follows [the brand specification](knowledge/project/brand-guide.md), informed by si.gov's visual language with a distinct independent-publication identity. The preview server serves the repository locally; it is not the public Pages artifact.
 
 `npm run refresh` collects approved primary sources into ignored `.state/` files and reports changed, unchanged, or unconfirmed observations. The daily Actions workflow becomes active when pushed. It does not generate, accept, or publish new claims.
 

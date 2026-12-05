@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-12-04",
+  "land": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson",
+    "license": "Public domain",
+    "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+  },
+  "satellites": {
+    "urls": [
+      "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=json",
+      "https://celestrak.org/NORAD/elements/gp.php?GROUP=oneweb&FORMAT=json",
+      "https://celestrak.org/NORAD/elements/gp.php?GROUP=kuiper&FORMAT=json"
+    ],
+    "sampleCount": 280,
+    "selection": "160 Starlink, 60 OneWeb, 60 Kuiper; round-robin 5-degree inclination and 15-degree RAAN bins, ordered by mean anomaly; eccentricity <0.02, mean motion 12–16 rev/day. Not an operational-status assertion",
+    "sha256": "a0956ab60c06814b6b7515323b33d276a4d31da4a64d958964c9a483ede56262"
+  },
+  "replay": {
+    "start": "2026-12-04T07:14:29.989Z",
+    "durationSeconds": 5400,
+    "stepSeconds": 30,
+    "earthRadiusKm": 6378.137,
+    "propagator": "satellite.js SGP4",
+    "interpolation": "linear ECF between 30-second samples"
+  }
+}

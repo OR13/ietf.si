@@ -1,0 +1,52 @@
+{
+  "catalog": "https://emodnet.ec.europa.eu/geonetwork/srv/api/records/39ebe289-410b-4a5d-88a4-51bfcde538de",
+  "catalogRevision": "2026-11-02",
+  "sources": [
+    {
+      "layer": "shomcables",
+      "provider": "© Shom",
+      "retrieved": "2026-12-04",
+      "responseTimestamp": "2026-12-04T22:31:02.007Z",
+      "url": "https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:shomcables&outputFormat=application/json&srsName=EPSG:4326&count=10000",
+      "sha256": "7f4f2f6cdb8cf3d66e01b71418bca73ca70883f14659943c8c00000b83664e68",
+      "received": 603,
+      "selected": 256,
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "layer": "bshcontiscables",
+      "provider": "BSH",
+      "retrieved": "2026-12-04",
+      "responseTimestamp": "2026-12-04T22:31:01.955Z",
+      "url": "https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:bshcontiscables&outputFormat=application/json&srsName=EPSG:4326&count=10000",
+      "sha256": "475f6648c93c8169348ccd695c986d3a4c43b0437536523c283b21ed78d74ac9",
+      "received": 28,
+      "selected": 9,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "layer": "cicacables",
+      "provider": "CICA",
+      "retrieved": "2026-12-04",
+      "responseTimestamp": "2026-12-04T22:31:01.934Z",
+      "url": "https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:cicacables&outputFormat=application/json&srsName=EPSG:4326&count=10000",
+      "sha256": "ea41094df7286ce42763ced65c4f488e5f5e96ac434a96b73f9270ec556b9002",
+      "received": 29,
+      "selected": 12,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "layer": "maltacables",
+      "provider": "University of Malta / IOI-MOC",
+      "retrieved": "2026-12-04",
+      "responseTimestamp": "2026-12-04T22:31:02.728Z",
+      "url": "https://ows.emodnet-humanactivities.eu/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=emodnet:maltacables&outputFormat=application/json&srsName=EPSG:4326&count=10000",
+      "sha256": "15e112f4a5771bdbbefe6306135f11face74a36611a078f2fe4743937a528856",
+      "received": 6,
+      "selected": 6,
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "features": 283,
+  "parts": 283
+}

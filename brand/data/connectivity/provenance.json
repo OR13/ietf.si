@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-04",
+  "sources": [
+    {
+      "file": "noaa-telephone.json",
+      "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer/69/query?where=CATCBL+%3D+%27telephone%27&outFields=OBJECTID%2CCATCBL%2CCONDTN%2COBJNAM%2CINFORM%2CSORDAT%2CSORIND%2CDSNM&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "1056275a9826cce8f0d3020fa8286a644a208f31ad4cb42e70a2346fc64c38ba",
+      "received": 187,
+      "selected": 187,
+      "terms": "https://charts.noaa.gov/ENCs/Agreement.shtml"
+    },
+    {
+      "file": "facility-wikidata.json",
+      "url": "https://query.wikidata.org/",
+      "selection": "English Wikipedia article IDs for 111 Eighth Avenue, 60 Hudson Street, Westin Building, One Wilshire; P625 coordinates",
+      "sha256": "c49b009977d555ea683af27fdf2d814a35f205dcdf9319e034646a3bbef27fb9",
+      "selected": 4,
+      "license": "CC0-1.0"
+    }
+  ]
+}

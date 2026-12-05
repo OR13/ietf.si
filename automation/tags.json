@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "allowedKinds": [
+    "ietf-wg",
+    "irtf-rg",
+    "us-government-entity"
+  ],
+  "tags": [
+    {
+      "id": "ietf:tls",
+      "label": "TLS",
+      "name": "Transport Layer Security",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/tls/about/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "ietf:jose",
+      "label": "JOSE",
+      "name": "Javascript Object Signing and Encryption",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/jose/about/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "ietf:aipref",
+      "label": "AIPREF",
+      "name": "AI Preferences",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/aipref/about/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "ietf:webbotauth",
+      "label": "WebBotAuth",
+      "name": "Web Bot Auth",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/webbotauth/about/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "ietf:wimse",
+      "label": "WIMSE",
+      "name": "Workload Identity in Multi System Environments",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/wimse/about/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "ietf:oauth",
+      "label": "OAuth",
+      "name": "Web Authorization Protocol",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/oauth/about/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:omb",
+      "label": "OMB",
+      "name": "Office of Management and Budget",
+      "kind": "us-government-entity",
+      "url": "https://www.whitehouse.gov/omb/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:white-house",
+      "label": "White House",
+      "name": "White House",
+      "kind": "us-government-entity",
+      "url": "https://www.whitehouse.gov/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:nist",
+      "label": "NIST",
+      "name": "National Institute of Standards and Technology",
+      "kind": "us-government-entity",
+      "url": "https://www.nist.gov/",
+      "checkedAt": "2026-12-05"
+    }
+  ]
+}

@@ -18,7 +18,9 @@ sources:
 
 # Positioning and audiences
 
-Position ietf.si as an independent translation layer between Internet engineering and US AI policy. Use Standards & Intelligence as the publication descriptor. The business brief proposes Hill staff, agency advisors, CISO offices, contractors, and network engineers as audiences.[^business-brief] Their willingness to subscribe, pay, or rely on the product is a hypothesis, not an established market fact.
+Editorial positioning: **Independent analysis of Internet standards and AI policy. Understand what changed, how it works, and what it means for decisions.** Write for expert readers making consequential decisions across disciplines, including PhD/postdoctoral researchers, Internet architects, senior policymakers, executives and boards. This is a target readership, not a claim about measured audience credentials. Use plain English with rigorous mechanisms, assumptions and evidence. See [editorial positioning](editorial-positioning.md).
+
+Position ietf.si as an independent project using AI to help Internet architects and policymakers understand each other. Use Super Intelligent as the visible name and Internet Standards as the hero label. Lead with shared understanding; support it with source-based comparisons of IETF work and U.S. AI policy. See the [positioning research](brand-positioning.md). The business brief proposes Hill staff, agency advisors, CISO offices, contractors, and network engineers as audiences.[^business-brief] Their willingness to subscribe, pay, or rely on the product is a hypothesis, not an established market fact.
 
 Test whether a reader can identify the relevant provision, mechanism, maturity, applicability, and unresolved gap from one brief. Future measures can include repeat readership, source-link use, useful corrections, and reader interviews. No audience statistics or testimonials are currently available.
 

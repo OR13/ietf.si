@@ -57,3 +57,7 @@ Choose the model provider, model, API credentials, maximum spend, and research/r
 Then implement hash-bound independent review, deterministic promotion gates, a publication path, live verification, and a tested rollback mechanism. A routine uncertain item must quarantine or skip automatically. The system should not wait indefinitely for approval, fabricate a positive review, or change its own acceptance criteria to make a run pass.
 
 The first automated collection run needs no model credentials. It will not incur model API charges. GitHub Actions still uses the account's configured runner allowance and policy. No claim is made that GitHub's scheduled runner provides an exact-time or uninterrupted service guarantee.
+
+## Post-quantum policy context
+
+The source inventory includes a dedicated Federal Register PQC search, GovInfo’s published executive order, NIST research and publication pages, NSA migration guidance, the joint ONCD/NSA/CISA statement, CISA product categories and GSA acquisition context, alongside OMB and TLS/JOSE feeds. The refresh skill’s [source guide](../skills/ops/ietf-si-ops-refresh/references/us-pqc-sources.md) distinguishes authority, affected systems and recent announcements. Search results are bounded discovery; the runtime still collects only and does not parse, review or publish policy conclusions.

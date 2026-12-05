@@ -84,3 +84,33 @@ for (const family of ['ops', 'reader']) {
 assert.equal(new Set(names).size, names.length, 'Duplicate skill names');
 for (const agent of ['.agents', '.claude']) assert.deepEqual((await readdir(`${agent}/skills`)).sort(), [...names].sort(), 'Stale skill discovery links');
 console.log('Checked launch content, metadata, PNG, sitemap, deployment boundary, OKF structure, and skill discovery links.');
+
+// Public article tags are controlled entity references, not free-form topics.
+const tagRegistry = JSON.parse(await read('automation/tags.json'));
+const tagKinds = new Set(['ietf-wg', 'irtf-rg', 'us-government-entity']);
+const tags = new Map();
+for (const tag of tagRegistry.tags) {
+  assert(tagKinds.has(tag.kind), `Invalid tag kind: ${tag.kind}`);
+  const prefix = tag.kind === 'ietf-wg' ? 'ietf' : tag.kind === 'irtf-rg' ? 'irtf' : 'us';
+  assert(new RegExp(`^${prefix}:[a-z0-9]+(?:-[a-z0-9]+)*$`).test(tag.id), `Invalid tag ID: ${tag.id}`);
+  assert(!tags.has(tag.id), `Duplicate tag: ${tag.id}`);
+  assert(tag.label && tag.name && /^\d{4}-\d{2}-\d{2}$/.test(tag.checkedAt), `Incomplete tag: ${tag.id}`);
+  const url = new URL(tag.url);
+  assert(url.protocol === 'https:' && !url.username && !url.password, `Invalid tag URL: ${tag.id}`);
+  if (prefix === 'us') assert(/\.(gov|mil)$/.test(url.hostname), `Non-government tag URL: ${tag.id}`);
+  else assert(url.hostname === 'datatracker.ietf.org' && /^\/group\/[a-z0-9-]+\/about\/$/.test(url.pathname), `Invalid group URL: ${tag.id}`);
+  tags.set(tag.id, tag);
+}
+const specimen = await read('brand/guide.html');
+for (const article of specimen.matchAll(/<article class="agent-brief"[^>]*>([\s\S]*?)<\/article>/g)) {
+  const used = new Set();
+  for (const match of article[1].matchAll(/<a data-tag="([^"]+)" href="([^"]+)">([^<]+)<\/a>/g)) {
+    const tag = tags.get(match[1]);
+    assert(tag, `Unregistered article tag: ${match[1]}`);
+    assert(!used.has(tag.id), `Repeated article tag: ${tag.id}`);
+    assert.equal(match[2], tag.url);
+    assert.equal(match[3], tag.label);
+    used.add(tag.id);
+  }
+  assert(used.size > 0, 'Article must have registered entity tags');
+}

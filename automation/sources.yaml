@@ -60,3 +60,49 @@ sources:
     url: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=artificial%20intelligence&order=newest&per_page=20
     format: json
     allowedHosts: [www.federalregister.gov, federalregister.gov]
+  - id: tls-documents
+    url: https://datatracker.ietf.org/api/v1/doc/document/?group__acronym=tls&limit=100&order_by=-id&format=json
+    format: json
+    lookbackDays: 14
+    allowedHosts: [datatracker.ietf.org]
+  - id: jose-documents
+    url: https://datatracker.ietf.org/api/v1/doc/document/?group__acronym=jose&limit=100&order_by=-id&format=json
+    format: json
+    lookbackDays: 14
+    allowedHosts: [datatracker.ietf.org]
+  - id: federal-register-pqc
+    url: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=post-quantum&order=newest&per_page=100
+    format: json
+    allowedHosts: [www.federalregister.gov, federalregister.gov]
+  - id: govinfo-pqc-order
+    url: https://www.govinfo.gov/content/pkg/FR-2026-06-25/pdf/2026-12909.pdf
+    format: pdf
+    allowedHosts: [www.govinfo.gov, govinfo.gov]
+  - id: nist-pqc-research-statement
+    url: https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+    format: html
+    allowedHosts: [www.nist.gov, nist.gov]
+  - id: nist-pqc-publications
+    url: https://csrc.nist.gov/Projects/post-quantum-cryptography/publications
+    format: html
+    allowedHosts: [csrc.nist.gov]
+  - id: nsa-pqc-acceleration
+    url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+    format: html
+    allowedHosts: [www.nsa.gov, nsa.gov, media.defense.gov]
+  - id: oncd-nsa-cisa-cryptography-statement
+    url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+    format: html
+    allowedHosts: [www.nsa.gov, nsa.gov]
+  - id: cisa-pqc-product-categories
+    url: https://www.cisa.gov/resources-tools/resources/product-categories-technologies-use-post-quantum-cryptography-standards
+    format: html
+    allowedHosts: [www.cisa.gov, cisa.gov]
+  - id: gsa-pqc-acquisition
+    url: https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/it-security/postquantum-cryptography
+    format: html
+    allowedHosts: [www.gsa.gov, gsa.gov]
+  - id: whitehouse-joint-cryptography-statement
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf
+    format: pdf
+    allowedHosts: [www.whitehouse.gov, whitehouse.gov]

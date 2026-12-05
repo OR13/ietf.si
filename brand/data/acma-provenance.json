@@ -1,0 +1,14 @@
+{
+  "url": "https://cdn.acma.gov.au/rrl/spectra_rrl.zip",
+  "retrieved": "2026-12-04",
+  "sha256": "51d3e29eda3cc93f2accf774b48e5a8790585be410aa0553ace0297495816859",
+  "tables": [
+    "client.csv",
+    "licence.csv",
+    "device_details.csv",
+    "site.csv"
+  ],
+  "selection": "Corporate Starlink licence holder; Granted Earth / Fixed Earth licence; device SITE_ID joined to site.csv; one record per site; no personal licensees retained",
+  "count": 24,
+  "attribution": "Based on Australian Communications and Media Authority information"
+}

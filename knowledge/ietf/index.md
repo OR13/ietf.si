@@ -8,3 +8,5 @@ Research drafts checked on December 4, 2026. These records are not yet published
 - [SCITT: transparent digital supply-chain evidence](scitt.md) — Signed statements and transparency support evidence handling, not automatic truth.
 - [Hybrid post-quantum key agreement for TLS 1.3](tls-hybrid-pqc.md) — RFC 10024 is a protocol building block for cryptographic migration.
 - [WIMSE: runtime workload identity](wimse.md) — Workload identity supplies a technical layer for agent runtime identity research.
+
+- [IETF 127 draft inventory](ietf-127-draft-inventory.json) — Retrieved revisions, Datatracker states, source links and text checksums; meeting revisions remain unresolved.

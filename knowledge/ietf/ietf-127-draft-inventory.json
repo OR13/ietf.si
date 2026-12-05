@@ -1,0 +1,1491 @@
+{
+  "meeting": 127,
+  "retrieved_at": "2026-12-05T00:01:24.316575+00:00",
+  "scope": "Draft identifiers found in official agendas/minutes, supplemented with AIPREF core drafts and JOSE cryptographic agility. Discovery inventory, not proof every document was discussed or substantively reviewed.",
+  "documents": [
+    {
+      "name": "draft-araut-oauth-transaction-tokens-for-agents",
+      "revision": "03",
+      "title": "Transaction Tokens For Agents",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-araut-oauth-transaction-tokens-for-agents/",
+      "text": "https://www.ietf.org/archive/id/draft-araut-oauth-transaction-tokens-for-agents-03.txt",
+      "sha256": "3ad40e9c8c64623f9d2fd92396ae629b9e475bb830cd3780d9ab1d6c12229a1c",
+      "datatracker_updated_at": "2026-10-31T22:41:30Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-araut-oauth-transactiontokens-bcp",
+      "revision": "00",
+      "title": "OAuth Transaction Tokens Best Current Practice",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-araut-oauth-transactiontokens-bcp/",
+      "text": "https://www.ietf.org/archive/id/draft-araut-oauth-transactiontokens-bcp-00.txt",
+      "sha256": "1a1a04416fca954c05d66bd02b9ba678960863881f66986f1884a7b8527c4b1f",
+      "datatracker_updated_at": "2026-07-20T06:46:49Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-carleton-workload-authz-grant",
+      "revision": "02",
+      "title": "Workload Authorization Grant",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/",
+      "text": "https://www.ietf.org/archive/id/draft-carleton-workload-authz-grant-02.txt",
+      "sha256": "8a05663789346baa250503bb01fc3ec0bae4772d689a91a900897a9399154f4d",
+      "datatracker_updated_at": "2026-11-02T18:51:06Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-chen-oauth-agent-authz-use-cases",
+      "revision": "05",
+      "title": "Agent Authorization use cases and gap analysis",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-chen-oauth-agent-authz-use-cases/",
+      "text": "https://www.ietf.org/archive/id/draft-chen-oauth-agent-authz-use-cases-05.txt",
+      "sha256": "26e6eee93fdde0d42019604e324b8079141f4089edf8ecd75a54cf04d6b1d275",
+      "datatracker_updated_at": "2026-10-27T04:07:46Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-chen-oauth-agent-intent-token",
+      "revision": "04",
+      "title": "The Intent Token - A Credential for Delegated User Intent",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-chen-oauth-agent-intent-token/",
+      "text": "https://www.ietf.org/archive/id/draft-chen-oauth-agent-intent-token-04.txt",
+      "sha256": "55c38a58f80099a3eb285b250f8551270b40e717a725b810c02e3510552923aa",
+      "datatracker_updated_at": "2026-12-03T08:52:47Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-emelia-oauth-as-metadata-dpop-required",
+      "revision": "00",
+      "title": "OAuth Authorization Server Metadata Parameter for Requiring DPoP",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-emelia-oauth-as-metadata-dpop-required/",
+      "text": "https://www.ietf.org/archive/id/draft-emelia-oauth-as-metadata-dpop-required-00.txt",
+      "sha256": "0a9531d4b6b6dc2c1796ff43749e1f434d5cfeeeac753c01ec95c06919c4f162",
+      "datatracker_updated_at": "2026-11-02T22:06:37Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-fletcher-oauth-txn-token-chaining-profile",
+      "revision": "01",
+      "title": "Transaction Token JWT Authorization Grant Profile for OAuth Identity and Authorization Chaining",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-fletcher-oauth-txn-token-chaining-profile/",
+      "text": "https://www.ietf.org/archive/id/draft-fletcher-oauth-txn-token-chaining-profile-01.txt",
+      "sha256": "d7d6489a087f92ff24eb1fa435c1708398eb52064504f43978476b5025e8ffca",
+      "datatracker_updated_at": "2026-10-26T17:02:20Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-fletcher-transaction-token-chaining-profile",
+      "revision": "02",
+      "title": "Transaction Token Authorization Grant Profile for OAuth Identity and Authorization Chaining",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/4/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-fletcher-transaction-token-chaining-profile/",
+      "text": "https://www.ietf.org/archive/id/draft-fletcher-transaction-token-chaining-profile-02.txt",
+      "sha256": "8bf6a78221d96175f6cf2ce2f576bec37ec65097c6338ae05ca8773c499f7b74",
+      "datatracker_updated_at": "2026-07-06T21:11:04Z",
+      "state_labels": [
+        "Replaced",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-gazitt-oauth-authzen-claims",
+      "revision": "01",
+      "title": "AuthZEN Profile for Authorization Claims in JWT Access Tokens",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-gazitt-oauth-authzen-claims/",
+      "text": "https://www.ietf.org/archive/id/draft-gazitt-oauth-authzen-claims-01.txt",
+      "sha256": "4c5440707b0f404ff96b8eac62c48bdc4887195ca7aeabf3889b92f7be1afb4e",
+      "datatracker_updated_at": "2026-09-02T06:06:07Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-gazitt-oauth-authzen-issuance",
+      "revision": "01",
+      "title": "AuthZEN Profile for OAuth 2.0 Token Issuance",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-gazitt-oauth-authzen-issuance/",
+      "text": "https://www.ietf.org/archive/id/draft-gazitt-oauth-authzen-issuance-01.txt",
+      "sha256": "9d2a255e44be88d948f93e819360a9645341340a6b3818b2d24583a3bdf3318c",
+      "datatracker_updated_at": "2026-09-02T05:19:53Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-gazitt-oauth-authzen-token-exchange",
+      "revision": "01",
+      "title": "AuthZEN Binding for OAuth 2.0 Token Exchange",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-gazitt-oauth-authzen-token-exchange/",
+      "text": "https://www.ietf.org/archive/id/draft-gazitt-oauth-authzen-token-exchange-01.txt",
+      "sha256": "94d4c4dd9a8ed285295f29a4842525d48e26d329d0cd7277ee2243ba37553f28",
+      "datatracker_updated_at": "2026-09-02T06:06:23Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-heigh-wimse-workload-identity-metadata",
+      "revision": "00",
+      "title": "Workload Identity Metadata",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-heigh-wimse-workload-identity-metadata/",
+      "text": "https://www.ietf.org/archive/id/draft-heigh-wimse-workload-identity-metadata-00.txt",
+      "sha256": "5283708197d36a8457fe76026a5342e144284df20b8d4ee9b133b4e67c7ab712",
+      "datatracker_updated_at": "2026-10-16T18:34:19Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-deprecate-none-rsa15",
+      "revision": "08",
+      "title": "JOSE: Deprecate 'none' and 'RSA1_5'",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/108/",
+        "/api/v1/doc/state/154/",
+        "/api/v1/doc/state/115/",
+        "/api/v1/doc/state/17/",
+        "/api/v1/doc/state/216/",
+        "/api/v1/doc/state/44/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-deprecate-none-rsa15/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-deprecate-none-rsa15-08.txt",
+      "sha256": "88686fbfa63407b861c4791992cf0c6a5970f8e41799faa36947ad5023d13b3e",
+      "datatracker_updated_at": "2026-11-24T14:52:04Z",
+      "state_labels": [
+        "Active",
+        "RFC-Ed-Ack",
+        "Expert Reviews OK",
+        "Version Changed - Review Needed",
+        "RFC Ed Queue",
+        "In Progress",
+        "Submitted to IESG for Publication"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-hpke-pq-pqt",
+      "revision": "02",
+      "title": "JOSE HPKE PQ & PQ/T Algorithm Registrations",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/41/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-hpke-pq-pqt/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-hpke-pq-pqt-02.txt",
+      "sha256": "b47d6543db5dc986b252744b005c970772d78a2afbc9b7205df84e2eae81fef0",
+      "datatracker_updated_at": "2026-12-04T17:12:17Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "In WG Last Call"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-json-proof-algorithms",
+      "revision": "15",
+      "title": "JSON Proof Algorithms",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-json-proof-algorithms/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-json-proof-algorithms-15.txt",
+      "sha256": "3ea37edb7f9a88e23a99019336149519ba82d85a922d03752206680dec20a72f",
+      "datatracker_updated_at": "2026-11-16T17:49:57Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-json-proof-token",
+      "revision": "15",
+      "title": "JSON Proof Token and CBOR Proof Token",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-json-proof-token/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-json-proof-token-15.txt",
+      "sha256": "c42500ab083578c05f4ac5bb66f06bf638c0ded22f822d0e7bbb85696c8f5f73",
+      "datatracker_updated_at": "2026-11-16T17:49:32Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-json-web-proof",
+      "revision": "15",
+      "title": "JSON Web Proof",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-json-web-proof/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-json-web-proof-15.txt",
+      "sha256": "fa8d23df81e1ca2a2f696d5b18ffe76562b9332efa980704edf3ca3de30c61e8",
+      "datatracker_updated_at": "2026-11-16T17:49:48Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-jwp-modular-bbs",
+      "revision": "00",
+      "title": "BBS and Modular Sub-proofs with JSON Web Proofs",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-jwp-modular-bbs/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-jwp-modular-bbs-00.txt",
+      "sha256": "e2d7bb1d13d3f440ea3a9973928cf412a274f7681c85be3468bdf2f5c223b829",
+      "datatracker_updated_at": "2026-11-02T18:23:10Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-jose-pq-composite-sigs",
+      "revision": "07",
+      "title": "PQ/T Hybrid Composite Signatures for JOSE and COSE",
+      "group": "/api/v1/group/group/1830/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-jose-pq-composite-sigs/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-jose-pq-composite-sigs-07.txt",
+      "sha256": "a107fdac2cd2bf4e819daaa37604ed5ef418c29663b20059e74e2441a837d563",
+      "datatracker_updated_at": "2026-11-23T15:16:45Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-client-id-metadata-document",
+      "revision": "03",
+      "title": "OAuth Client ID Metadata Document",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-client-id-metadata-document/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-client-id-metadata-document-03.txt",
+      "sha256": "4bf7cc5206ff50ec881acf55321b60aefb66a9d18760109af32f5efaa4d92cff",
+      "datatracker_updated_at": "2026-11-02T22:02:56Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-deferred-token-response",
+      "revision": "01",
+      "title": "Deferred Token Response",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-deferred-token-response/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-deferred-token-response-01.txt",
+      "sha256": "84d445d16ff298234c5b0caf966f4c128ce22073a29bdc765ad83944c51b210b",
+      "datatracker_updated_at": "2026-10-31T16:12:16Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-delegate-sd-jwt",
+      "revision": "00",
+      "title": "Delegate SD-JWT",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-delegate-sd-jwt/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-delegate-sd-jwt-00.txt",
+      "sha256": "96fb55909dea7bd01e223ce94a33a96ffa368fe00637864cbc9a292efd21f3cd",
+      "datatracker_updated_at": "2026-10-30T12:38:29Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-identity-assertion-authz-grant",
+      "revision": "06",
+      "title": "Identity Assertion JWT Authorization Grant",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "sha256": "1699586519ecb5333fb48ee0443f57d56e95f0b745e25b70e925fb85a6efcfc0",
+      "datatracker_updated_at": "2026-10-31T00:32:39Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-identity-chaining",
+      "revision": "17",
+      "title": "OAuth Identity and Authorization Chaining Across Domains",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/108/",
+        "/api/v1/doc/state/154/",
+        "/api/v1/doc/state/112/",
+        "/api/v1/doc/state/17/",
+        "/api/v1/doc/state/217/",
+        "/api/v1/doc/state/44/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-chaining/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-chaining-17.txt",
+      "sha256": "306bf30143c7ca0c823a5481dbf3647fa3c7d2ca1aa023a4712d6ed426d08e10",
+      "datatracker_updated_at": "2026-12-03T22:12:27Z",
+      "state_labels": [
+        "Active",
+        "RFC-Ed-Ack",
+        "Expert Reviews OK",
+        "IANA OK - Actions Needed",
+        "RFC Ed Queue",
+        "Blocked",
+        "Submitted to IESG for Publication"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-spiffe-client-auth",
+      "revision": "03",
+      "title": "OAuth SPIFFE Client Authentication",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-spiffe-client-auth/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-spiffe-client-auth-03.txt",
+      "sha256": "426645e28e7272522ab8991f1a9022d7a50af689789262661a7ddfd6c28482a7",
+      "datatracker_updated_at": "2026-11-02T17:35:55Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-oauth-v2-1",
+      "revision": "17",
+      "title": "The OAuth 2.1 Authorization Framework",
+      "group": "/api/v1/group/group/1748/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-oauth-v2-1-17.txt",
+      "sha256": "5762f86fef656f4d5afd1d2fbd3bb79cbd25bbcba8c856dc7e0ad4851437b2a7",
+      "datatracker_updated_at": "2026-10-31T04:16:32Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-tls-composite-mldsa",
+      "revision": "00",
+      "title": "Use of Composite ML-DSA in TLS 1.3",
+      "group": "/api/v1/group/group/1326/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/41/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-tls-composite-mldsa/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-tls-composite-mldsa-00.txt",
+      "sha256": "35fd0c0cc747c6febb97902d784dcb7dc001743339e9175fd1f33c65d83a84dd",
+      "datatracker_updated_at": "2026-12-04T19:52:44Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "In WG Last Call"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-tls-extended-key-update",
+      "revision": "14",
+      "title": "Extended Key Update for Transport Layer Security (TLS) 1.3",
+      "group": "/api/v1/group/group/1326/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-tls-extended-key-update/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-tls-extended-key-update-14.txt",
+      "sha256": "c516e9bdee6c69971d41137288a2f416cdde86b4516525ebcdb9a8c2a292684b",
+      "datatracker_updated_at": "2026-11-02T15:43:51Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-tls-pake",
+      "revision": "03",
+      "title": "A Password Authenticated Key Exchange Extension for TLS 1.3",
+      "group": "/api/v1/group/group/1326/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-tls-pake/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-tls-pake-03.txt",
+      "sha256": "d84c02ab7ac456ce8834fd7e479030c5b6411aeb9e32b60bd08f387292ee710c",
+      "datatracker_updated_at": "2026-11-18T05:17:00Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-tls-rfc9147bis",
+      "revision": "02",
+      "title": "The Datagram Transport Layer Security (DTLS) Protocol Version 1.3",
+      "group": "/api/v1/group/group/1326/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-tls-rfc9147bis/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-tls-rfc9147bis-02.txt",
+      "sha256": "03fa661782bdbf580174e9469f8c4dcc7104dfbf789b6852cccab9e48c5b0ebd",
+      "datatracker_updated_at": "2026-07-06T17:03:45Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-tls-trust-anchor-ids",
+      "revision": "08",
+      "title": "TLS Trust Anchor Identifiers",
+      "group": "/api/v1/group/group/1326/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-tls-trust-anchor-ids-08.txt",
+      "sha256": "4c2ab3ecbbec0efc3f538a9f049669f6602f8fcce3676ebc842863be75190140",
+      "datatracker_updated_at": "2026-12-02T20:11:35Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-webbotauth-httpsig-protocol",
+      "revision": "01",
+      "title": "HTTP Message Signatures for automated traffic",
+      "group": "/api/v1/group/group/2488/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.txt",
+      "sha256": "28d85996810063563cd3fd65611275b2b118d7dbc68d380bc51c24b180ba1193",
+      "datatracker_updated_at": "2026-10-29T10:32:27Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-wimse-aims",
+      "revision": "01",
+      "title": "AI Identity Management System",
+      "group": "/api/v1/group/group/2404/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.txt",
+      "sha256": "e841af4c870fc83770e65d9c2c3affe3f879099f5135f13fbc13bb0b750578b7",
+      "datatracker_updated_at": "2026-11-02T18:20:54Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-wimse-arch",
+      "revision": "09",
+      "title": "Workload Identity in a Multi System Environment (WIMSE) Architecture",
+      "group": "/api/v1/group/group/2404/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-wimse-arch/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-wimse-arch-09.txt",
+      "sha256": "d4cf815a5919630fc771b56f9639ea66acd595031c8bf1524067c787ad7be749",
+      "datatracker_updated_at": "2026-11-17T02:24:04Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-wimse-wpt",
+      "revision": "02",
+      "title": "WIMSE Workload Proof Token",
+      "group": "/api/v1/group/group/2404/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-wimse-wpt/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-wimse-wpt-02.txt",
+      "sha256": "6a629ffd6bcc0e75ae1deb3e2ddd543ef09d0da6f108e85d085b09d2b9b42f82",
+      "datatracker_updated_at": "2026-08-27T08:39:20Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-kelley-aipref-training-preference-signal",
+      "revision": "01",
+      "title": "Machine-Readable Training Preference Signal",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/",
+      "text": "https://www.ietf.org/archive/id/draft-kelley-aipref-training-preference-signal-01.txt",
+      "sha256": "80e4e35d37f30c0b63a00a39194ec03ee64e5713578b4ec0488ae44162d1b07e",
+      "datatracker_updated_at": "2026-11-16T15:09:06Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-kelley-rep-namespaces",
+      "revision": "00",
+      "title": "Namespaces for the Robots Exclusion Protocol",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-kelley-rep-namespaces/",
+      "text": "https://www.ietf.org/archive/id/draft-kelley-rep-namespaces-00.txt",
+      "sha256": "4642376c6fe9f289cd648097187f4a50de5a214623d6f3a64b8addaef1d12e75",
+      "datatracker_updated_at": "2026-11-16T15:09:09Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-kelley-webbotauth-sail",
+      "revision": "00",
+      "title": "SAIL: Source Address Identity List",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-webbotauth-02"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-kelley-webbotauth-sail/",
+      "text": "https://www.ietf.org/archive/id/draft-kelley-webbotauth-sail-00.txt",
+      "sha256": "70f33c42b2d9b0409238cb32ff10551a9fe39535b766869c5d8ad7a57065ae19",
+      "datatracker_updated_at": "2026-10-22T17:34:21Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-liu-mcguinness-oauth-bounded-work",
+      "revision": "00",
+      "title": "OAuth 2.0 Bounded Work Authorization",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-liu-mcguinness-oauth-bounded-work/",
+      "text": "https://www.ietf.org/archive/id/draft-liu-mcguinness-oauth-bounded-work-00.txt",
+      "sha256": "55b7e41a0cfd4a59397581ad5fe14127d66d4db953470c8a0ab78ee3981e3cce",
+      "datatracker_updated_at": "2026-10-17T13:25:30Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-mcguinness-oauth-actor-profile",
+      "revision": "02",
+      "title": "OAuth Actor Profile for Delegation",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-actor-profile/",
+      "text": "https://www.ietf.org/archive/id/draft-mcguinness-oauth-actor-profile-02.txt",
+      "sha256": "0fc90d569bc44ab85886a2840e605c49e2627a7c90fd7cf495f84b1e9fe9d834",
+      "datatracker_updated_at": "2026-11-26T18:01:30Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-mcguinness-oauth-client-attesters",
+      "revision": "01",
+      "title": "OAuth 2.0 Client Attester Endorsement",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-client-attesters/",
+      "text": "https://www.ietf.org/archive/id/draft-mcguinness-oauth-client-attesters-01.txt",
+      "sha256": "bd1713ca4e919b26ecfb045a401cafcde3861f6c123891421c78571cda4e4784",
+      "datatracker_updated_at": "2026-11-02T19:21:33Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-mcguinness-oauth-client-instance-id",
+      "revision": "01",
+      "title": "OAuth 2.0 Client Instance Identifiers",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-client-instance-id/",
+      "text": "https://www.ietf.org/archive/id/draft-mcguinness-oauth-client-instance-id-01.txt",
+      "sha256": "6717412a10601752acf85b2653463342c9e874bafdb2ab16b66484fa721a5405",
+      "datatracker_updated_at": "2026-11-02T19:12:14Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-mcguinness-oauth-id-continuation-assertion",
+      "revision": "02",
+      "title": "Identity Continuation Assertion for OAuth 2.0 Token Exchange",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-id-continuation-assertion/",
+      "text": "https://www.ietf.org/archive/id/draft-mcguinness-oauth-id-continuation-assertion-02.txt",
+      "sha256": "25d63530aa998a7dd1394d920d34af2ff56437ad12307a62b84c66c0d0028570",
+      "datatracker_updated_at": "2026-09-09T06:06:23Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-meunier-webbotauth-capacity-management",
+      "revision": "00",
+      "title": "PACE: Capability Management for Agents",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-webbotauth-02"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-meunier-webbotauth-capacity-management/",
+      "text": "https://www.ietf.org/archive/id/draft-meunier-webbotauth-capacity-management-00.txt",
+      "sha256": "f12a3dcd95dccac544a516b6ad69b1b6e84c167f73a1a606174ab3aa77263508",
+      "datatracker_updated_at": "2026-11-15T15:21:36Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-meunier-webbotauth-httpsig-protocol",
+      "revision": "02",
+      "title": "HTTP Message Signatures for automated traffic",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/4/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-webbotauth-02"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-meunier-webbotauth-httpsig-protocol/",
+      "text": "https://www.ietf.org/archive/id/draft-meunier-webbotauth-httpsig-protocol-02.txt",
+      "sha256": "e85e295f0b2bba21fb45215ea828ebb2765994723790609143741d9622f13b9e",
+      "datatracker_updated_at": "2026-08-19T17:12:45Z",
+      "state_labels": [
+        "Replaced",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-reece-wimse-cross-org-delegation",
+      "revision": "02",
+      "title": "Cross-Organizational Delegation for Workload and Agent Identity: Problem Statement and Requirements",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-reece-wimse-cross-org-delegation/",
+      "text": "https://www.ietf.org/archive/id/draft-reece-wimse-cross-org-delegation-02.txt",
+      "sha256": "26dca19bc9c4c284b0c2fcdeab9f2abf9231397b9f6df87cb44f2fcc3adf5186",
+      "datatracker_updated_at": "2026-08-31T13:30:43Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-rosenberg-oauth-aauth",
+      "revision": "02",
+      "title": "AAuth - Agentic Authorization OAuth 2.1 Extension",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-rosenberg-oauth-aauth/",
+      "text": "https://www.ietf.org/archive/id/draft-rosenberg-oauth-aauth-02.txt",
+      "sha256": "02641ab33d850b6d11eabb66dc8e7cf82cdbe885a0e09f423d2303ad3acc283a",
+      "datatracker_updated_at": "2026-11-01T18:48:42Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-rosomakho-oauth-txn-challenge",
+      "revision": "01",
+      "title": "OAuth Transaction Authorization Challenge",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-rosomakho-oauth-txn-challenge/",
+      "text": "https://www.ietf.org/archive/id/draft-rosomakho-oauth-txn-challenge-01.txt",
+      "sha256": "891dc88f41630c75de3df4758dcfb201cde76f8074ce26cebc08e2959ff49412",
+      "datatracker_updated_at": "2026-11-02T13:16:45Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-rosomakho-tls-secondary-client-auth",
+      "revision": "00",
+      "title": "Secondary Client Authentication in TLS 1.3",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-rosomakho-tls-secondary-client-auth/",
+      "text": "https://www.ietf.org/archive/id/draft-rosomakho-tls-secondary-client-auth-00.txt",
+      "sha256": "e9710c8fd516a303063d8d306ebc41ecda65c76e7b251a37f5140c2be0143fbe",
+      "datatracker_updated_at": "2026-10-15T14:54:36Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-rosomakho-tls-wimse-cert-hint",
+      "revision": "03",
+      "title": "Workload Identifier Origin Hint for TLS ClientHello",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-rosomakho-tls-wimse-cert-hint/",
+      "text": "https://www.ietf.org/archive/id/draft-rosomakho-tls-wimse-cert-hint-03.txt",
+      "sha256": "d7f59ffa214eb7bb7f9abbf4133ec5660bd8439b7dc80895e15bbb093784a412",
+      "datatracker_updated_at": "2026-09-02T22:31:00Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-sheffer-tls-pq-hsts",
+      "revision": "00",
+      "title": "An HSTS-like Header for Secure PQ Migration",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-sheffer-tls-pq-hsts/",
+      "text": "https://www.ietf.org/archive/id/draft-sheffer-tls-pq-hsts-00.txt",
+      "sha256": "deb145997cce1e7ad080be80d4de8421f723f440ad325518e76cc297536e90cd",
+      "datatracker_updated_at": "2026-10-29T14:14:23Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-skyfire-oauth-kyapay-token",
+      "revision": "04",
+      "title": "KYAPay Token",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/",
+      "text": "https://www.ietf.org/archive/id/draft-skyfire-oauth-kyapay-token-04.txt",
+      "sha256": "50c571133570cf2dd479e81157a243a96016486b42ba6513f6ee44bfddb21026",
+      "datatracker_updated_at": "2026-11-16T01:17:49Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-sullivan-tls-xof-schedule",
+      "revision": "01",
+      "title": "XOF-based key schedules for TLS 1.3",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-sullivan-tls-xof-schedule/",
+      "text": "https://www.ietf.org/archive/id/draft-sullivan-tls-xof-schedule-01.txt",
+      "sha256": "f9dbe12a9ca1bde3fced8606b76bb4ce86ba14c9a766c80c6d669307e3b6bd1b",
+      "datatracker_updated_at": "2026-10-27T19:33:24Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-tulshi-oauth-transactional-access-tokens",
+      "revision": "01",
+      "title": "Transactional Access Tokens",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-tulshi-oauth-transactional-access-tokens/",
+      "text": "https://www.ietf.org/archive/id/draft-tulshi-oauth-transactional-access-tokens-01.txt",
+      "sha256": "5e21bf73e9256d43900131493332fe9352b472cb77364d4cd9a95cfc5fc14e18",
+      "datatracker_updated_at": "2026-11-19T04:49:07Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-vilgalys-webbotauth-signed-agent-metadata",
+      "revision": "00",
+      "title": "The Signed-Agent-Metadata HTTP Header Field for Web Bot Auth",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-webbotauth-02"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-vilgalys-webbotauth-signed-agent-metadata/",
+      "text": "https://www.ietf.org/archive/id/draft-vilgalys-webbotauth-signed-agent-metadata-00.txt",
+      "sha256": "5fdd5735cd5b743a7399ca58ba697ebc4c0b4cff8085666b61ed5f9283ee6b4e",
+      "datatracker_updated_at": "2026-11-02T22:35:18Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-zehavi-oauth-audience-bound-token-exchange",
+      "revision": "00",
+      "title": "OAuth 2.0 Audience-Bound Token Exchange",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-zehavi-oauth-audience-bound-token-exchange/",
+      "text": "https://www.ietf.org/archive/id/draft-zehavi-oauth-audience-bound-token-exchange-00.txt",
+      "sha256": "d6287a3d4994eb8102b1be8f422802cb62082edb3a2b13b28437855c6ec8b636",
+      "datatracker_updated_at": "2026-10-08T21:20:04Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-zehavi-oauth-authority-metadata",
+      "revision": "00",
+      "title": "OAuth 2.0 Authority Metadata",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-oauth-04",
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-zehavi-oauth-authority-metadata/",
+      "text": "https://www.ietf.org/archive/id/draft-zehavi-oauth-authority-metadata-00.txt",
+      "sha256": "d4ba4d0b028eb9ff4205a0e7ecbd61774e49d7c72786b4ad9c6dff77aeb1fdb0",
+      "datatracker_updated_at": "2026-10-11T10:27:48Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-aipref-vocab",
+      "revision": "08",
+      "title": "A Vocabulary For Expressing AI Usage Preferences",
+      "group": "/api/v1/group/group/2440/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.txt",
+      "sha256": "c64a480d24fe3aed35bd845e816a8fdb47d88144441db8f47e01b64fe97dcb93",
+      "datatracker_updated_at": "2026-09-14T06:18:02Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-ietf-aipref-attach",
+      "revision": "05",
+      "title": "Associating AI Usage Preferences with Content in HTTP",
+      "group": "/api/v1/group/group/2440/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/",
+        "/api/v1/doc/state/38/"
+      ],
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-ietf-aipref-attach/",
+      "text": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.txt",
+      "sha256": "20cf34fc993989003603d73124b0661e2fc436bade0f0920ca6a3fdc6d1e03be",
+      "datatracker_updated_at": "2026-08-19T04:25:16Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists",
+        "WG Document"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    },
+    {
+      "name": "draft-demedeiros-oidc-crypto-agility",
+      "revision": "00",
+      "title": "Cryptographic Agility for OpenID Connect",
+      "group": "/api/v1/group/group/1027/",
+      "states": [
+        "/api/v1/doc/state/1/",
+        "/api/v1/doc/state/150/"
+      ],
+      "sources": [
+        "https://ietfminutes.org/minutes/ietf127/jose.html"
+      ],
+      "datatracker": "https://datatracker.ietf.org/doc/draft-demedeiros-oidc-crypto-agility/",
+      "text": "https://www.ietf.org/archive/id/draft-demedeiros-oidc-crypto-agility-00.txt",
+      "sha256": "aafe73697f8c56ef09df057aded6bec83994e238d74845233913817cc218ab43",
+      "datatracker_updated_at": "2026-11-17T01:09:59Z",
+      "state_labels": [
+        "Active",
+        "I-D Exists"
+      ],
+      "version_scope": "Latest retrieved revision; not necessarily the revision discussed at IETF 127.",
+      "meeting_revision": null
+    }
+  ],
+  "rejected_identifiers": [
+    {
+      "name": "draft-capacity-management",
+      "error": "HTTP Error 404: Not Found",
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/agenda-127-webbotauth-02"
+      ]
+    },
+    {
+      "name": "draft-posted-last-week",
+      "error": "HTTP Error 404: Not Found",
+      "sources": [
+        "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+      ]
+    }
+  ]
+}

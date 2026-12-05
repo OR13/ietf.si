@@ -1,8 +1,36 @@
-/* ietf.si brand v0.1 — original implementation informed by si.gov, 2026-12-04. */
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/noto-sans.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/noto-sans-italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("assets/fonts/roboto-mono.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("assets/fonts/roboto-mono-italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 700;
+  font-display: swap;
+}
+/* ietf.si brand v0.2 — original implementation informed by si.gov, 2026-12-04. */
 :root {
   --ink: #0b1652;
   --deep: #070e3a;
-  --paper: #f5f6fa;
+  --paper: #fafbfc;
   --mist: #eef1f8;
   --signal: #ff3347;
   --link: #244cc1;
@@ -10,9 +38,8 @@
   --muted: #4b5678;
   --line: #ccd2e2;
   --on-dark: #c7d2ee;
-  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --sans: "Noto Sans", Arial, Helvetica, sans-serif;
+  --mono: "Roboto Mono", ui-monospace, Consolas, monospace;
   --max-width: 76rem;
   --reading-width: 66ch;
   --gutter: clamp(1.25rem, 4vw, 4rem);
