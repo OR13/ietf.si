@@ -1,0 +1,5 @@
+{
+  "federal-post-quantum-tls-migration": ["ietf:tls", "us:omb", "us:oncd", "us:nsa", "us:cisa"],
+  "ai-content-preferences-and-bot-authentication": ["ietf:aipref", "ietf:webbotauth", "us:senate", "us:copyright-office"],
+  "agent-identity-and-delegated-authority": ["ietf:wimse", "us:nist"]
+}

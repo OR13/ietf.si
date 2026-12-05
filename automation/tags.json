@@ -77,6 +77,46 @@
       "kind": "us-government-entity",
       "url": "https://www.nist.gov/",
       "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:oncd",
+      "label": "ONCD",
+      "name": "Office of the National Cyber Director",
+      "kind": "us-government-entity",
+      "url": "https://www.whitehouse.gov/oncd/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:nsa",
+      "label": "NSA",
+      "name": "National Security Agency",
+      "kind": "us-government-entity",
+      "url": "https://www.nsa.gov/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:cisa",
+      "label": "CISA",
+      "name": "Cybersecurity and Infrastructure Security Agency",
+      "kind": "us-government-entity",
+      "url": "https://www.cisa.gov/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:senate",
+      "label": "U.S. Senate",
+      "name": "United States Senate",
+      "kind": "us-government-entity",
+      "url": "https://www.senate.gov/",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "us:copyright-office",
+      "label": "U.S. Copyright Office",
+      "name": "United States Copyright Office",
+      "kind": "us-government-entity",
+      "url": "https://www.copyright.gov/",
+      "checkedAt": "2026-12-05"
     }
   ]
 }

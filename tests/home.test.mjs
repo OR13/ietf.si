@@ -39,6 +39,8 @@ test('public browser modules resolve and raw research stays outside deployment',
 
 test('briefing links lead to unique, shareable static articles', async () => {
   const briefs = JSON.parse(await readFile('site/briefings.json', 'utf8'));
+  const tagOverrides = JSON.parse(await readFile('site/briefing-tags.json', 'utf8'));
+  const registry = JSON.parse(await readFile('automation/tags.json', 'utf8')).tags;
   const home = await readFile('dist/index.html', 'utf8');
   const brand = await readFile('dist/brand/index.html', 'utf8');
   const sitemap = await readFile('dist/sitemap.xml', 'utf8');
@@ -46,6 +48,11 @@ test('briefing links lead to unique, shareable static articles', async () => {
   const canonicals = new Set();
   for (const b of briefs) {
     assert(home.includes(`href="${b.urlMonth}/${b.slug}/"`));
+    const tags = (tagOverrides[b.slug] ?? b.tags).map(id => registry.find(tag => tag.id === id));
+    const marker = `id="${b.slug}"`;
+    const cardStart = home.indexOf(marker);
+    const card = home.slice(cardStart, home.indexOf('</article>', cardStart));
+    assert(card.includes(`<div class="feed-meta"><span>${tags.map(tag => escapeHTML(tag.label)).join(' · ')}</span>`));
     const article = await readFile(`dist/${b.urlMonth}/${b.slug}/index.html`, 'utf8');
     const canonical = article.match(/rel="canonical" href="([^"]+)"/)[1];
     assert(canonical.endsWith(`/${b.urlMonth}/${b.slug}/`));
@@ -59,6 +66,9 @@ test('briefing links lead to unique, shareable static articles', async () => {
     assert.equal(graph.headline, b.title);
     assert.equal(graph.articleBody, articleProse(b).join('\n\n'));
     assert.deepEqual(graph.citation, b.sources.map(s => s.url));
+    assert.deepEqual(graph.keywords, tags.map(tag => tag.label));
+    const tagList = article.match(/aria-label="Article tags">([\s\S]*?)<\/ul>/)[1];
+    assert.deepEqual([...tagList.matchAll(/data-tag="([^"]+)"/g)].map(([, id]) => id), tags.map(tag => tag.id));
     assert(article.includes('class="skill-prompt"'));
     const field = article.match(/<pre\b[^>]*class="prompt-text"[^>]*>([\s\S]*?)<\/pre>/);
     assert(field, 'Missing copyable prompt');

@@ -14,6 +14,8 @@ Tag only entities materially discussed in the article or responsible for its cit
 
 The registry covers entities used so far; it is not an exhaustive government/group directory. Add verified entries as needed. Historical group tags may remain for historical coverage; they must not imply the group is currently active.
 
+Record corrections to a published briefing's tags by slug in `site/briefing-tags.json`. The site build uses those corrections on the homepage, article pages, and JSON-LD. The reviewed article in `site/briefings.json` stays bound to its editorial record.
+
 Tags identify entities; they are not claim citations. Do not load tag landing pages into an article's LLM context unless needed as evidence. If used as evidence, they count toward the same five-source limit. Internal OKF project taxonomy is separate from these public article tags.
 
 `npm run check` validates allowed kinds, unique IDs, URL shapes and agreement between the specimen's tag links and the registry. Semantic eligibility and relevance remain part of operational review.

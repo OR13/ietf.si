@@ -27,6 +27,12 @@ const values = { ...config, url: base, image };
 const template = await readFile('site/index.html', 'utf8');
 const briefings = JSON.parse(await readFile('site/briefings.json', 'utf8'));
 const registry = new Map(JSON.parse(await readFile('automation/tags.json', 'utf8')).tags.map(t => [t.id, t]));
+const tagOverrides = JSON.parse(await readFile('site/briefing-tags.json', 'utf8'));
+for (const [slug, tags] of Object.entries(tagOverrides)) {
+  const brief = briefings.find(record => record.slug === slug);
+  if (!brief || !Array.isArray(tags)) throw new Error(`Invalid public tag override for briefing: ${slug}`);
+  brief.tags = tags;
+}
 validateBriefings(briefings, registry);
 const models = JSON.parse(await readFile('site/models.json', 'utf8'));
 validateModels(models, briefings);
