@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- **Briefing-first home and detail pages**: Added a native scrolling preview list before the globe and stable article URLs with individual SEO metadata, source links, agent prompts and adjacent-article navigation.
+
 - **Home page**: Replaced the placeholder with the approved hero, purpose, briefings and About; linked Product strategy to home, updated share metadata/image, and moved globe source documentation to GitHub. Automatic research promotion remains disabled.
 
 - **Sticky section navigation**: Moved brand/product links to the header and the affiliation note to the footer; added section tracking and responsive anchor offsets.

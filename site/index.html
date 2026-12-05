@@ -27,18 +27,24 @@
   <script type="application/ld+json">{{jsonld}}</script>
   <link rel="stylesheet" href="assets/experience/tokens.css">
   <link rel="stylesheet" href="assets/experience/guide.css">
+  <link rel="stylesheet" href="assets/home.css">
   <script type="module" src="assets/experience/globe.mjs"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap header-top"><a class="wordmark" href="#main">Super Intelligent</a><nav class="document-nav" aria-label="Project"><a href="brand/guide.html">Brand specification</a><a href="./" aria-current="page">Product strategy</a></nav></div><nav class="wrap section-nav" aria-label="Page sections"><a href="#identity">Purpose</a><a href="#editorial">Briefings</a><a href="#about">About</a></nav></header>
+<header class="site-header"><div class="wrap header-top"><a class="wordmark" href="#main">Super Intelligent</a><nav class="document-nav" aria-label="Project"><a href="brand/guide.html">Brand specification</a><a href="./" aria-current="page">Product strategy</a></nav></div><nav class="wrap section-nav" aria-label="Page sections"><a href="#editorial">Briefings</a><a href="#identity">Purpose</a><a href="#about">About</a></nav></header>
 <main id="main">
+<section class="wrap home-briefings" id="editorial" aria-labelledby="briefings-heading">
+  <div class="briefing-intro"><h1 id="briefings-heading">Briefings</h1><p>Internet standards. U.S. AI policy. What changed, and what it means.</p></div>
+  <div class="briefing-feed">{{briefingCards}}</div>
+</section>
+
 <div class="hero">
   <div class="wrap">
     <div class="hero-main">
       <div class="hero-copy">
         <p class="kicker">Internet Standards</p>
-        <h1>Make sense of<br><span>what’s next.</span></h1>
+        <h2 class="home-mission-title">Make sense of<br><span>what’s next.</span></h2>
         <p class="hero-intro">Use AI to explore Internet standards and policy together.</p>
         <a class="hero-link" href="#editorial">See the connection</a>
       </div>
@@ -51,81 +57,7 @@
     <div class="hero-bottom"><p><span>Independent analysis</span> · Internet standards &amp; U.S. AI policy</p><p><a href="https://github.com/OR13/ietf.si/blob/main/docs/globe-sources.md">Globe sources &amp; licences</a> · <button class="globe-toggle" data-globe-toggle type="button" hidden>Pause animation</button></p></div>
   </div>
 </div>
-<section class="wrap" id="identity"><div class="section-head"><p class="kicker">Identity</p><div><h2>Understand the Internet.<br>Help shape its future.</h2><p>Explore how Internet standards and policy shape privacy, access, and transparency in the age of artificial intelligence.</p></div></div><div class="grid"><article class="panel"><h3>Privacy</h3><p>How do we protect people’s choices?</p></article><article class="panel"><h3>Accessibility</h3><p>How do we remove barriers to participation?</p></article><article class="panel"><h3>Transparency</h3><p>How do we make decisions easier to understand and question?</p></article></div></section><section class="wrap rule" id="editorial">
-  <div class="section-head"><p class="kicker">Briefings</p><div><h2>Connect policy to practice.</h2><p>Short briefings on current policy and Internet standards. Explore the evidence and use agent skills to go deeper.</p></div></div>
-  <div class="brief-stack">
-    <article class="agent-brief" id="agent-security" data-slug="agent-security" aria-labelledby="heading-security">
-      <div class="brief-viewport"><div class="brief-track">
-        <div class="brief-panel brief-reading" id="reading-security">
-
-      <span id="brief-security" class="brief-anchor" aria-hidden="true"></span>
-
-      <div class="brief-copy"><h3 id="heading-security">How do we protect the care and money people entrust to agents?</h3><p>An agent helping someone share medical records or manage a bank payment handles information and actions that need protection now and in the future. TLS protects connections; JOSE provides formats for signing and encrypting data passed between services. At IETF 127, related work covered trust anchors, post-quantum encryption, and signatures combining traditional and post-quantum algorithms. Federal migration guidance adds urgency to planning for long-lived sensitive data, though its agency requirements are not a blanket rule for hospitals or banks. For these agent use cases, the question is how to protect records and instructions as they move between systems while keeping services usable. Strong cryptography is one part: permission to share a record or move money must still be checked.</p></div>
-
-
-          <div class="brief-attribution"><div class="brief-citations"><div class="citation-group"><span class="citation-label">Tags:</span><ul class="citation-links" aria-label="Article tags"><li><a data-tag="ietf:tls" href="https://datatracker.ietf.org/group/tls/about/">TLS</a></li><li><a data-tag="ietf:jose" href="https://datatracker.ietf.org/group/jose/about/">JOSE</a></li><li><a data-tag="us:omb" href="https://www.whitehouse.gov/omb/">OMB</a></li></ul></div><div class="citation-group"><span class="citation-label">Sources:</span><ul class="citation-links" aria-label="Article sources"><li><a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf">OMB migration guidance</a></li><li><a href="https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05">TLS at IETF 127</a></li><li><a href="https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01">JOSE at IETF 127</a></li></ul></div></div><div class="brief-date"><time datetime="2026-12-05">Dec 5, 2026</time></div></div>
-          <div class="brief-actions"><button type="button" class="brief-explore" aria-controls="skills-security" aria-expanded="false" hidden>Explore with agent skills <span aria-hidden="true">→</span></button></div>
-
-        </div>
-        <div class="brief-panel brief-instructions" id="skills-security" aria-labelledby="skills-title-security">
-          <button type="button" class="brief-back" hidden><span aria-hidden="true">←</span> Back to brief</button>
-          <h3 id="skills-title-security">Explore with agent skills</h3>
-          <div class="skill-content">
-          <button type="button" class="skill-prompt" aria-label="Copy security research prompt" aria-describedby="copy-status-security"><span class="prompt-action" aria-hidden="true">Copy prompt <span>⧉</span></span><span class="prompt-text">Use ietf-si-reader-map. Explain what current post-quantum migration work means for agents handling medical records and bank payments. Connect recent U.S. government announcements to TLS and JOSE work. Separate protection of data from permission to act, and distinguish federal agency requirements from private-sector obligations. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context.</span></button>
-          <p class="copy-status small" id="copy-status-security" role="status" aria-live="polite"></p>
-          </div>
-        </div>
-      </div></div>
-    </article>
-    <article class="agent-brief" id="agent-access" data-slug="agent-access" aria-labelledby="heading-access">
-      <div class="brief-viewport"><div class="brief-track">
-        <div class="brief-panel brief-reading" id="reading-access">
-
-      <span id="brief-access" class="brief-anchor" aria-hidden="true"></span>
-
-      <div class="brief-copy"><h3 id="heading-access">What may an agent read and reuse?</h3><p>An agent reading a page for someone must navigate the publisher’s preferences, the person’s access, and the service’s rules. At IETF 127, AIPREF examined how to express content-use preferences, distinguish user-directed use, and work with existing crawlers; WebBotAuth explored how bots prove their identity through signed requests. Together, these efforts could help services understand who is asking and how content may be used, but a preference is not access control and an authenticated bot does not automatically have permission. The White House’s March 2026 legislative recommendations leave disputes over training and fair use to the courts. The practical challenge is to respect content choices without unnecessarily excluding assistive tools, independent crawlers, or people using agents to reach information.</p></div>
-
-
-          <div class="brief-attribution"><div class="brief-citations"><div class="citation-group"><span class="citation-label">Tags:</span><ul class="citation-links" aria-label="Article tags"><li><a data-tag="ietf:aipref" href="https://datatracker.ietf.org/group/aipref/about/">AIPREF</a></li><li><a data-tag="ietf:webbotauth" href="https://datatracker.ietf.org/group/webbotauth/about/">WebBotAuth</a></li><li><a data-tag="us:white-house" href="https://www.whitehouse.gov/">White House</a></li></ul></div><div class="citation-group"><span class="citation-label">Sources:</span><ul class="citation-links" aria-label="Article sources"><li><a href="https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf">White House recommendations</a></li><li><a href="https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00">AIPREF at IETF 127</a></li><li><a href="https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00">WebBotAuth at IETF 127</a></li></ul></div></div><div class="brief-date"><time datetime="2026-12-05">Dec 5, 2026</time></div></div>
-          <div class="brief-actions"><button type="button" class="brief-explore" aria-controls="skills-access" aria-expanded="false" hidden>Explore with agent skills <span aria-hidden="true">→</span></button></div>
-
-        </div>
-        <div class="brief-panel brief-instructions" id="skills-access" aria-labelledby="skills-title-access">
-          <button type="button" class="brief-back" hidden><span aria-hidden="true">←</span> Back to brief</button>
-          <h3 id="skills-title-access">Explore with agent skills</h3>
-          <div class="skill-content">
-          <button type="button" class="skill-prompt" aria-label="Copy access research prompt" aria-describedby="copy-status-access"><span class="prompt-action" aria-hidden="true">Copy prompt <span>⧉</span></span><span class="prompt-text">Use ietf-si-reader-map. Explain what current AIPREF and WebBotAuth work means for an assistant reading a page for someone. Connect the recent technical work to current U.S. policy on content use. Separate publisher preferences, bot authentication, access permission and legal rights. Include accessibility where directly relevant. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context.</span></button>
-          <p class="copy-status small" id="copy-status-access" role="status" aria-live="polite"></p>
-          </div>
-        </div>
-      </div></div>
-    </article>
-    <article class="agent-brief" id="agent-identity" data-slug="agent-identity" aria-labelledby="heading-identity">
-      <div class="brief-viewport"><div class="brief-track">
-        <div class="brief-panel brief-reading" id="reading-identity">
-
-      <span id="brief-identity" class="brief-anchor" aria-hidden="true"></span>
-
-      <div class="brief-copy"><h3 id="heading-identity">Who is acting, and who gave them permission?</h3><p>An employee may let an agent prepare a change without allowing it to deploy that change. Services need to identify the agent, establish whose authority it carries, and check each requested action. At IETF 127, WIMSE and OAuth explored how workload identity and delegated authority fit together across services, including a concrete conflict between carrying workload authentication and an OAuth access token in the same request header. Related work includes WIMSE’s agent identity framework, OAuth authentication using SPIFFE identities, and grants based on identity assertions. NIST’s agentic identity research examines how existing standards can support this work; it is not a procurement mandate. The remaining question is how to preserve limits, revoke authority, and retain useful evidence as one agent calls another service.</p></div>
-
-
-          <div class="brief-attribution"><div class="brief-citations"><div class="citation-group"><span class="citation-label">Tags:</span><ul class="citation-links" aria-label="Article tags"><li><a data-tag="ietf:wimse" href="https://datatracker.ietf.org/group/wimse/about/">WIMSE</a></li><li><a data-tag="ietf:oauth" href="https://datatracker.ietf.org/group/oauth/about/">OAuth</a></li><li><a data-tag="us:nist" href="https://www.nist.gov/">NIST</a></li></ul></div><div class="citation-group"><span class="citation-label">Sources:</span><ul class="citation-links" aria-label="Article sources"><li><a href="https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html">NIST identity research</a></li><li><a href="https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01">WIMSE and OAuth at IETF 127</a></li><li><a href="https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00">OAuth session notes</a></li></ul></div></div><div class="brief-date"><time datetime="2026-12-05">Dec 5, 2026</time></div></div>
-          <div class="brief-actions"><button type="button" class="brief-explore" aria-controls="skills-identity" aria-expanded="false" hidden>Explore with agent skills <span aria-hidden="true">→</span></button></div>
-
-        </div>
-        <div class="brief-panel brief-instructions" id="skills-identity" aria-labelledby="skills-title-identity">
-          <button type="button" class="brief-back" hidden><span aria-hidden="true">←</span> Back to brief</button>
-          <h3 id="skills-title-identity">Explore with agent skills</h3>
-          <div class="skill-content">
-          <button type="button" class="skill-prompt" aria-label="Copy identity research prompt" aria-describedby="copy-status-identity"><span class="prompt-action" aria-hidden="true">Copy prompt <span>⧉</span></span><span class="prompt-text">Use ietf-si-reader-map. Explain how current WIMSE and OAuth work helps an agent prepare a change without permission to deploy it. Connect NIST’s identity research to the recent joint WIMSE/OAuth discussion. Separate agent identity, delegated authority and enforcement. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context.</span></button>
-          <p class="copy-status small" id="copy-status-identity" role="status" aria-live="polite"></p>
-          </div>
-        </div>
-      </div></div>
-    </article>
-  </div>
-</section><section class="wrap rule" id="about"><div class="section-head"><p class="kicker">About</p><div><h2>Who we are.</h2><p>ietf.si is an independent project by <a href="https://or13.io/">Orie Steele</a>, using AI to help Internet architects and policymakers understand each other.</p><p>We connect Internet standards and U.S. AI policy through clear, evidence-based analysis.</p></div></div></section>
+<section class="wrap" id="identity"><div class="section-head"><p class="kicker">Identity</p><div><h2>Understand the Internet.<br>Help shape its future.</h2><p>Explore how Internet standards and policy shape privacy, access, and transparency in the age of artificial intelligence.</p></div></div><div class="grid"><article class="panel"><h3>Privacy</h3><p>How do we protect people’s choices?</p></article><article class="panel"><h3>Accessibility</h3><p>How do we remove barriers to participation?</p></article><article class="panel"><h3>Transparency</h3><p>How do we make decisions easier to understand and question?</p></article></div></section><section class="wrap rule" id="about"><div class="section-head"><p class="kicker">About</p><div><h2>Who we are.</h2><p>ietf.si is an independent project by <a href="https://or13.io/">Orie Steele</a>, using AI to help Internet architects and policymakers understand each other.</p><p>We connect Internet standards and U.S. AI policy through clear, evidence-based analysis.</p></div></div></section>
 </main><footer><div class="wrap"><a class="wordmark" href="#main">Super Intelligent</a><p class="small">This project is not affiliated with, endorsed by, or sponsored by the Internet Engineering Task Force (IETF), the Internet Society (ISOC), IETF Administration LLC, the IETF IPMC, or any government agency.</p></div></footer>
-<script type="module" src="assets/experience/briefs.mjs"></script>
 <script type="module" src="assets/experience/navigation.mjs"></script>
 </body></html>

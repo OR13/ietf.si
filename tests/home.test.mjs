@@ -4,7 +4,8 @@ import { readFile, stat, readdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 
 test('built home and guide resolve local assets and links without repository files', async () => {
-  for (const page of ['dist/index.html', 'dist/brand/guide.html']) {
+  const briefings = JSON.parse(await readFile('site/briefings.json', 'utf8'));
+  for (const page of ['dist/index.html', 'dist/brand/guide.html', ...briefings.map(b => `dist/briefings/${b.slug}/index.html`)]) {
     const html = await readFile(page, 'utf8');
     for (const match of html.matchAll(/(?:src|href)="([^"#]+)(?:#[^"]*)?"/g)) {
       const url = match[1];
@@ -31,4 +32,31 @@ test('public browser modules resolve and raw research stays outside deployment',
     }
   }
   await walk('dist');
+});
+
+
+test('briefing links lead to unique, shareable static articles', async () => {
+  const briefs = JSON.parse(await readFile('site/briefings.json', 'utf8'));
+  const home = await readFile('dist/index.html', 'utf8');
+  const sitemap = await readFile('dist/sitemap.xml', 'utf8');
+  assert(home.indexOf('id="editorial"') < home.indexOf('class="hero"'));
+  const canonicals = new Set();
+  for (const b of briefs) {
+    assert(home.includes(`href="briefings/${b.slug}/"`));
+    const article = await readFile(`dist/briefings/${b.slug}/index.html`, 'utf8');
+    const canonical = article.match(/rel="canonical" href="([^"]+)"/)[1];
+    assert(canonical.endsWith(`/briefings/${b.slug}/`));
+    assert(!canonicals.has(canonical));
+    canonicals.add(canonical);
+    assert(sitemap.includes(canonical));
+    assert(article.includes('property="og:type" content="article"'));
+    const graph = JSON.parse(article.match(/type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    assert.equal(graph['@type'], 'Article');
+    assert.equal(graph.url, canonical);
+    assert.equal(graph.headline, b.title);
+    assert.equal(graph.articleBody, b.body);
+    assert.deepEqual(graph.citation, b.sources.map(s => s.url));
+    assert(article.includes('class="skill-prompt"'));
+    assert(!article.includes('globe.mjs'));
+  }
 });

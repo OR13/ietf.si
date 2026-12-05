@@ -32,7 +32,7 @@ assert.equal(png.readUInt32BE(20), 630);
 assert((await read('dist/sitemap.xml')).includes(`<loc>${canonical}</loc>`));
 assert((await read('dist/robots.txt')).includes(`Sitemap: ${canonical}sitemap.xml`));
 assert((await read('dist/404.html')).includes('content="noindex"'));
-assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'index.html', 'robots.txt', 'sitemap.xml']);
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'briefings', 'index.html', 'robots.txt', 'sitemap.xml']);
 function frontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   assert(match, `Missing frontmatter: ${file}`);

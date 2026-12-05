@@ -1,0 +1,28 @@
+/* Reader-facing home and article layouts; the brand specimen stays separate. */
+.home-briefings { padding-block: clamp(2rem, 5vw, 4rem); }
+.briefing-intro { margin-bottom: 2rem; }
+.briefing-intro h1 { max-width: none; font-size: clamp(2.5rem, 5vw, 4rem); margin: 0 0 1rem; letter-spacing: -.035em; }
+.briefing-intro p { margin: 0; color: var(--muted); }
+.briefing-entry { border-top: 1px solid var(--line); scroll-margin-top: calc(var(--header-height, 8rem) + 1rem); }
+.briefing-entry:last-child { border-bottom: 1px solid var(--line); }
+.briefing-entry-link { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem 2rem; padding: 2rem .25rem; text-decoration: none; color: var(--ink); }
+.feed-meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; color: var(--muted); font-size: .8125rem; }
+.briefing-entry h2 { grid-column: 1; font-size: clamp(1.5rem, 2.8vw, 2.2rem); line-height: 1.2; letter-spacing: -.025em; margin: 0; }
+.briefing-entry p { grid-column: 1; margin: 0; max-width: 70ch; color: var(--muted); }
+.feed-read { grid-column: 2; grid-row: 2 / 4; align-self: end; font-size: .875rem; color: var(--link); white-space: nowrap; }
+.feed-read span { margin-left: .5rem; }
+.briefing-entry-link:hover h2 { color: var(--link); }
+.briefing-entry-link:focus-visible { outline-offset: -2px; }
+.home-mission-title { font-size: clamp(3.5rem, 6.8vw, 6.25rem); max-width: 12ch; margin: 0 0 2rem; }
+.home-mission-title span { color: var(--sky); }
+.article-page { padding-block: 2rem 4rem; }
+.article-back { display: inline-block; padding-block: .75rem; margin-bottom: 1rem; font-size: .875rem; }
+.article-detail { border-top: 0; padding-top: 0; }
+.article-detail h1 { max-width: 28ch; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.15; letter-spacing: -.03em; margin: 0 0 1.5rem; }
+.article-neighbors { border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1.5rem; padding-top: 1.5rem; }
+.article-neighbors a { max-width: 32rem; color: var(--link); font-size: .875rem; }
+@media (max-width: 600px) {
+  .briefing-entry-link { grid-template-columns: minmax(0, 1fr); gap: .75rem; padding-block: 1.5rem; }
+  .feed-read { grid-column: 1; grid-row: auto; justify-self: end; padding-top: .25rem; }
+  .article-neighbors { flex-direction: column; }
+}

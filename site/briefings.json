@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "agent-security",
+    "title": "How do we protect the care and money people entrust to agents?",
+    "summary": "Protecting medical records and banking tasks as TLS, JOSE and federal policy move toward post-quantum cryptography.",
+    "body": "An agent helping someone share medical records or manage a bank payment handles information and actions that need protection now and in the future. TLS protects connections; JOSE provides formats for signing and encrypting data passed between services. At IETF 127, related work covered trust anchors, post-quantum encryption, and signatures combining traditional and post-quantum algorithms. Federal migration guidance adds urgency to planning for long-lived sensitive data, though its agency requirements are not a blanket rule for hospitals or banks. For these agent use cases, the question is how to protect records and instructions as they move between systems while keeping services usable. Strong cryptography is one part: permission to share a record or move money must still be checked.",
+    "asOf": "2026-12-05",
+    "tags": [
+      "ietf:tls",
+      "ietf:jose",
+      "us:omb"
+    ],
+    "sources": [
+      {
+        "title": "OMB migration guidance",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"
+      },
+      {
+        "title": "TLS at IETF 127",
+        "url": "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+      },
+      {
+        "title": "JOSE at IETF 127",
+        "url": "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+      }
+    ],
+    "prompt": "Use ietf-si-reader-map. Explain what current post-quantum migration work means for agents handling medical records and bank payments. Connect recent U.S. government announcements to TLS and JOSE work. Separate protection of data from permission to act, and distinguish federal agency requirements from private-sector obligations. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context."
+  },
+  {
+    "slug": "agent-access",
+    "title": "What may an agent read and reuse?",
+    "summary": "Where content preferences, bot authentication and a person’s right to access information meet.",
+    "body": "An agent reading a page for someone must navigate the publisher’s preferences, the person’s access, and the service’s rules. At IETF 127, AIPREF examined how to express content-use preferences, distinguish user-directed use, and work with existing crawlers; WebBotAuth explored how bots prove their identity through signed requests. Together, these efforts could help services understand who is asking and how content may be used, but a preference is not access control and an authenticated bot does not automatically have permission. The White House’s March 2026 legislative recommendations leave disputes over training and fair use to the courts. The practical challenge is to respect content choices without unnecessarily excluding assistive tools, independent crawlers, or people using agents to reach information.",
+    "asOf": "2026-12-05",
+    "tags": [
+      "ietf:aipref",
+      "ietf:webbotauth",
+      "us:white-house"
+    ],
+    "sources": [
+      {
+        "title": "White House recommendations",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+      },
+      {
+        "title": "AIPREF at IETF 127",
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+      },
+      {
+        "title": "WebBotAuth at IETF 127",
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00"
+      }
+    ],
+    "prompt": "Use ietf-si-reader-map. Explain what current AIPREF and WebBotAuth work means for an assistant reading a page for someone. Connect the recent technical work to current U.S. policy on content use. Separate publisher preferences, bot authentication, access permission and legal rights. Include accessibility where directly relevant. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context."
+  },
+  {
+    "slug": "agent-identity",
+    "title": "Who is acting, and who gave them permission?",
+    "summary": "How workload identity and delegated authority limit what agents may do across services.",
+    "body": "An employee may let an agent prepare a change without allowing it to deploy that change. Services need to identify the agent, establish whose authority it carries, and check each requested action. At IETF 127, WIMSE and OAuth explored how workload identity and delegated authority fit together across services, including a concrete conflict between carrying workload authentication and an OAuth access token in the same request header. Related work includes WIMSE’s agent identity framework, OAuth authentication using SPIFFE identities, and grants based on identity assertions. NIST’s agentic identity research examines how existing standards can support this work; it is not a procurement mandate. The remaining question is how to preserve limits, revoke authority, and retain useful evidence as one agent calls another service.",
+    "asOf": "2026-12-05",
+    "tags": [
+      "ietf:wimse",
+      "ietf:oauth",
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "title": "NIST identity research",
+        "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html"
+      },
+      {
+        "title": "WIMSE and OAuth at IETF 127",
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+      },
+      {
+        "title": "OAuth session notes",
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+      }
+    ],
+    "prompt": "Use ietf-si-reader-map. Explain how current WIMSE and OAuth work helps an agent prepare a change without permission to deploy it. Connect NIST’s identity research to the recent joint WIMSE/OAuth discussion. Separate agent identity, delegated authority and enforcement. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context."
+  }
+]
