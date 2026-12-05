@@ -1,0 +1,33 @@
+{
+  "role": "ietf-critic",
+  "roleVersion": "2.0",
+  "agent": "/root/cmux_ietf_critic",
+  "disposition": "accept",
+  "centralClaim": "The website can express a preference on use of the image for generative AI training. The collecting company needs evidence about the host's authority to infer the copyright owner's agreement.",
+  "checks": [
+    {
+      "issue": "ietf-access-1",
+      "scope": "Source 2, AIPREF vocab-08 §§ 3.1–3.2 and 4.1",
+      "result": "Resolved. The revised judgment explicitly limits the training example to generative AI. The host can convey another party's preferences. A signal in robots.txt, standing alone, identifies only the server as its source."
+    },
+    {
+      "scope": "Source 1, Web Bot Auth protocol-01 §§ 4.1, 4.4 and 5.3; source 4, Suresh outcome-03 §§ 4 and 7.4 and revision-03 change log",
+      "result": "The deck describes the check on the crawler's request and keeps the working group's identity claim at the level of the signing key. I reopened the individual revision and verified the December change. It explicitly adds the case of a separate, absent or invalid credential, allowing the site to report a verified signature while refusing the request under local policy."
+    },
+    {
+      "scope": "Source 3, Copyright Office report p. 105 n. 588; handoff.txt",
+      "result": "The copyright owner can lack control over a host, and an authorized host can speak for the owner. The article makes a claim about evidence of agreement. Its update prompt presupposes no procedural outcome."
+    },
+    {
+      "scope": "Revised claim map",
+      "result": "The revised map identifies the rights holder and conditional host authority, maps each claim to its current body paragraph and cites revision 03 § 4 for the separate credential."
+    }
+  ],
+  "issues": [],
+  "inputs": {
+    "candidateSha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "21b3b51812290e504064835d554dc4170ae7e7a515c5199a077c7c2f6b76b476",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  }
+}

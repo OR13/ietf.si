@@ -1,0 +1,31 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "/root/gemini_identity_copy",
+  "inputs": {
+    "candidateSha256": "d4dc1d51491abed78890c46fa674a14e4e16136b2048bd6babc54f778829154e",
+    "evidenceSha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864",
+    "claimMapSha256": "dbe101f3e74da52f96f98840e92f4f13abbe9792291aefdcbce9078367288f1d",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+  },
+  "disposition": "accept",
+  "checks": [
+    {
+      "id": "COPY-01",
+      "result": "Resolved. The deck, lead and example specify delegated OAuth. The lead distinguishes asserted identifiers in an access token from the buyer's actual instructions. The body names the vendor's validation step and permission decision. The limitation applies to the token alone, as supported by the original reading of source 1 §§10.1–10.4."
+    },
+    {
+      "id": "COPY-02",
+      "result": "Resolved. The final body paragraph names public participants, dates the September summary, and distinguishes requests for examples from the identifiers participants said may need to cross organizational boundaries. The check uses source 2, General Feedback, Multi-Agent Scenarios and Crossing Trust Boundaries, with the earlier revision and nonendorsement supported by Conceptual Models. Multi-Agent Scenarios is an additional helpful locator for the examples sentence."
+    },
+    {
+      "id": "COPY-03",
+      "result": "Resolved. The opening body paragraph shows the practical decision with a hypothetical quantity change. The next paragraph adds the draft date and assigns the prompt interpretation gap to the correct stage of the process. Working-group maturity is clear, and sentence-style capitalization matches the site's other briefings."
+    },
+    {
+      "field": "reader handoff",
+      "result": "Unchanged and still valid for the stable route, the article's evidence date and dated primary-source updates."
+    }
+  ],
+  "issues": []
+}

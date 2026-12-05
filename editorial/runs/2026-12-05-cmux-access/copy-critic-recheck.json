@@ -1,0 +1,19 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "/root/cmux_copy_critic",
+  "inputs": {
+    "candidateSha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "21b3b51812290e504064835d554dc4170ae7e7a515c5199a077c7c2f6b76b476",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "accept",
+  "checks": [
+    "The revised deck names the signal a site can check and the disclosure the Senate bill would consider. The lead answers the question in the headline and adds a practical consequence for the company collecting a photograph. It identifies the copyright owner without assuming the photographer still owns the rights. The final paragraph explains why the company would need further evidence and allows for a host acting for the owner.",
+    "The body gives each actor a distinct job and names the November introduction, its burden threshold, and the December individual proposal. I checked the separate-credential example directly in the archived Suresh draft 03 § 4 and Appendix C. Its report to the crawler supplies information beyond the signature check described in the previous sentence.",
+    "Copy-access-01, copy-access-02 and copy-access-03 are resolved. The inference concerns the origin of a preference and what the company can know. There is no assertion that the bill requires this protocol, that agreement is legally necessary, or that anyone has deployed the drafts. The update prompt identifies the article and asks for dated developments tied to people and organizations.",
+    "The corrected claim map follows the revised order and names the collecting company’s evidentiary gap, the separate-credential example, and the sources of the owner’s and the host’s stated wishes."
+  ],
+  "issues": []
+}

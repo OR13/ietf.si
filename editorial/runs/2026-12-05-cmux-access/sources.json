@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-05",
+  "sources": [
+    {
+      "title": "HTTP Message Signatures for automated traffic",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html#section-4.1",
+      "referenceTitle": "HTTP Message Signatures for automated traffic",
+      "referenceDetails": "Web Bot Auth working-group draft 01, October 29, 2026, §§ 4.1, 4.4, 4.6 and 5.3.",
+      "fetchedAt": "2026-12-05T20:29:06.384Z",
+      "effectiveURL": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html#section-4.1",
+      "bytes": 237674,
+      "sha256": "261a346144b4a0065767c4e9cb01cc2d38838c08fbfe93aab06c44486dae2138"
+    },
+    {
+      "title": "A Vocabulary For Expressing AI Usage Preferences",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-3.1",
+      "referenceTitle": "A Vocabulary For Expressing AI Usage Preferences",
+      "referenceDetails": "AI Preferences working-group draft 08, September 14, 2026, §§ 3.1–3.2, 4.1 and 5.",
+      "fetchedAt": "2026-12-05T20:29:06.386Z",
+      "effectiveURL": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-3.1",
+      "bytes": 100887,
+      "sha256": "f1235d539c4b79a4528e25875d1e7a59a5752f2cd21e3c2a2bb230b5cf4a493b"
+    },
+    {
+      "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf#page=109",
+      "referenceTitle": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+      "referenceDetails": "U.S. Copyright Office, pre-publication report, May 9, 2025, § V.C, p. 105 and note 588.",
+      "fetchedAt": "2026-12-05T20:29:06.387Z",
+      "effectiveURL": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf#page=109",
+      "bytes": 1565957,
+      "sha256": "7615ef8277e8faead5d09069eafc8e4abcb08ce419dd3f551d9c9ae103016d42"
+    },
+    {
+      "title": "Reporting Web Bot Auth Verification Outcomes",
+      "url": "https://www.ietf.org/archive/id/draft-suresh-webbotauth-verification-outcome-03.html#section-4",
+      "referenceTitle": "Reporting Web Bot Auth Verification Outcomes",
+      "referenceDetails": "Tejaswi Suresh, individual Internet-Draft 03, December 5, 2026, §§ 4 and 7.4.",
+      "fetchedAt": "2026-12-05T20:29:06.389Z",
+      "effectiveURL": "https://www.ietf.org/archive/id/draft-suresh-webbotauth-verification-outcome-03.html#section-4",
+      "bytes": 107007,
+      "sha256": "21eb45f033693f86d8318eeb0aa4f231549420c469742bb0313666753761ba8b"
+    },
+    {
+      "title": "Stealth Bot Prohibition Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5766is/xhtml/BILLS-119s5766is.html",
+      "referenceTitle": "Stealth Bot Prohibition Act",
+      "referenceDetails": "S. 5766, 119th Congress, introduced November 18, 2026, § 2(a), (c)(7) and (d)(2).",
+      "fetchedAt": "2026-12-05T20:29:06.389Z",
+      "effectiveURL": "https://www.govinfo.gov/content/pkg/BILLS-119s5766is/xhtml/BILLS-119s5766is.html",
+      "bytes": 47771,
+      "sha256": "1a0f217f97948a81a89c43fa006ea053465c04ad37e76daf30721af59b011089"
+    }
+  ]
+}

@@ -185,5 +185,53 @@
         "url": "https://developers.openai.com/api/docs/deprecations"
       }
     ]
+  },
+  {
+    "id": "gemini-4-carbon-low",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google DeepMind",
+    "description": "Gemini 4 Carbon is a Google DeepMind model for long-running agent tasks and complex research.",
+    "scope": "Antigravity ran this briefing with the Low reasoning setting. The model card describes the underlying model. Antigravity may apply different limits.",
+    "checkedAt": "2026-12-05",
+    "facts": [
+      {
+        "label": "Antigravity model ID",
+        "value": "gemini-4-carbon-low",
+        "sources": []
+      },
+      {
+        "label": "Reasoning effort",
+        "value": "Low in Antigravity CLI.",
+        "sources": []
+      },
+      {
+        "label": "Model card publication",
+        "value": "November 10, 2026.",
+        "sources": [
+          "card"
+        ]
+      },
+      {
+        "label": "Context window",
+        "value": "Up to one million input and output tokens combined, as reported in the model card.",
+        "sources": [
+          "card"
+        ]
+      },
+      {
+        "label": "Knowledge cutoff",
+        "value": "March 2026.",
+        "sources": [
+          "card"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "card",
+        "title": "Google DeepMind — Gemini 4 Carbon model card",
+        "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+      }
+    ]
   }
 ]

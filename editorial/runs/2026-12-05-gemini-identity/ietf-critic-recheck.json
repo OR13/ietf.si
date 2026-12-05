@@ -1,0 +1,35 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "/root/gemini_identity_ietf",
+  "inputs": {
+    "candidateSha256": "d4dc1d51491abed78890c46fa674a14e4e16136b2048bd6babc54f778829154e",
+    "evidenceSha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864",
+    "claimMapSha256": "dbe101f3e74da52f96f98840e92f4f13abbe9792291aefdcbce9078367288f1d",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+  },
+  "disposition": "accept",
+  "checks": [
+    {
+      "issue": "IETF-01",
+      "evidence": "Source 1, draft-ietf-wimse-aims-01 §§10.2–10.4 and 10.5.1–10.5.2, retained HTML inspected in original review.",
+      "result": "The summary, body and judgment now limit the example to delegated OAuth. The body specifies validating a token from an issuer the vendor trusts, reading separate identifiers and applying local policy. The judgment calls the identifiers assertions. These statements do not claim that token validation proves live caller authentication or applies to every OAuth flow."
+    },
+    {
+      "issue": "IETF-02",
+      "evidence": "Source 1 §§10.1, 10.4 and 10.8, retained HTML inspected in original review.",
+      "result": "The summary and judgment attach the limitation to the token alone. The body separately attributes the out-of-scope boundary to the dated working-group draft. The account permits deployments to use independent approval or other additional evidence."
+    },
+    {
+      "issue": "IETF-03",
+      "evidence": "Source 2, introduction, Crossing Trust Boundaries and Conceptual Models, retained HTML inspected in original review.",
+      "result": "The revised body names the dated NCCoE summary and attributes the requests and suggestions to public commenters in past tense. Its reference to the earlier -00 draft and lack of endorsement is supported."
+    },
+    {
+      "claim": "Status and handoff",
+      "evidence": "Source 1 title block and Datatracker history, opened in original review. Exact revised candidate, claim map and handoff read in this recheck.",
+      "result": "The body correctly identifies the dated record as a working-group draft. The reference retains its intended Informational status. The evidence packet and reader handoff have the same hashes as in my original review and the new citation anchors support the shortened body and judgment."
+    }
+  ],
+  "issues": []
+}

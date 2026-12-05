@@ -1,0 +1,72 @@
+{
+  "slug": "agent-identity-and-delegated-authority",
+  "urlMonth": "2026-12",
+  "title": "What a service can verify when an AI assistant acts for a buyer",
+  "summary": "In an IETF delegated OAuth setup, a trusted access token tells a vendor which assistant and buyer a request represents, while the token alone cannot show whether the requested permissions match the buyer's instruction.",
+  "body": "Suppose a procurement buyer's AI assistant contacts a vendor's order service to increase quantities on an open purchase order. In a delegated OAuth setup, the vendor can validate an access token from an issuer it trusts to read the assistant's client identifier and the buyer's separate subject identifier, then apply its own rules on which changes to allow.\n\nA November 2, 2026 IETF working-group draft documents this delegated architecture using existing OAuth mechanisms and leaves the step that turns a user's task into requested permissions out of scope.\n\nThat boundary aligns with open questions in a September 29, 2026 comment summary from NIST's National Cybersecurity Center of Excellence, which listed the earlier -00 draft among approaches raised in public input without agency endorsement. Commenters asked for examples of how authorizations cross organizational boundaries and suggested that user and agent identities may need to travel with the assistant.",
+  "tags": [
+    "ietf:wimse",
+    "ietf:oauth",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "WIMSE agent identity draft",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01",
+      "referenceTitle": "AI Identity Management System",
+      "referenceDetails": "IETF WIMSE working-group Internet-Draft draft-ietf-wimse-aims-01, November 2, 2026. Intended Informational. Abstract and sections 10.1–10.4. Retrieved December 5, 2026."
+    },
+    {
+      "title": "NIST public comment summary",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "referenceTitle": "Summary of Comments on the Concept Paper",
+      "referenceDetails": "NIST National Cybersecurity Center of Excellence, September 29, 2026. Conceptual Models and Crossing Trust Boundaries. Retrieved December 5, 2026."
+    }
+  ],
+  "analysis": {
+    "judgment": "In a delegated OAuth setup, a service modifying an order for an AI assistant can validate a token from a trusted issuer to read asserted identifiers for the assistant and the person it acts for, then apply its own access rules; the token alone does not show whether the request matches the user's instruction.",
+    "citations": [
+      {
+        "after": "show whether the request matches the user's instruction.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "its own rules on which changes to allow.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "user's task into requested permissions out of scope.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "approaches raised in public input without agency endorsement.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "identities may need to travel with the assistant.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-05",
+  "format": "briefing",
+  "generationModel": "Gemini 4 Carbon",
+  "generationModelPrecision": "variant",
+  "generationModelId": "gemini-4-carbon-low",
+  "generationReasoningEffort": "low",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-gemini-identity",
+  "generatedAt": "2026-12-05T21:04:40Z",
+  "publishedAt": null
+}

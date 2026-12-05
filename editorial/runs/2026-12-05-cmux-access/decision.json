@@ -1,0 +1,118 @@
+{
+  "agent": "cmux-access-final-editor",
+  "role": "editor",
+  "version": "2.2",
+  "disposition": "accept",
+  "revisionType": "substantive",
+  "reasoning": "The records support the central finding about what the collecting company can learn. The freeze needs a narrower description of the training preference, clearer actors and a concrete account of the December change. The introduced bill and the drafts concern different information exchanged around the same request. The connection is an editorial inference.",
+  "findings": [
+    {
+      "id": "ietf-access-1",
+      "disposition": "accept",
+      "field": "analysis.judgment",
+      "result": "welcome its use for generative AI training",
+      "reasoning": "AIPREF draft 08 § 4.1 defines the category by changes to the learned parameters of a generative AI model. It excludes models used only for non-generative tasks. The Senate bill lists training separately in its definition of a stealth bot.",
+      "affectedCritics": [
+        "ietf-critic",
+        "copy-critic"
+      ]
+    },
+    {
+      "id": "copy-access-01",
+      "disposition": "accept",
+      "field": "summary",
+      "result": "A U.S. Senate bill defines a stealth bot in part by whether it discloses how it plans to use a page. An Internet Engineering Task Force draft describes how a site could check the signature on a crawler’s request.",
+      "reasoning": "Section 2(c)(7)(A)(ii) of the introduced bill concerns disclosure of a planned use at request time. Failure to disclose can matter without a finding that the operator deliberately hid anything. Web Bot Auth draft 01 §§ 4.1 and 4.4 support checking a signature using a key associated with a URL. The revised deck names both operations and leaves the host’s training preference for the opening.",
+      "affectedCritics": [
+        "policy-critic",
+        "ietf-critic",
+        "copy-critic"
+      ]
+    },
+    {
+      "id": "copy-access-02",
+      "disposition": "accept",
+      "field": "analysis.judgment",
+      "result": "The company collecting the image would need separate evidence to know whether the copyright owner agreed.",
+      "reasoning": "The policy critic correctly read the original as a claim about what someone could know. The copy critic identified an ambiguity about whose agreement matters. Naming the collecting company and the copyright owner preserves the inference even if the photographer has transferred the rights. AIPREF draft 08 § 3.1 allows a host to speak for another party. The Copyright Office’s pre-publication report, printed p. 105 n. 588, explains why an owner might have no control over that signal. The copy addresses evidence of agreement without asserting a duty to obtain it.",
+      "affectedCritics": [
+        "policy-critic",
+        "ietf-critic",
+        "copy-critic"
+      ]
+    },
+    {
+      "id": "copy-access-03",
+      "disposition": "accept",
+      "field": "body, second paragraph",
+      "result": "Tejaswi Suresh’s individual draft dated December 5 clarifies that a site could refuse access for lack of another required credential and still tell the crawler its signature checked out.",
+      "reasoning": "The Web Bot Auth working-group draft describes verification. Suresh’s individual draft § 4 describes an optional report to the crawler. Its change log for 03 specifically adds the case of a separate missing or failed credential. Earlier revision 01 already distinguished a successful signature check from a policy refusal. Tying the December 5 clarification to that credential gives the reader a dated change without redating the general distinction.",
+      "affectedCritics": [
+        "ietf-critic",
+        "copy-critic"
+      ]
+    }
+  ],
+  "checks": {
+    "reviewInputs": "All three original reports identify the same four inputs. Their recorded SHA-256 values match the bytes of frozen.json, sources.json, evidence.md and handoff.txt, respectively. Each retained primary record also matches its entry in sources.json.",
+    "policy": "The policy critic raised no named issues. S. 5766 was introduced and referred to Senate Commerce on November 18. GovInfo’s December 4 status record still lists that referral as the latest action. The revised body describes the burden prong of § 2(a)(1) and a listed planned use under § 2(c)(7)(A)(ii). The definition has exclusions in (B) and a qualification for individual deployers in (C). Section 2(d)(2) preserves rights, limitations and remedies under other laws.",
+    "opening": "The headline asks who speaks for a photograph. The deck says what the crawler can disclose and the site can check. The words “whether the copyright owner agreed” give the collecting company a separate question. The answer depends on who authorized the host to speak. AIPREF § 3.1 and the Copyright Office’s note 588 identify that gap.",
+    "body": "The introduced bill supplies the request-time disclosure example. Suresh draft 03 § 4 and its change log identify the December clarification. The older working-group drafts explain the key check and the source of a robots.txt preference. The Office’s observation about control of hosting platforms supplies a practical reason the distinction matters.",
+    "handoff": "The prompt names the canonical briefing URL and asks for developments since the evidence date, attributed and linked to dated primary records. It can accompany the revision as written.",
+    "finalReview": "The revised claim map follows the three body paragraphs in order. It ties the bill’s burden and disclosure provisions to the introduced text, the missing-credential example to Suresh’s individual draft, and the host’s preference and the owner’s possible lack of control to the AIPREF draft and the Copyright Office report. All three critics accepted this article, source packet, map and reader handoff."
+  },
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "recheckScope": {
+    "ietf-critic": "Check the scope of generative AI training, who the host can speak for, what the signature establishes and the revision-specific separate-credential example in Suresh § 4 and the change log.",
+    "policy-critic": "Check the deck’s summary of S. 5766, the introduced date and burden prong, and the distinction between the owner’s agreement and any legal requirement for consent.",
+    "copy-critic": "Read the revised headline, deck, lead and body in order. Check whether the actors, dated change and consequence for the company collecting the image are clear."
+  },
+  "inputs": {
+    "candidateSha256": "09e1105ae595c71bc7136988809f08b9332616273cfdea1f4ae5b9f2b09f7bd3",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "6804e4da7fa085489a393ca444b46c0d21015b666810ef5d033e0567961984d9",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "recheckInputs": {
+    "candidateSha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "21b3b51812290e504064835d554dc4170ae7e7a515c5199a077c7c2f6b76b476",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "recheckArtifacts": {
+    "candidate": "revised.json",
+    "handoff": "handoff.txt",
+    "evidence": "sources.json",
+    "claimMap": "revised-evidence.md"
+  },
+  "rechecks": [
+    {
+      "role": "ietf-critic",
+      "agent": "/root/cmux_ietf_critic",
+      "path": "ietf-critic-recheck.json",
+      "sha256": "6ea3e73614b45ed34fe08b5da7ce51432a26602711d1671444a8dc3fa74ad81e"
+    },
+    {
+      "role": "policy-critic",
+      "agent": "/root/cmux_policy_critic",
+      "path": "policy-critic-recheck.json",
+      "sha256": "1b73950dcc6349abfbbe2b1fc7aa5e9719ed4a93c6b103d393fd61ab5d28319f"
+    },
+    {
+      "role": "copy-critic",
+      "agent": "/root/cmux_copy_critic",
+      "path": "copy-critic-recheck.json",
+      "sha256": "7208959f450154216ae5c2a7477153cb916327d73091aaa8ada9c40b2525e21b"
+    }
+  ],
+  "finalDecision": {
+    "decision": "accept",
+    "candidateSha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9",
+    "decisionAt": "2026-12-05T20:36:23Z"
+  }
+}

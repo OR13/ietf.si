@@ -1,0 +1,60 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "/root/gemini_identity_ietf",
+  "inputs": {
+    "candidateSha256": "d9cc3dca3275b9be235e79da4ae3bf3cb2e6416ea5e546f377b84628fcba4afd",
+    "evidenceSha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864",
+    "claimMapSha256": "b12047ab34696755fbf70141022a1567c4a81aebaebea26c1915362a7ff504ca",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+  },
+  "disposition": "revise",
+  "checks": [
+    {
+      "claim": "In the proposed delegated OAuth deployment, the vendor service can use distinct client and subject identifiers and apply its own policy.",
+      "evidence": "Source 1, draft-ietf-wimse-aims-01 §§10.2–10.5.1 and 10.7. Opened the dated Datatracker draft and independently inspected the retained original HTML, whose SHA-256 matches sources.json. Also opened RFC 9068 §§2.2, 4–5 and RFC 6750 §1.2 as corroboration.",
+      "result": "Supported if the service validates an access token issued for delegated access by an authorization server it trusts and the deployment conveys both identifiers. The issuer evaluates the authorization request and provides authorization information through the token claims or an introspection response. The resource server evaluates its own policy. A bearer access token does not establish which caller presents it, and RFC 9068 permits the client to be the subject in a client-credentials flow."
+    },
+    {
+      "claim": "The November 2 draft is WIMSE working-group work with Intended Status Informational.",
+      "evidence": "Source 1 title block, Abstract and Status of This Memo. Opened Datatracker document history at https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/history/.",
+      "result": "Supported. Datatracker records Justin Richer approving the WG -00 on September 15 and Pieter Kasselman submitting -01 on November 2. Datatracker lists an active WIMSE Internet-Draft as of review and the -01 title block specifies Intended Status Informational. The candidate does not claim RFC publication, consensus on an implementation choice, or endorsement."
+    },
+    {
+      "claim": "The draft puts translation from a user task into authorization requirements outside its scope.",
+      "evidence": "Source 1 §§10.1, 10.4, 10.5.1, 10.6 and 10.8, opened and retained bytes inspected.",
+      "result": "Supported. A planner determines access requirements before the request for authorization. Deployments can add approval, policy inputs, or transaction-specific checks outside that translation. A token's delegated authorization therefore does not by itself establish correspondence to the original instruction."
+    },
+    {
+      "claim": "The NIST summary cites the earlier WIMSE revision and records cross-boundary interests. The default reader handoff seeks dated changes.",
+      "evidence": "Source 2, Conceptual Models and Crossing Trust Boundaries. Opened the primary summary and independently inspected the retained original HTML, whose SHA-256 matches sources.json. Read the complete frozen handoff.",
+      "result": "The summary links to -00 and mirrors the problem space without changing the WIMSE draft's status. The generic handoff makes no unsupported protocol claim. The summary of public input does not establish a Federal request."
+    }
+  ],
+  "issues": [
+    {
+      "id": "IETF-01",
+      "passage": "Summary, first body paragraph and judgment: “Existing OAuth tokens identify both the assistant and the user,” “verify the assistant as the client and the buyer as the separate subject,” and “check who the user and assistant are.”",
+      "finding": "The summary generalizes to OAuth tokens as a class. The worked example can imply validating the token independently authenticates the live assistant and buyer. In the draft's delegated design the validated token supplies identifiers asserted by the issuer. A bearer token can be presented without proving control of the assistant's key. In a client-credentials flow the token subject can be the client and there is no separate buyer. The vendor would need to recognize the issuer and accept the token for its service before using these identifiers.",
+      "evidence": "Source 1 §§10.2–10.5.2 and 10.7. RFC 9068 §§2.2, 4–5; RFC 6750 §1.2.",
+      "resolution": "Scope all three fields to a deployment that supports the delegated OAuth design. Say the vendor can validate a token from an issuer it trusts, read the assistant's client identifier and buyer's subject identifier as issuer assertions, and apply its own access policy. If claiming authentication of the caller, identify the separate sender-binding or authentication mechanism. The available draft does not establish a vendor deployment.",
+      "severity": "major"
+    },
+    {
+      "id": "IETF-02",
+      "passage": "First body paragraph and judgment: “It still cannot check how the buyer's spoken or typed instructions turned into those access requirements” and “whether the request matches the user's actual instruction.”",
+      "finding": "The out-of-scope clause describes the draft and the OAuth token's evidentiary limits. Absolute language about what the service can check also covers an implementation with independent buyer confirmation or transaction-specific evidence, which the draft allows.",
+      "evidence": "Source 1 §§10.1, 10.4, 10.6 and 10.8.",
+      "resolution": "Say the access token alone gives the vendor no way to verify how the original instruction became the requested permissions or whether the authorized request matches it. The draft leaves implementation of the translation open.",
+      "severity": "major"
+    },
+    {
+      "id": "IETF-03",
+      "passage": "Judgment: “Federal commenters are still asking for cross-organization examples that carry scope and evidence of consent.”",
+      "finding": "The dated NCCoE document summarizes public and stakeholder feedback. It does not identify the relevant requests as coming from federal commenters or establish that they remain current.",
+      "evidence": "Source 2 introduction and Crossing Trust Boundaries.",
+      "resolution": "Attribute the dated feedback to commenters in NCCoE's summary rather than to federal commenters, and describe it in past tense.",
+      "severity": "major"
+    }
+  ]
+}

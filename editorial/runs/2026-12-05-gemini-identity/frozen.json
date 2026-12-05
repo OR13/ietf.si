@@ -1,0 +1,79 @@
+{
+  "slug": "agent-identity-and-delegated-authority",
+  "urlMonth": "2026-12",
+  "title": "What a Service Can Verify When an AI Assistant Acts for a Buyer",
+  "summary": "Existing OAuth tokens identify both the assistant and the user, leaving how a buyer's prompt translates into access limits unverified.",
+  "body": "Suppose a procurement buyer's AI assistant contacts a vendor's order service directly to increase quantities on an open purchase order. Using an OAuth access token, the service can verify the assistant as the client and the buyer as the separate subject, then enforce its own authorization policy. It still cannot check how the buyer's spoken or typed instructions turned into those access requirements.\n\nA November 2, 2026 IETF WIMSE working-group draft, intended as Informational, documents this architecture using existing mechanisms while leaving instruction-to-access translation out of scope.\n\nThat boundary aligns with open questions in a September 29, 2026 NIST NCCoE comment summary for future work, which cited the earlier -00 draft without endorsement and noted requests for cross-boundary examples of identity, scope, and consent evidence.",
+  "tags": [
+    "ietf:wimse",
+    "ietf:oauth",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "WIMSE agent identity draft",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01",
+      "referenceTitle": "AI Identity Management System",
+      "referenceDetails": "IETF WIMSE working-group Internet-Draft draft-ietf-wimse-aims-01, November 2, 2026. Intended Informational. Abstract and sections 10.1–10.4. Retrieved December 5, 2026."
+    },
+    {
+      "title": "NIST public comment summary",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "referenceTitle": "Summary of Comments on the Concept Paper",
+      "referenceDetails": "NIST National Cybersecurity Center of Excellence, September 29, 2026. Conceptual Models and Crossing Trust Boundaries. Retrieved December 5, 2026."
+    }
+  ],
+  "analysis": {
+    "judgment": "When an AI assistant modifies an order for a person, existing token standards let the receiving service check who the user and assistant are and apply local policy, not whether the request matches the user's actual instruction. Federal commenters are still asking for cross-organization examples that carry scope and evidence of consent.",
+    "citations": [
+      {
+        "after": "whether the request matches the user's actual instruction.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "examples that carry scope and evidence of consent.",
+        "sources": [
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "separate subject, then enforce its own authorization policy.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "or typed instructions turned into those access requirements.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "mechanisms while leaving instruction-to-access translation out of scope.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "cross-boundary examples of identity, scope, and consent evidence.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-05",
+  "format": "briefing",
+  "generationModel": "Gemini 4 Carbon",
+  "generationModelPrecision": "variant",
+  "generationModelId": "gemini-4-carbon-low",
+  "generationReasoningEffort": "low",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-gemini-identity",
+  "generatedAt": "2026-12-05T21:04:40Z",
+  "publishedAt": null
+}

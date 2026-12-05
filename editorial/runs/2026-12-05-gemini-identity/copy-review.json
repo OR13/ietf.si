@@ -1,0 +1,64 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "/root/gemini_identity_copy",
+  "inputs": {
+    "candidateSha256": "d9cc3dca3275b9be235e79da4ae3bf3cb2e6416ea5e546f377b84628fcba4afd",
+    "evidenceSha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864",
+    "claimMapSha256": "b12047ab34696755fbf70141022a1567c4a81aebaebea26c1915362a7ff504ca",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+  },
+  "disposition": "revise",
+  "centralClaim": {
+    "tested": "The vendor in the hypothetical can use a token to distinguish a buyer from the assistant and decide whether to allow an order change under its own policy. The token alone cannot establish that the buyer asked for that change.",
+    "supportingPassage": "It still cannot check how the buyer's spoken or typed instructions turned into those access requirements.",
+    "result": "The distinction holds for the delegated setup in source 1. Sections 10.1 and 10.3 distinguish prompt interpretation from the identities and access attributes in the token. Sections 10.4 and 10.8 leave room for other evidence and a separate confirmation mechanism. A valid token does not settle whether the final request matches the original instruction."
+  },
+  "checks": [
+    {
+      "field": "primary sources",
+      "result": "Opened the exact IETF draft and the NIST summary, then checked both retained HTML hashes against the packet. Read the draft header, abstract and sections 10.1–10.4 and 10.8. Read the summary introduction, Multi-Agent Scenarios, Crossing Trust Boundaries and Conceptual Models, followed its link to revision -00, and confirmed the September 29 date in NIST's retained HTML metadata and its official announcement."
+    },
+    {
+      "field": "headline, preview and article opening",
+      "result": "The headline promises a check the sources explain. The lead identifies the vendor as the actor deciding whether to permit the change and the buyer as the person whose instruction could be misread. The hypothetical is signaled in the body. The standalone deck needs to name the delegated setup and explain what the access token tells the vendor in ordinary language."
+    },
+    {
+      "field": "body and references",
+      "result": "The three paragraphs follow a legible path from the vendor decision to the IETF mechanism and then the U.S. project. Both chosen sources and their dated identifiers are traceable. Attach the Multi-Agent Scenarios locator if the wording about examples is retained. The working-group status and November 2 date are supported by source 1."
+    },
+    {
+      "field": "reader handoff",
+      "result": "The canonical article path matches its month and slug. The prompt directs the reader to the article's evidence date, asks for material updates and roles for people, products and organizations, and calls for linked, dated primary sources. A useful investigation is whether a subsequent NCCoE example shows how evidence of buyer approval is passed between organizations."
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-01",
+      "severity": "major",
+      "field": "summary, analysis.judgment and first body paragraph",
+      "passage": "Existing OAuth tokens identify both the assistant and the user; check who the user and assistant are; the service can verify the assistant as the client and the buyer as the separate subject; It still cannot check how the buyer's spoken or typed instructions turned into those access requirements.",
+      "finding": "A standalone reader could take this to mean every OAuth token contains a human identity, or that a valid token proves the identities of the caller and consenting human on its own. The final body sentence also makes the limit sound like a general incapacity of the vendor, although the draft allows policy inputs and separate confirmation.",
+      "evidence": "Source 1, sections 10.1–10.4 and 10.8. The draft distinguishes delegated from agent-only access, describes identifiers attributed through a validated token, and allows additional evidence for authorization.",
+      "resolution": "Scope the deck to the IETF draft's delegated setup. In the lead and body, say a validated access token can identify the assistant and the buyer it acts for, and the vendor applies its own rules about which changes to allow. State the remaining evidentiary gap as what the token alone cannot show about the buyer's actual instruction. Preserve the difference between a claimed identity, a permission and a confirmed instruction."
+    },
+    {
+      "id": "COPY-02",
+      "severity": "major",
+      "field": "analysis.judgment and final body paragraph",
+      "passage": "Federal commenters are still asking for cross-organization examples that carry scope and evidence of consent. That boundary aligns with open questions in a September 29, 2026 NIST NCCoE comment summary for future work, which cited the earlier -00 draft without endorsement and noted requests for cross-boundary examples of identity, scope, and consent evidence.",
+      "finding": "Federal commenters suggests government officials made the request, and still asking implies it persisted into December. The primary record describes public input summarized in September. It reports interest in examples showing how authorizations travel between organizations and separately reports that identity, authorization and evidence of consent may need to travel with the assistant.",
+      "evidence": "Source 2, introduction and General Feedback, Multi-Agent Scenarios and Crossing Trust Boundaries. Standards and Protocols, Conceptual Models, links revision -00 and expressly disclaims endorsement of listed work.",
+      "resolution": "Attribute the feedback to public participants in NIST's September summary. Distinguish requests for examples from the types of information participants said may need to travel. Say the summary listed the earlier draft among approaches raised in public comments, with no implied agency support. Replace NIST NCCoE with NIST or NIST's National Cybersecurity Center of Excellence at first use."
+    },
+    {
+      "id": "COPY-03",
+      "severity": "minor",
+      "field": "headline, analysis.judgment and first two body paragraphs",
+      "passage": "whether the request matches the user's actual instruction; how the buyer's spoken or typed instructions turned into those access requirements; leaving instruction-to-access translation out of scope.",
+      "finding": "The same limitation is explained three times, with more specialized language at each turn. The concrete order example adds value because it shows what the receiving vendor decides, but increasing quantities is the first detail that lets the reader grasp the difference between permission and intent.",
+      "evidence": "Source 1, abstract and sections 10.1–10.4. The source calls the translation a planning step outside the draft; OAuth's authorization mechanism is separable.",
+      "resolution": "Keep the changes to an open order in the first body paragraph. Explain once that the token cannot tell the vendor whether the buyer requested that quantity. Use the next passage to identify the November 2 Internet-Draft as the working-group source for the setup. Prefer site sentence-style capitalization in the headline, and put the technical label WIMSE and the intended Informational designation in the source details if their full forms would slow the body."
+    }
+  ]
+}

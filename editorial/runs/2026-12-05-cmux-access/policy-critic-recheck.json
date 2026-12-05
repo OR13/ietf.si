@@ -1,0 +1,28 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "/root/cmux_policy_critic",
+  "inputs": {
+    "candidateSha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "21b3b51812290e504064835d554dc4170ae7e7a515c5199a077c7c2f6b76b476",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "accept",
+  "centralClaim": "A collecting company seeking to establish the copyright owner’s consent needs evidence that the host’s preference speaks for that owner.",
+  "checks": [
+    {
+      "passage": "Revised deck and first paragraph",
+      "finding": "The deck’s “in part” preserves the alternate identification criterion and exclusions in S. 5766 § 2(c)(7). The introduced text of November 18, 2026 and the December 4 official status record support both the date and the conditional description. The first sentence addresses the operational burden condition in § 2(a)(1). The next sentence describes request-time disclosure of proposed training under § 2(c)(7)(A)(ii). It asserts no present legal duty."
+    },
+    {
+      "passage": "Revised judgment, third paragraph and claim map",
+      "finding": "Naming the copyright owner accommodates transfers and other cases where the photographer does not own the right in question. It also permits a host to represent an owner who has authorized it. The finding concerns what the collecting company knows about assent. It does not condition all lawful training on a license. AIPREF draft 08 § 3.1 and the Copyright Office report § V.C, p. 105 n. 588 directly support the distinction. The revised claim map assigns each dated and policy claim to its corresponding paragraph."
+    },
+    {
+      "passage": "Handoff and standards relationship",
+      "finding": "The handoff asks for sourced changes. The article does not describe the technical drafts as prescribed by the bill or the Office. The signature result and the collector’s evidence of consent remain separate decisions."
+    }
+  ],
+  "issues": []
+}

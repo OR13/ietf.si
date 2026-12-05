@@ -1,0 +1,135 @@
+{
+  "runId": "2026-12-05-cmux-access",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "revisionType": "substantive",
+  "handoffFormat": "briefing-update",
+  "roles": [
+    {
+      "role": "author",
+      "agent": "codex-cli:01a247df-4026-7ac1-9107-f78c900e4e93",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "version": "2.2",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit CLI model and effort selection or agent invocation configuration."
+    },
+    {
+      "role": "ietf-critic",
+      "agent": "/root/cmux_ietf_critic",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "version": "2.0",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit CLI model and effort selection or agent invocation configuration."
+    },
+    {
+      "role": "policy-critic",
+      "agent": "/root/cmux_policy_critic",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "version": "2.1",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit CLI model and effort selection or agent invocation configuration."
+    },
+    {
+      "role": "copy-critic",
+      "agent": "/root/cmux_copy_critic",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "version": "2.2",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit CLI model and effort selection or agent invocation configuration."
+    },
+    {
+      "role": "editor",
+      "agent": "cmux-access-final-editor",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "version": "2.2",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit CLI model and effort selection or agent invocation configuration."
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "sources.json",
+      "sha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a"
+    },
+    "claimMap": {
+      "path": "evidence.md",
+      "sha256": "6804e4da7fa085489a393ca444b46c0d21015b666810ef5d033e0567961984d9"
+    },
+    "reviewedCandidate": {
+      "path": "frozen.json",
+      "sha256": "09e1105ae595c71bc7136988809f08b9332616273cfdea1f4ae5b9f2b09f7bd3"
+    },
+    "reviewedHandoff": {
+      "path": "handoff.txt",
+      "sha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+    },
+    "assignment": {
+      "path": "commission.txt",
+      "sha256": "46e0658fd9f603196df8073ff05cc222cec6d8e71e4f7f437445740630c25459"
+    },
+    "finalCandidate": {
+      "path": "revised.json",
+      "sha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d"
+    },
+    "finalHandoff": {
+      "path": "handoff.txt",
+      "sha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+    },
+    "adjudication": {
+      "path": "decision.json",
+      "sha256": "c5c2eb631a5a35d004382e60f41200882a58e4236cb38b55df031313f9df0b1a"
+    },
+    "reviews": [
+      {
+        "path": "ietf-review.json",
+        "sha256": "81a0f7c727d143e3b1d85fbc0772b0f994857f982d21436cee92cc559654947f"
+      },
+      {
+        "path": "policy-review.json",
+        "sha256": "335109838b2d6c1574eb943c6b8b0cae3ba1cfba3e46d9cfd035f7b52317e9be"
+      },
+      {
+        "path": "copy-review.json",
+        "sha256": "619687b6c67be9a3547a8f6a3b14d9e073768d685f27e7c15d87176c6f6d24f0"
+      }
+    ],
+    "finalEvidence": {
+      "path": "sources.json",
+      "sha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a"
+    },
+    "finalClaimMap": {
+      "path": "revised-evidence.md",
+      "sha256": "21b3b51812290e504064835d554dc4170ae7e7a515c5199a077c7c2f6b76b476"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "6ea3e73614b45ed34fe08b5da7ce51432a26602711d1671444a8dc3fa74ad81e"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "1b73950dcc6349abfbbe2b1fc7aa5e9719ed4a93c6b103d393fd61ab5d28319f"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "7208959f450154216ae5c2a7477153cb916327d73091aaa8ada9c40b2525e21b"
+      }
+    ]
+  },
+  "finalDecision": {
+    "decision": "accept",
+    "candidateSha256": "f091272941bcff3956bbc7ec5261fce65a0c274252f77bd797e2c0f874115d6d",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9",
+    "decisionAt": "2026-12-05T20:36:23Z"
+  },
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ]
+}

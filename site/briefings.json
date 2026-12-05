@@ -92,90 +92,120 @@
   },
   {
     "slug": "ai-content-preferences-and-bot-authentication",
-    "title": "AI content preferences and bot authentication",
-    "summary": "How publisher preferences and signed bot requests inform access decisions—and where user permissions and copyright remain unresolved.",
-    "body": "An assistant asking for a page presents three separate questions: who sent the request, whether the site should serve it, and what uses of the content are permitted. AIPREF proposes a vocabulary for content-use preferences. WebBotAuth proposes signed requests that a site can verify against an agent’s published key; that verification does not grant access. At IETF 127 in November, participants debated user-directed use, crawler compatibility and operational barriers for independent bots. Neither draft defines a complete access system. The White House’s March legislative recommendations support leaving the AI-training fair-use question to courts; a technical preference signal cannot resolve that dispute. Services should therefore evaluate authentication, access permission and reuse separately. A useful deployment test is whether a person using an assistant or accessibility tool retains legitimate access without the service treating a valid signature as blanket permission.",
-    "asOf": "2026-12-05",
+    "urlMonth": "2026-12",
+    "title": "Who speaks for a photograph on someone else’s website?",
+    "summary": "A U.S. Senate bill defines a stealth bot in part by whether it discloses how it plans to use a page. An Internet Engineering Task Force draft describes how a site could check the signature on a crawler’s request.",
+    "body": "The Stealth Bot Prohibition Act, introduced November 18, would prohibit deploying a stealth bot in ways reasonably likely to burden a site’s operations. It lists training among the uses to disclose when requesting a page.\n\nThe Web Bot Auth working group proposes checking the signature against a key at the crawler’s declared web address. Tejaswi Suresh’s individual draft dated December 5 clarifies that a site could refuse access for lack of another required credential and still tell the crawler its signature checked out.\n\nUnder the AI Preferences working group’s draft, a preference in robots.txt, a file crawlers consult, identifies the host as its source. The host may speak for the owner. The U.S. Copyright Office observed that owners often lack control over the platforms hosting their work.",
     "tags": [
-      "ietf:aipref",
       "ietf:webbotauth",
-      "us:white-house"
+      "ietf:aipref"
     ],
     "sources": [
       {
-        "title": "White House recommendations",
-        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
-        "referenceTitle": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
-        "referenceDetails": "The White House. March 2026. §III."
-      },
-      {
-        "title": "AIPREF at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00",
-        "referenceTitle": "AIPREF working group minutes, IETF 127",
-        "referenceDetails": "Internet Engineering Task Force. November 16 and 19, 2026. Revision 00."
-      },
-      {
-        "title": "WebBotAuth at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00",
-        "referenceTitle": "WebBotAuth working group minutes, IETF 127",
-        "referenceDetails": "Internet Engineering Task Force. November 2026. Revision 00. §§2–3."
-      },
-      {
-        "title": "AI preferences · draft 08",
-        "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.txt",
-        "referenceTitle": "A Vocabulary For Expressing AI Usage Preferences",
-        "referenceDetails": "Internet-Draft draft-ietf-aipref-vocab-08, September 14, 2026. §§1, 3. Work in progress."
-      },
-      {
-        "title": "Bot authentication · draft 01",
-        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-webbotauth-httpsig-protocol-01#section-4",
+        "title": "HTTP Message Signatures for automated traffic",
+        "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html#section-4.1",
         "referenceTitle": "HTTP Message Signatures for automated traffic",
-        "referenceDetails": "Internet-Draft draft-ietf-webbotauth-httpsig-protocol-01, October 29, 2026. §4. Work in progress."
+        "referenceDetails": "Web Bot Auth working-group draft 01, October 29, 2026, §§ 4.1, 4.4, 4.6 and 5.3."
+      },
+      {
+        "title": "A Vocabulary For Expressing AI Usage Preferences",
+        "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-3.1",
+        "referenceTitle": "A Vocabulary For Expressing AI Usage Preferences",
+        "referenceDetails": "AI Preferences working-group draft 08, September 14, 2026, §§ 3.1–3.2, 4.1 and 5."
+      },
+      {
+        "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+        "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf#page=109",
+        "referenceTitle": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+        "referenceDetails": "U.S. Copyright Office, pre-publication report, May 9, 2025, § V.C, p. 105 and note 588."
+      },
+      {
+        "title": "Reporting Web Bot Auth Verification Outcomes",
+        "url": "https://www.ietf.org/archive/id/draft-suresh-webbotauth-verification-outcome-03.html#section-4",
+        "referenceTitle": "Reporting Web Bot Auth Verification Outcomes",
+        "referenceDetails": "Tejaswi Suresh, individual Internet-Draft 03, December 5, 2026, §§ 4 and 7.4."
+      },
+      {
+        "title": "Stealth Bot Prohibition Act",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5766is/xhtml/BILLS-119s5766is.html",
+        "referenceTitle": "Stealth Bot Prohibition Act",
+        "referenceDetails": "S. 5766, 119th Congress, introduced November 18, 2026, § 2(a), (c)(7) and (d)(2)."
       }
     ],
-    "prompt": "Trace an assistant requesting a page for a person: how could the service learn the publisher’s content-use preferences, authenticate the bot, and decide whether to grant access? Explain what AIPREF and WebBotAuth each establish, and what they leave unresolved. Test the implications for an assistive tool against the actual policy scope; separate preferences, authentication, authorization and legal rights.",
-    "urlMonth": "2026-12",
     "analysis": {
-      "judgment": "A verified bot identity does not establish a right to access or reuse content.",
-      "assumption": "A service makes its own access decision after receiving the bot’s identity and any content-use preferences.",
-      "limits": "The drafts do not settle legal rights or define a combined access system. Existing accounts or contracts may supply permissions outside these mechanisms.",
-      "watch": "Changes to user-directed-use definitions and deployment evidence showing whether access rules exclude assistive tools.",
-      "sourceNote": "Draft texts define the proposed signals. Meeting records identify open questions, not settled consensus. The White House document states legislative recommendations, not enacted law.",
+      "judgment": "A site could send a crawler a photograph and welcome its use for generative AI training. The company collecting the image would need separate evidence to know whether the copyright owner agreed.",
       "citations": [
         {
-          "after": "grant access.",
+          "after": "welcome its use for generative AI training.",
           "sources": [
-            4,
+            1,
+            2
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "whether the copyright owner agreed.",
+          "sources": [
+            2,
+            3
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "reasonably likely to burden a site’s operations.",
+          "sources": [
             5
           ]
         },
         {
-          "after": "independent bots.",
+          "after": "when requesting a page.",
           "sources": [
-            2,
-            3
+            5
           ]
         },
         {
-          "after": "that dispute.",
+          "after": "at the crawler’s declared web address.",
           "sources": [
             1
+          ]
+        },
+        {
+          "after": "tell the crawler its signature checked out.",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "after": "The host may speak for the owner.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "over the platforms hosting their work.",
+          "sources": [
+            3
           ]
         }
       ]
     },
-    "generationModel": "GPT-6",
-    "publishedAt": null,
-    "generatedAt": "2026-12-05T17:46:19Z",
-    "generationModelPrecision": "family",
-    "generationModelId": "gpt-6"
+    "asOf": "2026-12-05",
+    "format": "briefing",
+    "generationModel": "GPT-6.2 Astra",
+    "generationModelPrecision": "variant",
+    "generationModelId": "gpt-6.2-astra",
+    "generationReasoningEffort": "ultra",
+    "generationModelSnapshot": null,
+    "generationRunId": "2026-12-05-cmux-access",
+    "generatedAt": "2026-12-05T20:29:05Z",
+    "publishedAt": null
   },
   {
     "slug": "agent-identity-and-delegated-authority",
-    "title": "Agent identity and delegated authority",
-    "summary": "How services distinguish an agent’s identity from the authority it carries, and preserve permission limits across delegated tasks.",
-    "body": "An agent may have permission to prepare a change without permission to deploy it. The next service must distinguish the calling workload from the authority carried for that task. November’s IETF 127 WIMSE discussion exposed an integration constraint: its Workload Proof Token occupies the HTTP Authorization field normally used for an OAuth bearer token. The draft permits separate fields for tokens carrying user and authorization context, while the meeting left the header design under discussion. This is a credential-composition problem, not evidence that identifying an agent establishes its permissions. NIST’s comment summary identifies delegation across trust boundaries as a research concern, rather than prescribing an architecture. Evaluators should ask where each receiving service checks the task’s authority, whether delegation narrows permissions, and how access is withdrawn. A recognized identity is insufficient evidence that those controls work.",
-    "asOf": "2026-12-05",
+    "urlMonth": "2026-12",
+    "title": "What a service can verify when an AI assistant acts for a buyer",
+    "summary": "In an IETF delegated OAuth setup, a trusted access token tells a vendor which assistant and buyer a request represents, while the token alone cannot show whether the requested permissions match the buyer's instruction.",
+    "body": "Suppose a procurement buyer's AI assistant contacts a vendor's order service to increase quantities on an open purchase order. In a delegated OAuth setup, the vendor can validate an access token from an issuer it trusts to read the assistant's client identifier and the buyer's separate subject identifier, then apply its own rules on which changes to allow.\n\nA November 2, 2026 IETF working-group draft documents this delegated architecture using existing OAuth mechanisms and leaves the step that turns a user's task into requested permissions out of scope.\n\nThat boundary aligns with open questions in a September 29, 2026 comment summary from NIST's National Cybersecurity Center of Excellence, which listed the earlier -00 draft among approaches raised in public input without agency endorsement. Commenters asked for examples of how authorizations cross organizational boundaries and suggested that user and agent identities may need to travel with the assistant.",
     "tags": [
       "ietf:wimse",
       "ietf:oauth",
@@ -183,52 +213,63 @@
     ],
     "sources": [
       {
-        "title": "NIST identity research",
+        "title": "WIMSE agent identity draft",
+        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01",
+        "referenceTitle": "AI Identity Management System",
+        "referenceDetails": "IETF WIMSE working-group Internet-Draft draft-ietf-wimse-aims-01, November 2, 2026. Intended Informational. Abstract and sections 10.1–10.4. Retrieved December 5, 2026."
+      },
+      {
+        "title": "NIST public comment summary",
         "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
         "referenceTitle": "Summary of Comments on the Concept Paper",
-        "referenceDetails": "NIST National Cybersecurity Center of Excellence. Agentic identity and authorization project. “Crossing Trust Boundaries” and “Task Scoped & Contextual Authorization.”"
-      },
-      {
-        "title": "WIMSE and OAuth at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01",
-        "referenceTitle": "WIMSE IETF 127 Meeting Notes — Session 1",
-        "referenceDetails": "Internet Engineering Task Force. November 18, 2026. Revision 01. Workload Proof Token discussion."
-      },
-      {
-        "title": "Workload proof · draft 02",
-        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-wpt-02#section-2.2",
-        "referenceTitle": "WIMSE Workload Proof Token",
-        "referenceDetails": "Internet-Draft draft-ietf-wimse-wpt-02, August 27, 2026. §2.2. Work in progress."
+        "referenceDetails": "NIST National Cybersecurity Center of Excellence, September 29, 2026. Conceptual Models and Crossing Trust Boundaries. Retrieved December 5, 2026."
       }
     ],
-    "prompt": "Trace an agent allowed to prepare a change but not deploy it. Identify the workload identity, delegated authority, enforcement point and revocation path across one service boundary. Test which parts WIMSE and OAuth actually specify and which remain deployment choices. Verify the role and status of the cited NIST research. End with evidence an evaluator would need to test that the limit survives delegation.",
-    "urlMonth": "2026-12",
     "analysis": {
-      "judgment": "Agent identity and delegated authority must remain distinguishable at each service boundary.",
-      "assumption": "The receiving service can identify the caller separately from the authority carried for a user or task.",
-      "limits": "The cited WIMSE design remained under discussion. Other authentication arrangements may avoid this header conflict; they still need explicit authorization enforcement.",
-      "watch": "Resolution of credential coexistence and tests of permission narrowing and withdrawal across service calls.",
-      "sourceNote": "The WPT draft defines credential handling; WIMSE notes record the design dispute. NIST summarizes research input. None of these sources validates a particular deployment.",
+      "judgment": "In a delegated OAuth setup, a service modifying an order for an AI assistant can validate a token from a trusted issuer to read asserted identifiers for the assistant and the person it acts for, then apply its own access rules; the token alone does not show whether the request matches the user's instruction.",
       "citations": [
         {
-          "after": "under discussion.",
+          "after": "show whether the request matches the user's instruction.",
           "sources": [
-            2,
-            3
+            1
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "its own rules on which changes to allow.",
+          "sources": [
+            1
           ]
         },
         {
-          "after": "an architecture.",
+          "after": "user's task into requested permissions out of scope.",
           "sources": [
             1
+          ]
+        },
+        {
+          "after": "approaches raised in public input without agency endorsement.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "identities may need to travel with the assistant.",
+          "sources": [
+            2
           ]
         }
       ]
     },
-    "generationModel": "GPT-6",
-    "publishedAt": null,
-    "generatedAt": "2026-12-05T17:46:19Z",
-    "generationModelPrecision": "family",
-    "generationModelId": "gpt-6"
+    "asOf": "2026-12-05",
+    "format": "briefing",
+    "generationModel": "Gemini 4 Carbon",
+    "generationModelPrecision": "variant",
+    "generationModelId": "gemini-4-carbon-low",
+    "generationReasoningEffort": "low",
+    "generationModelSnapshot": null,
+    "generationRunId": "2026-12-05-gemini-identity",
+    "generatedAt": "2026-12-05T21:04:40Z",
+    "publishedAt": null
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "/root/cmux_policy_critic",
+  "inputs": {
+    "candidateSha256": "09e1105ae595c71bc7136988809f08b9332616273cfdea1f4ae5b9f2b09f7bd3",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "6804e4da7fa085489a393ca444b46c0d21015b666810ef5d033e0567961984d9",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "accept",
+  "centralClaim": "A host can send a photograph and convey its own training preference. A crawler seeking to establish a photographer’s assent needs evidence connecting that individual to the preference.",
+  "checks": [
+    {
+      "passage": "Title, summary, judgment and second body paragraph",
+      "finding": "Accepted as a claim about evidence of consent. AIPREF draft 08 § 3.1 identifies the server as the source of the preference in this example. The Copyright Office’s May 2025 pre-publication report, § V.C, printed p. 105 n. 588, observes that copyright owners often cannot control flags on sites hosting their works. The Office is evaluating how an opt-out might work. It imposes no licensing condition. The photograph is hypothetical, and the claim does not turn on the photographer owning every right or on every training use requiring assent."
+    },
+    {
+      "passage": "S. 5766 and its effect on crawler operators",
+      "finding": "Checked the GovInfo introduced text of November 18, 2026 and the official bill-status XML updated December 4. Referral to Senate Commerce on November 18 is its latest action. Section 2(a)(1) reaches a person deploying or directing a stealth bot where the manner of access is reasonably likely to harm or burden technical or commercial operations. Section 2(c)(7)(A)(ii) includes intended use of page content at request time. Section 2(c)(7)(B) exempts listed sole uses and (C) qualifies disclosure for individual deployers. Section 2(a)(2) separately addresses intentional human impersonation in connection with generative AI. Section 2(e) depends on enactment and adds 180 days. The conditional and limited wording accurately describes one prong."
+    },
+    {
+      "passage": "Connection between U.S. policy and IETF proposals",
+      "finding": "The relationship is an inference about information available at a request. The bill addresses a bot’s disclosure to a site. AIPREF conveys a preference from the host. Web Bot Auth concerns evidence for the request signature. Neither an IETF requirement in the bill nor a finding of legal compliance follows. Section 2(d)(2) preserves existing rights, limitations and remedies. If the central inference were wrong, crawler operators might treat a host’s flag as evidence of a creator’s agreement."
+    },
+    {
+      "passage": "Evidence access and reader handoff",
+      "finding": "Opened the Copyright Office PDF, its official study page, the introduced GovInfo HTML, and the AIPREF and Web Bot Auth draft texts. Opened the individual draft and bill-status XML by direct HTTPS after the browsing index failed for those URLs. Suresh § 4 allows a policy refusal following successful verification. The handoff asks for later dated developments and does not assert that the bill passed or either draft became an RFC."
+    }
+  ],
+  "issues": []
+}

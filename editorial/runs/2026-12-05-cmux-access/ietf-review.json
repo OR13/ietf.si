@@ -1,0 +1,46 @@
+{
+  "role": "ietf-critic",
+  "roleVersion": "2.0",
+  "agent": "/root/cmux_ietf_critic",
+  "disposition": "revise",
+  "centralClaim": "The host can serve an image and state a use preference. A crawler that knows only the host's signal cannot tell whether the photographer authorized that use.",
+  "checks": [
+    {
+      "claim": "Source and reach of the host's signal",
+      "evidence": "Source 2, draft-ietf-aipref-vocab-08 §§ 3.1–3.2, 4.1 and 5; source 3, U.S. Copyright Office report, printed p. 105 n. 588.",
+      "result": "Supported. Section 3.1 gives robots.txt as a case where the source can be identified only as the server. It permits the server to speak for others, so evidence of that relationship could change what a crawler knows. The specification leaves following a preference to the recipient. The Office describes rights holders who lack control over the platform that hosts their work."
+    },
+    {
+      "claim": "A crawler can sign a request the website declines",
+      "evidence": "Source 1, draft-ietf-webbotauth-httpsig-protocol-01 §§ 4.1, 4.4, 4.6 and 5.3. Source 4, draft-suresh-webbotauth-verification-outcome-03 §§ 4 and 7.4.",
+      "result": "Supported. A verifier can use the association of a published HTTPS URL with a key to verify the signed request components. This does not establish who operates the bot. The origin retains its access policy. The individual proposal illustrates an explicit successful verification report accompanying a refusal and permits no report at its lowest disclosure level. The article makes no claim that a fresh key fetch or an outcome report is required."
+    },
+    {
+      "claim": "Institutional status and reader handoff",
+      "evidence": "Datatracker pages for the AIPREF and WEBBOTAUTH working groups and the three draft histories, checked 2026-12-05.",
+      "result": "AIPREF vocab-08 and Web Bot Auth protocol-01 are active working-group drafts. The vocabulary's front matter disclaims consensus on its contents. Suresh's individual revision 03 is dated December 5; Datatracker recorded submission December 4. The article keeps the distinction and describes proposals. The handoff seeks subsequent evidence without presupposing adoption."
+    },
+    {
+      "claim": "Primary records inspected",
+      "evidence": "All five selected URLs. I opened the exact IETF archive HTML sections independently, GovInfo's introduced bill and the Copyright Office report. I used direct HTTP for the individual draft after the web reader could not open it.",
+      "result": "The specified IETF text was accessible. The IETF HTML responses include a per-request CDN script, so a freshly downloaded response can differ in raw SHA-256 from the coordinator's retained fetch."
+    }
+  ],
+  "issues": [
+    {
+      "id": "ietf-access-1",
+      "severity": "minor",
+      "passage": "analysis.judgment: “signal that it welcomes AI training”",
+      "finding": "The vocabulary calls the category AI Training but limits it to uses that modify learned parameters of a generative AI model. Its express exclusion of models used exclusively for non-generative tasks matters when describing the scope of the host's preference.",
+      "impact": "The unqualified term could lead a reader to apply the signal to training a classifier used only for non-generative tasks.",
+      "evidence": "Source 2, draft-ietf-aipref-vocab-08 § 4.1, https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-4.1",
+      "resolution": "Scope the first explanation of the site's preference to “generative AI training.” The bill's separate treatment of planned uses need not change."
+    }
+  ],
+  "inputs": {
+    "candidateSha256": "09e1105ae595c71bc7136988809f08b9332616273cfdea1f4ae5b9f2b09f7bd3",
+    "evidenceSha256": "7a16037868cfb6a9426b090d9750e8cf3a9555f37de8e421be9ba2ab3f62ac3a",
+    "claimMapSha256": "6804e4da7fa085489a393ca444b46c0d21015b666810ef5d033e0567961984d9",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  }
+}

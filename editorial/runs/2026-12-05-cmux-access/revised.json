@@ -1,0 +1,110 @@
+{
+  "slug": "ai-content-preferences-and-bot-authentication",
+  "urlMonth": "2026-12",
+  "title": "Who speaks for a photograph on someone else’s website?",
+  "summary": "A U.S. Senate bill defines a stealth bot in part by whether it discloses how it plans to use a page. An Internet Engineering Task Force draft describes how a site could check the signature on a crawler’s request.",
+  "body": "The Stealth Bot Prohibition Act, introduced November 18, would prohibit deploying a stealth bot in ways reasonably likely to burden a site’s operations. It lists training among the uses to disclose when requesting a page.\n\nThe Web Bot Auth working group proposes checking the signature against a key at the crawler’s declared web address. Tejaswi Suresh’s individual draft dated December 5 clarifies that a site could refuse access for lack of another required credential and still tell the crawler its signature checked out.\n\nUnder the AI Preferences working group’s draft, a preference in robots.txt, a file crawlers consult, identifies the host as its source. The host may speak for the owner. The U.S. Copyright Office observed that owners often lack control over the platforms hosting their work.",
+  "tags": [
+    "ietf:webbotauth",
+    "ietf:aipref"
+  ],
+  "sources": [
+    {
+      "title": "HTTP Message Signatures for automated traffic",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html#section-4.1",
+      "referenceTitle": "HTTP Message Signatures for automated traffic",
+      "referenceDetails": "Web Bot Auth working-group draft 01, October 29, 2026, §§ 4.1, 4.4, 4.6 and 5.3."
+    },
+    {
+      "title": "A Vocabulary For Expressing AI Usage Preferences",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html#section-3.1",
+      "referenceTitle": "A Vocabulary For Expressing AI Usage Preferences",
+      "referenceDetails": "AI Preferences working-group draft 08, September 14, 2026, §§ 3.1–3.2, 4.1 and 5."
+    },
+    {
+      "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf#page=109",
+      "referenceTitle": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+      "referenceDetails": "U.S. Copyright Office, pre-publication report, May 9, 2025, § V.C, p. 105 and note 588."
+    },
+    {
+      "title": "Reporting Web Bot Auth Verification Outcomes",
+      "url": "https://www.ietf.org/archive/id/draft-suresh-webbotauth-verification-outcome-03.html#section-4",
+      "referenceTitle": "Reporting Web Bot Auth Verification Outcomes",
+      "referenceDetails": "Tejaswi Suresh, individual Internet-Draft 03, December 5, 2026, §§ 4 and 7.4."
+    },
+    {
+      "title": "Stealth Bot Prohibition Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5766is/xhtml/BILLS-119s5766is.html",
+      "referenceTitle": "Stealth Bot Prohibition Act",
+      "referenceDetails": "S. 5766, 119th Congress, introduced November 18, 2026, § 2(a), (c)(7) and (d)(2)."
+    }
+  ],
+  "analysis": {
+    "judgment": "A site could send a crawler a photograph and welcome its use for generative AI training. The company collecting the image would need separate evidence to know whether the copyright owner agreed.",
+    "citations": [
+      {
+        "after": "welcome its use for generative AI training.",
+        "sources": [
+          1,
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "whether the copyright owner agreed.",
+        "sources": [
+          2,
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "reasonably likely to burden a site’s operations.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "when requesting a page.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "at the crawler’s declared web address.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "tell the crawler its signature checked out.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "The host may speak for the owner.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "over the platforms hosting their work.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-05",
+  "format": "briefing",
+  "generationModel": "GPT-6.2 Astra",
+  "generationModelPrecision": "variant",
+  "generationModelId": "gpt-6.2-astra",
+  "generationReasoningEffort": "ultra",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-cmux-access",
+  "generatedAt": "2026-12-05T20:29:05Z",
+  "publishedAt": null
+}
