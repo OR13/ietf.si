@@ -15,7 +15,7 @@ export function validateBriefings(briefings, registry) {
   }
 }
 export function renderCards(briefings, registry) {
-  return briefings.map(b => `<article class="briefing-entry" id="${e(b.slug)}"><a class="briefing-entry-link" href="briefings/${e(b.slug)}/"><div class="feed-meta"><span>${b.tags.map(id => e(registry.get(id).label)).join(' · ')}</span><time datetime="${e(b.asOf)}">${dateLabel(b.asOf)}</time></div><h2>${e(b.title)}</h2><p>${e(b.summary)}</p><span class="feed-read">Read briefing <span aria-hidden="true">→</span></span></a></article>`).join('\n');
+  return briefings.map(b => `<article class="briefing-entry" id="${e(b.slug)}"><a class="briefing-entry-link" href="briefings/${e(b.slug)}/"><div class="feed-meta"><span>${b.tags.map(id => e(registry.get(id).label)).join(' · ')}</span><time datetime="${e(b.asOf)}">${dateLabel(b.asOf)}</time></div><h3>${e(b.title)}</h3><p>${e(b.summary)}</p><span class="feed-read">Read briefing <span aria-hidden="true">→</span></span></a></article>`).join('\n');
 }
 export function renderArticle(b, registry) {
   const name = b.slug;

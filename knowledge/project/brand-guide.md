@@ -232,8 +232,8 @@ Keep the header sticky with project-document links beside the wordmark and a sep
 
 ## Content home page
 
-The user authorized the home page on December 5, 2026. It contains the hero/globe, purpose, briefings and About. Product strategy in the guide links to home. The static build includes a separate brand guide and only allowlisted browser assets. Globe source documentation lives in `docs/globe-sources.md` on GitHub; remove the separate website source page. The affiliation disclosure remains in the footer.
+The user authorized the home page on December 5, 2026. It contains briefings and the hero/globe. Purpose and About are omitted from home. Product strategy in the guide links to home. The static build includes a separate brand guide and only allowlisted browser assets. Globe source documentation lives in `docs/globe-sources.md` on GitHub; remove the separate website source page. The affiliation disclosure remains in the footer.
 
-## Briefing-first home
+## Home briefing list
 
-Lead the home page with a vertically scrollable list of briefing previews. Each entire entry is a native link to `/briefings/{slug}/`, with a title, short summary, entity labels and evidence date. Put the globe and project purpose below the briefings. Article pages keep the short body, citations, copyable agent prompt and adjacent-article links. Render pages and Article JSON-LD at build time from `site/briefings.json`; preserve distinct canonicals and sitemap entries. Evidence dates are not publication timestamps.
+Follow the globe hero with a vertically scrollable list of briefing previews. Each entire entry is a native link to `/briefings/{slug}/`, with a title, short summary, entity labels and evidence date. Put the globe above the briefings; keep Purpose and About off the home page. Article pages keep the short body, citations, copyable agent prompt and adjacent-article links. Render pages and Article JSON-LD at build time from `site/briefings.json`; preserve distinct canonicals and sitemap entries. Evidence dates are not publication timestamps.

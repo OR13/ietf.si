@@ -1,6 +1,6 @@
 # ietf.si
 
-An independent project connecting emerging US AI policy to work inside the IETF, helping Internet engineers and policymakers understand each other. The home page leads with a scrolling briefing list, followed by the globe, project purpose and About. Each briefing opens a static detail page at `/briefings/{slug}/`; `site/briefings.json` owns the published article content.
+An independent project connecting emerging US AI policy to work inside the IETF, helping Internet engineers and policymakers understand each other. The home page leads with the globe hero, followed by a scrolling briefing list. Each briefing opens a static detail page at `/briefings/{slug}/`; `site/briefings.json` owns the published article content.
 
 ## Structure
 

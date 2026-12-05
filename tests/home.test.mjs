@@ -39,7 +39,7 @@ test('briefing links lead to unique, shareable static articles', async () => {
   const briefs = JSON.parse(await readFile('site/briefings.json', 'utf8'));
   const home = await readFile('dist/index.html', 'utf8');
   const sitemap = await readFile('dist/sitemap.xml', 'utf8');
-  assert(home.indexOf('id="editorial"') < home.indexOf('class="hero"'));
+  assert(home.indexOf('class="hero"') < home.indexOf('id="editorial"'));
   const canonicals = new Set();
   for (const b of briefs) {
     assert(home.includes(`href="briefings/${b.slug}/"`));

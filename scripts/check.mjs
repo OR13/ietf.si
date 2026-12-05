@@ -10,7 +10,7 @@ const base = new URL(process.env.SITE_URL || config.url);
 base.pathname = base.pathname.replace(/\/?$/, '/');
 const html = await read('dist/index.html');
 assert(!html.includes('{{'), 'Unexpanded template');
-assert(html.includes('Make sense of') && html.includes('id="editorial"') && html.includes('id="about"'), 'Missing home content');
+assert(html.includes('Make sense of') && html.includes('id="editorial"'), 'Missing home content');
 assert(!html.includes('coming soon...'), 'Placeholder remains on home page');
 assert(html.includes('https://github.com/OR13/ietf.si/blob/main/docs/globe-sources.md'));
 assert(html.includes('href="brand/guide.html"'));
