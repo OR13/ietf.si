@@ -1,5 +1,17 @@
 /* Reader-facing home and article layouts; the brand specimen stays separate. */
-.home-briefings { padding-block: clamp(2rem, 5vw, 4rem); }
+.home-briefings { padding-block: clamp(2rem, 5vw, 4rem); scroll-margin-top: calc(var(--header-height, 8rem) + 1rem); }
+.home-read-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+  min-height: 44px;
+  padding: .5rem .95rem;
+  border: 1px solid currentColor;
+  text-decoration: none;
+}
+.home-read-link:hover { background: var(--paper); color: var(--ink); }
+.home-read-link:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px; }
+.hero-bottom .globe-toggle { margin-inline-start: .75rem; }
 .reader-install { border-top: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4rem); scroll-margin-top: calc(var(--header-height, 8rem) + 1rem); }
 .reader-install h2 { margin: 0 0 1rem; }
 .reader-install p { max-width: none; }
