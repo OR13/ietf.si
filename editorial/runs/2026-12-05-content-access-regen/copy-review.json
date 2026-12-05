@@ -1,0 +1,97 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "content-access-copy-critic",
+  "inputs": {
+    "candidateSha256": "8cb600a01c8f98d4745cda9123ce2e4686dcde126dfaa7df8504a11a178ec9c9",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "a5a63dc00335a93ec3c22574862b6fa62448d1e3438dffb31ef9ee1ae670d8b1",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "revise",
+  "centralClaim": {
+    "text": "A website can publish AI usage preferences and check a bot's signing key, but none of the three IETF drafts gives a bot a defined way to state its purpose (the second half of the disclosure S. 5766 defines), and none gives a copyright owner who does not control the site a channel of its own.",
+    "result": "Supported as worded in analysis.judgment ('a defined way to state its purpose'). The deck and title state it more strongly than the records allow ('neither carries a bot's purpose'), and the body omits the one passage a reader needs to weigh the strongest alternative reading (COPY-1). Load-bearing fact: Web Bot Auth -01 defines no purpose or intent field and its change log records removal of one. Assumption that would most alter the judgment: that the bill's purpose disclosure would need a standardized field at all; the bill fixes no format and the draft lets an agent sign a header of its own.",
+    "checked": "All four input hashes matched. Every quotation, date, bill number, section reference and status statement in title, deck, judgment, body and reference details was compared with the retained bytes. Draft and bill status were re-fetched on 2026-12-05. Body is exactly 150 words by whitespace split; five sources; citation 'after' strings all occur verbatim in the body or judgment. Reader takeaway I could state from the text: site operators get a way to publish wishes and to recognize a signing key, bot operators get no standard vehicle for the purpose statement the bill would demand, and rightsholders who do not run the site depend on whoever does. The body supports the first and third in its own words; the second is left to the reader at 'It defines no purpose field.'"
+  },
+  "sourcesChecked": [
+    {
+      "sourceId": "S4 (candidate reference 1), S. 5766 IS text and bill status XML",
+      "how": "retained bytes; status XML also re-fetched from govinfo bulkdata 2026-12-05 with a generic User-Agent",
+      "passages": "Caption and sec. 1; sec. 2(a)(1)-(2); 2(b)(1)(A),(B)(iii); 2(c)(7)(A)(i)-(ii), (B), (C); 2(e); status <latestAction>, <cosponsors>, <updateDate>",
+      "result": "Matches. Short title, 2026-11-18 introduction and referral, two cosponsors dated 2026-12-03, quotation 'at the time access is requested', and absence of any named protocol all confirmed. Re-fetched record still shows updateDate 2026-12-04 and the referral as latest action. Sec. 2(c)(7)(A)(i) gives 'a valid and accurate user-agent string' as the bill's only example of identification; the body does not mention it."
+    },
+    {
+      "sourceId": "S1 (candidate reference 2), draft-ietf-webbotauth-httpsig-protocol-01",
+      "how": "retained bytes (.txt); datatracker doc.json re-fetched 2026-12-05",
+      "passages": "Front matter; sec. 4.1; sec. 5.2.4; sec. 6.5; change log entry 'Remove the purpose field from the Web Bot Auth example'",
+      "result": "Quotation 'says nothing about who operates the Agent' is exact (sec. 4.1). 'Holds a key a URL publishes' is a fair paraphrase. No purpose field is defined. Sec. 5.2.4 says 'an agent might include an HTTP header expressing its intent and sign it', which the deck's 'neither carries a bot's purpose' does not accommodate. Datatracker: rev 01, Active, expires 2027-05-02."
+    },
+    {
+      "sourceId": "S2 (candidate reference 3), draft-ietf-aipref-vocab-08",
+      "how": "retained bytes (.txt); datatracker doc.json re-fetched 2026-12-05",
+      "passages": "Front matter and Note to Readers; sec. 3 consensus note; sec. 3.1; sec. 3.2; sec. 4 consensus note",
+      "result": "Both quotations exact ('has a choice whether to follow', 'only implies that a server is the source'). Sec. 3.1 concerns whether a recipient can tell whose preference it is; it adds that a method 'could explicitly define the source'. Datatracker: rev 08, Active, expires 2027-03-18."
+    },
+    {
+      "sourceId": "S3 (candidate reference 4), draft-ietf-aipref-attach-05",
+      "how": "retained bytes (.txt); datatracker doc.json re-fetched 2026-12-05",
+      "passages": "Front matter; sec. 1; sec. 1.2 example 'Content-Usage: train-ai=n'; sec. 1.3.1, 1.3.2; sec. 2",
+      "result": "Matches. Server-to-recipient direction confirmed; embedded and registry-based methods are discussed but not defined. Datatracker: rev 05, Active, expires 2027-02-20."
+    },
+    {
+      "sourceId": "S5 (candidate reference 5), Copyright Office Part 3 pre-publication report",
+      "how": "retained bytes (text extraction of the retained PDF); not re-fetched",
+      "passages": "Cover note; printed p. 101 text at notes 572-574; note 588",
+      "result": "Note 588 reads 'in many cases copyright owners have no control over the platforms where their works appear'. The body's paraphrase is fair. The statement sits in a footnote about what an opt-out mechanism would need if Congress considered an exception; it does not address AIPREF, and the Office recommended no intervention at that time. Current status of the final version was not independently re-checked by me; I relied on the packet's status entry."
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-1",
+      "passage": "summary: 'neither carries a bot’s purpose' / title: 'not its purpose' / body: 'It defines no purpose field.'",
+      "finding": "The deck says the drafts do not carry a purpose; the record says the Web Bot Auth draft defines no purpose field but expressly lets an agent add and sign a header 'expressing its intent'. The judgment's wording ('a defined way to state its purpose') is right; the deck is not, and the body stops at 'It defines no purpose field.' without telling the reader that an operator-chosen header is permitted or that the bill fixes no format. A non-specialist reading deck and body would conclude that a bot using these drafts cannot make the disclosure the bill describes, which is a compliance inference the records do not support.",
+      "impact": "This is the point on which the central judgment turns and the strongest alternative reading in the claim map (the bill may need no new protocol). Read alone on the home page, the deck states the stronger, unsupported version. The gap the article can document is 'no standardized purpose signal', not 'no purpose signal'.",
+      "evidence": "S1 sec. 5.2.4 ('For example, an agent might include an HTTP header expressing its intent and sign it'); S1 change log, architecture-04 ('Remove the purpose field from the Web Bot Auth example'); S4 sec. 2(c)(7)(A)(ii) ('in a format that the website operator can access') and (A)(i) (user-agent string as the only named example).",
+      "resolution": "Deck: replace 'neither carries a bot’s purpose' with 'neither defines a way for a bot to state its purpose'. Body: replace 'It defines no purpose field.' with 'It defines no purpose field, though an agent may sign a header of its own.' (+9 words). Recover the words from COPY-4 (cut 'All three drafts are unfinished.', -5), COPY-5 (-2), and 'but remains a bill in Senate committee, not law' -> 'but remains in Senate committee, not law' (-2). The title can stand once deck and body carry the qualifier. Remaining uncertainty, which the article should not resolve: whether a self-declared header or a user-agent string would satisfy the bill; no committee or agency reading exists.",
+      "severity": "major"
+    },
+    {
+      "id": "COPY-2",
+      "passage": "body: 'A robots.txt preference “only implies that a server is the source,” the limit the Copyright Office flagged in 2025: owners often do not control platforms carrying their works.'",
+      "finding": "The apposition presents the vocabulary draft's caveat and the Copyright Office's concern as the same limit and has the Office flagging it. The draft passage is about a recipient being unable to tell whose preference a robots.txt entry expresses. The Office's footnote says honoring platform-level flags should not suffice in a hypothetical opt-out regime because owners often lack control of the platform. They are related, and joining them is the author's inference (claim map I5), but the sentence attributes the join to the Office. 'Flagged' also gives a conditional footnote in a nonbinding pre-publication report the weight of a finding.",
+      "impact": "A reader could conclude the Copyright Office assessed this IETF mechanism or identified this specific defect in it. The report predates the cited revisions and does not discuss AIPREF. Project rules require source fact and analysis to stay distinct.",
+      "evidence": "S2 sec. 3.1 (source of preferences, 'could explicitly define the source'); S5 sec. V.C note 588, printed p. 105 (conditional on an opt-out mechanism); S5 p. 106 (no intervention recommended); evidence.json S5 limits.",
+      "resolution": "Split and mark the relation as the article's: 'A robots.txt preference “only implies that a server is the source.” The Copyright Office noted a related limit in 2025: owners often do not control platforms carrying their works.' (+1 word). Move reference 3 to follow 'is the source.”' and leave reference 5 after 'carrying their works.' The conditional setting of the Office's remark stays in the reference details; that is acceptable at this length.",
+      "severity": "major"
+    },
+    {
+      "id": "COPY-3",
+      "passage": "summary: 'A pending Senate bill turns on whether a bot discloses its identity and its purpose.' / analysis.judgment: 'which is what the pending Senate bill turns on'",
+      "finding": "Title, deck and judgment state one conclusion three times, and deck and judgment share the phrase 'the pending Senate bill turns on'. The judgment adds only the rightsholder clause. 'Turns on' is also looser than the text: the prohibition in sec. 2(a)(1) additionally requires burdensome access, and disclosure is the definition of 'stealth bot', not the whole test.",
+      "impact": "The first three things a reader sees repeat rather than build, and the verb overstates how much of the bill is about disclosure.",
+      "evidence": "S4 sec. 2(a)(1), 2(c)(7)(A).",
+      "resolution": "Let the deck carry the bill fact: 'A pending Senate bill would define a “stealth bot” by its failure to disclose identity and purpose.' In the judgment, replace 'which is what the pending Senate bill turns on' with 'the disclosure a pending Senate bill would require'. No body words affected.",
+      "severity": "minor"
+    },
+    {
+      "id": "COPY-4",
+      "passage": "analysis.judgment: 'A website can publish AI usage preferences and check a bot’s signing key' / body: 'All three drafts are unfinished.'",
+      "finding": "The judgment's present-tense 'can' reads as deployed capability; the status that qualifies it arrives in the last five words of the body. A reader who stops after the opening could take unfinished drafts for an available standard.",
+      "impact": "Hypothetical read as deployment, at the point where most readers stop.",
+      "evidence": "S1, S2, S3 front matter (Internet-Drafts, intended status Standards Track); S2 Note to Readers ('DO NOT REFLECT CONSENSUS').",
+      "resolution": "Open the judgment with the status: 'Under three unfinished IETF drafts, a website can publish AI usage preferences and check a bot’s signing key, but none gives a bot ...'. Then cut the body's closing sentence 'All three drafts are unfinished.' (-5 words), which funds COPY-1. Move nothing else.",
+      "severity": "minor"
+    },
+    {
+      "id": "COPY-5",
+      "passage": "body: 'The IETF Web Bot Auth draft addresses identity only. A valid signature shows the sender holds a key a URL publishes; the draft says this “says nothing about who operates the Agent.”'",
+      "finding": "'Addresses identity only' is followed at once by a quotation saying the signature says nothing about who operates the agent. A non-specialist is told the draft covers identity and then that it does not identify the operator, with no word marking the second as a narrowing of the first.",
+      "impact": "The distinction between a key-to-URL identifier and a named operator is the specialist knowledge this paragraph exists to supply; the first sentence blurs it.",
+      "evidence": "S1 sec. 4.1 ('The identifier is the URL the verifier fetched').",
+      "resolution": "Merge: 'In the IETF Web Bot Auth draft, identity means a URL: a valid signature shows the sender holds a key that URL publishes; the draft says this “says nothing about who operates the Agent.”' (-2 words). Optional; the editor may prefer another wording that keeps 'a key a URL publishes' for the citation string check.",
+      "severity": "minor"
+    }
+  ],
+  "handoffAssessment": "The URL https://ietf.si/2026-12/ai-content-preferences-and-bot-authentication/ matches the candidate's urlMonth and slug. The prompt asks for the roles of people, products and organizations and for dated, linked primary sources, as the role card requires. It asks for 'what has changed' and 'the latest developments' rather than material changes; with three active drafts and a referred bill, an agent can tell a new revision or committee action from noise, so I raise no issue. The cutoff is usable only if the published page displays the evidence date (asOf 2026-12-05), since the prompt refers to 'its evidence date' without stating it; I was instructed not to read site/, so I did not verify the rendering and the editor should confirm it. The prompt carries no conclusion from the article and would work unchanged after the edits above. One question a reader would most usefully pursue from it: whether either working group takes up a purpose signal or a rightsholder channel, which the packet did not collect."
+}

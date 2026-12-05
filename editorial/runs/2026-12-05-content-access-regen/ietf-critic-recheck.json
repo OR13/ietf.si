@@ -1,0 +1,47 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "content-access-ietf-critic",
+  "recheck": true,
+  "inputs": {
+    "candidateSha256": "70989022928416b4c377c72af2dce6bd200508f62bdecae5fca9d1a17b97f3be",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "858e31290243b00055d24aae2cbf61cbbcf0024f34cdef60398afc683de026dd",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "accept",
+  "originalIssues": [
+    {
+      "id": "IETF-1",
+      "status": "resolved",
+      "note": "Judgment now reads “a copyright owner who does not control the site depends on its operator to pass any preference on.” This matches attach-05 section 2 (a server must understand the field and 'decide to use the preferences'), section 3 (robots.txt states the server operator's expectations) and sections 1.3.1 and 1.3.2 (embedded and registry methods not defined). Reference 4 now lists 1.3.1 and 1.3.2. The final claim map I4 records that no packet evidence shows any platform relaying uploader preferences."
+    },
+    {
+      "id": "IETF-2",
+      "status": "resolved",
+      "note": "Summary and judgment now say “none defines a way for a bot to state its purpose”; body says “It defines no purpose field, though an agent may sign a header stating intent,” which is Web Bot Auth -01 section 5.2.4. 'Identity only' is gone. The section 6.5 per-purpose identifier guidance is not mentioned, which is an omission within the word limit and not an error."
+    },
+    {
+      "id": "IETF-3",
+      "status": "resolved",
+      "note": "Body now reads “a valid signature shows a holder of a key a URL publishes signed the request,” following section 4.1. 'The request' is slightly broader than the draft's 'the covered message' (a signature may cover only @authority and Signature-Agent, section 5.2); acceptable at this length and not misleading about who signed."
+    },
+    {
+      "id": "IETF-4",
+      "status": "resolved",
+      "note": "The draft's caveat and the Copyright Office remark are now separate sentences with separate citations (3 and 5), joined by “a related concern.” Reference 5 states that the report does not discuss the IETF drafts."
+    },
+    {
+      "id": "IETF-5",
+      "status": "not applicable",
+      "note": "No edit was requested. The charter fact is recorded as a known limit in the final claim map and is not stated or relied on in the article, which is correct because the charter is outside the packet."
+    },
+    {
+      "id": "IETF-6",
+      "status": "resolved",
+      "note": "Body now reads “It names a “user-agent string” for identity and no protocol or format for purpose,” matching section 2(c)(7)(A)(i)–(ii). The bill reading itself is the policy critic's remit."
+    }
+  ],
+  "newIssues": [],
+  "checksPerformed": "Verified all four revised hashes. Read title, summary, judgment, body (150 words), all seven citation placements and all five reference details in full, and the final claim map against the frozen one. Re-opened in the retained bytes: Web Bot Auth -01 sections 4.1, 5.2, 5.2.4; vocab-08 sections 3.1, 3.2; attach-05 sections 1.2, 1.3.1, 1.3.2, 2, 3; S. 5766 section 2(c)(7)(A). Both vocab quotations and the Web Bot Auth quotation remain exact. Draft revisions, dates, expiry dates, working-group attribution and 'not an RFC' statements are unchanged from the copy whose Datatracker status I confirmed by re-fetch earlier today; no new fetch was made for this recheck. The removed sentence 'All three drafts are unfinished' is covered by 'three unfinished IETF drafts' in the judgment and 'drafts in progress' in the summary. No statement attributes text to working-group or IETF consensus, and no adoption, compliance or deployment claim was introduced. No out-of-packet fact was added. The handoff text is unchanged and my earlier assessment stands."
+}

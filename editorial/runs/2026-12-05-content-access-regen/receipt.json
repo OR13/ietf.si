@@ -1,0 +1,170 @@
+{
+  "runId": "2026-12-05-content-access-regen",
+  "origin": "machine-authored",
+  "article": "2026-12/ai-content-preferences-and-bot-authentication",
+  "decision": "accept",
+  "revisionType": "substantive",
+  "handoffFormat": "briefing-update",
+  "generatedAt": "2026-12-05T21:35:23Z",
+  "coordinator": {
+    "procedure": "ietf-si-ops-briefing coordinator v2.1",
+    "agent": "Claude Code main session",
+    "modelId": "claude-fable-5-2",
+    "note": "Collected and hashed sources, built the author packet, moved artifacts between roles. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "agent": "content-access-author",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not exposed by runtime",
+      "version": "2.2",
+      "modelSnapshot": null,
+      "identityBasis": "Agent spawned by the coordinating Claude Code session without a model override, so it inherited the session model reported by the runtime (claude-fable-5-2). The runtime exposed neither the reasoning effort in use nor an immutable snapshot; the agent handle is the name assigned at spawn."
+    },
+    {
+      "role": "ietf-critic",
+      "agent": "content-access-ietf-critic",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not exposed by runtime",
+      "version": "2.0",
+      "modelSnapshot": null,
+      "identityBasis": "Agent spawned by the coordinating Claude Code session without a model override, so it inherited the session model reported by the runtime (claude-fable-5-2). The runtime exposed neither the reasoning effort in use nor an immutable snapshot; the agent handle is the name assigned at spawn."
+    },
+    {
+      "role": "policy-critic",
+      "agent": "content-access-policy-critic",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not exposed by runtime",
+      "version": "2.1",
+      "modelSnapshot": null,
+      "identityBasis": "Agent spawned by the coordinating Claude Code session without a model override, so it inherited the session model reported by the runtime (claude-fable-5-2). The runtime exposed neither the reasoning effort in use nor an immutable snapshot; the agent handle is the name assigned at spawn."
+    },
+    {
+      "role": "copy-critic",
+      "agent": "content-access-copy-critic",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not exposed by runtime",
+      "version": "2.2",
+      "modelSnapshot": null,
+      "identityBasis": "Agent spawned by the coordinating Claude Code session without a model override, so it inherited the session model reported by the runtime (claude-fable-5-2). The runtime exposed neither the reasoning effort in use nor an immutable snapshot; the agent handle is the name assigned at spawn."
+    },
+    {
+      "role": "editor",
+      "agent": "content-access-editor",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not exposed by runtime",
+      "version": "2.2",
+      "modelSnapshot": null,
+      "identityBasis": "Agent spawned by the coordinating Claude Code session without a model override, so it inherited the session model reported by the runtime (claude-fable-5-2). The runtime exposed neither the reasoning effort in use nor an immutable snapshot; the agent handle is the name assigned at spawn."
+    }
+  ],
+  "artifacts": {
+    "assignment": {
+      "path": "assignment.txt",
+      "sha256": "281976137d1ffcf105b33c2ee45a5d33537e5d22dd158a4e63e4826b57cfd965"
+    },
+    "authorPacket": {
+      "path": "author-packet.json",
+      "sha256": "d73ef81ce60518de9c82c6d299dc2341aaa643f21391286d19246ca95a87d71a"
+    },
+    "authorOutput": {
+      "path": "author-output.json",
+      "sha256": "32be2cbe0e151d4b86756a274b89af461c2622ec8fb53f84cbaa49a217f5ac1e"
+    },
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008"
+    },
+    "claimMap": {
+      "path": "claim-map.md",
+      "sha256": "a5a63dc00335a93ec3c22574862b6fa62448d1e3438dffb31ef9ee1ae670d8b1"
+    },
+    "reviewedCandidate": {
+      "path": "reviewed-candidate.json",
+      "sha256": "8cb600a01c8f98d4745cda9123ce2e4686dcde126dfaa7df8504a11a178ec9c9"
+    },
+    "reviewedHandoff": {
+      "path": "reviewed-handoff.txt",
+      "sha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+    },
+    "reviews": [
+      {
+        "path": "ietf-review.json",
+        "sha256": "5194fbf07437e55edcd89cb88cfedcd2643fdb31dc7a1f5a3f6e206fa9b88224"
+      },
+      {
+        "path": "policy-review.json",
+        "sha256": "39d8d8afa27d4b154285881c8caed79219ff0f0372b5c7afa74f109e315ec202"
+      },
+      {
+        "path": "copy-review.json",
+        "sha256": "06785495114dfba2e524ae93610d8b6244b418d3769ec5af9ccc1ea8d41b6803"
+      }
+    ],
+    "provisionalAdjudication": {
+      "path": "adjudication-provisional.json",
+      "sha256": "84a82f1efe70221e88d8798b8f674b11d7103e2a5e1774a27b61d0cf51bfd01c"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008"
+    },
+    "finalClaimMap": {
+      "path": "final-claim-map.md",
+      "sha256": "858e31290243b00055d24aae2cbf61cbbcf0024f34cdef60398afc683de026dd"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "70989022928416b4c377c72af2dce6bd200508f62bdecae5fca9d1a17b97f3be"
+    },
+    "finalHandoff": {
+      "path": "final-handoff.txt",
+      "sha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "4ddedd7d30fab3a0941bc043c2a98b95f00edc98aa6bca0b21a1e45d890284ab"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "98d2d4c3c20f4e955cc6dfbb22f537603158658d281b7e46b2f69a0237f041f1"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "f6ed5b508feeaf1cb78b29433b82784f8eca9d70b22a8f645639426427f8b4a3"
+      }
+    ],
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "9300a6144d5cb9ef560b46eac1bfa9ff38d0657650b592b9d48c549b8515db3a"
+    }
+  },
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "finalDecision": {
+    "decision": "accept",
+    "editor": "content-access-editor",
+    "candidateSha256": "70989022928416b4c377c72af2dce6bd200508f62bdecae5fca9d1a17b97f3be",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9",
+    "decisionAt": "2026-12-05T21:43:54Z"
+  },
+  "priorProvenance": {
+    "generationRunId": "2026-12-05-cmux-access",
+    "generationModelId": "gpt-6.2-astra",
+    "note": "The previous version of this article and its run record are retained unchanged under editorial/runs/2026-12-05-cmux-access/. The author, critics and editor of this run were instructed not to read it."
+  },
+  "knownLimits": [
+    "Machine review only; no human review occurred.",
+    "Reasoning effort was not observable for any role, so the article records generationReasoningEffort as null.",
+    "Evidence corrections: evidence.json corrects four errors in author-packet.json that the author reported from the source bytes; critics and editor reviewed the corrected file.",
+    "No hearing, markup or committee report for S. 5766 and no working-group mail or meeting records were collected; the article makes no claim about working-group consensus or how the bill would be interpreted.",
+    "The U.S. Copyright Office report is the pre-publication version of May 2025; the final version had not been issued as of the evidence date.",
+    "IETF HTML renderings are not byte-stable; hashes cover the .txt renderings of the cited revisions.",
+    "The source-specific limits in the author packet included coordinator observations about what the drafts do not define; the author and both technical reviewers checked these against the source bytes."
+  ]
+}

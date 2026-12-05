@@ -1,0 +1,227 @@
+{
+  "evidenceCutoff": "2026-12-05",
+  "window": "2026-11-21 to 2026-12-05; older records only where operative and needed",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "HTTP Message Signatures for automated traffic",
+      "issuer": "IETF Web Bot Auth working group (editors T. Meunier, Cloudflare; S. Major, Google)",
+      "version": "draft-ietf-webbotauth-httpsig-protocol-01",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html",
+      "published": "2026-10-29",
+      "retrieved": "2026-12-05T21:30:38Z",
+      "status": "Active Internet-Draft, working-group document (datatracker state \"WG Document\"), intended status Standards Track, expires 2027-05-02; not an RFC. Latest revision per datatracker API checked 2026-12-05.",
+      "representation": "plain text rendering (.txt) from www.ietf.org/archive/id; the HTML rendering embeds per-request scripts so its bytes are not stable",
+      "file": "sources/draft-ietf-webbotauth-httpsig-protocol-01.txt",
+      "passages": [
+        {
+          "locator": "Abstract",
+          "text": "This document describes a protocol for identifying automated traffic using [HTTP-MESSAGE-SIGNATURES]. The goal is to allow automated HTTP clients to cryptographically sign outbound requests, allowing HTTP servers to verify their identity with confidence."
+        },
+        {
+          "locator": "§ 4.1",
+          "text": "An Agent identifies itself with the HTTPS URL it publishes its keys at, carried in Signature-Agent ... A valid signature over a resolved URL proves that a holder of a key that URL publishes signed the covered message. ... It says nothing about who operates the Agent, whether the Agent is benign, or whether the request is authorized. Those are origin policy."
+        },
+        {
+          "locator": "§ 4.4",
+          "text": "Resolving a Signature-Agent URL over TLS establishes that the host named in the URL served this key set at fetch time. ... It does not say that the operator of that URL is honest, or that it is the same party everyone knows about."
+        },
+        {
+          "locator": "§ 4.6",
+          "text": "This protocol does not authenticate human users, does not provide anonymous authentication, and does not define authorization or delegation. ... A client has a choice whether to sign its requests, and an origin has a choice how it treats signed and unsigned requests."
+        },
+        {
+          "locator": "§ 5.2.4",
+          "text": "Agents MAY include additional components, such as specific HTTP headers, in the signature. ... For example, an agent might include an HTTP header expressing its intent and sign it. Origins MAY ignore certain headers at their own discretion"
+        },
+        {
+          "locator": "§ 6.5",
+          "text": "Implementations SHOULD NOT reuse a signing key for different purposes. For example, if an operator wants origins to distinguish between a crawler and user-directed agent platform, these SHOULD use distinct Signature-Agent URLs, signing keys, and signing key directories."
+        },
+        {
+          "locator": "Change log, entry for draft-meunier-web-bot-auth-architecture-04",
+          "text": "Remove the purpose field from the Web Bot Auth example."
+        }
+      ],
+      "limits": [
+        "Work in progress; text can change or be abandoned before any RFC.",
+        "The draft does not define a header for a client to state its intended use of content; § 5.2.4 mentions such a header only as an example of something an agent might sign."
+      ],
+      "sha256": "28d85996810063563cd3fd65611275b2b118d7dbc68d380bc51c24b180ba1193",
+      "bytes": 94987
+    },
+    {
+      "id": "S2",
+      "title": "A Vocabulary For Expressing AI Usage Preferences",
+      "issuer": "IETF AI Preferences working group (P. Keller, Open Future; M. Thomson, Mozilla, editor)",
+      "version": "draft-ietf-aipref-vocab-08",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html",
+      "published": "2026-09-14",
+      "retrieved": "2026-12-05T21:30:38Z",
+      "status": "Active Internet-Draft, working-group document, intended status Standards Track, expires 2027-03-18; not an RFC. Latest revision per datatracker API checked 2026-12-05.",
+      "representation": "plain text rendering (.txt)",
+      "file": "sources/draft-ietf-aipref-vocab-08.txt",
+      "passages": [
+        {
+          "locator": "Note to Readers",
+          "text": "this is a working document. Its contents DO NOT REFLECT CONSENSUS of the Working Group either in whole or part."
+        },
+        {
+          "locator": "§ 1",
+          "text": "The vocabulary is intended to be used in jurisdictions where expressing preferences results in legal obligations, as well as where there are no associated legal obligations. In either case, expressing preferences is without prejudice to applicable laws, including the applicability of exceptions and limitations to copyright."
+        },
+        {
+          "locator": "§ 2",
+          "text": "Declaring party: The entity that expresses a preference with regards to an Asset."
+        },
+        {
+          "locator": "§ 3.1",
+          "text": "Depending on the way in which preferences are expressed, a recipient might be unable to tell the source of the preference. Unless the source is explicitly identified, no assumptions can be made about where a preference originates. For example, preferences in robots.txt (see Section 3 of [ATTACH]) only implies that a server is the source of those preferences. ... The apparent source of preferences could be representing their own preferences, the preferences of others, or the synthesis of multiple preferences from different sources."
+        },
+        {
+          "locator": "§ 3.2",
+          "text": "it does not: ensure that preferences are followed; address if, how, or when preferences should be followed or not-followed; ... An entity that receives usage preferences has a choice whether to follow those preferences."
+        },
+        {
+          "locator": "§ 4.1",
+          "text": "AI Training: Using an asset to modify the learned parameters of a generative AI model."
+        },
+        {
+          "locator": "§ 5 and § 5.1",
+          "text": "This process results in one of three potential answers: allow, disallow, and unknown. ... If any statement of preference indicates that the usage is disallowed, the result is that the usage is disallowed. ... This process ensures that the most restrictive preference applies."
+        },
+        {
+          "locator": "§ 5.2",
+          "text": "If arrangements, such as legal agreements, exist that explicitly permit the use of that asset, those arrangements likely apply despite the existence of machine-readable statements of preference"
+        }
+      ],
+      "limits": [
+        "Sections 3 and 4 each carry the note \"This section does not yet have consensus\".",
+        "Work in progress; categories and semantics can change."
+      ],
+      "sha256": "c64a480d24fe3aed35bd845e816a8fdb47d88144441db8f47e01b64fe97dcb93",
+      "bytes": 30668
+    },
+    {
+      "id": "S3",
+      "title": "Associating AI Usage Preferences with Content in HTTP",
+      "issuer": "IETF AI Preferences working group (G. Illyes, Google; M. Thomson, Mozilla)",
+      "version": "draft-ietf-aipref-attach-05",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html",
+      "published": "2026-08-19",
+      "retrieved": "2026-12-05T21:30:38Z",
+      "status": "Active Internet-Draft, working-group document, intended status Standards Track, would update RFC 9309 if approved, expires 2027-02-20; not an RFC. Latest revision per datatracker API checked 2026-12-05.",
+      "representation": "plain text rendering (.txt)",
+      "file": "sources/draft-ietf-aipref-attach-05.txt",
+      "passages": [
+        {
+          "locator": "§ 1",
+          "text": "This document describes two mechanisms for associating preferences with content: A Content-Usage header field for HTTP ...; A Content-Usage directive for the Robots Exclusion Protocol (colloquially known as \"robots.txt\")"
+        },
+        {
+          "locator": "§ 2",
+          "text": "This field indicates usage preferences regarding the content of the HTTP message. ... This allows servers to express usage preferences for assets they serve."
+        },
+        {
+          "locator": "§ 3",
+          "text": "The core function of Robots Exclusion Protocol format [ROBOTS] (or the \"robots.txt\" file) is to describe the expectations of the server operator about which paths can be crawled."
+        },
+        {
+          "locator": "§ 3.1",
+          "text": "This creates a two-stage arrangement that distinguishes acquisition and usage. Acquisition relies on Allow/Disallow rules; usage preference relies on Content-Usage rules. ... Each group in the file applies to a set of crawlers, identified by product token"
+        }
+      ],
+      "limits": [
+        "§ 3.1 cites \"Section 7.1 of [VOCAB]\" for combining preferences; in vocabulary draft 08 that process is § 5.1. The two drafts are not aligned at these revisions.",
+        "Both mechanisms carry statements from the server to the client. The draft defines no message in which a client states its own intended use."
+      ],
+      "sha256": "20cf34fc993989003603d73124b0661e2fc436bade0f0920ca6a3fdc6d1e03be",
+      "bytes": 20787
+    },
+    {
+      "id": "S4",
+      "title": "Stealth Bot Prohibition Act",
+      "issuer": "U.S. Senate, 119th Congress; sponsor Sen. Roger Wicker (R-MS); original cosponsor Sen. Ben Ray Luján (D-NM); Sens. Richard Blumenthal (D-CT) and Marsha Blackburn (R-TN) added as cosponsors 2026-12-03",
+      "version": "S. 5766, Introduced in Senate (IS) text",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5766is/xhtml/BILLS-119s5766is.html",
+      "published": "2026-11-18",
+      "retrieved": "2026-12-05T21:30:38Z",
+      "status": "Proposed legislation, not law. Introduced 2026-11-18, read twice and referred to the Senate Committee on Commerce, Science, and Transportation; that referral is the latest action in the govinfo bill status record (https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5766.xml, record updated 2026-12-04, retrieved 2026-12-05T21:30:38Z). No committee action, floor vote or House companion appears in that record.",
+      "representation": "HTML bill text from govinfo; bill status XML retained alongside",
+      "file": "sources/s5766is.html (plain-text extraction: sources/s5766is.extracted.txt; status: sources/s5766-status.xml)",
+      "passages": [
+        {
+          "locator": "§ 2(a)",
+          "text": "A person may not— (1) deploy, direct, or cause to be deployed a stealth bot to access a website, digital platform, or online service in a manner that is reasonably likely to damage, impair, or burden the technical or commercial operation of a website or other internet service; or (2) intentionally misrepresent, conceal, or obscure the nature of the bot to appear as a human user for use in connection with a generative AI model or service."
+        },
+        {
+          "locator": "§ 2(b)(1)",
+          "text": "A violation of this Act shall be treated as a violation of a rule defining an unfair or deceptive act or practice under section 18(a)(1)(B) of the Federal Trade Commission Act ... The penalty for each violation of subsection (a) may not exceed $53,000"
+        },
+        {
+          "locator": "§ 2(b)(2)",
+          "text": "the attorney general of the State may, as parens patriae, bring a civil action on behalf of the residents of the State"
+        },
+        {
+          "locator": "§ 2(c)(7)(A)",
+          "text": "The term “stealth bot” means a bot that accesses, retrieves, scans, indexes, scrapes, or otherwise interacts with a website, digital platform, or online service without prior disclosure of its identity and purpose, in particular by failing to— (i) identify itself, including through a valid and accurate user-agent string; or (ii) disclose the specific nature and purpose of the bot, including any proposed use and purpose of page content (including text and data mining, search indexing, inferencing, artificial intelligence development, support, or operations (such as training, fine tuning, retrieval augmented generation)) or other automated processing at the time access is requested and in a format that the website operator can access."
+        },
+        {
+          "locator": "§ 2(c)(7)(B)",
+          "text": "Exclusions include bots used only by a journalist for reporting purposes, for cybersecurity purposes, by certain noncommercial research institutions, to access government-published information, or to investigate pricing practices."
+        },
+        {
+          "locator": "§ 2(c)(7)(C)",
+          "text": "Nothing in this Act shall be construed to require the disclosure of the identity and purpose of an individual that deploys a bot so long as the individual is not acting in a manner that is reasonably likely to damage, impair, or burden the technical or commercial operation of a website or other internet service."
+        },
+        {
+          "locator": "§ 2(d)(2), (e)",
+          "text": "Nothing in this section shall affect any right, limitation, or remedy available under any other Federal or State law ... This section shall take effect 180 days after the date of the enactment of this Act."
+        }
+      ],
+      "limits": [
+        "A bill as introduced; text can be amended and it may never be enacted.",
+        "The bill names no technical standard, protocol or standards body, and does not say what format of disclosure would satisfy § 2(c)(7)(A).",
+        "No Commission rule or guidance interpreting the bill exists because it is not law."
+      ],
+      "sha256": "1a0f217f97948a81a89c43fa006ea053465c04ad37e76daf30721af59b011089",
+      "bytes": 47771
+    },
+    {
+      "id": "S5",
+      "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+      "issuer": "U.S. Copyright Office",
+      "version": "Pre-publication version, released 2025-05-09",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf#page=109",
+      "published": "2025-05-09",
+      "retrieved": "2026-12-05T21:30:38Z",
+      "status": "Report of the Register of Copyrights; analysis and recommendations, not a regulation or binding rule. Still the pre-publication version: the Office’s AI page (https://www.copyright.gov/ai/, retrieved 2026-12-05) says a final version of Part 3 will be published in the future, without any substantive changes expected in the analysis or conclusions. Older than the 14-day window; included as the Office’s operative statement on opt-out mechanisms.",
+      "representation": "PDF (text extraction retained alongside)",
+      "file": "sources/usco-part3.pdf (extraction: sources/usco-part3.extracted.txt); printed page 105 is PDF page 109",
+      "passages": [
+        {
+          "locator": "§ V.C, p. 105",
+          "text": "As to the possibility of an opt-out mechanism, the Office agrees that requiring copyright owners to opt out is inconsistent with the basic principle that consent is required for uses within the scope of their statutory rights. But to the extent that Congress may consider an exception or limitation for AI training in the future, the ability to opt out could preserve some ability to block unwanted uses or negotiate terms. Nevertheless, significant concerns have been raised about the effectiveness and availability of opt-outs, which would need to be addressed."
+        },
+        {
+          "locator": "§ V.C, p. 105, note 588",
+          "text": "An opt-out mechanism should be simple and straightforward enough that individual copyright owners lacking legal or technological expertise can use it. ... Nor should it be sufficient for AI companies to merely honor platform-level flags, like robots.txt, because in many cases copyright owners have no control over the platforms where their works appear—whether a legitimate or a pirate site. At the same time, the mechanism must also be reasonable for AI companies (including small startups) to operationalize."
+        },
+        {
+          "locator": "§ V.C, p. 106",
+          "text": "at this point in time, the Office recommends allowing the licensing market to continue to develop without government intervention."
+        }
+      ],
+      "limits": [
+        "The report predates the cited IETF draft revisions and does not discuss AIPREF or Web Bot Auth by name in the cited passages.",
+        "Pre-publication version; the Office has not issued the final text."
+      ],
+      "sha256": "7615ef8277e8faead5d09069eafc8e4abcb08ce419dd3f551d9c9ae103016d42",
+      "bytes": 1565957
+    }
+  ],
+  "gaps": [
+    "No hearing, markup or committee report for S. 5766 was found in the govinfo status record as of the cutoff.",
+    "Working-group mailing-list and meeting records were not collected; the packet supports statements about what the draft texts say, not about group consensus."
+  ]
+}

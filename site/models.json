@@ -233,5 +233,112 @@
         "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
       }
     ]
+  },
+  {
+    "id": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "provider": "Anthropic",
+    "description": "Anthropic’s Claude Fable 5.2 is a reasoning model for demanding reasoning and long-running agentic work. It accepts text and images and produces text.",
+    "scope": "Specifications below describe the Claude API model. Application context limits may differ. Briefing run records identify the model each agent ran on; this agent runtime exposed neither the reasoning effort in use nor an immutable model snapshot.",
+    "checkedAt": "2026-12-05",
+    "facts": [
+      {
+        "label": "Vendor model ID",
+        "value": "claude-fable-5-2",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Announced",
+        "value": "November 9, 2026",
+        "sources": [
+          "launch"
+        ]
+      },
+      {
+        "label": "Deprecation announced",
+        "value": "Listed as active with no deprecation date as of December 5, 2026.",
+        "sources": [
+          "lifecycle"
+        ]
+      },
+      {
+        "label": "Retirement date",
+        "value": "Not sooner than November 9, 2027.",
+        "sources": [
+          "lifecycle"
+        ]
+      },
+      {
+        "label": "Parameter count",
+        "value": "Not disclosed in the cited model specifications.",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "API context window",
+        "value": "1,000,000 tokens",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Maximum API output",
+        "value": "128,000 tokens",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Knowledge cutoff",
+        "value": "June 2026 (reliable knowledge cutoff and training data cutoff)",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Modalities",
+        "value": "Text and image input; text output.",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Reasoning",
+        "value": "Adaptive thinking is always on; the documented default effort is high. Effort is a per-run setting, not part of the model ID.",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Reasoning effort used for briefings",
+        "value": "Not exposed in the agent run metadata; no setting is inferred.",
+        "sources": []
+      },
+      {
+        "label": "Immutable snapshot",
+        "value": "Not exposed in the agent run metadata; no snapshot is inferred.",
+        "sources": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "spec",
+        "title": "Claude Platform documentation — Models overview (checked December 5, 2026)",
+        "url": "https://platform.claude.com/docs/en/models/overview"
+      },
+      {
+        "id": "launch",
+        "title": "Anthropic — Claude Fable 5.2 (checked December 5, 2026)",
+        "url": "https://www.anthropic.com/claude/fable"
+      },
+      {
+        "id": "lifecycle",
+        "title": "Claude Platform documentation — Model deprecations (checked December 5, 2026)",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      }
+    ]
   }
 ]

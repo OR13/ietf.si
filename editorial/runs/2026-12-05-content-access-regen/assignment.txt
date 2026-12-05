@@ -1,0 +1,16 @@
+Assignment for one ietf.si briefing candidate.
+
+Neutral question: What do the current IETF working-group drafts on identifying automated web clients and on expressing AI usage preferences, read together with the current U.S. federal policy record on automated access to web content and its use for AI, tell a reader about what a website, a bot operator and a copyright owner can each establish or signal today?
+
+Audience: anyone interested in both Internet standards and U.S. AI policy. Do not assume the reader works for the IETF or the government.
+Evidence cutoff: 2026-12-05. Time window: 2026-11-21 to 2026-12-05; older records only where operative and needed.
+
+Inputs: packet/sources.json (five primary sources with status, locators, excerpts, limits) and the retained source bytes under packet/sources/. Read the source bytes, not only the excerpts. Use no other sources. If an essential premise is missing, say which record is needed instead of filling the gap.
+
+Return two files:
+1. candidate.json with exactly these fields:
+   title (headline), summary (short deck), body (plain paragraphs separated by one blank line; at most 150 words total), tags (choose from: ietf:aipref, ietf:webbotauth), sources (array, at most five, each {title, url, referenceTitle, referenceDetails}; url must be copied verbatim from packet/sources.json; referenceDetails names issuer/version, date, status and the sections relied on), analysis {judgment (the single most consequential conclusion, shown immediately after the deck, before the body), citations: [{after, sources:[one-based indices into sources], field?: "judgment"}]}, asOf: "2026-12-05".
+   Citation rule: each "after" is an exact substring that occurs exactly once in the body (or in the judgment when field is "judgment") and marks where the reference numbers are placed.
+2. claim-map.md: directly reported facts with source ID and locator; each consequential inference and what it depends on; who is affected; the alternative reading or gap that would most change the judgment; any advice, kept distinct from an issuer’s direction.
+
+Rules: distinguish proposed legislation from law, and an Internet-Draft from an RFC. Do not imply that adopting a protocol establishes legal compliance. A shared keyword is not evidence of a relationship; explain the mechanism. Do not imply IETF or U.S. government endorsement.

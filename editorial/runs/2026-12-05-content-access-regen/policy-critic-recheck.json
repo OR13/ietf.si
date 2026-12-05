@@ -1,0 +1,37 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "content-access-policy-critic",
+  "recheck": true,
+  "inputs": {
+    "candidateSha256": "70989022928416b4c377c72af2dce6bd200508f62bdecae5fca9d1a17b97f3be",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "858e31290243b00055d24aae2cbf61cbbcf0024f34cdef60398afc683de026dd",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "accept",
+  "originalIssues": [
+    {
+      "id": "POL-1",
+      "status": "resolved",
+      "note": "Body now reads: It names a “user-agent string” for identity and no protocol or format for purpose. That matches S4 § 2(c)(7)(A)(i) (the only named means, given for identification) and (ii) (“in a format that the website operator can access”, no format fixed). The body also now says an agent may sign a header stating intent (S1 § 5.2.4), so the copy no longer implies the bill's purpose disclosure is impossible without new IETF work. Summary and judgment say no draft “defines a way” for a bot to state purpose, which is the supported, narrower claim. The legal question of what format would suffice remains open and the copy does not purport to answer it."
+    },
+    {
+      "id": "POL-2",
+      "status": "resolved",
+      "note": "“Turns on” is gone. Summary: the bill “would define a ‘stealth bot’ as one that does not first disclose its identity and purpose” (S4 § 2(c)(7)(A): “without prior disclosure of its identity and purpose”). Judgment: purpose is “one of two disclosures in a pending Senate bill’s definition of a ‘stealth bot’”. Both are limited to the definition; the body keeps the burden condition of § 2(a)(1). Omission of § 2(a)(2) and the § 2(c)(7)(B)-(C) exclusions is now acceptable because nothing claims to describe the whole bill."
+    },
+    {
+      "id": "POL-3",
+      "status": "resolved",
+      "note": "The draft caveat and the Copyright Office remark are now separate sentences with separate citations (reference 3 and reference 5). “Raised a related concern in 2025” is supported by S5 n. 588 and marks the link as the article's. Reference 5 details now state that the passage is a footnote on what an opt-out mechanism would need if Congress considered a training exception and that the report does not discuss the IETF drafts; both statements match S5 § V.C p. 105."
+    },
+    {
+      "id": "POL-4",
+      "status": "resolved",
+      "note": "Reference 1 now carries “119th Congress, 2d Session” from the bill caption. The end date of the Congress is correctly left out as an out-of-packet fact; this was optional."
+    }
+  ],
+  "newIssues": [],
+  "checksPerformed": "Verified all four revised-freeze hashes. Re-read title, summary, judgment, full body (150 words), all seven citation anchors and all five reference details. Re-opened S4 retained bill text for § 2(a)(1), § 2(b)(1), § 2(c)(7)(A)(i)-(ii), § 2(e) and the caption, and s5766-status.xml for actions and cosponsor dates; re-fetched the govinfo BILLSTATUS XML again (HTTP 200, identical to retained: latest action 2026-11-18 referral, cosponsors dated 2026-12-03, updateDate 2026-12-04). Re-read S5 § V.C p. 105 and n. 588 in the retained extraction against the new body sentence and reference details. Checked the compressed sentence “without disclosing its identity and purpose, such as training, ‘at the time access is requested’”: the quoted timing phrase sits in clause (ii), and the chapeau's “prior disclosure of its identity and purpose” supports applying a before-access timing to both, so the compression does not change actor, authority or certainty. No changed actor, date, status or authority found. The judgment's new clause on copyright owners depending on the site operator is a protocol-behavior claim left to the IETF critic; it makes no legal claim. Handoff text unchanged and still acceptable. Residual note, not an issue: “a related concern” rests on the article's own connection, as the final claim map (I5) records."
+}

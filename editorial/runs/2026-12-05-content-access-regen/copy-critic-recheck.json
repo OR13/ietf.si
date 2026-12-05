@@ -1,0 +1,61 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "content-access-copy-critic",
+  "recheck": true,
+  "inputs": {
+    "candidateSha256": "70989022928416b4c377c72af2dce6bd200508f62bdecae5fca9d1a17b97f3be",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "858e31290243b00055d24aae2cbf61cbbcf0024f34cdef60398afc683de026dd",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "accept",
+  "originalIssues": [
+    {
+      "id": "COPY-1",
+      "status": "resolved",
+      "note": "Deck now reads 'none defines a way for a bot to state its purpose'; body reads 'It defines no purpose field, though an agent may sign a header stating intent', which matches S1 sec. 5.2.4. The body also now says the bill 'names a “user-agent string” for identity and no protocol or format for purpose' (S4 sec. 2(c)(7)(A)(i)-(ii)), so the reader has both facts on which the strongest alternative reading rests and the copy does not resolve it. The unchanged title is acceptable shorthand once deck and body carry the qualifier."
+    },
+    {
+      "id": "COPY-2",
+      "status": "resolved",
+      "note": "The draft's caveat and the Copyright Office's remark are now separate sentences with separate citations (3 and 5). 'Raised a related concern' marks the connection as the article's. Reference 5 states the footnote's conditional setting and that the report does not discuss the IETF drafts, consistent with S5 note 588."
+    },
+    {
+      "id": "COPY-3",
+      "status": "resolved",
+      "note": "'Turns on' is gone from deck and judgment. The deck states the definition ('does not first disclose its identity and purpose', S4 sec. 2(c)(7)(A): 'without prior disclosure of its identity and purpose'); the judgment says 'one of two disclosures in a pending Senate bill’s definition'. The burden condition sits in the body. Residual, not an issue: deck and judgment both use 'defines a way for a bot to state its purpose'; the judgment adds draft status and the rightsholder point, so the repetition costs little."
+    },
+    {
+      "id": "COPY-4",
+      "status": "resolved",
+      "note": "Judgment opens 'Under three unfinished IETF drafts', so the status precedes the capability. The body's closing status sentence was cut; each reference entry still states 'Work in progress ... not an RFC'."
+    },
+    {
+      "id": "COPY-5",
+      "status": "resolved",
+      "note": "'Addresses identity only' removed. The sentence now says a valid signature 'shows a holder of a key a URL publishes signed the request', which follows S1 sec. 4.1 more closely than the earlier 'the sender holds' and no longer clashes with the quotation that follows."
+    }
+  ],
+  "newIssues": [
+    {
+      "id": "COPY-R1",
+      "passage": "body: 'It names a “user-agent string” for identity and no protocol or format for purpose.'",
+      "finding": "'Names ... for identity' could be read as the bill prescribing a user-agent string. The text offers it as an example ('identify itself, including through a valid and accurate user-agent string').",
+      "impact": "Small risk that an example is read as the required means. The quoted term is exact and the sentence's second half tells the reader no format is fixed, so the misreading is unlikely to change anyone's conclusion.",
+      "evidence": "S4 sec. 2(c)(7)(A)(i).",
+      "resolution": "Optional, word-neutral: 'It gives a “user-agent string” as an example for identity and fixes no protocol or format for purpose.' is +3 words and would need a cut elsewhere; leaving the sentence as is does not prevent acceptance.",
+      "severity": "minor"
+    },
+    {
+      "id": "COPY-R2",
+      "passage": "analysis.judgment: 'a copyright owner who does not control the site depends on its operator to pass any preference on'",
+      "finding": "The claim is supported by S3 sec. 2 (preferences on an uploaded request 'might be copied' to later responses; servers 'decide to use the preferences') and sec. 1.3.1-1.3.2 (embedded and registry methods not defined). The body does not show this mechanism; it offers only the robots.txt source caveat and the Copyright Office's concern, so the reader must take the judgment's last clause partly on the references.",
+      "impact": "Presentation only. The clause is narrower and better supported than the frozen 'channel of its own', and reference 4 lists the sections relied on.",
+      "evidence": "S3 sec. 2, 1.3.1, 1.3.2; S2 sec. 3.1.",
+      "resolution": "None required at 150 words. Residual uncertainty, correctly left unstated: the packet has no evidence on whether any platform relays uploader preferences.",
+      "severity": "minor"
+    }
+  ],
+  "checksPerformed": "Verified all four revised hashes. Re-read title, deck, judgment, body, every citation placement and all five reference details in full. Body is exactly 150 words by whitespace split; five sources; each citation 'after' string occurs exactly once in its field. Re-opened in the retained bytes every passage behind a changed claim: S4 caption ('2d Session'), sec. 2(a)(1), 2(c)(7)(A)(i)-(ii) and the status XML (cosponsors 2026-12-03, referral as latest action); S1 sec. 4.1 and 5.2.4; S2 sec. 3.1 and 3.2; S3 sec. 1.2, 1.3.1, 1.3.2 and 2; S5 note 588. No source was re-fetched for this recheck; the status re-fetches from my original review were made earlier the same day. No changed actor, date, authority, certainty, status or protocol behavior is unsupported, and no out-of-packet fact was added. Reader takeaway is now stated by the copy itself: sites can publish wishes and check a key, bots have no standardized purpose statement though they may sign their own, the bill fixes no format, and owners who do not run the site depend on its operator. Handoff text is byte-identical to the one I assessed; my earlier note stands that the editor should confirm the published page displays the evidence date, which I could not check without reading site/."
+}

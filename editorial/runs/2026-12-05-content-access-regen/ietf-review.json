@@ -1,0 +1,112 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "content-access-ietf-critic",
+  "inputs": {
+    "candidateSha256": "8cb600a01c8f98d4745cda9123ce2e4686dcde126dfaa7df8504a11a178ec9c9",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "a5a63dc00335a93ec3c22574862b6fa62448d1e3438dffb31ef9ee1ae670d8b1",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "revise",
+  "centralClaim": {
+    "text": "None of the three IETF working-group drafts (draft-ietf-webbotauth-httpsig-protocol-01, draft-ietf-aipref-vocab-08, draft-ietf-aipref-attach-05) gives a bot a defined way to state its purpose, and none gives a copyright owner who does not control the site a channel of its own.",
+    "result": "First half supported as worded in the judgment ('a defined way'): Web Bot Auth -01 defines Signature-Agent, a key directory and a well-known URI, and no purpose or intent field; the AIPREF drafts define only preferences attached to content. The summary and body state it more broadly than the draft allows (IETF-2). Second half is overstated against attach-05 section 2, which lets a client attach Content-Usage to content it uploads (IETF-1). Status and actor statements are accurate: all three are active WG Internet-Drafts at the cited revisions, none an RFC, and the article attributes text to 'the draft', not to IETF consensus.",
+    "checked": "All four input hashes matched. Source-byte hashes for the three .txt drafts, s5766is.html and usco-part3.pdf matched evidence.json. Read the retained draft text for every section the article relies on, plus sections that could supply a counterexample (WBA 1, 2, 2.1, 5.2, 5.2.3, 5.2.4, 6.5, Appendix A Table 2, change log; vocab Note to Readers, 3, 3.1, 3.2; attach 1.2, 1.3, 1.3.1, 1.3.2, 2). Re-fetched Datatracker doc.json for each draft and RFC 9309, the Datatracker document lists for both working groups, and the Web Bot Auth charter, all on 2026-12-05 with a generic User-Agent. Working-group mail and minutes were not inspected; the article makes no adoption, consensus or meeting claim that would need them. Body is exactly 150 words, so every resolution below states its word cost."
+  },
+  "sourcesChecked": [
+    {
+      "sourceId": "S1",
+      "how": "retained bytes; status re-fetched",
+      "passages": "Front matter; sections 1, 2, 2.1, 4.1, 4.4, 4.6, 5.2 (covered components), 5.2.3, 5.2.4, 6.5; Appendix A Table 2; change log entry for draft-meunier-web-bot-auth-architecture-04. Datatracker doc.json: rev 01, Active, WG webbotauth, IETF stream, published 2026-10-29, expires 2027-05-02; rev history shows draft-meunier-webbotauth-httpsig-protocol-02 (2026-08-18) replaced by draft-ietf-...-00 (2026-09-01).",
+      "result": "Both quotations are exact (section 4.1). No purpose or intent field is defined. Section 5.2.4 permits an agent to sign 'an HTTP header expressing its intent'; section 6.5 says an operator wanting origins to distinguish a crawler from a user-directed agent SHOULD use distinct Signature-Agent URLs and keys; Appendix A lists 'Conveying contextual information: read signed headers alongside the identifier'. Section 4.1 also says 'The message can still be replayed'. Revision 01 is the latest and the only webbotauth WG draft in Datatracker. The draft header says Standards Track; the Datatracker intended-status field is unset, and the charter lists Standards Track deliverables, so the reference wording is acceptable as the document's own statement. The 'purpose field' removal recorded in the change log happened in an individual predecessor draft, before WG adoption; the body does not attribute it to the WG."
+    },
+    {
+      "sourceId": "S2",
+      "how": "retained bytes; status re-fetched",
+      "passages": "Front matter; Note to Readers; sections 3, 3.1, 3.2; 6.1 label table. Datatracker doc.json: rev 08, Active, WG aipref, intended Proposed Standard, published 2026-09-14, expires 2027-03-18.",
+      "result": "Both quotations are exact (3.2 and 3.1). Sections 3 and 4 carry 'does not yet have consensus' notes and the Note to Readers disclaims WG consensus; the reference details say so, which is sufficient because the body attributes nothing to the group. Section 3 says different declaring parties might each make a statement; 3.1 says a future method 'could explicitly define the source ... which might involve authentication'. Revision 08 is the latest."
+    },
+    {
+      "sourceId": "S3",
+      "how": "retained bytes; status re-fetched",
+      "passages": "Front matter; sections 1, 1.2, 1.3, 1.3.1, 1.3.2, 2, 3, 3.1. Datatracker doc.json: rev 05, Active, WG aipref, intended Proposed Standard, published 2026-08-19, expires 2027-02-20. RFC 9309 doc.json: Published, Proposed Standard, IETF stream.",
+      "result": "'Content-Usage: train-ai=n' appears in 1.2 as a response header and robots.txt rule. 'Updates: 9309 (if approved)' confirmed. Section 2 also covers requests: preferences attached to a PUT 'might be copied to the response' to later GETs if the server understands the field and decides to use them. Section 1.3.1 and 1.3.2 describe embedded and registry-based preferences and define neither. Revision 05 is the latest."
+    },
+    {
+      "sourceId": "S4",
+      "how": "retained bytes",
+      "passages": "s5766is.extracted.txt section 2(a), 2(c)(2), 2(c)(7)(A). Read only for the protocol-facing statements; legal status is the policy critic's remit.",
+      "result": "The bill names no IETF protocol or standards body. It does name one HTTP mechanism: 2(c)(7)(A)(i) 'a valid and accurate user-agent string'."
+    },
+    {
+      "sourceId": "S5",
+      "how": "not opened",
+      "passages": "None; outside this role's remit except as quoted in evidence.json (note 588), used for IETF-4.",
+      "result": "Not independently verified by this reviewer."
+    },
+    {
+      "sourceId": "outside packet: charter-ietf-webbotauth-01",
+      "how": "re-fetched",
+      "passages": "https://datatracker.ietf.org/doc/charter-ietf-webbotauth/ (charter 01, state Approved, last updated 2025-10-23), out-of-scope list and Deliverables.",
+      "result": "Out-of-scope list includes 'Defining a vocabulary for the intents of bots'. Deliverables include Standards Track documents 'describing a mechanism to convey more information about a requesting bot using an existing widely-used identifier'. Used for IETF-5."
+    }
+  ],
+  "issues": [
+    {
+      "id": "IETF-1",
+      "passage": "analysis.judgment: “none gives a copyright owner who does not control the site a channel of its own”",
+      "finding": "attach-05 section 2 is a permitted counterexample. Content-Usage is representation metadata on any HTTP message, including a request: a client uploading content can attach preferences to a PUT, and the server may copy them to later GET responses. That is a defined way for someone who does not run the site to state a preference about their content. What the drafts lack is a path from that person to the bot that does not pass through the site: the server must 'understand this field and then decide to use the preferences', robots.txt is written by the server operator, and embedded and registry methods are named but not defined. A reader would take the judgment to mean the drafts give such an owner nothing at all.",
+      "impact": "The second half of the opening conclusion is stated more absolutely than the cited revision supports, and the claim map (I3) noticed the request-side use only for the direction argument, not for this one.",
+      "evidence": "S3 section 2 (paragraphs on requests and PUT), sections 1.3.1 and 1.3.2; S2 section 3 ('Different declaring parties might each make their own statement') and section 3.1 ('could explicitly define the source').",
+      "resolution": "Replace the clause with: “and a copyright owner who does not control the site depends on that site to pass any preference on.” Judgment only; no body words. Remaining uncertainty: whether any platform implements the request-side copy, for which the packet has no evidence.",
+      "severity": "major"
+    },
+    {
+      "id": "IETF-2",
+      "passage": "summary: “neither carries a bot’s purpose”; body: “The IETF Web Bot Auth draft addresses identity only.” and “It defines no purpose field.”",
+      "finding": "The judgment's 'a defined way to state its purpose' is accurate. The summary's 'carries' and the body's 'identity only' are not: section 5.2.4 says an agent MAY sign additional headers and gives 'an HTTP header expressing its intent' as the example, Appendix A lists conveying contextual information through signed headers as a use case, and section 6.5 says an operator that wants origins to tell a crawler from a user-directed agent SHOULD use distinct Signature-Agent URLs and keys. A signed request under this draft can carry a purpose statement; the draft simply does not standardize its name or values, and an origin MAY ignore it.",
+      "impact": "Readers weighing the bill against the draft would conclude that the protocol cannot convey purpose, when the accurate statement is that it leaves purpose unstandardized. The claim map's own 'alternative reading' depends on this distinction and the article drops it.",
+      "evidence": "S1 section 5.2.4; section 6.5; Appendix A Table 2 ('Conveying contextual information'); evidence.json S1 limits.",
+      "resolution": "Summary: change “neither carries a bot’s purpose” to “neither defines a way for a bot to state its purpose”. Body: change “It defines no purpose field.” to “It defines no purpose field, though an agent may sign a header stating intent.” (net +9 words; the citation 'after' string must be updated). Possible offsets: drop “The IETF” before “Web Bot Auth draft” (-2, already said in the summary), “such as train-ai=n” (-3), “in 2025” (-2), and tighten elsewhere. 'identity only' can then stand.",
+      "severity": "major"
+    },
+    {
+      "id": "IETF-3",
+      "passage": "body: “A valid signature shows the sender holds a key a URL publishes”",
+      "finding": "Section 4.1 says the signature 'proves that a holder of a key that URL publishes signed the covered message. The message can still be replayed.' Section 5.2 adds that a signature covering @authority alone can be reused by 'anyone who observes one request' until it expires, and 5.2.3 defines no nonce requirement. The draft therefore does not establish that the sender of a given request holds the key.",
+      "impact": "Slightly overstates what verification proves about the party on the connection; this is the exact distinction the draft draws in the sentence quoted from.",
+      "evidence": "S1 section 4.1 (third paragraph), section 5.2 (covered components), section 5.2.3.",
+      "resolution": "Change to “A valid signature shows a holder of a key a URL publishes signed the request” (+2 words). The title's 'prove its key' is acceptable shorthand once the body is exact.",
+      "severity": "minor"
+    },
+    {
+      "id": "IETF-4",
+      "passage": "body: “A robots.txt preference “only implies that a server is the source,” the limit the Copyright Office flagged in 2025”",
+      "finding": "Vocab-08 section 3.1 is about a recipient being unable to tell who originated a preference; it adds that the apparent source 'could be representing ... the preferences of others'. The Copyright Office passage quoted in the evidence is about owners lacking control over platforms. These are related, not the same limit, and the Office did not discuss this draft. The claim map (I5) records the link as the author's own connection; the body presents it as identity.",
+      "impact": "An inferred mapping reads as an explicit one, and the draft's caveat is given a meaning (owners are shut out) that its text does not state.",
+      "evidence": "S2 section 3.1, both paragraphs after 'Depending on the way'; evidence.json S5 note 588 and S5 limits; claim map I5.",
+      "resolution": "Change “the limit the Copyright Office flagged in 2025:” to “close to a concern the Copyright Office raised in 2025:” (net +1 word), or another verb that marks the link as the article's inference.",
+      "severity": "minor"
+    },
+    {
+      "id": "IETF-5",
+      "passage": "body: “It defines no purpose field.” (and title)",
+      "finding": "The Web Bot Auth charter lists 'Defining a vocabulary for the intents of bots' as out of scope for the working group. The absence of a purpose field is a chartered scope decision, so a later revision from this group would not be expected to add an intent vocabulary without a charter change. The article's neutral wording does not misstate this, but the charter is the public record that explains the gap and it is not in the packet.",
+      "impact": "Context a reader following the story would want; without it the gap could read as unfinished work that the next revision might fill. No error in the present text.",
+      "evidence": "charter-ietf-webbotauth-01, Approved, last updated 2025-10-23, out-of-scope list (re-fetched 2026-12-05; outside the frozen packet).",
+      "resolution": "No edit required. The five-source limit is reached, so citing the charter would mean replacing a source. Record it as a known limit in the run record; do not add an uncited 'by charter' statement to the article.",
+      "severity": "minor"
+    },
+    {
+      "id": "IETF-6",
+      "passage": "body: “It names no protocol.”",
+      "finding": "True of any IETF protocol or standards body, but section 2(c)(7)(A)(i) names 'a valid and accurate user-agent string', the HTTP User-Agent field, as a way a bot identifies itself. Web Bot Auth section 2 calls User-Agent alone spoofable. Placed directly before the Web Bot Auth paragraph, the sentence suggests the bill is silent on mechanism and that signed identity is what its identity limb would need.",
+      "impact": "Hides the one technical mechanism the bill does name, which is weaker than the one the next paragraph describes.",
+      "evidence": "S4 section 2(c)(7)(A)(i); S1 section 2 item 1; claim map I2.",
+      "resolution": "Change to “Beyond a “user-agent string,” it names no protocol.” (+4 words; citation 'after' string unchanged). If the budget does not allow it, leave as is; defer to the policy critic on the bill reading.",
+      "severity": "minor"
+    }
+  ],
+  "handoffAssessment": "The default prompt is neutral, carries no conclusion from the article, and points at the slug in the candidate. For this topic a reader's agent following it would need to check Datatracker for newer revisions of the three drafts and Congress.gov or govinfo for S. 5766 actions; the article's reference list gives exact revisions and dates, which is enough to detect change. No IETF-specific defect. It does not prompt for working-group mail or minutes, which is consistent with an article that makes no consensus claim."
+}

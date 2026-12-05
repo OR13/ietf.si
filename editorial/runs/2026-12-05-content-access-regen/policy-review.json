@@ -1,0 +1,88 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "content-access-policy-critic",
+  "inputs": {
+    "candidateSha256": "8cb600a01c8f98d4745cda9123ce2e4686dcde126dfaa7df8504a11a178ec9c9",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "a5a63dc00335a93ec3c22574862b6fa62448d1e3438dffb31ef9ee1ae670d8b1",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9"
+  },
+  "disposition": "revise",
+  "centralClaim": {
+    "text": "S. 5766 is a pending, unenacted Senate bill whose prohibition depends on a bot disclosing its identity and purpose (including proposed uses such as training) at the time access is requested; it names no protocol; the Copyright Office said in 2025 that owners often do not control the platforms carrying their works.",
+    "result": "Supported as to status, dates, cosponsors, quoted words and the Copyright Office attribution. The policy-to-protocol relationship is inferred, not explicit: the bill neither names nor requires any protocol and leaves the disclosure format undefined. The candidate says 'It names no protocol' but frames purpose disclosure as 'what the pending Senate bill turns on' without the burden condition, the independent § 2(a)(2) prong, or the open format, so a reader can over-read the drafts' missing purpose field as a gap the bill creates. Repairable with small word-neutral edits (body is exactly 150 words).",
+    "checked": "All four input hashes matched. Read the full retained bill text (s5766is.extracted.txt; s5766is.html sha256 matches evidence) and s5766-status.xml. Re-fetched the govinfo bill text (byte-identical to retained, sha256 1a0f217f...) and the govinfo BILLSTATUS XML (HTTP 200, identical to retained: updateDate 2026-12-04T12:03:28Z, latest action 2026-11-18 referral, only text version IS, cosponsors Blumenthal and Blackburn dated 2026-12-03). Read Copyright Office Part 3 § V.C pp. 101-106 and n. 588 in the retained extraction (PDF sha256 matches). Re-fetched https://www.copyright.gov/ai/ (HTTP 200): still says a final version of Part 3 'will be published in the future'. Spot-checked the quoted draft sentences (S1 § 4.1, § 5.2.4, change log; S2 § 3.1, § 3.2) in retained bytes only as they bear on the policy mapping; protocol accuracy is left to the IETF critic. No hearing, markup, report or later text version appears in the status record. I did not search for a House companion or for related bills outside the packet."
+  },
+  "sourcesChecked": [
+    {
+      "sourceId": "S4",
+      "how": "retained bytes and re-fetched (bill text and BILLSTATUS XML, 2026-12-05)",
+      "passages": "Caption; § 1; § 2(a)(1)-(2); § 2(b)(1)(A), (B)(iii); § 2(b)(2)(A); § 2(c)(2); § 2(c)(7)(A)-(C); § 2(d)(2); § 2(e); status record actions, cosponsors, latestAction, textVersions",
+      "result": "Status, dates, cosponsor count and date, short title, quoted phrase 'at the time access is requested', the training example and 'penalize' (civil penalty capped at $53,000 per violation, FTC and State AG enforcement) are all supported. No protocol, standard or standards body is named. Retained and live bytes agree."
+    },
+    {
+      "sourceId": "S5",
+      "how": "retained bytes; status page re-fetched",
+      "passages": "§ V.C printed pp. 101, 105-106; note 588; cover/pre-publication status; copyright.gov/ai/ status sentence",
+      "result": "The 'no control over the platforms' statement is the Office's own (note 588), not a commenter's; 'often' fairly renders 'in many cases'. It is conditioned on Congress considering an exception with an opt-out, and the Office recommended no government intervention at that time (p. 106). The report says nothing about AIPREF or the vocabulary draft's source-of-preference caveat. Still pre-publication as of re-fetch."
+    },
+    {
+      "sourceId": "S1",
+      "how": "retained bytes",
+      "passages": "§ 1 (motivation list, line 195), § 4.1, § 5.2.4, change log entry 'Remove the purpose field'",
+      "result": "Quoted words present. § 1's 'Regulatory compliance requiring transparency of automated systems' is a general motivation and does not reference S. 5766. § 5.2.4 lets an agent sign a header 'expressing its intent' of its own design, which bears on POL-1."
+    },
+    {
+      "sourceId": "S2",
+      "how": "retained bytes",
+      "passages": "§ 3.1, § 3.2",
+      "result": "Quoted words present. § 3.1 is about a recipient's inability to tell who originated a preference, which is related to but not the same point as S5 n. 588 (see POL-3)."
+    },
+    {
+      "sourceId": "S3",
+      "how": "not independently opened beyond evidence.json passages",
+      "passages": "none in policy remit",
+      "result": "No policy claim in the candidate depends on S3; left to the IETF critic."
+    }
+  ],
+  "issues": [
+    {
+      "id": "POL-1",
+      "passage": "body: \"It names no protocol.\" read with analysis.judgment: \"none of the three drafts gives a bot a defined way to state its purpose, which is what the pending Senate bill turns on\"",
+      "finding": "The strongest policy inference is that the drafts' lack of a purpose field matters to the bill. The bill reaches only this far: disclosure must occur 'at the time access is requested and in a format that the website operator can access'; the only named means is 'a valid and accurate user-agent string' for identity. It defines no format and delegates none to an agency or standards body. A reader can reasonably conclude from the juxtaposition that a bot could not make the bill's purpose disclosure without new IETF work, or that the drafts are the expected compliance path. The record supports neither; the mapping is inferred, and the claim map itself lists this as the alternative reading that would most change the judgment.",
+      "impact": "A bot operator deciding whether to wait for a standardized purpose signal, or a site operator deciding what disclosure to expect, would be misled if a user-agent string plus an operator-defined (optionally signed, S1 § 5.2.4) header already fits the bill's words. Nothing in the packet (no committee report, hearing or FTC reading) resolves which is right, so the article should state the openness rather than leave it implied.",
+      "evidence": "S4 § 2(c)(7)(A)(i)-(ii) (Introduced in Senate text, 2026-11-18); S4 whole text names no standard; S1 § 5.2.4; evidence.json S4 limits; claim-map 'Alternative reading' bullet 1.",
+      "resolution": "Word-neutral body edit: change \"It names no protocol.\" to \"It names no protocol or format.\" (+2) and change \"remains a bill in Senate committee, not law\" to \"remains in Senate committee, not law\" (-2). Keep citation anchor updated to the new 'after' string. Remaining uncertainty: whether a user-agent string or ad hoc header would satisfy § 2(c)(7)(A)(ii) is a legal question no record answers.",
+      "severity": "major"
+    },
+    {
+      "id": "POL-2",
+      "passage": "summary: \"A pending Senate bill turns on whether a bot discloses its identity and its purpose.\"; analysis.judgment: \"which is what the pending Senate bill turns on\"",
+      "finding": "'Turns on' is accurate for the definition of 'stealth bot' but overstates the bill as a whole. § 2(a)(1) also requires access 'in a manner that is reasonably likely to damage, impair, or burden the technical or commercial operation' of a site; § 2(a)(2) is an independent prohibition on making a bot appear human for generative AI use that does not depend on purpose disclosure; § 2(c)(7)(B) has seven exclusions; § 2(c)(7)(C) protects non-burdensome individuals. The body carries the burden condition ('likely to burden a site'); the summary and judgment do not.",
+      "impact": "A reader of the deck and judgment alone could conclude that nondisclosure of purpose is itself the violation. Bot operators and individuals running agents are the people whose exposure differs.",
+      "evidence": "S4 § 2(a)(1), § 2(a)(2), § 2(c)(7)(B), § 2(c)(7)(C).",
+      "resolution": "Narrow the verb and scope outside the body, e.g. summary: \"A pending Senate bill would define a ‘stealth bot’ by whether it discloses its identity and its purpose.\"; judgment: \"...to state its purpose, a disclosure the pending Senate bill’s ‘stealth bot’ definition requires, and none gives...\". No body change needed; § 2(a)(2) and the exclusions may stay omitted if the wording no longer claims the whole bill.",
+      "severity": "minor"
+    },
+    {
+      "id": "POL-3",
+      "passage": "body: \"A robots.txt preference “only implies that a server is the source,” the limit the Copyright Office flagged in 2025\"",
+      "finding": "'The limit' asserts identity between two different statements. S2 § 3.1 says a recipient cannot tell whose preference a robots.txt rule expresses. S5 n. 588 says honoring platform-level flags should not suffice under a hypothetical opt-out regime because owners often cannot control the platform. The connection is the author's (claim map I5); the report predates and does not discuss AIPREF. The attribution to the Office itself is correct (its own footnote, not a commenter), and the candidate does not claim the Office recommended anything, which is right: it recommended no intervention at that time.",
+      "impact": "Readers could take the Copyright Office to have assessed the IETF mechanism or its caveat. Small effect on decisions; mainly an attribution-precision point.",
+      "evidence": "S5 § V.C n. 588 (printed p. 105) and p. 106; S2 § 3.1.",
+      "resolution": "Change \"the limit the Copyright Office flagged in 2025\" to \"a related limit the Copyright Office flagged in 2025\" (+1), offset by \"All three drafts are unfinished.\" -> \"All three are unfinished.\" (-1). Reference details already state the pre-publication, nonbinding status.",
+      "severity": "minor"
+    },
+    {
+      "id": "POL-4",
+      "passage": "sources[0].referenceDetails: \"Proposed legislation, not law: read twice and referred ... the latest action in the govinfo bill status record\"; body: \"remains a bill in Senate committee\"",
+      "finding": "The bill is in the 119th Congress, 2d Session (bill caption). That Congress ends at noon on January 3, 2027; a bill not enacted by then lapses and would need reintroduction. With the evidence date of December 5, 2026, the 'pending' status has under a month to run, which is the date separating a live proposal from an expired one. The candidate is accurate as of its date but gives the reader no cue.",
+      "impact": "Affects how much weight any reader places on the bill and what the reader handoff will find after early January. Not an error.",
+      "evidence": "S4 caption ('119th CONGRESS, 2d Session'); U.S. Const. amend. XX, § 1 (not in the packet; the end date is my addition, not a packet fact).",
+      "resolution": "Optional: add to sources[0].referenceDetails a clause such as \"The 119th Congress ends January 3, 2027; unenacted bills lapse then.\" No body words. If the editor prefers not to add an out-of-packet fact, omit; the status statement remains correct as dated.",
+      "severity": "minor"
+    }
+  ],
+  "handoffAssessment": "The default prompt is neutral, asks for dated primary sources and does not presuppose a policy outcome; acceptable. It will work for the policy record only if the article's reference list keeps the bill number, Congress and text version (it does), since a follow-up must check S. 5766's status, any committee action, and, after January 3, 2027, whether the bill lapsed and was reintroduced under a new number (see POL-4). It should also surface a final Part 3 from the Copyright Office if issued. No change to the prompt text requested."
+}

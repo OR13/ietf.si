@@ -1,0 +1,50 @@
+{
+  "title": "A bot can prove its key, not its purpose",
+  "summary": "A pending Senate bill turns on whether a bot discloses its identity and its purpose. The IETF drafts in progress verify a signing key and carry a site’s preferences; neither carries a bot’s purpose.",
+  "body": "S. 5766, the Stealth Bot Prohibition Act, gained two cosponsors on December 3 but remains a bill in Senate committee, not law. It would penalize running a bot likely to burden a site without disclosing its identity and purpose, including proposed uses such as training, “at the time access is requested.” It names no protocol.\n\nThe IETF Web Bot Auth draft addresses identity only. A valid signature shows the sender holds a key a URL publishes; the draft says this “says nothing about who operates the Agent.” It defines no purpose field.\n\nThe AI Preferences drafts run the other way. A server attaches a preference such as train-ai=n; the recipient “has a choice whether to follow” it. A robots.txt preference “only implies that a server is the source,” the limit the Copyright Office flagged in 2025: owners often do not control platforms carrying their works. All three drafts are unfinished.",
+  "tags": ["ietf:aipref", "ietf:webbotauth"],
+  "sources": [
+    {
+      "title": "Stealth Bot Prohibition Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5766is/xhtml/BILLS-119s5766is.html",
+      "referenceTitle": "S. 5766, Stealth Bot Prohibition Act (Introduced in Senate)",
+      "referenceDetails": "U.S. Senate, 119th Congress, S. 5766, Introduced in Senate text, November 18, 2026. Proposed legislation, not law: read twice and referred to the Committee on Commerce, Science, and Transportation on November 18, 2026, the latest action in the govinfo bill status record (updated December 4, 2026), which also lists two cosponsors added December 3, 2026. Sections relied on: § 2(a)(1), § 2(b)(1), § 2(c)(7)(A), § 2(e)."
+    },
+    {
+      "title": "HTTP Message Signatures for automated traffic",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html",
+      "referenceTitle": "draft-ietf-webbotauth-httpsig-protocol-01",
+      "referenceDetails": "IETF Web Bot Auth working group Internet-Draft, revision 01, October 29, 2026. Work in progress with intended status Standards Track; expires May 2, 2027; not an RFC. Sections relied on: 4.1, 4.4, 4.6, 5.2.4 and the change log entry for draft-meunier-web-bot-auth-architecture-04."
+    },
+    {
+      "title": "A Vocabulary For Expressing AI Usage Preferences",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.html",
+      "referenceTitle": "draft-ietf-aipref-vocab-08",
+      "referenceDetails": "IETF AI Preferences working group Internet-Draft, revision 08, September 14, 2026. Work in progress with intended status Standards Track; expires March 18, 2027; not an RFC. Its Note to Readers says the contents do not reflect working group consensus, and Sections 3 and 4 are marked as lacking consensus. Sections relied on: 3.1, 3.2, 4.1, 6.1."
+    },
+    {
+      "title": "Associating AI Usage Preferences with Content in HTTP",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-attach-05.html",
+      "referenceTitle": "draft-ietf-aipref-attach-05",
+      "referenceDetails": "IETF AI Preferences working group Internet-Draft, revision 05, August 19, 2026. Work in progress with intended status Standards Track; would update RFC 9309 if approved; expires February 20, 2027; not an RFC. Sections relied on: 1, 1.2, 2, 3, 3.1."
+    },
+    {
+      "title": "Copyright and Artificial Intelligence, Part 3: Generative AI Training",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf#page=109",
+      "referenceTitle": "Copyright and Artificial Intelligence, Part 3: Generative AI Training (pre-publication version)",
+      "referenceDetails": "U.S. Copyright Office, report of the Register of Copyrights, pre-publication version, May 2025. Analysis and recommendations, not a regulation or binding rule; the final version has not been issued. Passage relied on: Section V.C, printed page 105 (PDF page 109), note 588."
+    }
+  ],
+  "analysis": {
+    "judgment": "A website can publish AI usage preferences and check a bot’s signing key, but none of the three drafts gives a bot a defined way to state its purpose, which is what the pending Senate bill turns on, and none gives a copyright owner who does not control the site a channel of its own.",
+    "citations": [
+      { "after": "channel of its own.", "sources": [1, 2, 3, 4], "field": "judgment" },
+      { "after": "It names no protocol.", "sources": [1] },
+      { "after": "It defines no purpose field.", "sources": [2] },
+      { "after": "The AI Preferences drafts run the other way.", "sources": [3, 4] },
+      { "after": "“has a choice whether to follow” it.", "sources": [3] },
+      { "after": "carrying their works.", "sources": [3, 5] }
+    ]
+  },
+  "asOf": "2026-12-05"
+}

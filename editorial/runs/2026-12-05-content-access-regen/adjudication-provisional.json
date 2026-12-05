@@ -1,0 +1,193 @@
+{
+  "role": "editor",
+  "version": "2.2",
+  "agent": "content-access-editor",
+  "inputs": {
+    "candidateSha256": "8cb600a01c8f98d4745cda9123ce2e4686dcde126dfaa7df8504a11a178ec9c9",
+    "evidenceSha256": "106163fe926acd703bbba3996be80f0946a9816dd05c65f553430847ee455008",
+    "claimMapSha256": "a5a63dc00335a93ec3c22574862b6fa62448d1e3438dffb31ef9ee1ae670d8b1",
+    "handoffSha256": "cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9",
+    "reviews": [
+      {
+        "path": "ietf-review.json",
+        "sha256": "5194fbf07437e55edcd89cb88cfedcd2643fdb31dc7a1f5a3f6e206fa9b88224"
+      },
+      {
+        "path": "policy-review.json",
+        "sha256": "39d8d8afa27d4b154285881c8caed79219ff0f0372b5c7afa74f109e315ec202"
+      },
+      {
+        "path": "copy-review.json",
+        "sha256": "06785495114dfba2e524ae93610d8b6244b418d3769ec5af9ccc1ea8d41b6803"
+      }
+    ]
+  },
+  "inputCheck": "All four input hashes recomputed and match the values supplied. Each of the three reports binds the same four hashes. Source-byte hashes for S1–S5 recomputed and match evidence.json. Passages read in retained bytes: S4 full bill text and status XML; S1 § 4.1, § 5.2.4, change log; S2 § 3, § 3.1, § 3.2 and consensus notes; S3 § 1.2, § 1.3.1, § 1.3.2, § 2; S5 n. 588 and p. 106.",
+  "dispositions": [
+    {
+      "issueId": "IETF-1",
+      "decision": "accept",
+      "resultingText": "a copyright owner who does not control the site depends on its operator to pass any preference on.",
+      "field": "analysis.judgment",
+      "reason": "The frozen clause said no draft gives such an owner “a channel of its own.” attach-05 § 2 lets a client attach Content-Usage to a request, and the server may copy it to later responses only if it understands the field and decides to use it. The supported proposition is dependence on the site operator, which is what the final clause says. Wording is the critic’s with “that site” changed to “its operator”.",
+      "evidence": "S3 § 2 (PUT paragraph); § 3 (robots.txt states the server operator’s expectations); § 1.3.1 and § 1.3.2 (embedded and registry methods not defined); S2 § 3.1."
+    },
+    {
+      "issueId": "IETF-2",
+      "decision": "accept",
+      "resultingText": "none defines a way for a bot to state its purpose. / It defines no purpose field, though an agent may sign a header stating intent.",
+      "field": "summary; body (citation anchor now “stating intent.”)",
+      "reason": "§ 5.2.4 lets an agent sign additional headers and gives a header “expressing its intent” as the example, so “carries” overstated the gap. The summary now says “defines a way”; the body states the permission. The sentence “The IETF Web Bot Auth draft addresses identity only.” was deleted (see COPY-5), so no “identity only” claim remains.",
+      "evidence": "S1 § 5.2.4; change log entry for draft-meunier-web-bot-auth-architecture-04; evidence.json S1 limits."
+    },
+    {
+      "issueId": "IETF-3",
+      "decision": "accept",
+      "resultingText": "In the Web Bot Auth draft, a valid signature shows a holder of a key a URL publishes signed the request; this “says nothing about who operates the Agent.”",
+      "field": "body",
+      "reason": "§ 4.1 says a holder of a published key “signed the covered message” and “The message can still be replayed,” so the draft does not establish that the sender of a given request holds the key. This conflicts with COPY-5’s proposed “shows the sender holds”; decided on the primary text for the IETF critic’s wording. The judgment’s “check a bot’s signing key” became “check a signature against a bot’s published key” for the same reason. The title stands as shorthand, as both critics allowed.",
+      "evidence": "S1 § 4.1, third paragraph."
+    },
+    {
+      "issueId": "IETF-4",
+      "decision": "accept",
+      "resultingText": "A robots.txt preference “only implies that a server is the source.” The Copyright Office raised a related concern in 2025: owners often do not control platforms carrying their works.",
+      "field": "body; citations (reference 3 after “is the source.”, reference 5 after “carrying their works.”)",
+      "reason": "Same proposition as POL-3 and COPY-2: whether the draft caveat and the Office’s footnote are the same limit. They are not. § 3.1 concerns a recipient’s inability to tell whose preference a rule expresses; n. 588 concerns owners lacking control of platforms, as a requirement for a hypothetical opt-out. The three proposed wordings differ only in form; COPY-2’s two-sentence split is used because it also separates the citations, with “raised a related concern” (IETF-4’s noun) in place of “flagged”/“limit”.",
+      "evidence": "S2 § 3.1; S5 § V.C n. 588 (printed p. 105) and p. 106; evidence.json S5 limits."
+    },
+    {
+      "issueId": "IETF-5",
+      "decision": "accept",
+      "resultingText": "No article text. Recorded as a known limit in final-claim-map.md.",
+      "field": "none",
+      "reason": "The critic asked for no edit. The charter is outside the five-source packet, so the fact may not enter the article; the copy makes no claim about what either working group intends.",
+      "evidence": "Out-of-packet (charter-ietf-webbotauth-01, per the critic’s re-fetch); evidence.json gaps."
+    },
+    {
+      "issueId": "IETF-6",
+      "decision": "accept",
+      "resultingText": "It names a “user-agent string” for identity and no protocol or format for purpose.",
+      "field": "body (citation anchor now “format for purpose.”)",
+      "reason": "§ 2(c)(7)(A)(i) names “a valid and accurate user-agent string” as a way a bot identifies itself; it is the only technical means in the bill. Merged with POL-1 in one sentence. Wording differs from the critic’s to fit the word limit.",
+      "evidence": "S4 § 2(c)(7)(A)(i); whole bill text read."
+    },
+    {
+      "issueId": "POL-1",
+      "decision": "accept",
+      "resultingText": "It names a “user-agent string” for identity and no protocol or format for purpose.",
+      "field": "body",
+      "reason": "§ 2(c)(7)(A)(ii) requires disclosure “in a format that the website operator can access” and defines none; no standard or agency is named. The final sentence states that openness, and the next paragraph states that an agent may sign an intent header, so the two facts behind the strongest alternative reading are both in the body. The article does not say whether either would satisfy the bill. “remains a bill in Senate committee” was shortened to “remains in Senate committee, not law” as proposed.",
+      "evidence": "S4 § 2(c)(7)(A)(i)–(ii); evidence.json S4 limits; S1 § 5.2.4."
+    },
+    {
+      "issueId": "POL-2",
+      "decision": "accept",
+      "resultingText": "A pending Senate bill would define a “stealth bot” as one that does not first disclose its identity and purpose. / one of two disclosures in a pending Senate bill’s definition of a “stealth bot,”",
+      "field": "summary; analysis.judgment",
+      "reason": "Same proposition as COPY-3: “turns on” claimed the whole bill. § 2(a)(1) also requires burdensome access and § 2(a)(2) is independent. Summary and judgment are now limited to the definition in § 2(c)(7)(A). “One of two disclosures in ... definition” is used instead of COPY-3’s “the disclosure a pending Senate bill would require,” because the bill conditions liability on burdensome access and does not simply require disclosure. The body keeps the burden condition.",
+      "evidence": "S4 § 2(a)(1)–(2), § 2(c)(7)(A)–(C)."
+    },
+    {
+      "issueId": "POL-3",
+      "decision": "accept",
+      "resultingText": "A robots.txt preference “only implies that a server is the source.” The Copyright Office raised a related concern in 2025: owners often do not control platforms carrying their works.",
+      "field": "body",
+      "reason": "See IETF-4. “Related” marks the link as the article’s; the Office is credited only with its own statement. Reference 5’s details now state the footnote’s conditional setting and that the report does not discuss the IETF drafts.",
+      "evidence": "S5 n. 588, p. 106; S2 § 3.1."
+    },
+    {
+      "issueId": "POL-4",
+      "decision": "reject",
+      "resultingText": "sources[0].referenceDetails adds only “2d Session” (from the bill caption). No end date or lapse statement.",
+      "field": "sources[0].referenceDetails",
+      "reason": "The end date of the Congress and the lapse rule are not in the packet, and the critic marked the edit optional. The session is a packet fact and gives the cue without importing one. The status statement is correct as dated.",
+      "evidence": "S4 caption (“119th CONGRESS, 2d Session”)."
+    },
+    {
+      "issueId": "COPY-1",
+      "decision": "accept",
+      "resultingText": "none defines a way for a bot to state its purpose. / It defines no purpose field, though an agent may sign a header stating intent.",
+      "field": "summary; body",
+      "reason": "Same proposition as IETF-2. “stating intent” follows § 5.2.4’s “expressing its intent” more closely than “a header of its own”. Title unchanged, as the critic allowed.",
+      "evidence": "S1 § 5.2.4; S4 § 2(c)(7)(A)(ii)."
+    },
+    {
+      "issueId": "COPY-2",
+      "decision": "accept",
+      "resultingText": "A robots.txt preference “only implies that a server is the source.” The Copyright Office raised a related concern in 2025: owners often do not control platforms carrying their works.",
+      "field": "body; citations",
+      "reason": "See IETF-4. Split adopted with separate citations; verb changed from “noted a related limit” to “raised a related concern”.",
+      "evidence": "S2 § 3.1; S5 n. 588."
+    },
+    {
+      "issueId": "COPY-3",
+      "decision": "accept",
+      "resultingText": "A pending Senate bill would define a “stealth bot” as one that does not first disclose its identity and purpose. / one of two disclosures in a pending Senate bill’s definition of a “stealth bot,”",
+      "field": "summary; analysis.judgment",
+      "reason": "See POL-2. The shared phrase “the pending Senate bill turns on” is gone from both fields; the summary carries the bill fact and the judgment the consequence. The summary follows § 2(c)(7)(A)’s “without prior disclosure of its identity and purpose”.",
+      "evidence": "S4 § 2(a)(1), § 2(c)(7)(A)."
+    },
+    {
+      "issueId": "COPY-4",
+      "decision": "accept",
+      "resultingText": "Under three unfinished IETF drafts, a website can publish AI usage preferences and check a signature against a bot’s published key. Body sentence “All three drafts are unfinished.” deleted.",
+      "field": "analysis.judgment; body",
+      "reason": "All three are Internet-Drafts and none is an RFC; the status now precedes the capability in the judgment. The summary keeps “drafts in progress” and the body calls each a draft.",
+      "evidence": "S1, S2, S3 front matter; S2 Note to Readers."
+    },
+    {
+      "issueId": "COPY-5",
+      "decision": "accept",
+      "resultingText": "In the Web Bot Auth draft, a valid signature shows a holder of a key a URL publishes signed the request; this “says nothing about who operates the Agent.” The sentence “The IETF Web Bot Auth draft addresses identity only.” is deleted.",
+      "field": "body",
+      "reason": "The defect was “identity only” followed at once by a quotation saying the signature does not identify the operator. Deleting the first sentence removes it. The proposed merger was not used: it kept “the sender holds” (contrary to § 4.1, see IETF-3) and cost words needed for IETF-2 and IETF-6. The critic marked its wording optional.",
+      "evidence": "S1 § 4.1."
+    }
+  ],
+  "otherEdits": [
+    {
+      "field": "body",
+      "change": "“S. 5766, the Stealth Bot Prohibition Act, gained two cosponsors on December 3” became “S. 5766 gained two cosponsors December 3”; “including proposed uses such as training” became “such as training”; “the draft says this” became “this”; “such as train-ai=n” became “like train-ai=n”; “The IETF Web Bot Auth draft” became “the Web Bot Auth draft”.",
+      "reason": "Word limit after the accepted additions. The short title remains in reference 1; “IETF” remains in summary and judgment. No change to actor, date, authority or certainty."
+    },
+    {
+      "field": "sources[3].referenceDetails",
+      "change": "Sections relied on now include 1.3.1 and 1.3.2.",
+      "reason": "The revised judgment clause (IETF-1) depends on them."
+    },
+    {
+      "field": "sources[4].referenceDetails",
+      "change": "Adds that note 588 is a footnote on what an opt-out mechanism would need if Congress considered a training exception, and that the report does not discuss the IETF drafts.",
+      "reason": "Carries the qualification POL-3 and COPY-2 left to the reference details. S5 § V.C p. 105 and evidence.json S5 limits."
+    },
+    {
+      "field": "sources",
+      "change": "No source added, removed or reordered; no URL or title changed.",
+      "reason": "Evidence did not require it."
+    }
+  ],
+  "readerTakeaway": {
+    "canExplain": "A pending Senate bill would define a stealth bot by two disclosures, identity and purpose. The IETF drafts under way would let a site check a signature tied to a published key and publish its preferences, but none standardizes how a bot states its purpose, and the bill fixes no format either, so bot operators have no agreed vehicle for that statement and sites no agreed place to read it. A copyright owner who does not run the site relies on whoever does.",
+    "words": "Summary: “A pending Senate bill would define a “stealth bot” as one that does not first disclose its identity and purpose.” and “none defines a way for a bot to state its purpose.” Judgment: “one of two disclosures in a pending Senate bill’s definition of a “stealth bot,”” and “a copyright owner who does not control the site depends on its operator to pass any preference on.” Body: “It names a “user-agent string” for identity and no protocol or format for purpose.” and “It defines no purpose field, though an agent may sign a header stating intent.”",
+    "primaryPassage": "S4 § 2(c)(7)(A)(i)–(ii) (definition of “stealth bot”: identity and purpose, purpose disclosed “at the time access is requested and in a format that the website operator can access”), read with S1 § 5.2.4 (an intent header is an example only; none is defined) and S3 § 2 (a server must decide to pass on an uploader’s preference)."
+  },
+  "handoffCheck": "reviewed-handoff.txt equals the text researchPrompt() in scripts/lib/briefings.mjs produces for https://ietf.si/2026-12/ai-content-preferences-and-bot-authentication/. slug and urlMonth are unchanged, so the final prompt is byte-identical to the reviewed one (sha256 cc4b5be10c6027a78b54faadedf0ae2cb67d7117ea8b2d3b05429ccf2a5e32f9). It uses the briefing URL and asks for sourced, dated developments since the evidence date. The article page renders “Evidence as of <time>” from asOf in the References heading (briefings.mjs line 103), which answers the copy critic’s question. No critic requested a prompt change.",
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "recheckReason": "The second half of the central finding changed (IETF-1), the purpose-gap claim was narrowed in summary and body, the bill characterization changed in summary, judgment and body, and citation anchors moved. Central-finding change requires all three roles.",
+  "finalCandidate": {
+    "path": "final-candidate.json",
+    "sha256": "70989022928416b4c377c72af2dce6bd200508f62bdecae5fca9d1a17b97f3be"
+  },
+  "finalClaimMap": {
+    "path": "final-claim-map.md",
+    "sha256": "858e31290243b00055d24aae2cbf61cbbcf0024f34cdef60398afc683de026dd"
+  },
+  "bodyWordCount": 150,
+  "provisionalDisposition": "revise"
+}
