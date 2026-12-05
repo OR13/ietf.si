@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-05",
+  "windowStart": "2026-11-22",
+  "windowEnd": "2026-12-05",
+  "sources": [
+    {
+      "id": "joint",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "version": "December 2, 2026 joint statement",
+      "issuer": "Office of the National Cyber Director, National Security Agency, and Cybersecurity and Infrastructure Security Agency",
+      "published": "2026-12-02",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "fetchedArtifact": "fetched/joint.pdf",
+      "sha256": "c86f37b10ca9c821de6167155619e20656e21c3e1a5d88727f3f3c087f58ffe2"
+    },
+    {
+      "id": "order",
+      "title": "Securing the Nation Against Advanced Cryptographic Attacks",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-25/pdf/2026-12909.pdf",
+      "version": "Executive Order 14412 of June 22, 2026; 91 FR 38483, document 2026-12909",
+      "issuer": "President of the United States; published by the Office of the Federal Register",
+      "published": "2026-06-25",
+      "retrievedAt": "2026-12-05T18:06:56Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "fetchedArtifact": "fetched/eo.pdf",
+      "sha256": "b444eef342ad85f31f0e3bd5ca2485e7d58fed6f92c7abc47b9c1259df8496aa"
+    },
+    {
+      "id": "omb",
+      "title": "Execution of the Migration to Post-Quantum Cryptography",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "version": "OMB Memorandum M-26-15, June 24, 2026",
+      "issuer": "Office of Management and Budget",
+      "published": "2026-06-24",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "fetchedArtifact": "fetched/omb.pdf",
+      "sha256": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c"
+    },
+    {
+      "id": "rfc10024",
+      "title": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "version": "RFC 10024, August 2026",
+      "issuer": "IETF, TLS working group; RFC Editor",
+      "published": "2026-08",
+      "retrievedAt": "2026-12-05T18:08:01Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "fetchedArtifact": "fetched/rfc10024.html",
+      "sha256": "844c9bcb3bb43926ef408d3747fe614f9bf3a720d9e4c81a5e07d97cc5fbfd73"
+    },
+    {
+      "id": "tls-draft",
+      "title": "Use of Composite ML-DSA in TLS 1.3",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-tls-composite-mldsa-00",
+      "version": "draft-ietf-tls-composite-mldsa-00, October 20, 2026",
+      "issuer": "IETF TLS working group; Reddy, Hollebeek, Gray, Fluhrer, and Van Geest",
+      "published": "2026-10-20",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "fetchedArtifact": "fetched/tls.html",
+      "sha256": "3dea51b93eeac4b890b9fe61ee58df9f0534d859b2893c31e634848e7da95ea4"
+    }
+  ]
+}

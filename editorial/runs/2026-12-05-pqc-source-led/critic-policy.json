@@ -1,0 +1,75 @@
+{
+  "role": "policy-critic",
+  "version": "1.0",
+  "agent": "/root/policy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Named model and effort selected by the orchestration service for this independent role and supplied in the commission. The runtime did not expose an immutable snapshot.",
+  "inputs": {
+    "candidateSha256": "abba6a742f316e90c0ed92e769c10a74c7fa66ffb11f03d69a902134e6fa6f3f",
+    "evidenceSha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a",
+    "claimMapSha256": "d08112f48d6952ee8fd4bc88c24cb367e68d3ba1e268dacb924fa4302790904e"
+  },
+  "disposition": "quarantine",
+  "centralClaimTested": {
+    "claim": "The negotiated TLS 1.3 group fixes which shared secret comes first and therefore identifies the implementation certificate an agency reviewer should ask a gateway supplier for.",
+    "result": "The group fixes the sequence under RFC 10024 § 4.3. The certificate inference fails under the responsible validation program’s published criteria. For the program’s Scenario 2, approved ML-KEM is required for each hybrid set, including a P-256 group in which the classical secret comes first. The program’s SP 800-56C combiner permits either order. A supplier’s evidence must address the implemented hybrid service and its module.",
+    "decisionAffected": "A federal gateway evaluator could request only elliptic-curve implementation evidence for SecP256r1MLKEM768 and overlook the approved ML-KEM, combiner and module requirements. A vendor could be asked to resolve the wrong acceptance question."
+  },
+  "checks": [
+    {
+      "source": "All frozen artifacts and the reader handoff",
+      "method": "Computed the three input hashes, read the full candidate and claim map, and rendered researchPrompt with the production base URL. Checked the heading, summary, body, source details, analytical fields and copied investigation question against A1–A6.",
+      "result": "The same first-secret inference appears in the summary, procurement recommendation, key judgment and watch item. The caveat about the RFC’s informal reading travels with the copied prompt, but the prompt still frames secret order as a guide to validation evidence."
+    },
+    {
+      "source": "joint, order, omb",
+      "method": "Matched SHA-256 values to all three retained PDFs, extracted the text with pdftotext and independently opened the official URLs. Examined the December statement pp. 1–2, EO 14412 §§ 1, 4(b), 5(a),(c), 6(b)–(c) and M-26-15 §§ 1, 3.A–D and Appendix A §§ 3–4. Checked official OMB memorandum listings and searched for a subsequent amendment or rescission.",
+      "result": "The December statement attributes acceleration to the administration and gives a qualified contemporaneous threat assessment. It establishes neither a demonstrated universal break nor new protocol duties. The draft’s attributed opening is fair. The June order directed OMB to issue instructions and directed assistance to critical infrastructure operators. Its contractor provision directs a proposed procurement rule. M-26-15 requires prioritized agency migration and permits hybrid architectures following risk assessment, while excluding national security systems. The candidate imposes no private-sector or contract deadline. The located official records support its dated description."
+    },
+    {
+      "source": "rfc10024 and tls-draft",
+      "method": "Matched retained HTML hashes, inspected the RFC status and §§ 2, 4.1–4.3 and 5, and the October draft’s front matter and §§ 1–3. Opened the RFC Editor and Datatracker source URLs and checked Datatracker’s RFC status record.",
+      "result": "RFC 10024 is an IETF-stream Standards Track Proposed Standard. Section 5 labels its discussion of federal guidance informal. The candidate correctly relates the three group names to their sequence under § 4.3. The WG draft is about signature authentication, outside this key-derivation question. Neither record grants a product validation."
+    },
+    {
+      "source": "cmvp-ig, supplemented independently in this review",
+      "method": "Looked up the federal validation program’s own materials to test A4–A6. The indexed NIST PDF rendered an April 9 edition. Retrieved the full PDF directly from NIST, checked HTTP 200, content type, length and Last-Modified header, hashed the 3,923,121 bytes, and used pdftotext to inspect its title, D.S pp. 227–230 and the November change entry. Retained the December 3 compilation at fetched/cmvp-ig.pdf with its metadata in supplemental-cmvp.json. SHA-256 9b51f2ed300e39d425813f0cfd5fa65862f93d5b0dd2a32704e8757d807a95d4. The older indexed copy was unsuitable as a current-version reference.",
+      "result": "D.S, last modified November 20, specifies the validation scenario, describes the approved-secret-first condition as previous, and explicitly addresses RFC 10024 in Additional Comment 8(a). The section distinguishes a group’s prescribed wire sequence from a validation requirement. It also conditions a module’s claim on other implementation and test requirements."
+    },
+    {
+      "source": "NIST CMVP Validated Modules, https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules",
+      "method": "Opened the program's official database documentation and read its certificate detail and vendor verification paragraphs to check the meaning of the article’s singular implementation certificate. The explanatory database page is a diagnostic source for the review.",
+      "result": "The program issues validation certificates for modules. Module entries refer to algorithm implementation records and a Security Policy. Determining which module a gateway uses and which services it provides requires supplier or deployment evidence. No particular gateway was tested in this review."
+    }
+  ],
+  "issues": [
+    {
+      "id": "POLICY-1",
+      "severity": "blocker",
+      "field": "Title, summary, body fourth and final sentences, analysis.judgment, analysis.assumption, analysis.limits, analysis.watch, prompt and A4–A6",
+      "passage": "the order of the two shared secrets determines which implementation’s certification a reviewer should check",
+      "finding": "RFC 10024 § 5 gives that informal interpretation. The competent module validation program expressly allows either order for the relevant combiner. Its hybrid scenario requires an approved ML-KEM, an additional component, an approved combiner, enforced group choices and controlled sequencing. Sequence identifies the on-wire construction and cannot decide which certification evidence suffices for the approved hybrid service.",
+      "impact": "The recommendation misdirects an agency evaluating a classical-first P-256 group toward that first component. A supplier could provide a classical algorithm record while leaving unresolved whether the module supports the claimed hybrid service. Attributing an outdated validation test to the RFC does not repair the procurement inference.",
+      "evidence": [
+        "rfc10024, §§ 4.3 and 5, first bullet, August 2026.",
+        "cmvp-ig, December 3, 2026 compilation, D.S last modified November 20, Scenario 2 pp. 227–228, Approved Key Combiner item 1 p. 228, CAVP Testing p. 229, Additional Comment 8(a) p. 230. The final provision explicitly names RFC 10024 and its groups."
+      ],
+      "requestedFix": "Hold this candidate. Bring the current CMVP guidance into the selected evidence budget and re-freeze. Preserve the real group-order difference in the protocol account. For the procurement question, identify the negotiated group, the deployed module and the evidence that its validated hybrid service covers that group. Make any test conditional on the module's claimed service and applicable validation scenario. Reconcile RFC § 5 with the program’s current criteria in the claim map, reader copy and handoff. A particular deployment remains unverified."
+    },
+    {
+      "id": "POLICY-2",
+      "severity": "minor",
+      "field": "body second sentence and scope of A2",
+      "passage": "For federal systems outside the national security category",
+      "finding": "M-26-15 addresses the heads of executive departments and agencies and describes information systems the covered agencies own or operate. Its express exception is for national security systems. The present shorthand can include systems outside the memorandum’s addressed agencies.",
+      "impact": "A reader with a legislative-branch or other federal system could infer that its owner was addressed by this OMB instruction.",
+      "evidence": ["omb, memorandum addressees and § 1 final sentence, § 3.A first paragraph, Appendix A § 3 final paragraph."],
+      "requestedFix": "Describe the choice as one for covered agencies’ non-national-security systems. The federal instrument permits the hybrid architecture on risk and technical grounds."
+    }
+  ],
+  "personaFeedback": [
+    "When an RFC describes another institution’s validation rule, use that institution’s current operative criteria to look for contrary evidence before recommending a procurement decision. Distinguish a fixed protocol encoding from a module approval condition. For rolling guidance PDFs, verify internal edition and section dates against downloaded bytes because indexed results may return an older edition from the same URL."
+  ]
+}

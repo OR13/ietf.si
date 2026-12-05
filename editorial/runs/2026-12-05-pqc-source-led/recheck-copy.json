@@ -1,0 +1,58 @@
+{
+  "role": "copy-critic",
+  "version": "1.0",
+  "agent": "/root/copy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "The commissioning orchestrator identified the selected model alias and effort for this agent. The runtime did not expose an immutable snapshot.",
+  "inputs": {
+    "candidateSha256": "83205fde6e19e33296bef2debce662637e6652124cfe7fa7b3b9b65a2473e57a",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1",
+    "handoffSha256": "05ac8347264fe5757d095f7288f0e5f1f1b99b60bbc2287867d6a803ae285d10"
+  },
+  "disposition": "accept",
+  "checks": [
+    {
+      "check": "Executive retelling recorded before opening the revised claim map",
+      "result": "A federal buyer assessing a supplier’s hybrid TLS claim can use the tested connection to identify the group, but still needs to match the gateway’s actual module and version to its validation record and documented hybrid service because the module program’s guidance has moved beyond the RFC’s first-secret test."
+    },
+    {
+      "check": "Independent primary-source inspection and identity",
+      "result": "Verified the frozen candidate, evidence, claims and handoff hashes. Checked retained original bytes for all five sources and compared their digests with final-evidence.json. Read joint pp. 1–2, OMB § 1 and Appendix A §§ 3–4, RFC 10024 §§ 4.3 and 5, CMVP implementation guidance title page and § D.S pp. 227–230, and the Validated Modules certificate-detail, module-versus-product and vendor-verification passages. No source was inaccessible."
+    },
+    {
+      "check": "Finding and level of certainty",
+      "result": "CMVP D.S Scenario 2, Approved Key Combiner item 1, describes the approved-first condition as previous. Additional Comment 8(a) expressly names RFC 10024 and its three groups. The summary says each group can qualify and immediately requires deployment evidence. The body preserves the fixed order within each group. It correctly labels § 5 as informal and ties December 3 to an edition. The source note gives the earlier November 20 section date."
+    },
+    {
+      "check": "Headline, lead, authority and citations",
+      "result": "The title promises a check of a supplier claim. The deck supplies both the common eligibility of the groups and the evidence still needed. The lead attributes the migration update to the officials who linked it to model advances. The June OMB sentence confines agency discretion to the choice of hybrid architecture. Citation anchors direct readers to the proper source for the RFC interpretation, current criteria and supplier check. The source details and tags fit the article."
+    },
+    {
+      "check": "Executive decision, assumption, limitation and indicator",
+      "result": "The judgment identifies the supplier as the source of the deployed module and version, then identifies the validation entry and Security Policy as separate checks. That matches the program's directions on product acquisition. The assumption specifies an approved-mode claim. The limit correctly withholds a finding on any particular gateway. The update indicator can identify a version or environment mismatch even if the negotiated group remains the same."
+    },
+    {
+      "check": "Actual rendered reader handoff",
+      "result": "The handoff reproduces the judgment, assumptions, scope, update indicator, investigation and five source URLs. The P-256-first hypothetical tests precisely where the old first-secret inference could mislead a buyer. The reader must identify which records would establish the supplier's claim and explain what remains unresolved without a hybrid service claim. None of this presumes an actual validation or deployment."
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-R1",
+      "severity": "minor",
+      "field": "body",
+      "passage": "calls that a previous rule for this key combiner",
+      "finding": "The demonstrative introduces a technical noun before the reader has been told which method combines the secrets. A reader who leaves after this sentence knows a rule is old but may still wonder which input orders the applicable guidance permits.",
+      "impact": "A small clarity cost for a non-specialist. The examples and the following sentence preserve the correct conclusion in the frozen version.",
+      "evidence": "cmvp-ig § D.S, Approved Key Combiner item 1, p. 228, permits either order for this combiner. Additional Comment 8(a), p. 230, expressly names these TLS groups. Each group still prescribes its order under rfc10024 § 4.3.",
+      "requestedFix": "Optional at copy fit. The sentence could read “The December 3 edition of federal module-validation guidance allows either order across these TLS groups.” Keep the immediately following requirement to enforce each group’s secret order; adjust its predecessor’s citation anchor if changed."
+    }
+  ],
+  "personaFeedback": {
+    "decision": "Accept the exact candidate and handoff identified above. The clarity edit is optional. The first-read takeaway matches the revised finding, including the two records a reviewer must connect.",
+    "priorReview": "The new copy resolves the earlier authority, certificate identification, chronology and unchanged-group update concerns. The previous certification inference has been retired in light of the validation program’s own guidance."
+  }
+}

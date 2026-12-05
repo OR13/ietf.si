@@ -1,10 +1,11 @@
 # Operations and reader skills
 
-The audience is part of every folder name, frontmatter name, and invocation.
+Folder names distinguish the publication’s internal operations from the skills available to readers. Readers can explore either subject or their intersection and ask for as much policy or engineering detail as they need.
 
 | Family | Skill | Purpose |
 | --- | --- | --- |
 | Internal | `ietf-si-ops-refresh` | Collect sources and research candidate OKF changes |
+| Internal | [`ietf-si-ops-briefing`](../skills/ops/ietf-si-ops-briefing/SKILL.md) | Generate a source-led briefing with one author, three independent critics and a final editor |
 | Internal | `ietf-si-ops-review` | Assess evidence, status, mappings, and uncertainty |
 | Internal | `ietf-si-ops-site` | Maintain static rendering, brand, accessibility, and metadata |
 | Internal | `ietf-si-ops-release` | Package artifacts and verify release provenance |
@@ -34,6 +35,6 @@ Example Codex request: “Use $ietf-si-reader-map to assess this provision again
 
 Example Claude Code request: `/ietf-si-reader-map Assess this policy provision against this IETF draft.`
 
-Reader skills first try the planned public resource index at `https://ietf.si/resources.json`. The placeholder does not publish that index yet, so they explicitly fall back to primary sources and distinguish new analysis from published ietf.si findings. A source lookup is not permission to edit the publication, contact people, or post messages.
+Reader skills start from an article URL, pasted text or the copied research prompt. The default prompt directs the agent to the article for its evidence date and references, then asks for recent developments, the people, products and organizations involved, and primary-source attribution.
 
 Operations skills use repository configuration and scripts. They do not by themselves start background execution or create an autonomous runtime. See [automation status](automation.md) for the implemented collector and remaining model/release integration.

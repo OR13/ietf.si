@@ -1,0 +1,73 @@
+{
+  "role": "ietf-critic",
+  "version": "1.0",
+  "agent": "/root/ietf_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Agent handle returned by the orchestrator. The coordinator reports that the model and reasoning effort were explicitly selected for this role. No immutable snapshot was exposed.",
+  "inputs": {
+    "candidateSha256": "abba6a742f316e90c0ed92e769c10a74c7fa66ffb11f03d69a902134e6fa6f3f",
+    "evidenceSha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a",
+    "claimMapSha256": "d08112f48d6952ee8fd4bc88c24cb367e68d3ba1e268dacb924fa4302790904e"
+  },
+  "disposition": "revise",
+  "checks": [
+    {
+      "subject": "Central claim A4–A6. Can an agency use the negotiated group to decide what certification evidence to request?",
+      "sourceAccess": "Independently read the retained RFC 10024 HTML, particularly §§ 2, 4.1–4.3 and 5. Reopened the published RFC at https://www.rfc-editor.org/rfc/rfc10024.html and its metadata at https://www.rfc-editor.org/info/rfc10024/ and https://datatracker.ietf.org/doc/rfc10024/ on 2026-12-05.",
+      "result": "The narrower claim holds. Section 4.3 places the ML-KEM-768 secret first for X25519MLKEM768 and the ECDHE secret first for the two NIST-curve groups. The client and server compute a shared secret. They send the public material described in §§ 4.1–4.2. No secret or implementation certificate is sent as part of the negotiated group. Section 5 explains the federal significance of the first component as informal regulatory context. All three groups can support the criterion described in § 5. One connection narrows the supplier evidence request to the relevant algorithm on that endpoint."
+    },
+    {
+      "subject": "Timing, process and adjacent IETF work",
+      "sourceAccess": "Read RFC 10024 front matter, Status of This Memo and § 7.4. Read the retained versioned composite ML-DSA draft, including its title block and §§ 2–3. Opened its versioned Datatracker text and https://datatracker.ietf.org/doc/draft-ietf-tls-composite-mldsa/history/ on 2026-12-05.",
+      "result": "RFC 10024 is an August 2026 IETF-stream Standards Track RFC at Proposed Standard maturity. Datatracker lists no RFC update or obsoletion. Section 7.4 obsoletes earlier experimental registry entries. The separate TLS WG draft concerns signatures for authentication, has an October 20 document date and was uploaded October 23. Its November 6 history entry lists it for an IETF 127 session. Its state changed to WG Last Call on December 4. The frozen article attributes neither a decision to that meeting nor a policy position to the IETF. Omitting the signature work fits the subject."
+    },
+    {
+      "subject": "Policy-to-protocol mapping, source details and attribution",
+      "sourceAccess": "Independently hashed all five original files and confirmed every value in author-evidence.json. Extracted text from the three retained PDFs. Checked joint p. 2, EO 14412 as background, and OMB M-26-15 § 1 and Appendix A §§ 3–4 against the assessment and references. All requested source accesses succeeded.",
+      "result": "The December statement supplies the reported acceleration. The June memorandum gives covered agencies discretion over a hybrid approach, sketches hybrid TLS derivation and excludes national security systems. The precise ordering comes from the August RFC. Asking a supplier for evidence is a practical inference. No selected source validates a particular gateway."
+    },
+    {
+      "subject": "Presentation and reader follow-up",
+      "sourceAccess": "Read the headline, feed summary, body, analysis, citations, source details, tags and full claim map. Rendered researchPrompt from the frozen JSON and production base in site/config.json and read the generated handoff.",
+      "result": "The follow-up names two groups with different first components and asks which evidence a supplier must furnish. The assumption and limits distinguish the agency’s chosen path and the RFC’s informal reading. Tightening the judgment would carry that evidentiary distinction into the prompt’s opening."
+    }
+  ],
+  "issues": [
+    {
+      "id": "IETF-1",
+      "severity": "major",
+      "field": "title and summary, A4–A5",
+      "passage": "Which half of a hybrid TLS key exchange needs certification? / For federal key derivation, the order of the two shared secrets determines which implementation’s certification a reviewer should check.",
+      "finding": "The headline and summary can be read independently as a certification rule for hybrid TLS or federal key derivation in general. The selected authority describes one specific way to combine two secrets in TLS 1.3. The RFC explicitly qualifies its discussion of federal guidance.",
+      "impact": "The feed presents these two fields without the limits panel. A buyer could apply this test to another hybrid construction or interpret certification of one component as a general federal requirement established by the RFC.",
+      "evidence": "RFC 10024 §§ 2, 4.3 and 5, introductory paragraph and first bullet. The RFC explains how three named groups can meet the described FIPS key-derivation condition. M-26-15 Appendix A § 3 leaves the hybrid choice to the agency.",
+      "requestedFix": "Scope the headline/summary pair to RFC 10024’s three hybrid groups and attribute the certification condition to its account of FIPS-approved key derivation. The existing sources suffice for that narrower statement."
+    },
+    {
+      "id": "IETF-2",
+      "severity": "minor",
+      "field": "analysis.judgment, analysis.watch and rendered handoff, A5–A6",
+      "passage": "use the group negotiated on a test connection to identify which implementation certificate to ask a gateway supplier for",
+      "finding": "A negotiated group identifies the component algorithm whose implementation needs evidence. It cannot identify a particular implementation certificate. The same group can be produced by different software or hardware across versions or configurations.",
+      "impact": "A supplier could present a certificate for an implementation of the correct algorithm without establishing its connection to the tested gateway. A change to the implementation can matter even if the negotiated group stays the same.",
+      "evidence": "RFC 10024 §§ 4.1–4.3 specify the key shares and the fixed component order. Section 5’s first bullet applies the certification condition to the implementation of the first scheme. The article’s own A5 reasoning and A6 recommendation separate these steps.",
+      "requestedFix": "State that the negotiated group identifies the algorithm to check. Ask the supplier to tie the validation evidence to the implementation and version actually used by the gateway. In the watch field, include a change in implementation with the group held fixed."
+    },
+    {
+      "id": "IETF-3",
+      "severity": "minor",
+      "field": "body and RFC reference details, A3",
+      "passage": "The IETF’s August standard, RFC 10024",
+      "finding": "The public reference supplies the stream and Standards Track category. The lead’s generic term leaves the RFC’s precise maturity implicit.",
+      "impact": "A reader tracking adoption or procurement cannot tell which standards-track maturity the IETF assigned.",
+      "evidence": "RFC 10024 header and Status of This Memo, together with the RFC Editor information page and Datatracker’s RFC type field, identify a Proposed Standard in the IETF stream.",
+      "requestedFix": "Use the precise designation ‘Proposed Standard’ in the body or RFC reference details."
+    }
+  ],
+  "personaFeedback": [
+    "When an RFC contains a regulatory-context section, ask whether the cited paragraph specifies protocol behavior or offers the authors’ account of another authority’s guidance. Check the standalone feed summary for that distinction. Here the limits panel carried a qualification that the feed omitted.",
+    "For a recommendation based on a handshake capture, test whether two implementations can produce the same on-wire result. Here a fixed negotiated group identifies an algorithm while leaving the supplier and deployed implementation unresolved. This small counterexample also tests the watch field."
+  ]
+}

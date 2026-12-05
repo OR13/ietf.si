@@ -1,0 +1,112 @@
+{
+  "frame": "Dated explainer. The December statement supplies the occasion. The operative agency guidance and the IETF mechanism both predate it.",
+  "readerDecision": "Which certification evidence should a federal migration lead request from a gateway supplier when checking a particular hybrid TLS key exchange?",
+  "finding": "Under RFC 10024’s account of federal key-derivation rules, all three groups permit approved derivation. They place different component secrets first, changing which implementation must be certified for that purpose.",
+  "passageThatDeterminedFinding": "RFC 10024 § 5, first bullet, connects the ordering in § 4.3 to the approved scheme and certified implementation used to compute the first shared secret.",
+  "mapping": "Inferred supplier evidence check linking explicit OMB discretion to choose a hybrid model with the RFC’s informal regulatory context. Neither document prescribes this supplier test.",
+  "claims": [
+    {
+      "id": "A1",
+      "type": "source fact",
+      "fields": [
+        "body opening"
+      ],
+      "sources": [
+        "joint"
+      ],
+      "locator": "December 2 statement, p. 2, opening two paragraphs under Increased Coordination and Commitment.",
+      "claim": "The administration reported that it had further accelerated migration efforts and described increased coordination with industry.",
+      "limit": "This is an attributed account. The statement gives no new protocol requirement or revised dated milestone. On p. 1, the authors assess that recent advances pose no immediate and widespread threat to the cryptography discussed."
+    },
+    {
+      "id": "A2",
+      "type": "source fact",
+      "fields": [
+        "body second sentence",
+        "analysis.assumption"
+      ],
+      "sources": [
+        "omb"
+      ],
+      "locator": "§ 1, final sentence, and Appendix A § 3, pp. 2–3 of the appendix.",
+      "claim": "M-26-15 excludes national security systems and permits agencies to select hybrid architectures according to risk assessments and technical requirements.",
+      "limit": "The June memo separately directs agencies to perform a prioritized migration in § 3.A. Discretion concerns hybrid architecture."
+    },
+    {
+      "id": "A3",
+      "type": "source fact",
+      "fields": [
+        "body third sentence"
+      ],
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "locator": "RFC 10024 title block, Status of This Memo, §§ 2 and 4.1–4.3, and § 5, second bullet. M-26-15 Appendix A § 4, steps 1–3.",
+      "claim": "The IETF Standards Track RFC specifies three hybrid groups whose resulting shared secrets feed key derivation in TLS 1.3."
+    },
+    {
+      "id": "A4",
+      "type": "source fact",
+      "fields": [
+        "body fourth through sixth sentences",
+        "analysis.limits"
+      ],
+      "sources": [
+        "rfc10024"
+      ],
+      "locator": "§ 4.3, all three shared-secret definitions, and § 5, introductory paragraph and FIPS-compliance bullet.",
+      "claim": "The RFC explains that the first secret must be computed by an approved scheme with a certified implementation for this route to federally approved key derivation. For X25519MLKEM768, ML-KEM-768 comes first. For SecP256r1MLKEM768 and SecP384r1MLKEM1024, ECDHE comes first.",
+      "limit": "The RFC calls these regulatory notes informal. This account addresses the cited key-derivation criterion and supplies no product validation decision."
+    },
+    {
+      "id": "A5",
+      "type": "inference",
+      "fields": [
+        "title",
+        "summary",
+        "analysis.judgment",
+        "analysis.limits"
+      ],
+      "sources": [
+        "rfc10024",
+        "omb"
+      ],
+      "locator": "RFC 10024 §§ 2, 4.1–4.3, 5. M-26-15 Appendix A §§ 3–4.",
+      "claim": "Knowing which group completed the exchange identifies the component for which the reviewer should seek certification evidence.",
+      "reason": "A group fixes the secret order, which in turn identifies the first scheme. The protocol fixes the algorithm combination, while confirming a certified implementation on the gateway requires a separate record.",
+      "dependency": "The service is in scope, actually uses a named RFC 10024 group, and is being evaluated under the federal key-derivation approach described by RFC 10024 § 5."
+    },
+    {
+      "id": "A6",
+      "type": "recommendation",
+      "fields": [
+        "body final sentence",
+        "analysis.watch",
+        "prompt"
+      ],
+      "sources": [
+        "rfc10024",
+        "omb"
+      ],
+      "locator": "RFC 10024 §§ 4–5. M-26-15 § 3.C.4 and Appendix A §§ 3–4.",
+      "claim": "Ask the supplier to match a negotiated group on a concrete connection to the certified implementation used. Reassess if the negotiated group or implementation changes.",
+      "reason": "A product can support different groups, and support for a group alone cannot establish implementation certification. The test is the author’s proposed check for one endpoint and one aspect of key derivation."
+    }
+  ],
+  "counterevidence": "RFC 10024 §§ 2 and 5 explicitly permit FIPS-approved key derivation for all three groups. Each group could satisfy this condition in the right implementation. The distinction does not rank them by security or imply a failed validation. M-26-15 Appendix A § 3 makes hybrid use optional and describes its complexity. The December statement’s assessment of the cryptographic threat is qualified.",
+  "unresolved": "Which group an individual gateway actually negotiates with a given peer, and which certified implementation supplies its first secret, require product-specific evidence.",
+  "investigation": "Compare one hypothetical gateway’s supported X25519MLKEM768 and SecP256r1MLKEM768 configurations. Match an observed choice and implementation version to validation documentation. A group or implementation change can change the evidence needed. Subsequent authoritative guidance revising the first-secret condition would change the underlying assessment.",
+  "consideredButUncited": [
+    {
+      "source": "order",
+      "locator": "Executive Order 14412 §§ 1, 4(b), 6(b)–(c).",
+      "reason": "Establishes federal migration policy and directs agency action. The narrower implementation question is supported by M-26-15 and RFC 10024."
+    },
+    {
+      "source": "tls-draft",
+      "locator": "draft-ietf-tls-composite-mldsa-00, October 20, 2026, title block and §§ 1–3.",
+      "reason": "The TLS working group proposes authentication with composite signatures. The draft addresses a different cryptographic function."
+    }
+  ]
+}

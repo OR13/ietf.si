@@ -1,0 +1,227 @@
+{
+  "role": "editor",
+  "version": "1.0",
+  "agent": "/root/editor",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "The orchestrator supplied the selected model alias and effort for this role and returned its agent handle. It exposed no immutable snapshot.",
+  "runId": "2026-12-05-pqc-source-led",
+  "generatedAt": "2026-12-05T18:18:50Z",
+  "disposition": "revise",
+  "decisionStage": "Revised final bytes frozen. Independent checks of the revision requested from all three original critics.",
+  "originalInputs": {
+    "candidate": {
+      "path": "author-candidate.json",
+      "sha256": "abba6a742f316e90c0ed92e769c10a74c7fa66ffb11f03d69a902134e6fa6f3f"
+    },
+    "evidence": {
+      "path": "author-evidence.json",
+      "sha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a"
+    },
+    "claimMap": {
+      "path": "author-claims.json",
+      "sha256": "d08112f48d6952ee8fd4bc88c24cb367e68d3ba1e268dacb924fa4302790904e"
+    },
+    "authorReport": {
+      "path": "author-report.json",
+      "sha256": "0ca84f6c6314baf70eb40e6d1d0c3443c7ae4d3a778f8e43da6d3ff4fd265a3a"
+    },
+    "reviews": [
+      {
+        "path": "critic-ietf.json",
+        "sha256": "f56076e005f5a2cdffe987a1642fc4ac3dd7f21a69d0157a59d4732fc5087221"
+      },
+      {
+        "path": "critic-policy.json",
+        "sha256": "d38412cee2e3ab63cad1ffe7ef282884ecaff37001c78ec3e69d1af49f62aacd"
+      },
+      {
+        "path": "critic-copy.json",
+        "sha256": "f2644bef744f39f8e8863ff92140fc0fbb7a3adfa91f47116fee9a45c996955e"
+      }
+    ]
+  },
+  "supplementalEvidence": {
+    "path": "supplemental-cmvp.json",
+    "sha256": "ec6b6ceaeff4595b9cf1b968c5539ec075fa17f9ff4fc0f8e895825b98c19a1d"
+  },
+  "finalInputs": {
+    "candidate": {
+      "path": "final-candidate.json",
+      "sha256": "83205fde6e19e33296bef2debce662637e6652124cfe7fa7b3b9b65a2473e57a"
+    },
+    "evidence": {
+      "path": "final-evidence.json",
+      "sha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1"
+    },
+    "claimMap": {
+      "path": "final-claims.json",
+      "sha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+    },
+    "handoff": {
+      "path": "final-handoff.txt",
+      "sha256": "05ac8347264fe5757d095f7288f0e5f1f1b99b60bbc2287867d6a803ae285d10"
+    }
+  },
+  "publicationDecision": "Whether the current primary guidance supports telling an agency what module evidence to request after a gateway negotiates one of RFC 10024’s three hybrid groups.",
+  "disputedProposition": "The original draft used the first component in a negotiated group to decide which implementation certification a reviewer should request. The original IETF and copy critics would have retained the test with qualifications. The policy critic located the responsible program’s current criteria and recommended quarantine of the original draft.",
+  "adjudication": "The group determines the order under RFC 10024 § 4.3. The December 3 edition of CMVP guidance, D.S p. 228, calls approved-first a previous rule for its SP 800-56C combiner. Its Additional Comment 8(a) explicitly permits RFC 10024 exchanges to qualify under Scenario 2, subject to the module requirements. In particular, the P-256-first construction still requires approved ML-KEM. A certificate for a traditional component alone leaves the hybrid-service claim unresolved. The final editor directly revised the finding, headline, body, analytical fields, references, claim map, and follow-up. The issuing program and the protocol specification each govern the question in their respective scope.",
+  "strongestAlternative": "A purchaser could infer that the current allowance of either order lets the gateway reorder inputs at will or that every product supporting a listed group has a validation. Scenario 2 requires enforcing a predefined set and controlling its sequence. RFC 10024 fixes the sequence for each group. Additional Comment 8(a) describes a conditional route. The supplier still has to identify the deployed module and show its service coverage.",
+  "issues": [
+    {
+      "id": "IETF-1",
+      "action": "Accept scope objection; replace proposed remedy.",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "judgment"
+      ],
+      "result": "Each of RFC 10024’s three TLS 1.3 groups can meet federal criteria for hybrid key establishment. A reviewer needs evidence that the gateway used a module validated for the group it negotiated.",
+      "reason": "The title now concerns a gateway supplier’s validation claim. The deck limits the technical conclusion to the three RFC groups and conditions it on implementation evidence. An attribution-only fix would leave the concrete advice in conflict with D.S pp. 227–230."
+    },
+    {
+      "id": "IETF-2",
+      "action": "Accept evidence objection and broaden the repair.",
+      "fields": [
+        "judgment",
+        "watch",
+        "prompt"
+      ],
+      "result": "Use the negotiated group to identify the exchange to check. Ask which module and version handled it, then match the supplier’s answer to the validation entry and the hybrid service documented in the module’s Security Policy.",
+      "reason": "The handshake identifies a group. The program issues module certificates and recommends linking the vendor’s information to the official entry. The corrected recommendation addresses the deployed implementation and hybrid service rather than choosing an algorithm certificate."
+    },
+    {
+      "id": "IETF-3",
+      "action": "Accept.",
+      "fields": [
+        "sources[2].referenceDetails"
+      ],
+      "result": "RFC 10024, August 2026. IETF stream, Standards Track, Proposed Standard. §§ 2, 4.1–4.3 and 5.",
+      "reason": "The RFC Editor information page records Proposed Standard maturity. The RFC’s status block records the stream and Standards Track category."
+    },
+    {
+      "id": "POLICY-1",
+      "action": "Accept blocker on the original freeze. Replace the finding and return the revised freeze to all three critics.",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "judgment",
+        "assumption",
+        "limits",
+        "watch",
+        "references",
+        "prompt",
+        "final-claims.json"
+      ],
+      "result": "The December 3 edition of federal module-validation guidance calls that a previous rule for this key combiner. A module claiming the hybrid service must implement approved ML-KEM and an approved combiner, restrict exchanges to predefined groups and enforce each group’s secret order.",
+      "reason": "D.S pp. 227–230 explains the SP 800-56C combiner, approved ML-KEM, restrictions and service claim, and identifies RFC 10024 in Additional Comment 8(a). The revised copy gives the RFC’s contrary informal account adjacent to the operative program text. Separate program documentation supports the vendor and certificate check. No individual gateway is presented as having been validated."
+    },
+    {
+      "id": "POLICY-2",
+      "action": "Accept.",
+      "fields": [
+        "body",
+        "assumption",
+        "F2"
+      ],
+      "result": "The Office of Management and Budget’s June memo lets covered agencies choose hybrid cryptography for non-national-security systems based on risk and technical needs.",
+      "reason": "M-26-15 addresses executive departments and agencies, excludes national security systems and allows the choice on the stated grounds in Appendix A § 3."
+    },
+    {
+      "id": "COPY-1",
+      "action": "Accept ambiguity finding; reject the proposed first-component headline and deck.",
+      "fields": [
+        "title",
+        "summary",
+        "body"
+      ],
+      "result": "How to check a gateway supplier’s hybrid TLS validation claim",
+      "reason": "The central question is evidence for a supplier claim. Explicit attribution of the RFC’s first-secret account alongside current module-validation criteria lets readers see both the real order and the limits of the older interpretation."
+    },
+    {
+      "id": "COPY-2",
+      "action": "Accept.",
+      "fields": [
+        "summary",
+        "judgment",
+        "body final sentence",
+        "prompt"
+      ],
+      "result": "Ask the supplier for the deployed module’s certificate number and check its Security Policy for the hybrid service.",
+      "reason": "The program’s Validated Modules instructions distinguish product from module, identify certificate detail and call for comparison with vendor evidence. A protocol group cannot identify a particular gateway’s module."
+    },
+    {
+      "id": "COPY-3",
+      "action": "Accept.",
+      "fields": [
+        "body opening two sentences"
+      ],
+      "result": "On December 2, US cybersecurity officials linked the administration’s faster post-quantum migration effort to advances in AI models.",
+      "reason": "The statement p. 2 links acceleration to advances in models. The next sentence explicitly dates OMB’s distinct agency instructions to June. The article makes no claim about a demonstrated cryptographic break."
+    },
+    {
+      "id": "COPY-4",
+      "action": "Accept and revise the trigger to match the new finding.",
+      "fields": [
+        "watch"
+      ],
+      "result": "After a gateway update, compare the deployed module version and operating environment with the validation entry, even if the negotiated group stays the same.",
+      "reason": "The official validation entry covers specified module versions and applicable operating environments. A gateway update can change the deployment while the tested group stays fixed."
+    }
+  ],
+  "sourceBudget": "Five selected primary records in the final context and public references. The two CMVP records provide the operative validation criteria and the program’s vendor-verification procedure. The executive order and signature draft remain in the archived author packet, outside the revised article.",
+  "sourceChecks": [
+    "Opened all five current issuer pages or documents. Independently confirmed that the live NIST PDF title page says December 3, 2026. Read the retained PDF’s D.S pp. 227–230, including all five module conditions and Additional Comment 8(a), and checked matching text in the live document. Re-read RFC 10024 §§ 4.1–4.3 and 5; verified Proposed Standard on the RFC Editor information page.",
+    "Read the December statement and OMB §§ 1, 3 and Appendix A §§ 3–4 in the primary documents, including the threat qualification and the distinct limits of agency discretion. Inspected NIST’s Validated Modules certificate and vendor paragraphs and the December 4 update date. Downloaded and hashed its HTML for the recheck packet.",
+    "Matched SHA-256 of all five retained source representations against final-evidence.json. The assumed FIPS 140-3 approved-mode claim is a hypothetical decision context, not an assertion of a universal acquisition mandate."
+  ],
+  "finalPresentation": {
+    "bodyWords": 148,
+    "sourceCount": 5,
+    "url": "https://ietf.si/2026-12/hybrid-tls-module-validation/",
+    "checks": [
+      "Checked feed headline and summary together, the assembled article, analysis, all seven adjacent citation anchors, source locators, tags and date. The numbered references identify federal guidance separately from the RFC. Source note omitted.",
+      "Read the complete rendered handoff. The test group deliberately puts ECDHE first, eliciting the source conflict. It asks for supplier and module evidence and a disconfirming outcome. Byte-compared the stored UTF-8 prompt including one final LF with researchPrompt using the production base."
+    ]
+  },
+  "recheckRequests": [
+    "ietf-critic: fixed sequence, current regulatory-context limitation, eligibility versus protocol support, and the full handoff.",
+    "policy-critic: D.S Scenario 2, the obsolete approved-first shortcut, module/service/vendor evidence and covered agencies.",
+    "copy-critic: rewritten title, deck, lead, decision, watch and complete handoff after reversal of the initial inference."
+  ],
+  "rechecks": [],
+  "limits": [
+    "No agency procurement, specific gateway, deployed module or validation record was tested. The article gives an evaluation procedure.",
+    "All five editorial roles are machine roles. The view of the cited documents is dated December 5. No release or human review is implied."
+  ],
+  "calibration": [
+    {
+      "role": "author",
+      "observation": "The author correctly described the RFC’s limits in a side field yet turned its cross-agency summary into a current procurement rule. The author’s own report identified the missing NIST authority.",
+      "change": "When a central finding depends on another authority’s rule, obtain the responsible authority’s operative text or narrow the finding before building the title and reader decision."
+    },
+    {
+      "role": "ietf-critic",
+      "observation": "The critic preserved the on-wire/local distinction and fixed the maturity designation. Its certification conclusion stayed within the RFC even though the RFC labels § 5 informal.",
+      "change": "For a protocol-to-validation inference, test a group with the opposite order and identify which parts of the claim require a different authority."
+    },
+    {
+      "role": "policy-critic",
+      "observation": "The critic independently retrieved the rolling CMVP PDF, verified edition and section dates, and found the decisive counterexample.",
+      "change": "Retain explicit freedom to retrieve contrary primary material, record representation hashes and date the operative section separately from the compilation."
+    },
+    {
+      "role": "copy-critic",
+      "observation": "The first-read retelling exposed how the original headline confused a group with an implementation certificate. The suggested revised deck would still have carried the unsupported first-secret test.",
+      "change": "Distinguish a wording repair from a substantive authority dispute. Flag the latter for evidence review before writing a replacement deck."
+    },
+    {
+      "role": "editor and coordinator",
+      "observation": "All three original critics reviewed identical initial artifacts. Two proposed a qualified version of a test the relevant federal program specifically contradicts.",
+      "change": "Preserve minority blockers and both freezes. Require the revised copy and actual copied reader handoff to be reviewed together after a central inference or cited source changes."
+    }
+  ]
+}

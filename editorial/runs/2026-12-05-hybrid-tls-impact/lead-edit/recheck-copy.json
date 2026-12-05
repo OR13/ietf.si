@@ -1,0 +1,20 @@
+{
+  "role": "copy-critic",
+  "version": "2.1",
+  "agent": "/root/impact_copy",
+  "inputs": {
+    "candidateSha256": "1880a38841fb615dd2f5b7be7cb366b9315484f48bc45d70022b2c9bf5fc3ef7",
+    "evidenceSha256": "cf9ee1f1605f3bf04a53dd399790af10016abdfc80eb051c11891a73df2eade2",
+    "claimMapSha256": "00431cc5a7ea81dccf1774078b380ddfcdeffb39828cf1b20ee796e91be36693",
+    "handoffSha256": "ac88921be9f4cc4c353083a308a945b68afa768429fc31144d34c5d8e99c3fbd"
+  },
+  "disposition": "accept",
+  "checks": {
+    "deckAndLead": "The preview teaches what TLS protects and identifies the gap in the federal version deadline. The lead adds a lasting privacy consequence for someone sending sensitive information to a federal service: a change at the service can protect later connections, but the protection on a recording made today is already fixed. The sentence “If someone records the encrypted traffic, a later upgrade cannot change how that copy is protected” carries that inference. A reader needs no position in government or knowledge of pilot selection to explain it.",
+    "uncertainty": "“May,” “if,” and “a powerful enough future quantum computer” preserve the assumptions that matter. A service might already use hybrid exchange, and the cited records identify no particular recording. The lead ties 2030 to the lifetime of the information. It gives no date for a quantum capability.",
+    "primaryPassages": "Reopened the retained December statement on the offices’ assessment and acceleration, OMB §2, §3.C.2 and Appendix A §§3–4 on future decryption, sensitivity in 2030, version support and discretion over hybrid architecture, and RFC 10024 §§3, 4 and 6 on combining secrets, endpoint negotiation and passive observation. The citations reach the relevant arguments. The reference list identifies the RFC’s Proposed Standard maturity.",
+    "readingOrder": "The body attributes the AI assessment, distinguishes the recommended pilots from a deadline, and gives a reason the two-secret exchange changes exposure. Its second mention of mission sensitivity identifies who set that planning criterion. Its last sentence gives the reader a way to recognize evidence of actual use. The technical names appear after the consequence and its plain-language explanation.",
+    "copiedPrompt": "Read the entire handoff independently and verified that the assembled textarea contains it verbatim apart from the file’s terminal newline. Changing the bracketed website to a federal tax filing website required one edit. The browser’s limitation is present in the prompt. The requested comparison can be answered from the attached public records without access to a service’s private logs: a shared conventional exchange could let the visitor connect if hybrid is optional; requiring hybrid would exclude this browser. The prompt also asks who leaves the choice open. No actual website configuration or guaranteed connection is implied."
+  },
+  "issues": []
+}

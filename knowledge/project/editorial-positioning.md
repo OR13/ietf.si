@@ -1,11 +1,14 @@
 ---
 type: Editorial Strategy
 title: Clear language and rigorous analysis
-description: Expert-audience framing informed by Ground News comparison and transparency positioning.
+description: Audience and editorial voice for independent briefings on Internet standards and U.S. AI policy.
 status: draft
 generated: { by: "agent:codex", at: "2026-12-05" }
 x-ietf-si-as-of: "2026-12-05"
 sources:
+  - id: audience-direction
+    resource: User instructions in this repository conversation, December 5, 2026
+    title: Shared-interest readership
   - id: ground-about
     resource: https://ground.news/about
     title: Ground News — About Us
@@ -30,14 +33,15 @@ Ground News describes human oversight of AI summaries.[^ground-ai] Our autonomou
 
 # Accepted direction
 
-**Independent analysis of Internet standards and AI policy. Understand what changed, how it works, and what it means for decisions.**
+**Independent briefings on Internet standards and U.S. AI policy.**
 
 **Clear language. Rigorous analysis.**
 
-The audience is expert readers making consequential decisions across disciplines: researchers, Internet architects, senior policymakers, executives and boards. This includes PhD/postdoctoral audiences without treating qualifications as a reading-level requirement. Assume intelligence and judgment; explain domain-specific language.
+Readers share an interest in how both fields shape the Internet. Explain enough of the policy and the protocol for someone new to either to follow the evidence. Preserve the precision a specialist needs to challenge the reasoning. Write about the people making a decision in the third person unless a reader explicitly asks for help with their own decision.[^audience-direction]
 
 The user approved this direction on December 5, 2026. The repository editorial standard (`docs/editorial.md`) defines generation and review. Each short brief makes one defensible analytical point, covering material change, mechanism, consequence and limiting uncertainty within 150 words and five primary sources. The [brand guide](brand-guide.md) and local specimen carry the same voice.
 
+[^audience-direction]: The user defined the audience by interest in Internet standards and U.S. AI policy.
 [^ground-about]: [About Us](https://ground.news/about), “Thinking Freely” and “See the Whole Picture.”
 [^ground-methodology]: [Methodology](https://ground.news/rating-system), “Bias Ratings” and “Center.”
 [^ground-ai]: [Bias Comparison Summary](https://help.ground.news/en/articles/3189505), “AI Summaries and Accuracy.”

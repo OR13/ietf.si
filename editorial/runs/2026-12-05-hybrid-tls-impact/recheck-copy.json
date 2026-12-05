@@ -1,0 +1,22 @@
+{
+  "role": "copy-critic",
+  "version": "2.0",
+  "agent": "/root/impact_copy",
+  "inputs": {
+    "candidateSha256": "e3f25007c62af42ae493c588eadfeab6427ced4b8494144203bfc2c5ab27c22c",
+    "evidenceSha256": "cf9ee1f1605f3bf04a53dd399790af10016abdfc80eb051c11891a73df2eade2",
+    "claimMapSha256": "0d1bbd40065e996e710e6cae56426cb794c4cdacd9df1fcba13b5c628c340f34",
+    "handoffSha256": "505d23a2d2958a66cf55712667ea7e95d76859862e1a0a1d3ffb27fc6dd470f9"
+  },
+  "disposition": "accept",
+  "checks": {
+    "centralClaim": "The title identifies an agency timing decision. The deck explains that a version upgrade can leave a conventional key exchange exposed to a future quantum computer. The opening gives the consequence of recording traffic now and the conditions under which the director can favor the service whose data must stay private longer. An architect can trace that judgment to the two secrets in a hybrid exchange and to an observable outcome in a completed full handshake.",
+    "COPY-01": "Resolved. The opening compares pilot readiness, mission risk, and the amount of sensitive traffic still using conventional exchange. This makes the length of confidentiality a defensible tie-breaker. The sentence is cited directly to OMB and the RFC.",
+    "COPY-02": "Resolved. OMB recommends pilots in 2027–28. The separate sentences on its January 2, 2030 version-support deadline and its migration priority for data that remain mission-sensitive make the distinct decisions recoverable in one reading. Checked OMB §3.C.2, §3.D phase 2 and Appendix A §4 in the retained PDF.",
+    "COPY-03": "Resolved. In the preview the threat depends on a sufficiently powerful future quantum computer. In the body, the named and dated officials attribute acceleration to AI and give their own assessment of present risk. This matches the two-page December statement. The page does not imply that any service’s traffic has been decrypted.",
+    "COPY-04": "Resolved. The revised evidence locator reports OMB §2’s actual assessment. The inference in the claim map identifies both the observer’s hypothetical recording and the quantum capability described in RFC 10024 §6. RFC §3 directly supports the explanation of the remaining protection.",
+    "COPY-05": "Resolved. The standalone prompt asks about an access decision, calls for client offers and hybrid-only tests matched to client traffic shares, permits a range when the data support it and requests the missing observation. The assembled textarea matches the frozen handoff. Replacing the service with a federal tax filing portal once left the question answerable and kept the evidence references intact.",
+    "limit": "The briefing supplies a conditional ordering for pilots and a measurement a team can make. It names no deployed service and estimates no outage rate or date for future decryption."
+  },
+  "issues": []
+}

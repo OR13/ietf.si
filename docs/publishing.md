@@ -35,3 +35,11 @@ In the repository's Pages settings, set the custom domain to `ietf.si`. Configur
 - Future resources should get stable paths, unique titles/descriptions and share images, relevant Schema.org types, citations, and truthful dates. Add only real published URLs to the sitemap, keep missing paths as 404s, and arrange redirects when paths change.
 
 The scaffold checks metadata consistency locally. Live crawling, platform previews, DNS, and indexing must be checked after publication. Ranking and preview appearance cannot be guaranteed by markup.
+
+## Public URLs
+
+Home is `/`; the brand strategy page is `/brand/` (GitHub Pages normalizes `/brand` to the directory URL). Briefings use `/YYYY-MM/{slug}/`. Use short, descriptive, lowercase words separated by hyphens. Name the article's specific subject rather than its broad category. Omit file extensions, mutable status words and day-level date directories. Keep a published slug stable when the headline or evidence date changes; a genuinely new story gets a new specific slug. No legacy routes are retained for this initial URL setup.
+
+This follows [Google's descriptive URL guidance](https://developers.google.com/search/docs/crawling-indexing/url-structure) and [W3C's stable URI principles](https://www.w3.org/Provider/Style/URI).
+
+The `urlMonth` field fixes the article’s URL month at initial publication (for example `2026-12`). It is independent of `asOf`, which records evidence freshness. Do not move an existing article when refreshing evidence; new articles receive their own publication month and slug.

@@ -166,18 +166,47 @@ footer p { font-size: .8rem; color: var(--muted); }
 .brief-slider .brief-panel { flex: 0 0 100%; padding: 4px; }
 .brief-slider.is-exploring .brief-track { transform: translateX(-100%); }
 .agent-brief :is(a, button):focus-visible { outline-offset: 2px; }
-.skill-content { max-width: none; }
-button.skill-prompt {
-  display: block; width: 100%; padding: 1.25rem;
-  color: var(--ink); background: var(--paper); border: 1px solid var(--line);
-  font: inherit; font-size: .95rem; line-height: 1.65; text-align: left;
-  cursor: pointer; user-select: text;
+.agent-brief [hidden] { display: none; }
+.prompt-block { position: relative; }
+.prompt-text {
+  margin: 0;
+  padding: clamp(.75rem, 2vw, 1.25rem);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  font: .875rem/1.6 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
-button.skill-prompt:hover { border-color: var(--link); background: var(--mist); }
+.prompt-block:has(.skill-prompt:not([hidden])) .prompt-text { padding-top: 2.5rem; }
+.prompt-block:has(.skill-prompt:hover) .prompt-text { background: var(--mist); }
+button.skill-prompt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  width: 100%;
+  padding: .5rem clamp(.75rem, 2vw, 1.25rem);
+  color: var(--link);
+  background: transparent;
+  border: 1px solid transparent;
+  font: inherit;
+  font-size: .8125rem;
+  cursor: pointer;
+}
+button.skill-prompt:hover { border-color: var(--link); text-decoration: underline; }
 button.skill-prompt:active { border-color: var(--ink); }
-.prompt-action { display: flex; justify-content: space-between; gap: 1rem; color: var(--link); font-size: .8125rem; font-weight: 600; margin-bottom: 1rem; }
-.prompt-text { display: block; }
-.copy-status { min-height: 1.6em; margin: .5rem 0 0; }
+button.skill-prompt:focus-visible { outline-color: var(--ink); }
+.copy-status { margin: .5rem 0 0; color: var(--muted); }
+.copy-status:not(.copy-error) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
 .agent-brief ::selection { background: var(--ink); color: var(--paper); }
 @media (max-width: 850px) {
   .brief-copy p { max-width: none; }

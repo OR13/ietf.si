@@ -7,6 +7,9 @@ status: draft
 generated: { by: "agent:codex", at: "2026-12-04T21:00:03Z" }
 x-ietf-si-as-of: "2026-12-04"
 sources:
+  - id: audience-direction
+    resource: User instructions in this repository conversation, December 5, 2026
+    title: Shared-interest readership
   - id: business-brief
     resource: "User-provided Policy-to-Protocol business framing in the repository conversation on December 4, 2026"
     title: Product audience and format hypotheses
@@ -18,9 +21,9 @@ sources:
 
 # Positioning and audiences
 
-Editorial positioning: **Independent analysis of Internet standards and AI policy. Understand what changed, how it works, and what it means for decisions.** Write for expert readers making consequential decisions across disciplines, including PhD/postdoctoral researchers, Internet architects, senior policymakers, executives and boards. This is a target readership, not a claim about measured audience credentials. Use plain English with rigorous mechanisms, assumptions and evidence. See [editorial positioning](editorial-positioning.md).
+**Independent briefings on Internet standards and U.S. AI policy.** Write for anyone interested in both fields. Explain what a decision changes for the people affected and show the evidence behind that judgment.[^audience-direction] See [editorial positioning](editorial-positioning.md).
 
-Position ietf.si as an independent project using AI to help Internet architects and policymakers understand each other. Use Super Intelligent as the visible name and Internet Standards as the hero label. Lead with shared understanding; support it with source-based comparisons of IETF work and U.S. AI policy. See the [positioning research](brand-positioning.md). The business brief proposes Hill staff, agency advisors, CISO offices, contractors, and network engineers as audiences.[^business-brief] Their willingness to subscribe, pay, or rely on the product is a hypothesis, not an established market fact.
+Use Super Intelligent as the visible name and Internet Standards as the hero label. Readers can use AI to explore the primary documents behind each briefing. See the [positioning research](brand-positioning.md). The initial business proposal identified Hill staff, agency advisors and engineers as possible subscribers.[^business-brief] Demand from those groups remains a market hypothesis.
 
 Test whether a reader can identify the relevant provision, mechanism, maturity, applicability, and unresolved gap from one brief. Future measures can include repeat readership, source-link use, useful corrections, and reader interviews. No audience statistics or testimonials are currently available.
 
@@ -53,7 +56,7 @@ The [autonomous-delivery plan](autonomous-delivery.md) governs execution. This p
 
 # Brief contract
 
-Every issue states its date window. Each item records what changed, the previous/new versions, the mechanism, Why Washington cares, limitations, and sources. No substantive change is a valid result. A meeting presentation is not consensus; a draft revision does not prove adoption; an agency discussion is not a procurement mandate.
+Every issue states its date window. Each item records what changed, the previous/new versions, the mechanism, who is affected, the limits of the evidence, and sources. No substantive change is a valid result. A meeting presentation is not consensus; a draft revision does not prove adoption; an agency discussion is not a procurement mandate.
 
 Autonomous operation replaces the business brief's proposed manual editorial step with independent machine assessment and deterministic gates. Uncertain items are quarantined rather than silently accepted. Label machine-generated assessments honestly; never invent human review.
 
@@ -63,5 +66,6 @@ The public page remains the placeholder during setup. Email delivery requires a 
 
 Before enabling model-based research, select the provider, model, credentials, and spend limits. Before distributing reusable releases, select licenses for original code/skills and knowledge. These are unresolved configuration inputs, not reasons to block source collection or local design work.
 
+[^audience-direction]: The user clarified the publication is for people interested in both fields, whatever their occupation.
 [^business-brief]: User-supplied concept, target audiences, newsletter, matrix, meeting briefs, and distribution proposals. Market-demand claims remain unverified.
 [^meetings]: Main-meeting cadence, current future schedule, and interim-meeting links; checked December 4, 2026.

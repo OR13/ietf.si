@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { verifyEditorialRun } from './lib/editorial.mjs';
 import { readFile, readdir, realpath } from 'node:fs/promises';
 import { resolve, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,7 +14,7 @@ assert(!html.includes('{{'), 'Unexpanded template');
 assert(html.includes('Make sense of') && html.includes('id="editorial"'), 'Missing home content');
 assert(!html.includes('coming soon...'), 'Placeholder remains on home page');
 assert(html.includes('https://github.com/OR13/ietf.si/blob/main/docs/globe-sources.md'));
-assert(html.includes('href="brand/guide.html"'));
+assert(html.includes('href="brand/"'));
 const canonical = html.match(/rel="canonical" href="([^"]+)"/)[1];
 assert.equal(canonical, base.href);
 const meta = new Map([...html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]*)">/g)].map(m => [m[1], m[2]]));
@@ -32,7 +33,10 @@ assert.equal(png.readUInt32BE(20), 630);
 assert((await read('dist/sitemap.xml')).includes(`<loc>${canonical}</loc>`));
 assert((await read('dist/robots.txt')).includes(`Sitemap: ${canonical}sitemap.xml`));
 assert((await read('dist/404.html')).includes('content="noindex"'));
-assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'briefings', 'index.html', 'robots.txt', 'sitemap.xml']);
+const briefingRecords = JSON.parse(await read('site/briefings.json'));
+for (const brief of briefingRecords) await verifyEditorialRun(brief, config.url);
+const months = [...new Set(briefingRecords.map(b => b.urlMonth))];
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'models', ...months, 'index.html', 'robots.txt', 'sitemap.xml'].sort());
 function frontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   assert(match, `Missing frontmatter: ${file}`);

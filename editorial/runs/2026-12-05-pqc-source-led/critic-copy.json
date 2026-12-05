@@ -1,0 +1,79 @@
+{
+  "role": "copy-critic",
+  "version": "1.0",
+  "agent": "/root/copy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Model alias and reasoning effort reported by the commissioning orchestrator. No immutable snapshot was exposed.",
+  "inputs": {
+    "candidateSha256": "abba6a742f316e90c0ed92e769c10a74c7fa66ffb11f03d69a902134e6fa6f3f",
+    "evidenceSha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a",
+    "claimMapSha256": "d08112f48d6952ee8fd4bc88c24cb367e68d3ba1e268dacb924fa4302790904e"
+  },
+  "disposition": "revise",
+  "checks": [
+    {
+      "check": "Unaided executive retelling, recorded before opening the claim map",
+      "result": "After US officials reported faster post-quantum migration, the IETF’s TLS standard gives federal gateway reviewers a way to decide which supplier certificate to request from the group negotiated on a test connection."
+    },
+    {
+      "check": "Relevant primary material",
+      "result": "Confirmed all three input hashes. Independently inspected retained joint.pdf pp. 1–2, omb.pdf § 1, § 3.C.4 and Appendix A §§ 3–4, and rfc10024.html title block, Status of This Memo and §§ 2–5. The hashes of those three source representations match the author evidence packet."
+    },
+    {
+      "check": "Central judgment and material assumption",
+      "result": "Supported for a gateway using a named group and being evaluated against the first-secret condition described in RFC 10024 § 5. The group fixes the input order. The supplier must identify the implementation used on the tested endpoint and provide evidence covering it. The test-connection recommendation is the author's inference. All three groups can meet the stated key-derivation condition."
+    },
+    {
+      "check": "Public fields and reader handoff",
+      "result": "Read the title, summary, lead, assessment, judgment, assumption, limits, watch item, citation anchors, source labels and locators, tags and prompt. Actors, chronology, group ordering, source references and tags are supported. The assumption narrows the decision to an agency that has selected a hybrid exchange. The prompt gives the reader a concrete pair of groups and separates handshake evidence from supplier evidence. The limits paragraph accurately locates the informal interpretation. Its qualification also belongs beside the claim in the assessment."
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-1",
+      "severity": "major",
+      "field": "title, summary, body (fourth sentence)",
+      "passage": "Which half of a hybrid TLS key exchange needs certification? / For federally approved key derivation, the RFC says the first secret must come from an approved scheme with a certified implementation.",
+      "finding": "The headline sounds like a certification rule for a TLS connection. The body gives the rule the voice of an IETF standard before the separate limits paragraph identifies it as the authors’ informal account of NIST guidance. The reader needs that distinction when deciding what authority to cite to a supplier.",
+      "impact": "An agency could treat an IETF protocol specification as the authority for a general certification requirement or assume a particular group has federal approval. The evidence supports a specific key-derivation check for each group.",
+      "evidence": "rfc10024 §§ 2, 4.3 and 5, introductory paragraph and FIPS-compliance bullet. All three groups permit approved key derivation. Section 5 expressly calls its account of NIST guidance informal.",
+      "requestedFix": "Headline: “Which implementation should a federal reviewer check in hybrid TLS?” Deck: “For key derivation, the answer depends on which algorithm supplies the first shared secret.” In the assessment, replace the fourth sentence with “In the RFC authors’ reading of federal guidance, all three groups permit approved key derivation if an approved scheme with a certified implementation supplies the first secret.” Keep the group-specific examples and adjacent citation."
+    },
+    {
+      "id": "COPY-2",
+      "severity": "major",
+      "field": "analysis.judgment",
+      "passage": "identify which implementation certificate to ask a gateway supplier for",
+      "finding": "A negotiated group identifies an algorithm. Multiple implementations can produce that algorithm’s secret, and the handshake does not identify the certificate. The current standalone judgment skips the supplier’s evidentiary step. My first-read takeaway carried that ambiguity.",
+      "impact": "A reviewer could accept a certificate for an implementation the gateway never used. This is the central purchasing or assurance decision in the piece.",
+      "evidence": "rfc10024 §§ 4.1–4.3 fix the shares and secret order for each group. Section 5 discusses certification of an implementation. None of those passages places a certificate identifier for the implementation into the negotiated group.",
+      "requestedFix": "“The negotiated group identifies the algorithm to check. Ask the supplier to name the gateway implementation that produced its secret and show that the certification covers the version tested.”"
+    },
+    {
+      "id": "COPY-3",
+      "severity": "minor",
+      "field": "body (opening two sentences)",
+      "passage": "On December 2, US cybersecurity officials reported that the administration had accelerated its post-quantum migration effort. For federal systems outside the national security category, the Office of Management and Budget lets agencies choose hybrid cryptography based on risk and technical needs.",
+      "finding": "The lead suppresses the one fact that explains why an AI-policy reader is seeing this update. The officials linked the acceleration to model advances. The next sentence supplies no date for the agency discretion, so the December announcement can sound like its origin.",
+      "impact": "Readers can recover the June date from the references, but the chronology and the connection to AI belong in the account of what changed.",
+      "evidence": "joint p. 2, first paragraph under Increased Coordination and Commitment, links the reported acceleration to advances in what the statement calls super intelligence. Its p. 1 assessment found no immediate and widespread threat to the cryptography discussed. omb, June 24, § 1 and Appendix A § 3, gives agencies discretion about hybrid architectures within the memo's scope.",
+      "requestedFix": "“On December 2, US cybersecurity officials cited advances in AI models as a reason the administration had stepped up its post-quantum migration effort. For systems outside the national security category, the Office of Management and Budget’s June memo lets agencies choose hybrid cryptography based on risk and technical needs.” Adjust the citation anchors to match. Keep the acceleration attributed."
+    },
+    {
+      "id": "COPY-4",
+      "severity": "minor",
+      "field": "analysis.watch",
+      "passage": "If a gateway update changes the negotiated group, check whether a different implementation now produces the first secret and whether its certificate covers the deployed version.",
+      "finding": "The condition is too narrow. A supplier can change the software producing the first secret while the gateway keeps negotiating the same group.",
+      "impact": "The existing indicator would miss a change that can invalidate the link between the certificate and deployed code. A reviewer needs to know which changes trigger another check.",
+      "evidence": "rfc10024 §§ 4.3 and 5 distinguish the group-fixed input order from certification of a particular implementation. This is an inferred review procedure, consistent with the dependencies in A5 and A6.",
+      "requestedFix": "“After a gateway update, recheck certification evidence if either the negotiated group or the implementation producing its first secret has changed.”"
+    }
+  ],
+  "personaFeedback": {
+    "decision": "Keep the test connection and the question to the supplier. They give both the migration lead and the board a concrete way to distinguish protocol support from evidence about deployed software.",
+    "editorialPriority": "Put the source of the federal interpretation beside the claim, make the supplier-to-implementation link explicit, and keep the distinction between the December update and the earlier technical documents. The research prompt already asks one investigation worth pursuing."
+  }
+}

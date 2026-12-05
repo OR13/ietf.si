@@ -1,0 +1,76 @@
+{
+  "urlMonth": "2026-12",
+  "slug": "federal-post-quantum-tls-migration",
+  "asOf": "2026-12-05",
+  "generationModel": "GPT-6.2 Astra",
+  "generationModelId": "gpt-6.2-astra",
+  "generationModelPrecision": "variant",
+  "generationReasoningEffort": "ultra",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-hybrid-tls-impact",
+  "generatedAt": "2026-12-05T19:08:17Z",
+  "publishedAt": null,
+  "title": "A federal TLS upgrade can leave sensitive traffic open to future decryption",
+  "summary": "On December 2, federal cybersecurity officials cited advances in AI as a reason to accelerate the move to post-quantum cryptography.",
+  "analysis": {
+    "judgment": "If two high-priority services are ready for a pilot, an agency should start with the one whose traffic must stay confidential longer. An upgrade years from now cannot protect a recording made today if a future quantum computer can recover the keys to that session.",
+    "citations": [
+      {
+        "after": "The December statement set no new deadline.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "by January 2, 2030.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "National security systems fall outside its scope.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "recovering the traditional secret alone is insufficient.",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "body": "The December statement set no new deadline. OMB’s June memorandum requires executive agencies to support TLS 1.3 or a successor as soon as practicable and by January 2, 2030. It places pilots in 2027–28 and asks agencies to include systems holding data expected to remain sensitive in 2030. National security systems fall outside its scope.\n\nA TLS 1.3 client and server can agree on a traditional elliptic-curve exchange. The IETF’s RFC 10024 also gives them three hybrid options. Each combines the traditional secret with a post-quantum secret from ML-KEM to derive traffic keys, so recovering the traditional secret alone is insufficient. Counting the groups selected in full handshakes would show a pilot team what share of those connections negotiated hybrid protection.",
+  "tags": [
+    "ietf:tls",
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "title": "December joint statement",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "referenceTitle": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "referenceDetails": "Office of the National Cyber Director, NSA and CISA, December 2, 2026. Pages 1–2, Government-Industry Collaboration and Increased Coordination and Commitment. Retrieved December 5, 2026."
+    },
+    {
+      "title": "OMB migration memorandum",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "referenceTitle": "Execution of the Migration to Post-Quantum Cryptography",
+      "referenceDetails": "OMB M-26-15, June 24, 2026. Sections 1–2, 3.A, 3.C.2 and 3.D, including phases 2–3. Appendix A, sections 3–4. Retrieved December 5, 2026."
+    },
+    {
+      "title": "IETF hybrid key exchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "referenceTitle": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "referenceDetails": "RFC 10024, August 2026. IETF stream, Standards Track, Proposed Standard. Sections 1–2, 4.1–4.3 and 6. Retrieved December 5, 2026."
+    }
+  ],
+  "prompt": "Would requiring hybrid TLS 1.3 key exchange interrupt access to [public benefits service]?\nUse [the service’s aggregate handshake counts and supported-client test results] to estimate the share of connections affected. Identify any client population the available evidence cannot distinguish.",
+  "promptSources": [
+    2,
+    3
+  ],
+  "format": "briefing"
+}

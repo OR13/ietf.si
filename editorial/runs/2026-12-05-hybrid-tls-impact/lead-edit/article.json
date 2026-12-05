@@ -1,0 +1,91 @@
+{
+  "urlMonth": "2026-12",
+  "slug": "federal-post-quantum-tls-migration",
+  "asOf": "2026-12-05",
+  "generationModel": "GPT-6.2 Astra",
+  "generationModelId": "gpt-6.2-astra",
+  "generationModelPrecision": "variant",
+  "generationReasoningEffort": "ultra",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-hybrid-tls-impact",
+  "generatedAt": "2026-12-05T19:08:17Z",
+  "publishedAt": null,
+  "title": "Why some federal services need post-quantum protection sooner",
+  "summary": "Transport Layer Security (TLS) protects web connections. An agency can meet the 2030 deadline for supporting version 1.3 and still use a key exchange that a powerful enough future quantum computer could break.",
+  "analysis": {
+    "judgment": "Information sent to a federal service today may still be sensitive in 2030. If someone records the encrypted traffic, a later upgrade cannot change how that copy is protected.",
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "how that copy is protected.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "after": "and set no new deadline.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Its memo excludes national security systems.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "they expect to remain mission-sensitive in 2030.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "Recovering the conventional secret alone leaves the traffic keys protected.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "after": "what share used hybrid exchange.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "body": "On December 2, federal cybersecurity officials said advances in AI had accelerated the move to post-quantum cryptography. They saw no immediate, widespread threat to the cryptography they discussed and set no new deadline.\n\nThe Office of Management and Budget requires executive agencies to support TLS 1.3 or a successor as soon as practicable and by January 2, 2030. Its memo excludes national security systems. OMB recommends pilots in 2027–28. When setting migration priorities, agencies should include systems holding data they expect to remain mission-sensitive in 2030.\n\nAgencies can choose hybrid key exchange. The IETF’s RFC 10024 defines three ways for clients and servers to combine an elliptic-curve secret with a post-quantum secret from ML-KEM. Recovering the conventional secret alone leaves the traffic keys protected. A pilot team can tally the groups selected in completed full handshakes to see what share used hybrid exchange.",
+  "tags": [
+    "ietf:tls",
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "title": "December joint statement",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "referenceTitle": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "referenceDetails": "Office of the National Cyber Director, NSA and CISA, December 2, 2026. Pages 1–2, Government-Industry Collaboration and Increased Coordination and Commitment. Retrieved December 5, 2026."
+    },
+    {
+      "title": "OMB migration memorandum",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "referenceTitle": "Execution of the Migration to Post-Quantum Cryptography",
+      "referenceDetails": "OMB M-26-15, June 24, 2026. Sections 1–2, 3.A, 3.C.2 and 3.D, including phases 2–3. Appendix A, sections 3–4. Retrieved December 5, 2026."
+    },
+    {
+      "title": "IETF hybrid key exchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "referenceTitle": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "referenceDetails": "RFC 10024, August 2026. IETF stream, Standards Track, Proposed Standard. Sections 1–3, 4.1–4.3 and 6. Retrieved December 5, 2026."
+    }
+  ],
+  "prompt": "Would [a federal benefits website] have to turn away a visitor whose browser supports TLS 1.3 but only conventional key exchange?\nCompare what happens if the site offers hybrid key exchange with what happens if it requires it. Use the December AI statement, OMB’s memo and the IETF standard to explain which choices federal policy leaves open.",
+  "promptSources": [
+    1,
+    2,
+    3
+  ],
+  "format": "briefing"
+}

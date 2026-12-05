@@ -1,6 +1,6 @@
 # Working in ietf.si
 
-This independent project connects emerging US AI policy with work at the IETF for engineers and policymakers. Do not imply IETF or US government endorsement.
+This independent project is for anyone interested in both Internet standards and U.S. AI policy. Explain what the IETF and government bodies do without assuming the reader works for either. Do not imply IETF or US government endorsement.
 
 ## Repository contract
 

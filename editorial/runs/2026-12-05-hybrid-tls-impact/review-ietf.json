@@ -1,0 +1,63 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "/root/impact_ietf",
+  "inputs": {
+    "candidateSha256": "407886f862c6a766bf8417c4be6f0457dcf460273a245132e1093a79598d3431",
+    "evidenceSha256": "6bbf2f1e40f7abeceba611de411b6126d5bc9bb6846e450c22b3ac3a0e0d80d4",
+    "claimMapSha256": "1a345b61a0553fe4a3a001496a3ceb225c992a56f9a65a377c4fff2c8f2d81c4",
+    "handoffSha256": "6f43b3e681e7c050c03d5d4b16cae3880b4cd2fa184a8d5a9782eeaa49c0fc11"
+  },
+  "disposition": "revise",
+  "checks": [
+    {
+      "claim": "A TLS 1.3 upgrade can leave recorded conventional exchanges vulnerable to a sufficiently capable future quantum computer.",
+      "evidence": "Retained RFC 10024 §§2–3, 4.1–4.3, 6 (especially paragraph 6) and OMB M-26-15 §2 and Appendix A §§3–4.",
+      "result": "Supported for traffic from a conventional full handshake if an observer records the necessary exchange and encrypted traffic. Each of the three specified groups combines an ephemeral ECDHE secret with an ML-KEM secret. Their ordering differs by group, but the loss of the ECDHE secret alone leaves the ML-KEM contribution intact under the assumed security of the implementation. Both endpoints must negotiate and implement the selected group. January 2, 2030 concerns TLS version support. The RFC establishes no agency deployment or mandate."
+    },
+    {
+      "claim": "RFC 10024 supplies three hybrid key agreement options with the maturity stated in reference 3.",
+      "evidence": "RFC Editor archival HTML, status block and §§2, 7.1–7.4; retained RFC Editor information and errata pages; https://www.rfc-editor.org/info/rfc10024/ and https://datatracker.ietf.org/doc/rfc10024/history/ opened independently.",
+      "result": "Confirmed. The TLS working group produced an IETF-stream Standards Track RFC at Proposed Standard maturity. Datatracker records publication on August 10, 2026. The current information record identifies no RFC that it updates or obsoletes. Section 7.4 obsoletes two experimental registry entries. The retained errata search returned no matches. The article does not claim a new December IETF decision or credit IETF with the federal policy."
+    },
+    {
+      "claim": "The full-handshake metric and next-step question address the agency's ability to measure adoption and effects on access.",
+      "evidence": "RFC 10024 §§2, 4.1–4.3, 7.1–7.3; OMB Appendix A §4; protocol cross-check in RFC 9846 §§4.2.1, 4.3.7–4.3.8, https://www.rfc-editor.org/rfc/rfc9846.html#section-4.2.1.",
+      "result": "Counting the selected groups at the service's TLS endpoint can measure hybrid use in observed, completed full handshakes. A client can offer multiple groups and negotiate a conventional group at the server's choice. A missing compatible first key share can also prompt a retry. The reported share of hybrid sessions therefore cannot alone predict lost access."
+    },
+    {
+      "claim": "Reader-facing fields were reviewed together.",
+      "evidence": "Read the frozen candidate, evidence, claim map, rendered article (HTML SHA-256 97e67616bac4bb35ff5ef1b86271c3e8a7c0196f2a0ad888bbdfdec83760c1ef) and exact handoff. Independently inspected the retained RFC and both federal PDFs. The selected records and live IETF status checks were accessible.",
+      "result": "The December attribution in the deck matches the joint statement, pp. 1–2. The headline's conditional is appropriate. The reference list describes the RFC accurately. The lead, evidence packet and handoff need the qualifications below."
+    }
+  ],
+  "issues": [
+    {
+      "id": "IETF-1",
+      "field": "analysis.judgment",
+      "passage": "If two high-priority services are ready for a pilot, an agency should start with the one whose traffic must stay confidential longer.",
+      "severity": "major",
+      "reason": "Equally ready high-priority services can have very different current exposure. The service with longer-lived data could already negotiate hybrid on nearly every connection. A pilot on the other service could protect more sensitive traffic while it still has value. The claim map treats confidentiality lifetime as a tie-breaker between otherwise comparable services. The article gives it a wider role.",
+      "evidence": "RFC 10024 §§2, 4.1–4.3, 6; OMB §3.C.2 and Appendix A §§3–4; claims.json, recommendations[0].boundary and inferences[0].alternative.",
+      "remedy": "Tie the recommendation to comparable risks and actual conventional exposure. For example, among otherwise comparable candidates still sending sensitive traffic over conventional exchanges, favor the one whose traffic must stay confidential longer. The article can also lead with the exposure itself and then explain how agencies can measure it."
+    },
+    {
+      "id": "IETF-2",
+      "field": "evidence.sources[1].locators[1].passage",
+      "passage": "The memo identifies the risk of traffic being collected now for later decryption",
+      "severity": "major",
+      "reason": "OMB §2 describes future decryption by a sufficiently capable quantum computer. The cited prioritization and planning sections discuss sensitive data and migration phases. None of these passages describes present collection of traffic. The recorded-session scenario has technical support, but the evidence packet presents an editorial deduction as the issuer's own statement.",
+      "evidence": "Retained OMB M-26-15 §2, printed p. 2, §3.C.2, p. 3, and §3.D, pp. 4–5; retained RFC 10024 §6, paragraph 6.",
+      "remedy": "Correct the OMB evidence paraphrase to future decryption and keep the conditional recorded-session example in the claim map as an inference. Cite RFC 10024 §6 for the passive observer's potential to recover an elliptic-curve scalar. Preserve the original freeze and record the correction in the final evidence file."
+    },
+    {
+      "id": "IETF-3",
+      "field": "prompt and exact handoff",
+      "passage": "Use [the service’s aggregate handshake counts and supported-client test results] to estimate the share of connections affected.",
+      "severity": "minor",
+      "reason": "Selection counts measure actual group use. Some clients currently counted under a traditional group could complete a hybrid handshake. Tests of supported clients can resolve this for the populations they cover, but a fleet-wide percentage requires a way to connect the evidence to the traffic mix. The instruction to identify indistinguishable populations helps, yet still asks for an estimate regardless of the available evidence.",
+      "evidence": "RFC 10024 §4 and OMB Appendix A §4; independently checked TLS 1.3 negotiation in RFC 9846 §§4.2.1, 4.3.7–4.3.8.",
+      "remedy": "Invite the reader to compare groups clients offer with representative compatibility results and estimate a range only if the data support one. Report the unknown share when affected clients cannot be distinguished. Keep access effects hypothetical."
+    }
+  ]
+}

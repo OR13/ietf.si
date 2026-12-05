@@ -1,0 +1,34 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "/root/impact_ietf",
+  "inputs": {
+    "candidateSha256": "e3f25007c62af42ae493c588eadfeab6427ced4b8494144203bfc2c5ab27c22c",
+    "evidenceSha256": "cf9ee1f1605f3bf04a53dd399790af10016abdfc80eb051c11891a73df2eade2",
+    "claimMapSha256": "0d1bbd40065e996e710e6cae56426cb794c4cdacd9df1fcba13b5c628c340f34",
+    "handoffSha256": "505d23a2d2958a66cf55712667ea7e95d76859862e1a0a1d3ffb27fc6dd470f9"
+  },
+  "disposition": "accept",
+  "checks": [
+    {
+      "issue": "IETF-1",
+      "result": "Resolved. The pilot comparison now holds readiness, mission risk and the volume of sensitive traffic using conventional key exchange comparable. The deck makes future capability conditional. The inference applies to vulnerable sessions recorded before migration. A service already using hybrid for all of its sensitive traffic falls outside the comparison.",
+      "evidence": "OMB §3.C.2 and Appendix A §§3–4; RFC 10024 §§2–4 and 6."
+    },
+    {
+      "issue": "IETF-2",
+      "result": "Resolved. The amended OMB passage accurately attributes possible future decryption to §2. The final claim map identifies collection of sufficient conventional handshake and encrypted application traffic as an assumption in the recorded-session example. The RFC locator now includes the definition of hybrid security.",
+      "evidence": "OMB §2, printed p. 2; RFC 10024 §3 paragraph 2, §4.3 and §6 paragraph 6."
+    },
+    {
+      "issue": "IETF-3",
+      "result": "Resolved. The body measures observed hybrid use in completed full handshakes. The prompt separately asks for client offers, hybrid-required test outcomes and their shares of service traffic before estimating access effects. It permits a range only when warranted and requests the missing observations. The rendered textarea matches the final handoff including the repository’s trailing-newline convention.",
+      "evidence": "RFC 10024 §§2 and 4.1–4.3; TLS selection cross-check in RFC 9846 §§4.2.1, 4.3.7–4.3.8."
+    },
+    {
+      "result": "Checked the final headline, deck, judgment, body and references in reading order. The RFC defines three hybrid options. The rendered description correctly identifies an August 2026 IETF-stream Standards Track Proposed Standard. The claims about loss of the elliptic-curve secret depend on the security of the ML-KEM component. No specific service deployment or validation result is claimed.",
+      "evidence": "RFC 10024 status block, §3 and §4.3; RFC Editor status and Datatracker publication history checked in original review. Final article HTML SHA-256 92b17f1e8eaff3ba6e77812c3d601691e059e17a06a1ec6cd0a9fe3acac9075b."
+    }
+  ],
+  "issues": []
+}

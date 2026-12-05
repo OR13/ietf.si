@@ -1,0 +1,26 @@
+Scenario
+A test connection to a federal gateway negotiates SecP256r1MLKEM768. The supplier claims the exchange ran in a FIPS 140-3 approved mode.
+
+Question
+What evidence would establish that claim for this connection?
+
+Return
+- Compare RFC 10024 § 5 on secret order with the guidance applicable to the module’s FIPS 140-3 validation. Name the edition and section you used.
+- Identify the records that link this gateway to a validated module and its hybrid service.
+- Explain what remains unresolved if the module’s Security Policy omits that service.
+
+Use ietf-si-reader-map. Cite the sections you rely on and flag any evidence you could not verify.
+
+Briefing · evidence as of 2026-12-05
+How to check a gateway supplier’s hybrid TLS validation claim
+https://ietf.si/2026-12/hybrid-tls-module-validation/
+
+Primary sources
+RFC 10024 on hybrid key agreement for TLS 1.3
+https://www.rfc-editor.org/rfc/rfc10024.html
+
+FIPS 140-3 implementation guidance, December 3, 2026 edition
+https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf
+
+Cryptographic Module Validation Program guide to validated modules
+https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules

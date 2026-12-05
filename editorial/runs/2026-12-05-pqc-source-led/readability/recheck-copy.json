@@ -1,0 +1,47 @@
+{
+  "role": "copy-critic",
+  "version": "1.4",
+  "agent": "/root/copy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Model alias and reasoning effort identified by the commissioning orchestrator. No immutable snapshot was exposed.",
+  "inputs": {
+    "candidateSha256": "b944041f0e14e5900c8b7c190f4e0231a812d4cc0d6e75c8a846504f5f9f2753",
+    "handoffSha256": "609abd4f6c80a4e2ca5bf41d50d14cb0715cb4bcb4ce959b3bab7b9d87bd04a6",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+  },
+  "disposition": "accept",
+  "coldRead": {
+    "covered": "The module-validation rules allow all three groups to qualify.",
+    "uncovered": "A buyer with a P-256 key-agreement certificate still needs evidence that the gateway’s module was validated to perform the combined exchange.",
+    "words": "“covers the traditional part” and “may still lack validation for the combined exchange”"
+  },
+  "checks": [
+    {
+      "check": "Final frozen bytes and rendered page",
+      "result": "The first Return bullet changed once in each of final-candidate.json, final-handoff.txt, and body.html. Restoring the exact prior sentence in memory reproduced the previous SHA-256 of each file. The current rendered HTML SHA-256 is 192ed6626d926cb58156d3b705260746ead66bacb9d9dc3d4eae1e24b82bf2a2. The evidence and claim-map hashes also match the original review."
+    },
+    {
+      "check": "COPY-RD1 and historical-case edit",
+      "result": "Resolved. The revised prompt asks for the guidance applicable to the module’s FIPS 140-3 validation and for its edition and section. Its December 3 source title gives a dated starting point. I edited the standalone scenario to a preserved December 2026 test using X25519MLKEM768, and requested a table by replacing one output bullet. Both edits left the correct edition instruction intact. A reader can flag applicability as unresolved under the prompt’s existing evidence instruction."
+    },
+    {
+      "check": "Page sequence, cold read and evidence selection",
+      "result": "The conditional summary, concrete component-certificate finding, mechanism, supplier check, and post-update recheck each serve distinct purposes. The handoff preserves the approved-mode supplier claim and keeps the RFC, module guidance and official module verification guide. Only the contextual AI statement and OMB memo stay outside the handoff. The unchanged article references still identify § D.S, Scenario 2 and Additional Comment 8(a) in the December 3 edition."
+    },
+    {
+      "check": "Forward test using an independent fictional records system",
+      "result": "The catalogue belongs in the deck as a source of discoverable titles. Keep the decisive inference once in the finding: a copying grant limited to the earlier research purpose does not authorize the new purpose. Cut the limit that merely repeats the catalogue-versus-permission contrast. If the grant for the new purpose has not been produced, that distinct evidence gap earns a sentence. Give the prompt one place to change the proposed use, and request the grant term that would establish whether copying for that use is authorized. The catalogue and the applicable grant have different jobs."
+    }
+  ],
+  "issues": [],
+  "personaFeedback": {
+    "decision": "Accept the final candidate and handoff. The reference to the applicable validation edition resolves the one outstanding copy issue."
+  },
+  "previousReport": {
+    "path": "initial-recheck-copy.json",
+    "sha256": "b136ba0df388374b5cc69035b06aaec2577e89f25446e7ad68984c684d2e7121"
+  }
+}

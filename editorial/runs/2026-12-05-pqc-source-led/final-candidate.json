@@ -1,0 +1,105 @@
+{
+  "urlMonth": "2026-12",
+  "slug": "hybrid-tls-module-validation",
+  "asOf": "2026-12-05",
+  "generationModel": "GPT-6.2 Astra",
+  "generationModelId": "gpt-6.2-astra",
+  "generationModelPrecision": "variant",
+  "generationReasoningEffort": "ultra",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-pqc-source-led",
+  "generatedAt": "2026-12-05T18:18:50Z",
+  "publishedAt": null,
+  "title": "How to check a gateway supplier’s hybrid TLS validation claim",
+  "summary": "Each of RFC 10024’s three TLS 1.3 groups can meet federal criteria for hybrid key establishment. A reviewer needs evidence that the gateway used a module validated for the group it negotiated.",
+  "body": "On December 2, US cybersecurity officials linked the administration’s faster post-quantum migration effort to advances in AI models. The Office of Management and Budget’s June memo lets covered agencies choose hybrid cryptography for non-national-security systems based on risk and technical needs. RFC 10024 defines three hybrid groups for Transport Layer Security (TLS) 1.3. Its P-256 group puts the traditional shared secret first. Its X25519 group puts the post-quantum ML-KEM secret first. The RFC’s informal account of federal guidance describes a requirement to put an approved scheme’s secret first. The December 3 edition of federal module-validation guidance calls that a previous rule for this key combiner. A module claiming the hybrid service must implement approved ML-KEM and an approved combiner, restrict exchanges to predefined groups and enforce each group’s secret order. Ask the supplier for the deployed module’s certificate number and check its Security Policy for the hybrid service.",
+  "prompt": "A test connection negotiates SecP256r1MLKEM768, which puts the traditional secret first. How would you determine whether the gateway performed that exchange as a validated hybrid service? Reconcile RFC 10024 § 5 with the applicable edition of the module-validation guidance. Identify the supplier and module records you would compare, and explain what a missing hybrid service claim would leave unresolved.",
+  "tags": [
+    "ietf:tls",
+    "us:nist",
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "title": "Joint statement on cryptographic and cybersecurity capabilities",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "referenceTitle": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "referenceDetails": "Office of the National Cyber Director, National Security Agency, and Cybersecurity and Infrastructure Security Agency. Joint statement, December 2, 2026, pp. 1–2."
+    },
+    {
+      "title": "Office of Management and Budget Memorandum M-26-15",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "referenceTitle": "Execution of the Migration to Post-Quantum Cryptography",
+      "referenceDetails": "Office of Management and Budget. M-26-15, June 24, 2026, §§ 1 and 3.C.4 and Appendix A §§ 3–4."
+    },
+    {
+      "title": "RFC 10024 on hybrid key agreement for TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "referenceTitle": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "referenceDetails": "RFC 10024, August 2026. IETF stream, Standards Track, Proposed Standard. §§ 2, 4.1–4.3 and 5."
+    },
+    {
+      "title": "FIPS 140-3 implementation guidance, December 3, 2026 edition",
+      "url": "https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf",
+      "referenceTitle": "Implementation Guidance for FIPS 140-3 and the Cryptographic Module Validation Program",
+      "referenceDetails": "NIST and Canadian Centre for Cyber Security. December 3, 2026 edition. § D.S, Scenario 2 and Additional Comment 8(a), pp. 227–230. Section last modified November 20."
+    },
+    {
+      "title": "Cryptographic Module Validation Program guide to validated modules",
+      "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules",
+      "referenceTitle": "Validated Modules",
+      "referenceDetails": "NIST, Cryptographic Module Validation Program. Updated December 4, 2026. Certificate detail and vendor verification guidance."
+    }
+  ],
+  "analysis": {
+    "judgment": "Use the negotiated group to identify the exchange to check. Ask which module and version handled it, then match the supplier’s answer to the validation entry and the hybrid service documented in the module’s Security Policy.",
+    "assumption": "A covered agency has chosen hybrid TLS for this gateway, and the supplier claims the deployed module provides the exchange in a FIPS 140-3 approved mode.",
+    "limits": "Two gateways can negotiate the same group using different modules. The sources give criteria for evaluating a supplier’s claim. Establishing how a particular gateway ran requires deployment evidence.",
+    "watch": "After a gateway update, compare the deployed module version and operating environment with the validation entry, even if the negotiated group stays the same.",
+    "citations": [
+      {
+        "after": "advances in AI models.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "risk and technical needs.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "post-quantum ML-KEM secret first.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "approved scheme’s secret first.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "this key combiner.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "each group’s secret order.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "its Security Policy for the hybrid service.",
+        "sources": [
+          4,
+          5
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "role": "editor",
+  "version": "1.1",
+  "agent": "/root/editor",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "editedAt": "2026-12-05T18:34:58Z",
+  "stage": "Revised after IETF and copy findings; frozen for all three reviewers.",
+  "diagnosis": "The accepted claim map identifies a dated technical explainer. The article explains how to examine a gateway supplier’s claim and cites no tested deployment. “Key judgment” overstated the kind of analysis, while “identify the exchange to check” repeated the headline and supplier instructions in the body. The revised finding uses a specific example of the gap between a component certificate and a validated hybrid service.",
+  "frame": "Technical explainer",
+  "revisionScope": "Set format to explainer and rewrote the finding, applicability, evidence limit and recheck trigger. Preserved body, sources, citations, headline, summary, explicit investigation and generation metadata. Regenerated the exact reader handoff with the explainer labels and production URL.",
+  "finding": "A certificate for P-256 key agreement covers the traditional part of a hybrid TLS exchange. The gateway’s module may still lack validation for the combined exchange with post-quantum ML-KEM.",
+  "sourceCheck": "Accepted F3–F5. RFC 10024 §§ 4.3 and 5 explains the order and expressly says all three groups can allow approved key derivation. CMVP D.S pp. 227–230 treats this combined exchange as a possible approved hybrid service subject to the module conditions. The Validated Modules guidance explains why a component algorithm certificate alone cannot establish product-to-module coverage. The P-256 certificate in the finding is an example, with no assertion about a deployed gateway.",
+  "frameCheck": "Read the full generated page and prompt together. The test case remains P-256 first. A real deployment would require a supplier’s module identification, version and documented hybrid service. Publication and generation timestamps belong to the accepted work; this note separately dates the edit.",
+  "base": {
+    "candidateSha256": "83205fde6e19e33296bef2debce662637e6652124cfe7fa7b3b9b65a2473e57a",
+    "handoffSha256": "05ac8347264fe5757d095f7288f0e5f1f1b99b60bbc2287867d6a803ae285d10"
+  },
+  "revision": {
+    "candidateSha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84",
+    "handoffSha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+  },
+  "priorFreeze": {
+    "candidateSha256": "fd50ccd7dde7f6df17f860c9b81e011ffa4c46c38178bd71b887e566ae2791e2",
+    "handoffSha256": "87033c21a1c7eb3af35fb63a930d3481174c5d624be56574d6078a749bd00521"
+  },
+  "priorPrecisionIssue": "The P-256 curve can also be used for signing. RFC 10024 § 4.3 specifies elliptic-curve key agreement in this hybrid group. The revised finding names that operation and specifies the distinction between validation of the component and validation of the combined service.",
+  "priorCopyIssue": "“June budget memo” could suggest a budget appropriations instrument. “June OMB migration memo” identifies both the issuing agency and the subject of M-26-15."
+}

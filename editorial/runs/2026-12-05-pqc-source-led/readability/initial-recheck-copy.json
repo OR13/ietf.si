@@ -1,0 +1,58 @@
+{
+  "role": "copy-critic",
+  "version": "1.4",
+  "agent": "/root/copy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Model alias and reasoning effort identified by the commissioning orchestrator. No immutable snapshot was exposed.",
+  "inputs": {
+    "candidateSha256": "57077c7b55b728f12c290165715c03a05e52d5f496447378949f2b71081e399a",
+    "handoffSha256": "3c535a211ba564da96369a08a0f8e5385b28fef812d9231d51fecd52edd85db4",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+  },
+  "disposition": "revise",
+  "coldRead": {
+    "covered": "The module-validation rules allow all three groups to qualify.",
+    "uncovered": "A buyer with a P-256 key-agreement certificate still needs evidence that the gateway’s module was validated to perform the combined exchange.",
+    "words": "“covers the traditional part” and “may still lack validation for the combined exchange”"
+  },
+  "checks": [
+    {
+      "check": "Actual assembled page in reading order",
+      "result": "Inspected the text and sequence in body.html, SHA-256 3ef149942de054c3f4b720b6db0b71852d230f1db302835099e4b8da50b29cd6. The headline poses the supplier problem, the deck establishes conditional eligibility, and the finding explains why a P-256 component certificate is insufficient. How it works adds the policy setting, differing protocol order and validation criteria, then identifies the certificate number and Security Policy to request. When to recheck contributes an update trigger and a version or operating-environment mismatch that could otherwise be missed. The references support the public account. A home or shared preview with the shortened deck still gives a qualified technical fact."
+    },
+    {
+      "check": "Comparison with previous explainer",
+      "result": "The old deck’s second sentence did part of the finding’s work and the old limit repeated the need to identify the deployed module. Both cuts work. The remaining prose preserves covered agencies’ discretion for non-national-security systems and the condition that a module claims the hybrid service. The reporting on the protocol and validation guidance remains present. The finding and body are byte-for-byte the same string values as in the earlier explainer."
+    },
+    {
+      "check": "Standalone plain-text handoff and edit test",
+      "result": "Read the actual copied prompt independently of the article. The scenario names the negotiated group and the approved-mode supplier claim, the question asks what would establish it, and Return separates the three requested results. In a scratch string, changed only the case line to “A preserved December 2026 gateway test negotiated X25519MLKEM768.” and only the second output bullet to “Give a two-column table matching each supplier record to the module-validation entry it supports.” Neither change required tracking down a repeated group or output request. The date change exposed the independent instruction to use the current edition (COPY-RD1). The missing-service question keeps the central evidence gap available to a reader with the page closed."
+    },
+    {
+      "check": "Research sources and locator",
+      "result": "The three prompt sources cover all three tasks. RFC 10024 §§ 4.3 and 5 establish the protocol and its informal account, CMVP implementation guidance D.S Scenario 2 and Additional Comment 8(a) give program criteria, and Validated Modules describes the supplier, module and version records. The December AI statement and June OMB memo support the article’s context and need no place in this narrower exercise. The § D.S locator is correct for the December 3 edition. The retained PDF records November 20 as the section modification date."
+    },
+    {
+      "check": "Forward test using an independent fictional records system",
+      "result": "The catalogue belongs in the deck as a source of discoverable titles. Keep the decisive inference once in the finding: a copying grant limited to the earlier research purpose does not authorize the new purpose. Cut the limit that merely repeats the catalogue-versus-permission contrast. If the grant for the new purpose has not been produced, that distinct evidence gap earns a sentence. Give the prompt one place to change the proposed use, and request the grant term that would establish whether copying for that use is authorized. The catalogue and the applicable grant have different jobs."
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-RD1",
+      "severity": "major",
+      "field": "prompt and final-handoff.txt, first Return bullet",
+      "passage": "Compare RFC 10024 § 5 with the current FIPS 140-3 implementation guidance (§ D.S) on the order of the two shared secrets.",
+      "finding": "The previous explainer asked for the applicable edition. “Current” introduces a different test. If a later reader assesses a December 2026 connection or an existing supplier record, guidance current on the research date may differ from the edition relevant to that claim. The source title dates one edition while its link serves a rolling PDF.",
+      "impact": "The same prompt may direct a researcher to assess a historical claim under a later rule. Replacing the scenario line alone in the edit test left a contradictory time instruction in a separate bullet.",
+      "evidence": "Original final-evidence.json, cmvp-ig, limits: the direct download and a search representation at the same URL returned different editions. Retained PDF title page and § D.S pp. 227–230 distinguish the compilation date, section modification date and example. The previous copied prompt asked for the applicable edition.",
+      "requestedFix": "Replace the first Return bullet with “Compare RFC 10024 § 5 with the secret-order rule in the guidance applicable to the module’s validation. Identify the edition you used.” Preserve § D.S as a locator for the listed December 3, 2026 source. If the edition applicable to the claim cannot be established, the existing instruction to flag unverified evidence covers that gap."
+    }
+  ],
+  "personaFeedback": {
+    "decision": "Keep the shorter page, the conditional deck, and the question-led editable handoff. Restore the applicable-edition check before binding it. The page needs no additional disclaimer or repeated limit."
+  }
+}

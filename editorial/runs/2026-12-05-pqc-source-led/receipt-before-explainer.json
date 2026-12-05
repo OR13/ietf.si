@@ -1,0 +1,222 @@
+{
+  "runId": "2026-12-05-pqc-source-led",
+  "articleId": "hybrid-tls-module-validation",
+  "articleURL": "https://ietf.si/2026-12/hybrid-tls-module-validation/",
+  "generatedAt": "2026-12-05T18:18:50Z",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "roles": [
+    {
+      "role": "author",
+      "version": "1.0",
+      "agent": "/root/source_author",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Role commission records the orchestrator-selected named model and effort. The runtime did not expose an immutable snapshot to this author.",
+      "report": {
+        "path": "author-report.json",
+        "sha256": "0ca84f6c6314baf70eb40e6d1d0c3443c7ae4d3a778f8e43da6d3ff4fd265a3a"
+      },
+      "persona": {
+        "path": "personas/author.md",
+        "sha256": "e7c39487db8c10eb0ebf324ccbde0a23ac1a981f294738decc716d98fe0b137b"
+      }
+    },
+    {
+      "role": "ietf-critic",
+      "version": "1.0",
+      "agent": "/root/ietf_critic",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Agent handle returned by the orchestrator. The coordinator reports that the model and reasoning effort were explicitly selected for this role. No immutable snapshot was exposed.",
+      "report": {
+        "path": "critic-ietf.json",
+        "sha256": "f56076e005f5a2cdffe987a1642fc4ac3dd7f21a69d0157a59d4732fc5087221"
+      },
+      "persona": {
+        "path": "personas/ietf-critic.md",
+        "sha256": "5c0aa5c82d6eb13ebf3ed0656548bb5d2beefa86f3b6511c4471ea3679759186"
+      }
+    },
+    {
+      "role": "policy-critic",
+      "version": "1.0",
+      "agent": "/root/policy_critic",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Named model and effort selected by the orchestration service for this independent role and supplied in the commission. The runtime did not expose an immutable snapshot.",
+      "report": {
+        "path": "critic-policy.json",
+        "sha256": "d38412cee2e3ab63cad1ffe7ef282884ecaff37001c78ec3e69d1af49f62aacd"
+      },
+      "persona": {
+        "path": "personas/policy-critic.md",
+        "sha256": "c0a75ff69bd0ce2e7e52ee68ac2ec8efb65c787d7fc49e6e401a2f17385a1af0"
+      }
+    },
+    {
+      "role": "copy-critic",
+      "version": "1.0",
+      "agent": "/root/copy_critic",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Model alias and reasoning effort reported by the commissioning orchestrator. No immutable snapshot was exposed.",
+      "report": {
+        "path": "critic-copy.json",
+        "sha256": "f2644bef744f39f8e8863ff92140fc0fbb7a3adfa91f47116fee9a45c996955e"
+      },
+      "persona": {
+        "path": "personas/copy-critic.md",
+        "sha256": "a93e5f28c835cb1bb4445cd0b22459a4ad49fc22a83ddbc0dc3234284fd915ba"
+      }
+    },
+    {
+      "role": "editor",
+      "version": "1.0",
+      "agent": "/root/editor",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "The orchestrator supplied the selected model alias and effort for this role and returned its agent handle. It exposed no immutable snapshot.",
+      "report": {
+        "path": "editor-adjudication.json",
+        "sha256": "57fb9eae4d21d7ef18758a1066d803a1a6dc27a850ad3b3aa2da143026cd2491"
+      },
+      "persona": {
+        "path": "personas/editor.md",
+        "sha256": "5aab724a3f3f74d1bc9c6caf21abee18381ece340dc8e946e5319dcc1752254b"
+      }
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "author-evidence.json",
+      "sha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a"
+    },
+    "claimMap": {
+      "path": "author-claims.json",
+      "sha256": "d08112f48d6952ee8fd4bc88c24cb367e68d3ba1e268dacb924fa4302790904e"
+    },
+    "reviewedCandidate": {
+      "path": "author-candidate.json",
+      "sha256": "abba6a742f316e90c0ed92e769c10a74c7fa66ffb11f03d69a902134e6fa6f3f"
+    },
+    "authorReport": {
+      "path": "author-report.json",
+      "sha256": "0ca84f6c6314baf70eb40e6d1d0c3443c7ae4d3a778f8e43da6d3ff4fd265a3a"
+    },
+    "adjudication": {
+      "path": "editor-adjudication.json",
+      "sha256": "57fb9eae4d21d7ef18758a1066d803a1a6dc27a850ad3b3aa2da143026cd2491"
+    },
+    "provisionalAdjudication": {
+      "path": "editor-adjudication-provisional.json",
+      "sha256": "d6f980e96c79863e55ba05e234fde5b7dee89b2b94f9cf0c1783654e6c648835"
+    },
+    "finalEvidence": {
+      "path": "final-evidence.json",
+      "sha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1"
+    },
+    "finalClaimMap": {
+      "path": "final-claims.json",
+      "sha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "83205fde6e19e33296bef2debce662637e6652124cfe7fa7b3b9b65a2473e57a"
+    },
+    "finalHandoff": {
+      "path": "final-handoff.txt",
+      "sha256": "05ac8347264fe5757d095f7288f0e5f1f1b99b60bbc2287867d6a803ae285d10"
+    },
+    "previousArticle": {
+      "path": "previous-article.json",
+      "sha256": "2d5d0f3e6c442c77fa9a6e50a05e49cb60c89a3d03045fdc59049144964d94f8"
+    },
+    "preflight": {
+      "path": "preflight.json",
+      "sha256": "c761871b27c5f324f2c8b49cbf11f5a830715f9a3827af36b5336e1263dc5ca2"
+    },
+    "supplementalEvidence": {
+      "path": "supplemental-cmvp.json",
+      "sha256": "ec6b6ceaeff4595b9cf1b968c5539ec075fa17f9ff4fc0f8e895825b98c19a1d"
+    },
+    "procedure": {
+      "path": "procedure.md",
+      "sha256": "ff336e56be338367357dff28314ec57269a5e3c377c8e11d739ea8c1a91aaca7"
+    },
+    "reviews": [
+      {
+        "path": "critic-ietf.json",
+        "sha256": "f56076e005f5a2cdffe987a1642fc4ac3dd7f21a69d0157a59d4732fc5087221"
+      },
+      {
+        "path": "critic-policy.json",
+        "sha256": "d38412cee2e3ab63cad1ffe7ef282884ecaff37001c78ec3e69d1af49f62aacd"
+      },
+      {
+        "path": "critic-copy.json",
+        "sha256": "f2644bef744f39f8e8863ff92140fc0fbb7a3adfa91f47116fee9a45c996955e"
+      }
+    ],
+    "rechecks": [
+      {
+        "path": "recheck-ietf.json",
+        "sha256": "19bfeeab494c4c6a0597e1b05d0675e74b5984d446681815270d08c3400aa2f8"
+      },
+      {
+        "path": "recheck-policy.json",
+        "sha256": "3bc8b4cca9d089fee095ee2539d23ad5949300d70590e39c6913815a7b14b9a1"
+      },
+      {
+        "path": "recheck-copy.json",
+        "sha256": "40a84d83be62dad3160eb35080fe0577aef5a38e2f9248e147b5b7b83eb1f25f"
+      }
+    ],
+    "personas": [
+      {
+        "path": "personas/author.md",
+        "sha256": "e7c39487db8c10eb0ebf324ccbde0a23ac1a981f294738decc716d98fe0b137b"
+      },
+      {
+        "path": "personas/ietf-critic.md",
+        "sha256": "5c0aa5c82d6eb13ebf3ed0656548bb5d2beefa86f3b6511c4471ea3679759186"
+      },
+      {
+        "path": "personas/policy-critic.md",
+        "sha256": "c0a75ff69bd0ce2e7e52ee68ac2ec8efb65c787d7fc49e6e401a2f17385a1af0"
+      },
+      {
+        "path": "personas/copy-critic.md",
+        "sha256": "a93e5f28c835cb1bb4445cd0b22459a4ad49fc22a83ddbc0dc3234284fd915ba"
+      },
+      {
+        "path": "personas/editor.md",
+        "sha256": "5aab724a3f3f74d1bc9c6caf21abee18381ece340dc8e946e5319dcc1752254b"
+      }
+    ]
+  },
+  "finalDecision": {
+    "agent": "/root/editor",
+    "candidateSha256": "83205fde6e19e33296bef2debce662637e6652124cfe7fa7b3b9b65a2473e57a",
+    "handoffSha256": "05ac8347264fe5757d095f7288f0e5f1f1b99b60bbc2287867d6a803ae285d10"
+  },
+  "limits": [
+    "All five editorial roles use separate agent contexts but the same selected model family; this is not independent human review or model diversity.",
+    "The orchestration selected gpt-6.2-astra with ultra reasoning. Immutable model snapshots were not exposed.",
+    "Original source bytes remain in the local ignored research cache. The archive includes URLs, editions and SHA-256 fingerprints, not full republished sources.",
+    "The article evaluates evidence needed for a supplier claim; no particular gateway was tested.",
+    "Scheduled collection remains collect-only. Local acceptance does not publish the site."
+  ],
+  "decisionAt": "2026-12-05T18:23:20Z"
+}

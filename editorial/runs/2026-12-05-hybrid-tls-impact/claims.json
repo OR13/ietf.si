@@ -1,0 +1,88 @@
+{
+  "asOf": "2026-12-05",
+  "authorRole": "author v2.0",
+  "affectedReaders": "Agency officials selecting early pilots among otherwise comparable priority services, and the network architects responsible for reporting what client connections actually negotiated.",
+  "facts": [
+    {
+      "claim": "The December 2 statement attributes accelerated migration efforts to advances in frontier models. It describes neither a new agency deadline nor an immediate and widespread threat to the cryptography discussed.",
+      "sources": [
+        "joint"
+      ],
+      "locator": "p. 1, Government-Industry Collaboration, last paragraph, and p. 2, Increased Coordination and Commitment, first paragraph.",
+      "boundary": "The offices report an assessment. The briefing attributes it and makes no claim of a current cryptographic break."
+    },
+    {
+      "claim": "OMB directs heads of executive departments and agencies to execute prioritized migration of cryptography in systems they own or operate and excludes national security systems. It requires support for TLS 1.3 or a successor as soon as practicable and by January 2, 2030.",
+      "sources": [
+        "omb"
+      ],
+      "locator": "Addressees and §1, final sentence, p. 1. §3.A, first paragraph, p. 2. Appendix A §4, first paragraph, printed appendix p. 3 (PDF p. 8).",
+      "boundary": "January 2 is the latest date for version support. The distinct §3.A objective is to mitigate as much quantum risk as feasible by December 31, 2030. It does not require every connection to use a particular hybrid group by either date."
+    },
+    {
+      "claim": "OMB asks agencies to prioritize high-impact systems, high-value assets and other high-risk systems. It identifies information that will remain mission-sensitive in 2030 as a factor in planning.",
+      "sources": [
+        "omb"
+      ],
+      "locator": "§3.C.2, Risk-Based Prioritization, including the final sub-bullet, printed p. 3.",
+      "boundary": "The longevity of the data is one consideration. OMB does not order agencies to rank pilot candidates on that basis alone."
+    },
+    {
+      "claim": "OMB recommends that plans focus on pilots and early migrations in 2027–28.",
+      "sources": [
+        "omb"
+      ],
+      "locator": "§3.D, Plan Submission, Phase 2, printed p. 4.",
+      "boundary": "A planning phase does not establish that any specific pilot was funded, initiated, or completed."
+    },
+    {
+      "claim": "A powerful enough quantum computer could compromise conventional public-key protection. The IETF standard specifies three TLS 1.3 hybrid groups for which the jointly derived secret includes both ephemeral elliptic-curve and ML-KEM secrets.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "locator": "OMB §2, printed p. 2, and Appendix A §§2–4, printed appendix pp. 2–3. RFC 10024 §§1–2, 4.1–4.3 and 6, particularly the paragraph on recovery of elliptic-curve ephemeral scalars by a passive observer with a cryptographically relevant quantum computer.",
+      "boundary": "This concerns full handshakes using these forms of key establishment, with correctly implemented cryptography. The document makes no assurance about other ways of compromising a connection, endpoint, or stored record."
+    }
+  ],
+  "inferences": [
+    {
+      "claim": "The version-support milestone can be met while some connections still rely entirely on traditional key exchange.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "dependency": "OMB Appendix A §§3–4 makes hybrid architecture discretionary and requires version support. RFC 10024 §§1–2 and 4 specify negotiable hybrid groups.",
+      "alternative": "A service may already require a hybrid group. Neither its configuration nor any deployment was inspected."
+    },
+    {
+      "claim": "An agency upgrade cannot retrospectively protect a copy of a conventional elliptic-curve exchange that an observer captured before the upgrade.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "dependency": "OMB §2 and RFC 10024 §6 describe the conditional future decryption or scalar recovery. The inference assumes the adversary retained sufficient traffic from a session whose key establishment relied solely on traditional elliptic-curve exchange.",
+      "boundary": "No assertion that anyone collected an actual federal session or has the necessary quantum capability."
+    },
+    {
+      "claim": "The observed group in a full handshake distinguishes sessions that negotiated hybrid protection from those that used conventional exchange.",
+      "sources": [
+        "rfc10024"
+      ],
+      "dependency": "RFC 10024 §§2 and 4.1–4.3 fix the negotiated groups and how implementations derive the shared secret. This observation describes protocol selection, not module validation.",
+      "boundary": "The sample covers observed full handshakes only. A service configuration, a sample of clients, or the result of a single handshake cannot establish coverage for every connection."
+    }
+  ],
+  "recommendations": [
+    {
+      "claim": "Favor the service with longer confidentiality needs when two priority services are otherwise similarly situated for a pilot. Compare the groups chosen on observed connections to report hybrid usage.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "locator": "OMB §3.C.2 and §3.D Phase 2. RFC 10024 §§2, 4 and 6.",
+      "boundary": "This tie-breaker and measure are editorial judgments. OMB requires risk-based prioritization. Client access, the volume of vulnerable traffic, readiness, or differences in the missions could change the ranking."
+    }
+  ],
+  "openQuestion": "How many current clients of a particular priority service could still connect if its operators required hybrid exchange? Establishing this requires service-specific aggregate handshake data and compatibility tests."
+}

@@ -1,0 +1,52 @@
+{
+  "role": "editor",
+  "version": "1.4",
+  "agent": "/root/editor",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "editedAt": "2026-12-05T18:45:27Z",
+  "stage": "Proposed copy and layout revision, frozen for focused copy review.",
+  "fieldDecisions": {
+    "title": "Retain the how-to headline. It names the reader’s decision without naming the answer.",
+    "summary": "Keep only group eligibility and identify FIPS 140-3. The former second sentence anticipated the finding and repeated the assessment’s supplier check. The new deck gives the card enough scope to stand on its own.",
+    "findingAndBody": "Preserve the reader-approved P-256 key-agreement example and the entire 148-word assessment, including the agency scope, supplier instructions and all citation anchors.",
+    "assumptionAndLimits": "Remove the two separate panels. The assessment already identifies covered agencies, optional hybrid use and the national security exception. The finding says the module may lack validation and the assessment requires evidence of the deployed module and hybrid service. These passages preserve the actual uncertainty.",
+    "watch": "Retain one deployment caveat. An update can change the module version or operating environment with the negotiated group held fixed, so an earlier validation comparison can need repeating.",
+    "prompt": "Begin with the test connection and explicitly hypothetical supplier claim, followed by one question and three separable requested outputs. The task can be edited without rewriting an article recap. It names the expected operation and two authorities and asks what an absent service record leaves unresolved.",
+    "references": "Retain all five original article references. Use only RFC 10024, the current program guidance, and the Validated Modules guide in the follow-up. The question concerns protocol behavior and supplier evidence. The White House and OMB documents support the article’s policy context and remain available at the canonical article URL."
+  },
+  "evidence": "Unchanged claims F2–F5. Checked CMVP D.S p. 230 Additional Comment 8(a) on eligibility for the three RFC groups, and the Validated Modules vendor-verification paragraph on versions and operating environments. This edit introduces no supplier, test or compliance result.",
+  "checks": [
+    "Compared article title, finding, body, citation anchors, source records, dates, model and canonical path with the accepted explainer. Generated the card, article and canonical reader prompt. The page renders the update note and all five references. The editable default contains the three sources required by the test case.",
+    "Read the detached prompt as a reader changing the negotiated group. Scenario, question, and the three requested outputs are separate editing targets. Article evidence date and canonical URL remain available for context."
+  ],
+  "wordCounts": {
+    "previousDeck": 32,
+    "deck": 19,
+    "previousSupplementaryText": 77,
+    "supplementaryText": 24,
+    "previousHandoff": 345,
+    "handoff": 148
+  },
+  "inputs": {
+    "candidate": {
+      "path": "final-candidate.json",
+      "sha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84"
+    },
+    "handoff": {
+      "path": "final-handoff.txt",
+      "sha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+    }
+  },
+  "outputs": {
+    "candidate": {
+      "path": "final-candidate.json",
+      "sha256": "57077c7b55b728f12c290165715c03a05e52d5f496447378949f2b71081e399a"
+    },
+    "handoff": {
+      "path": "final-handoff.txt",
+      "sha256": "3c535a211ba564da96369a08a0f8e5385b28fef812d9231d51fecd52edd85db4"
+    }
+  }
+}

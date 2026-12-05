@@ -1,0 +1,83 @@
+{
+  "asOf": "2026-12-05",
+  "windowStart": "2026-11-22",
+  "windowEnd": "2026-12-05",
+  "question": "What do the primary records establish about current federal migration to post-quantum cryptography and IETF work on TLS? Whose decisions or interests are affected, and how?",
+  "sources": [
+    {
+      "id": "joint",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "version": "December 2, 2026 joint statement",
+      "issuer": "Office of the National Cyber Director, National Security Agency, and Cybersecurity and Infrastructure Security Agency",
+      "published": "2026-12-02",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "sha256": "c86f37b10ca9c821de6167155619e20656e21c3e1a5d88727f3f3c087f58ffe2",
+      "representation": "PDF, two pages.",
+      "status": "Dated joint public statement. Its discussion of acceleration and threats is an assessment by the three issuing offices.",
+      "locators": [
+        {
+          "locator": "p. 1, Government-Industry Collaboration, final paragraph, and p. 2, Increased Coordination and Commitment, opening paragraph.",
+          "passage": "The offices connected advances in models to the administration’s accelerated migration effort and judged that those advances presented no immediate and widespread threat to the cryptography they discussed."
+        }
+      ],
+      "limits": "No new requirement or timetable appears in these passages."
+    },
+    {
+      "id": "omb",
+      "title": "Execution of the Migration to Post-Quantum Cryptography",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "version": "OMB Memorandum M-26-15, June 24, 2026",
+      "issuer": "Office of Management and Budget",
+      "published": "2026-06-24",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "sha256": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c",
+      "representation": "PDF, eleven pages.",
+      "status": "OMB executive-branch memorandum, addressed to heads of executive departments and agencies. Policy critic checked official listing and looked for subsequent amendment or rescission.",
+      "locators": [
+        {
+          "locator": "Addressees, § 1, § 3.A, and Appendix A §§ 3–4 (printed appendix pp. 2–3).",
+          "passage": "Covered agencies undertake prioritized migration for their systems. National security systems are excluded. Agencies may select a hybrid architecture according to risk and technical needs. The memo also describes how the two secrets feed key derivation in TLS 1.3."
+        },
+        {
+          "locator": "§ 2, printed p. 2; § 3.C.2, printed p. 3; § 3.D, printed pp. 4–5.",
+          "passage": "The memo identifies the risk of traffic being collected now for later decryption and directs agencies to prioritize systems by risk. Agencies should include systems or components holding data expected to remain mission-sensitive in 2030. The recommended planning phases include pilots in 2027–28 and prioritized key-establishment migration in 2028–30."
+        },
+        {
+          "locator": "Appendix A §§ 3–4, printed appendix pp. 2–3 (PDF pp. 7–8).",
+          "passage": "Agencies must support TLS 1.3 or a successor as soon as practicable and no later than January 2, 2030. Hybrid architectures are a choice based on risk and technical requirements. For hybrid TLS, the client and server negotiate support and derive traffic keys from the combined secrets."
+        }
+      ],
+      "limits": "Agency discretion concerns hybrid architecture. The memo does not direct an agency to deploy a specific hybrid group or validate a specific gateway."
+    },
+    {
+      "id": "rfc10024",
+      "title": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "version": "RFC 10024, August 2026",
+      "issuer": "IETF, TLS working group; RFC Editor",
+      "published": "2026-08",
+      "retrievedAt": "2026-12-05T18:08:01Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "sha256": "844c9bcb3bb43926ef408d3747fe614f9bf3a720d9e4c81a5e07d97cc5fbfd73",
+      "representation": "RFC Editor archival HTML.",
+      "status": "IETF-stream Standards Track RFC at Proposed Standard maturity. Editor independently checked the RFC Editor information page on December 5, 2026.",
+      "locators": [
+        {
+          "locator": "Title/status block, §§ 2, 4.1–4.3 and 5, especially the first bullet.",
+          "passage": "The three groups concatenate traditional ECDHE and post-quantum ML-KEM secrets in fixed group-specific order. The X25519 group puts the ML-KEM secret first and the P-256/P-384 groups put the traditional secret first. Section 5 gives the authors’ informal reading of the federal key-derivation guidance available to them."
+        },
+        {
+          "locator": "RFC 10024 §§ 1–2, 4.3 and 6, Introduction, Motivation, Shared Secret and Security Considerations.",
+          "passage": "The RFC describes combining ML-KEM and ECDHE to protect against passive observation even if a future computer can recover the elliptic-curve secret. The negotiated group identifies which key exchange the endpoints selected."
+        }
+      ],
+      "limits": "The RFC specifies a protocol. Its separate account of federal validation conditions must be checked against the validation program’s own guidance."
+    }
+  ]
+}

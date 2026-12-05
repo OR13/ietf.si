@@ -1,0 +1,131 @@
+{
+  "role": "editor",
+  "version": "1.3",
+  "agent": "/root/editor",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Existing editorial agent resumed with the orchestrator-selected variant and effort. The editor used the current v1.3 card for this decision. No immutable snapshot was exposed.",
+  "persona": {
+    "path": "skills/ops/ietf-si-ops-briefing/references/editor.md",
+    "sha256": "abed109c6e9c6b34b8bb4f8745a4504de67472bfe111b30232b3d10a9e9f3e92"
+  },
+  "runId": "2026-12-05-pqc-source-led",
+  "disposition": "accept",
+  "decisionAt": "2026-12-05T18:37:10Z",
+  "decision": "Accept the technical explainer and its complete reader handoff. The preceding technical claim and the five-source basis carry forward. The revised finding distinguishes the scope of a P-256 key-agreement certificate from the validation still needed for a hybrid service on the deployed module.",
+  "frameTest": "The sources establish protocol behavior, module-validation conditions and an agency’s procurement question. They supply no observed gateway outcome, estimated likelihood, or forecast. “Technical explainer”, “Finding”, “How it works”, “Applies to”, “Evidence limits” and “When to recheck” therefore describe the available analysis. The copied prompt also labels it a finding and asks the reader to test a hypothetical.",
+  "readerTest": "The headline promises a supplier check. The summary establishes conditional eligibility for the three groups and the need for deployment evidence. The finding adds a decision the reader can make on receiving a particular document: a P-256 key-agreement certificate covers the traditional component while leaving validation of the combined service open.",
+  "sourceTest": "RFC 10024 §§ 2 and 4.3 specify P-256 ECDHE and ML-KEM in the example. Both the RFC’s informal § 5 and the CMVP D.S Additional Comment 8(a) allow all three groups to qualify. The current program guidance still requires a module meeting the conditions for the combined service. D.S pp. 227–230 and the Validated Modules certificate and vendor-verification passages support the finding. A P-256 signing certificate would give no evidence about this key-agreement component. The revised language names the relevant operation.",
+  "issues": [
+    {
+      "id": "IETF-J1",
+      "disposition": "resolved",
+      "field": "analysis.judgment and Finding in handoff",
+      "result": "A certificate for P-256 key agreement covers the traditional part of a hybrid TLS exchange. The gateway’s module may still lack validation for the combined exchange with post-quantum ML-KEM.",
+      "reason": "Naming key agreement confines the certificate example to the ECDHE operation in this RFC group. Signing on the same curve is a different operation. The IETF critic accepted the revised wording."
+    },
+    {
+      "id": "COPY-J1",
+      "disposition": "resolved",
+      "field": "analysis.judgment and Finding in handoff",
+      "result": "A certificate for P-256 key agreement covers the traditional part of a hybrid TLS exchange.",
+      "reason": "The term now identifies both the operation and its limited evidentiary coverage. The copy critic confirmed that this adds information to the headline and summary."
+    },
+    {
+      "id": "COPY-J2",
+      "disposition": "resolved",
+      "field": "analysis.assumption and Applies to in handoff",
+      "result": "Agencies covered by the June OMB migration memo that have chosen hybrid TLS and need to verify a supplier’s claim that the gateway runs it in a FIPS 140-3 approved mode.",
+      "reason": "The issuer and migration subject now identify OMB M-26-15 even when the handoff is copied separately. The covered-agency and hybrid-choice conditions remain explicit."
+    }
+  ],
+  "presentationChecks": [
+    "Compared the complete render with the frozen input and read the detached handoff. Its five URLs, P-256-first example, module evidence request and missing-service question match the underlying finding. Regenerating the prompt against the production base produced the exact stored UTF-8 bytes including the final LF.",
+    "Compared all fields with the previously accepted article. Only the format and four analytical fields changed. The seven adjacent citations still point to the same passages supporting the unchanged 148-word body. Original generation metadata is intact."
+  ],
+  "artifacts": {
+    "supersededExplainerCandidate": {
+      "path": "initial-final-candidate.json",
+      "sha256": "fd50ccd7dde7f6df17f860c9b81e011ffa4c46c38178bd71b887e566ae2791e2"
+    },
+    "supersededExplainerHandoff": {
+      "path": "initial-final-handoff.txt",
+      "sha256": "87033c21a1c7eb3af35fb63a930d3481174c5d624be56574d6078a749bd00521"
+    },
+    "initialEditorNote": {
+      "path": "initial-editor-note.json",
+      "sha256": "ee95af978234171308cb1788a53998720b46b3bb55e2de89056f4323e95c049b"
+    },
+    "initialFocusedReports": [
+      {
+        "path": "initial-recheck-ietf.json",
+        "sha256": "45a4378bf9ba1d8973cc135c7dfa483c1f8319f9fdeccf8f7d071a07fe12b7ee"
+      },
+      {
+        "path": "initial-recheck-copy.json",
+        "sha256": "7621375071b8106caeefff6713960fede058c947f1de3ef6a458c6d9c32c5bc0"
+      }
+    ],
+    "editNote": {
+      "path": "editor-note.json",
+      "sha256": "bdf7e952ec73c20fb7969353c63f0dce00bba3c16a3e7844a6c187f5f99b1e5c"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84"
+    },
+    "finalHandoff": {
+      "path": "final-handoff.txt",
+      "sha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+    }
+  },
+  "commonEvidence": {
+    "location": "Original generation run directory",
+    "evidence": {
+      "path": "final-evidence.json",
+      "sha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1"
+    },
+    "claimMap": {
+      "path": "final-claims.json",
+      "sha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+    }
+  },
+  "rechecks": [
+    {
+      "path": "recheck-ietf.json",
+      "sha256": "7ea2d638dfc1d7d7ea179685f899e19bbcc6e34d3216d794350338b946673b31",
+      "role": "ietf-critic",
+      "version": "1.0",
+      "agent": "/root/ietf_critic",
+      "disposition": "accept"
+    },
+    {
+      "path": "recheck-policy.json",
+      "sha256": "cf9b5a5bcc47279bb404bdaef5c3f12e2271dc69e4b755e8a880cbb0b3b9228d",
+      "role": "policy-critic",
+      "version": "1.0",
+      "agent": "/root/policy_critic",
+      "disposition": "accept"
+    },
+    {
+      "path": "recheck-copy.json",
+      "sha256": "d1850ecdff9bab1ac5079d9ddd1ff1ffcb6ad2e1d20d921515f539f2bef034ba",
+      "role": "copy-critic",
+      "version": "1.2",
+      "agent": "/root/copy_critic",
+      "disposition": "accept"
+    }
+  ],
+  "limits": [
+    "The P-256 example is hypothetical. Identifying the module, version, mode, operating environment and covered service for an actual gateway requires supplier and deployment evidence.",
+    "The five primary sources were checked as of December 5, 2026. This machine editorial decision concerns the explainer and its prompt."
+  ],
+  "finalDecision": {
+    "decisionAt": "2026-12-05T18:37:10Z",
+    "disposition": "accept",
+    "editor": "/root/editor",
+    "candidateSha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84",
+    "handoffSha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+  }
+}

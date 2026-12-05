@@ -10,3 +10,7 @@
 - [Three agent briefings after IETF 127](ietf-127-briefing-strategy.md) — Policy-first framing, meeting evidence, draft inventory and publication checks.
 
 - [Clear language and rigorous analysis](editorial-positioning.md) — Expert-audience voice, Ground News positioning research, and content-generation standards.
+
+- [Intelligence analytic standards and briefing design](intelligence-briefing-standards.md) — Public ICD 203, ICD 206 and ICS 206-01 references, source locators, and our independent full-page adaptation.
+- [Generating model provenance](model-provenance.md)
+- [Source-led briefings and independent agent review](briefing-review-system.md) — Versioned author, three critics, final editor, source isolation and exact review binding.

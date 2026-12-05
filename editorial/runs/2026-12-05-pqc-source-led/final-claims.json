@@ -1,0 +1,57 @@
+{
+  "frame": "Dated explainer for a federal agency reviewing a gateway supplier’s claim that its hybrid TLS key exchange runs as an approved service under FIPS 140-3.",
+  "readerDecision": "Which evidence would connect the group negotiated on a test connection to a validated hybrid service on the deployed gateway?",
+  "finding": "The protocol fixes a secret order for each group. The module-validation program allows the relevant combiner to use either order across group definitions. It requires an approved ML-KEM, an approved combiner and module control of the supported sets and their sequencing. Establishing a supplier’s claim requires matching the group and deployment to the module’s validation record and hybrid service.",
+  "changeFromAuthor": "Retain A1, narrow A2 to the addressed agencies, retain the protocol component of A3–A4, and retire the certification inference in A4–A6. The author’s first-secret test would misdirect a reviewer of the P-256-first construction. The module-level check rests on D.S and the program’s Validated Modules documentation.",
+  "claims": [
+    {
+      "id": "F1",
+      "type": "attributed source fact",
+      "fields": ["body opening"],
+      "sources": ["joint"],
+      "locator": "December 2 statement pp. 1–2, especially Increased Coordination and Commitment, first paragraph.",
+      "claim": "The three issuing offices linked advances in models with acceleration of the administration’s post-quantum migration effort.",
+      "limit": "They assessed that recent advances did not present an immediate and widespread threat to the cryptography discussed. The article makes no independent claim about speed, threat or a new deadline."
+    },
+    {
+      "id": "F2",
+      "type": "source fact",
+      "fields": ["body second sentence", "assumption"],
+      "sources": ["omb"],
+      "locator": "M-26-15, addressees, § 1, § 3.A and Appendix A §§ 3–4.",
+      "claim": "OMB’s June instructions address executive departments and agencies. Covered agencies may choose hybrid architectures for non-national-security systems according to risk and technical requirements.",
+      "limit": "Discretion concerns the architecture. OMB separately requires prioritized agency migration. The choice and supplier claim in the assumption are hypothetical."
+    },
+    {
+      "id": "F3",
+      "type": "source fact",
+      "fields": ["summary", "body third through fifth sentences", "prompt", "reference 3"],
+      "sources": ["rfc10024"],
+      "locator": "RFC 10024, IETF stream, Standards Track Proposed Standard, §§ 2, 4.1–4.3. RFC Editor information page used to verify maturity.",
+      "claim": "The three named TLS 1.3 groups concatenate ML-KEM with a traditional ECDHE shared secret. SecP256r1MLKEM768 puts ECDHE first. X25519MLKEM768 puts ML-KEM first. The negotiated group identifies which combination a completed test exchange used.",
+      "limit": "TLS peers exchange public key-share material and compute the component secrets locally. Identifying the group does not require capturing the secrets, and the group does not identify the supplier’s module."
+    },
+    {
+      "id": "F4",
+      "type": "source comparison",
+      "fields": ["summary", "body discussion of the RFC’s informal account, the former rule and module requirements", "prompt"],
+      "sources": ["rfc10024", "cmvp-ig"],
+      "locator": "RFC 10024 § 5 opening and first bullet versus FIPS 140-3 IG, December 3 edition, § D.S Scenario 2 pp. 227–228, Approved Key Combiner item 1 p. 228, and Additional Comment 8(a) p. 230.",
+      "claim": "The RFC’s informal discussion describes an approved-first rule. The program’s guidance calls that a previous rule for the SP 800-56C combiner and includes the TLS 1.3 KDF in this route. Its criteria allow the three RFC groups to qualify, subject to Scenario 2. The module implements approved ML-KEM, another component and an approved combiner, enforces available group choices, and controls each group’s sequencing.",
+      "limit": "Individual groups still prescribe their own order. A different combiner can have different conditions. Eligibility under this guidance does not establish validation of a deployment. December 3 identifies the edition. D.S is dated November 20 and the text does not establish when the approved-first condition first ceased to apply."
+    },
+    {
+      "id": "F5",
+      "type": "inference and practical recommendation",
+      "fields": ["title", "summary", "body final sentence", "judgment", "limits", "watch", "prompt"],
+      "sources": ["rfc10024", "cmvp-ig", "cmvp-search"],
+      "locator": "RFC 10024 §§ 4.1–4.3. IG D.S Scenario 2 pp. 227–229 and Additional Comment 8(a) p. 230. Validated Modules, Certificate Detail and final vendor-verification paragraphs.",
+      "claim": "Ask the supplier which module and version provided the negotiated hybrid service. Use the certificate number to find its validation entry and Security Policy, establish which hybrid service and group are covered, and compare the documented deployment conditions with the gateway. A change in implementation can affect that comparison even if the negotiated group remains the same.",
+      "reason": "The program issues validation certificates for modules, documents versions and applicable operating environments, and recommends comparing vendor evidence with the validation entry. D.S records the module-level Scenario 2 claim as KEM-Hybrid or KEM-Hybrid-Full in the Security Policy. One handshake identifies the group but cannot establish the module’s identity, version, operating mode or claimed service.",
+      "limit": "This is the article’s proposed test for an agency that chose hybrid TLS and is evaluating a supplier’s approved-mode claim. The sources provide no deployment records, agency decision or particular module certificate. An undocumented service would leave the claim unverified."
+    }
+  ],
+  "relationship": "The validation guidance explicitly identifies RFC 10024 and its three groups. The OMB memo describes optional hybrid architectures and TLS 1.3. Using a test handshake and checking a gateway supplier’s module evidence is an applied inference. The December joint statement supplies the dated policy context.",
+  "investigation": "Test the P-256-first group as the strongest counterexample to the initial article. Compare the program’s applicable edition and the actual deployed module’s Security Policy and validation entry with the supplier’s report of the module, version, group and mode. A mismatch or a missing service claim leaves the deployment claim unverified.",
+  "scopeChoice": "The final editorial context has five primary records. The executive order and composite signature draft from the initial packet were excluded when the briefing narrowed to hybrid key establishment. The two replacement CMVP sources resolve the criteria and the program’s documented module verification procedure."
+}

@@ -1,0 +1,40 @@
+{
+  "role": "policy-critic",
+  "version": "1.0",
+  "agent": "/root/policy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Independent policy critic resumed under the original orchestration selection. Immutable model snapshot unavailable.",
+  "reviewType": "focused recheck of explanatory framing and handoff",
+  "inputs": {
+    "candidateSha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84",
+    "handoffSha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+  },
+  "disposition": "accept",
+  "centralClaimTested": {
+    "claim": "An agency evaluating a supplier’s P-256/ML-KEM example needs module-level evidence of the hybrid service even when an algorithm certificate covers the P-256 key agreement implementation.",
+    "result": "Supported. The finding concerns the subject covered by a component certificate. The evidence limits and reader question correctly require deployment records to establish which implementation the gateway used for a particular connection. A possible gap in a supplier’s proof remains a hypothetical, not an assertion about a specific module."
+  },
+  "checks": [
+    {
+      "source": "Exact candidate, archived evidence and claim map, and generated handoff",
+      "method": "Verified all four SHA-256 values, compared the candidate with the previous accepted version, read the complete revised candidate and handoff, and regenerated researchPrompt against the production base URL. The regenerated handoff with trailing LF matched the supplied bytes.",
+      "result": "The revisions affect the four analytical fields and explainer format. The substantive body, citations, references and research question are intact. The P-256 component example illustrates the documented distinction in F4 and F5."
+    },
+    {
+      "source": "rfc10024 §§ 4.3, 5; cmvp-ig, December 3 edition, D.S pp. 227–230; cmvp-search, Certificate Detail and final vendor-verification paragraphs",
+      "method": "Reopened the retained RFC HTML, directly downloaded implementation guidance and NIST Validated Modules HTML. Checked D.S Scenario 2 requirements, its component and combiner testing passages, Additional Comment 8(a), and the CMVP explanation of algorithm certificates, module certificates, vendors, versions and operating environments.",
+      "result": "SecP256r1MLKEM768 uses P-256 ECDHE for its traditional component. A P-256 key agreement certificate concerns that implementation. Validation of a module’s combined service has additional conditions, including approved ML-KEM, an approved combiner and enforced group sequencing. The body and handoff preserve the distinction. The update check directs the reader back to the module version and operating environment."
+    },
+    {
+      "source": "omb, M-26-15 § 1, § 3.A and Appendix A § 3; unchanged opening and policy scope",
+      "method": "Reopened the memo’s explicit national-security-system exception, covered agency system language and provision on choosing hybrid architectures, then read the new scope field alongside the retained body and supplier-claim assumption in the handoff.",
+      "result": "The scope identifies covered agencies choosing hybrid TLS and evaluating a supplier representation. The body accurately states the exclusion. The explainer creates no assertion of a procurement mandate, a real gateway’s approval or a revised December deadline. No new source-access failures occurred in this recheck."
+    }
+  ],
+  "issues": [],
+  "personaFeedback": []
+}

@@ -1,0 +1,81 @@
+{
+  "urlMonth": "2026-12",
+  "slug": "hybrid-tls-key-derivation-certification",
+  "asOf": "2026-12-05",
+  "generationModel": "GPT-6.2 Astra",
+  "generationModelId": "gpt-6.2-astra",
+  "generationModelPrecision": "variant",
+  "generationReasoningEffort": "ultra",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-pqc-source-led",
+  "generatedAt": "2026-12-05T18:12:02Z",
+  "publishedAt": null,
+  "title": "Which half of a hybrid TLS key exchange needs certification?",
+  "summary": "For federal key derivation, the order of the two shared secrets determines which implementation’s certification a reviewer should check.",
+  "body": "On December 2, US cybersecurity officials reported that the administration had accelerated its post-quantum migration effort. For federal systems outside the national security category, the Office of Management and Budget lets agencies choose hybrid cryptography based on risk and technical needs. The IETF’s August standard, RFC 10024, specifies three ways for a Transport Layer Security (TLS) 1.3 client and server to combine post-quantum and traditional shared secrets to derive traffic keys. For federally approved key derivation, the RFC says the first secret must come from an approved scheme with a certified implementation. X25519MLKEM768 puts the post-quantum algorithm, ML-KEM, first. The P-256 and P-384 groups put traditional elliptic-curve key agreement first. An agency reviewing a gateway should ask its supplier to show which group a test connection negotiated and which certified implementation produced the first secret.",
+  "prompt": "For a federal gateway that supports both X25519MLKEM768 and SecP256r1MLKEM768, how would you match the negotiated group to certification evidence for key derivation? Identify what the handshake reveals, what evidence the supplier would need to provide, and what would change your assessment.",
+  "tags": [
+    "ietf:tls",
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "title": "Joint statement on cryptographic and cybersecurity capabilities",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "referenceTitle": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "referenceDetails": "Office of the National Cyber Director, National Security Agency, and Cybersecurity and Infrastructure Security Agency. Joint statement, December 2, 2026, pp. 1–2."
+    },
+    {
+      "title": "Office of Management and Budget Memorandum M-26-15",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "referenceTitle": "Execution of the Migration to Post-Quantum Cryptography",
+      "referenceDetails": "Office of Management and Budget. M-26-15, June 24, 2026, §§ 1 and 3.C.4 and Appendix A §§ 3–4."
+    },
+    {
+      "title": "RFC 10024 on hybrid key agreement for TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "referenceTitle": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "referenceDetails": "IETF Standards Track RFC, August 2026, §§ 2, 4.1–4.3 and 5."
+    }
+  ],
+  "analysis": {
+    "judgment": "An agency migration lead can use the group negotiated on a test connection to identify which implementation certificate to ask a gateway supplier for.",
+    "assumption": "The agency has chosen a hybrid exchange for the service and is assessing key derivation under the federal standards discussed in RFC 10024.",
+    "limits": "Section 5 gives the RFC authors’ informal reading of federal standards. Establishing the validation status of a particular product requires evidence about the implementation used.",
+    "watch": "If a gateway update changes the negotiated group, check whether a different implementation now produces the first secret and whether its certificate covers the deployed version.",
+    "citations": [
+      {
+        "after": "migration effort.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "technical needs.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "derive traffic keys.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "after": "elliptic-curve key agreement first.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "produced the first secret.",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}

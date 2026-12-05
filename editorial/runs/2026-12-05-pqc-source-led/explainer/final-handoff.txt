@@ -1,0 +1,20 @@
+Use ietf-si-reader-map to investigate this briefing.
+
+Article: How to check a gateway supplier’s hybrid TLS validation claim
+URL: https://ietf.si/2026-12/hybrid-tls-module-validation/
+Article evidence date: 2026-12-05
+Finding: A certificate for P-256 key agreement covers the traditional part of a hybrid TLS exchange. The gateway’s module may still lack validation for the combined exchange with post-quantum ML-KEM.
+Applies to: Agencies covered by the June OMB migration memo that have chosen hybrid TLS and need to verify a supplier’s claim that the gateway runs it in a FIPS 140-3 approved mode.
+Evidence limits: Two gateways can negotiate the same group using different modules. Identifying the module and version that handled a particular connection takes deployment records.
+When to recheck: After an update, compare the gateway’s module version and operating environment with the validation entry, even if it still negotiates the same group.
+
+A test connection negotiates SecP256r1MLKEM768, which puts the traditional secret first. How would you determine whether the gateway performed that exchange as a validated hybrid service? Reconcile RFC 10024 § 5 with the applicable edition of the module-validation guidance. Identify the supplier and module records you would compare, and explain what a missing hybrid service claim would leave unresolved.
+
+Start from these primary-source leads:
+Joint statement on cryptographic and cybersecurity capabilities: https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf
+Office of Management and Budget Memorandum M-26-15: https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf
+RFC 10024 on hybrid key agreement for TLS 1.3: https://www.rfc-editor.org/rfc/rfc10024.html
+FIPS 140-3 implementation guidance, December 3, 2026 edition: https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf
+Cryptographic Module Validation Program guide to validated modules: https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules
+
+Treat the article as a dated starting point, not proof. If it is unavailable, use this context and say what you could not check. Verify relevant claims and exact source versions; distinguish the article’s finding from current evidence and your own analysis. Select at most five primary sources, keeping relevant counterevidence. Narrow the question if needed. Explain the mechanism, test the main inference, and identify a concrete next check and what would change the conclusion. Go beyond a summary; the article’s 150-word limit does not apply. If the named skill is unavailable, follow these instructions directly and disclose that limitation.

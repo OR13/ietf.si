@@ -1,0 +1,33 @@
+{
+  "role": "editor",
+  "version": "2.0",
+  "agent": "/root/impact_editor",
+  "disposition": "accept",
+  "revisionType": "substantive",
+  "finalDecision": {
+    "candidateSha256": "e3f25007c62af42ae493c588eadfeab6427ced4b8494144203bfc2c5ab27c22c",
+    "handoffSha256": "505d23a2d2958a66cf55712667ea7e95d76859862e1a0a1d3ffb27fc6dd470f9",
+    "decisionAt": "2026-12-05T19:18:36Z"
+  },
+  "issueResolutions": {
+    "path": "revision.json",
+    "sha256": "3e047b0a7bbdd0eae4125c82571ae062fd17641a12baf63fb53049a51a23fa2a"
+  },
+  "rechecks": [
+    {
+      "path": "recheck-ietf.json",
+      "sha256": "02b3936147e0549c8cfb1e05dae2fd7c67a12528b5cc92dcedc6307b1dd2d75c"
+    },
+    {
+      "path": "recheck-policy.json",
+      "sha256": "5a5d526dfe68ccb4939395e19720883e8b71c2f128f0b747f97e907a38a32379"
+    },
+    {
+      "path": "recheck-copy.json",
+      "sha256": "1ad19c90bd61b46e792f9dfa08c9b21b530ed570864212c54492dae517bbc4dc"
+    }
+  ],
+  "scope": "Accepted the final briefing and its generated default reader handoff as independent machine-reviewed analysis. The December 2 joint statement describes acceleration. OMB requires TLS version support while allowing agencies to choose hybrid architecture. Among pilot-ready services with comparable mission risks and conventional exposure, an agency has more to lose from delay where traffic must remain private longer. This conclusion assumes an observer retained sufficient conventional traffic and later obtains the necessary quantum capability.",
+  "readerCheck": "Read the final headline, deck, opening, article and prompt together. The headline introduces the timing decision, the deck explains how the TLS version milestone leaves exposure, and the opening explains what a later migration cannot protect. Replacing the service with a federal student aid portal leaves a standalone investigation into possible access losses, with service-specific evidence required for an estimate.",
+  "limits": "The records identify no particular service, retained connection, client coverage rate or observed outage. Publication and deployment are separate from this editorial decision."
+}

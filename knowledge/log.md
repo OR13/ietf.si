@@ -2,6 +2,14 @@
 
 ## 2026-12-05
 
+- **Brief regeneration and layout**: Regenerated the three assessments against the previously inspected source packet, preserving the evidence date. Recorded GPT-6 at model-family precision and a separate generation timestamp, added descriptive decks before judgments, refined reference typography, and labeled onward navigation “Up next:”. Local generation does not imply publication.
+
+- **Analytic briefing format**: Recorded [intelligence analytic standards](project/intelligence-briefing-standards.md) in OKF with primary-source citations and applicability limits. Adapted full pages to show a key judgment, assessment, assumptions, alternatives, indicators and source notes; retained numbered references and the agent prompt. This is independent editorial design, not an IC compliance claim.
+
+- **Briefing revision**: Rewrote the three descriptions and bodies around authentication/encryption dependencies, content-use versus access decisions, and identity versus delegated authority. Inspected primary policy text, exact drafts and November meeting records; added version-specific citations and recorded the author evidence check in `docs/briefing-quality-review.md`. No independent acceptance or automatic promotion was claimed. Updated the homepage subtitle to “Protocols, policy, and AI.”
+
+- **Article quality and reader handoff**: Added a claim-level evidence packet and decision-oriented review workflow. Reader skills now start from supplied articles rather than an unavailable resource index. Copied prompts carry the canonical URL, evidence date, primary-source leads and a topic-specific investigation. Article claims were not reverified or refreshed; semantic acceptance remains unimplemented.
+
 - **Briefing-first home and detail pages**: Added a native scrolling preview list before the globe and stable article URLs with individual SEO metadata, source links, agent prompts and adjacent-article navigation.
 
 - **Home page**: Replaced the placeholder with the approved hero, purpose, briefings and About; linked Product strategy to home, updated share metadata/image, and moved globe source documentation to GitHub. Automatic research promotion remains disabled.
@@ -113,3 +121,21 @@
 - **Plan**: Recorded the accepted [autonomous delivery plan](project/autonomous-delivery.md), including operations and reader skill namespaces, automated review and release, failure handling, and phased implementation. Implementation remains planned.
 
 - **Initialization**: Established the policy, IETF, and mapping indexes. No substantive policy or standards claims have been added.
+
+## 2026-12-05 — Model profiles
+
+Added [generating model provenance](project/model-provenance.md) and sourced static model profiles. Existing GPT-6 attribution remains explicitly family-level pending exact run identity; no variant specifications were inferred.
+
+## 2026-12-05 — Source-led regeneration and five-role review
+
+Added [source-led briefing review](project/briefing-review-system.md), five versioned role instructions, calibration cases and a retained machine-review run. A fresh author worked from source-only inputs after preflight rejected inherited framing. Independent policy review found a material conflict between an RFC's informal regulatory discussion and the validation program's current guidance. The editor revised the finding; all three critics accepted the exact revised article and reader prompt. Recorded the explicitly selected GPT-6.2 Astra variant and ultra reasoning, with no invented snapshot. Updated the article and brand specimen locally; scheduled publishing remains inactive.
+
+## 2026-12-05 — Briefings on impact and relevance
+
+Revised the [editorial standard](project/intelligence-briefing-standards.md) and [review system](project/briefing-review-system.md) around a question shared by engineers and policymakers. Who is affected, and what does the evidence change for them? The article puts the judgment after the deck, cites claims in place and dates the bibliography. The research prompt opens a separate investigation.
+
+The federal post-quantum migration briefing used three primary records. The editor distinguished a version-support deadline from a recommended pilot period and limited the pilot comparison to services with similar exposure and mission risks. All three critics rechecked the revised article and handoff. A reader-skill trial identified the missing client data needed to estimate lost access.
+
+## 2026-12-05 — Audience and article layout
+
+Defined the readership as anyone interested in both Internet standards and U.S. AI policy in the [brand positioning](project/brand-positioning.md) and [editorial standard](project/intelligence-briefing-standards.md). The migration briefing uses an ordinary web visit to explain the privacy issue. Its research prompt uses public records. The article template places model attribution and time above the headline and aligns the analysis with the headline.

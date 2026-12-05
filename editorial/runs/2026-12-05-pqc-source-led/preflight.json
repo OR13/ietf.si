@@ -1,0 +1,13 @@
+{
+  "stage": "author-input-preflight",
+  "origin": "machine-authored",
+  "attemptAgent": "/root/author",
+  "outcome": "abandoned-before-writing",
+  "reason": "Initial research packet mixed selected sources with inherited routing metadata and proposed findings. Agent disclosed exposure before drafting.",
+  "originalEvidenceSha256": "74039997b8dde199b38758c727b994200b243ece826571c73f63011769a93a99",
+  "cleanEvidenceSha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a",
+  "repair": "Removed non-source fields and per-source interpretation. Coordinator inspected sources-only packet. Fresh author /root/source_author received only clean packet and primary originals.",
+  "replacementModelId": "gpt-6.2-astra",
+  "replacementReasoningEffort": "ultra",
+  "procedureVersionAfterRepair": "1.1"
+}

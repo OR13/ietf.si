@@ -1,0 +1,129 @@
+{
+  "asOf": "2026-12-05",
+  "windowStart": "2026-11-22",
+  "windowEnd": "2026-12-05",
+  "question": "What do the primary records establish about current federal migration to post-quantum cryptography and IETF work on TLS? Whose decisions or interests are affected, and how?",
+  "sources": [
+    {
+      "id": "joint",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "version": "December 2, 2026 joint statement",
+      "issuer": "Office of the National Cyber Director, National Security Agency, and Cybersecurity and Infrastructure Security Agency",
+      "published": "2026-12-02",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "sha256": "c86f37b10ca9c821de6167155619e20656e21c3e1a5d88727f3f3c087f58ffe2",
+      "representation": "PDF, two pages.",
+      "status": "Dated joint public statement. Its discussion of acceleration and threats is an assessment by the three issuing offices.",
+      "locators": [
+        {
+          "locator": "p. 1, Government-Industry Collaboration, final paragraph, and p. 2, Increased Coordination and Commitment, opening paragraph.",
+          "passage": "The offices connected advances in models to the administration’s accelerated migration effort and judged that those advances presented no immediate and widespread threat to the cryptography they discussed."
+        }
+      ],
+      "limits": "No new requirement or timetable appears in these passages."
+    },
+    {
+      "id": "omb",
+      "title": "Execution of the Migration to Post-Quantum Cryptography",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "version": "OMB Memorandum M-26-15, June 24, 2026",
+      "issuer": "Office of Management and Budget",
+      "published": "2026-06-24",
+      "retrievedAt": "2026-12-05T18:06:11Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "sha256": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c",
+      "representation": "PDF, eleven pages.",
+      "status": "OMB executive-branch memorandum, addressed to heads of executive departments and agencies. Policy critic checked official listing and looked for subsequent amendment or rescission.",
+      "locators": [
+        {
+          "locator": "Addressees, § 1, § 3.A, and Appendix A §§ 3–4 (printed appendix pp. 2–3).",
+          "passage": "Covered agencies undertake prioritized migration for their systems. National security systems are excluded. Agencies may select a hybrid architecture according to risk and technical needs. The memo also describes how the two secrets feed key derivation in TLS 1.3."
+        }
+      ],
+      "limits": "Agency discretion concerns hybrid architecture. The memo does not direct an agency to deploy a specific hybrid group or validate a specific gateway."
+    },
+    {
+      "id": "rfc10024",
+      "title": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+      "version": "RFC 10024, August 2026",
+      "issuer": "IETF, TLS working group; RFC Editor",
+      "published": "2026-08",
+      "retrievedAt": "2026-12-05T18:08:01Z",
+      "retrieved": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "sha256": "844c9bcb3bb43926ef408d3747fe614f9bf3a720d9e4c81a5e07d97cc5fbfd73",
+      "representation": "RFC Editor archival HTML.",
+      "status": "IETF-stream Standards Track RFC at Proposed Standard maturity. Editor independently checked the RFC Editor information page on December 5, 2026.",
+      "locators": [
+        {
+          "locator": "Title/status block, §§ 2, 4.1–4.3 and 5, especially the first bullet.",
+          "passage": "The three groups concatenate traditional ECDHE and post-quantum ML-KEM secrets in fixed group-specific order. The X25519 group puts the ML-KEM secret first and the P-256/P-384 groups put the traditional secret first. Section 5 gives the authors’ informal reading of the federal key-derivation guidance available to them."
+        }
+      ],
+      "limits": "The RFC specifies a protocol. Its separate account of federal validation conditions must be checked against the validation program’s own guidance."
+    },
+    {
+      "id": "cmvp-ig",
+      "title": "Implementation Guidance for FIPS 140-3 and the Cryptographic Module Validation Program",
+      "issuer": "National Institute of Standards and Technology and Canadian Centre for Cyber Security, Cryptographic Module Validation Program",
+      "url": "https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf",
+      "version": "December 3, 2026 compilation. D.S originally published and effective September 2, 2025, last modified November 20, 2026.",
+      "published": "2026-12-03",
+      "retrieved": "2026-12-05",
+      "retrievedAt": "2026-12-05T18:14:34Z",
+      "statusChecked": "2026-12-05",
+      "status": "Published CMVP implementation guidance for module validation. The version date on the downloaded title page is December 3, 2026.",
+      "representation": "PDF, 273 pages, 3923121 bytes. PDF page numbers and printed page numbers agree for the cited passages.",
+      "sha256": "9b51f2ed300e39d425813f0cfd5fa65862f93d5b0dd2a32704e8757d807a95d4",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "lastModified": "Thu, 03 Dec 2026 14:50:13 GMT",
+      "locators": [
+        {
+          "locator": "D.S, Key Encapsulation Mechanisms, Scenario 2, pp. 227–228",
+          "passage": "For a KEM-Hybrid or KEM-Hybrid-Full claim, the module implements approved ML-KEM, one or more non-ML-KEM components and an approved combiner. It enforces the supported sets and controls sequencing. The module Security Policy records the claim."
+        },
+        {
+          "locator": "D.S, Approved Key Combiner (Scenario 2), item 1, p. 228",
+          "passage": "The guidance permits either secret order for its SP 800-56C combiner and describes the approved-first rule as previous. The module still enforces the order specified by the selected group. HKDF qualifies. For TLS 1.3, the TLS 1.3 KDF CVL can be used under IG 2.4.B."
+        },
+        {
+          "locator": "D.S, CAVP Testing, Scenario 2 and Approved Key Combiner, p. 229",
+          "passage": "The testing options cover the hybrid construction or its components and combiner. The validation laboratory checks aspects beyond algorithm testing, including concatenation order."
+        },
+        {
+          "locator": "D.S, Additional Comment 8(a), p. 230",
+          "passage": "The guidance expressly identifies RFC 10024 and all three named groups. TLS 1.3 hybrid key exchange can satisfy Scenario 2 with the TLS 1.3 KDF CVL as the approved combiner, conditional on meeting the scenario requirements."
+        }
+      ],
+      "limits": "This document sets out CMVP criteria. It does not identify the module or version installed on an individual gateway or establish that it has a current validation covering this service. The PDF is distributed at a rolling URL. A web-search representation returned the April 9 edition at that same URL. The retained direct download, title page, section dates and hash identify the version inspected."
+    },
+    {
+      "id": "cmvp-search",
+      "title": "Cryptographic Module Validation Program — Validated Modules",
+      "issuer": "National Institute of Standards and Technology, Cryptographic Module Validation Program",
+      "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules",
+      "version": "Web page created October 11, 2016 and updated December 4, 2026.",
+      "published": "2016-10-11",
+      "updated": "2026-12-04",
+      "retrieved": "2026-12-05",
+      "retrievedAt": "2026-12-05T18:17:09Z",
+      "statusChecked": "2026-12-05",
+      "status": "Official guide to the program’s database and vendor verification procedure. Checked the displayed page update date against the direct download.",
+      "representation": "HTML, 67,585 bytes. Direct full-page download, HTTP 200.",
+      "sha256": "45547825206f59b1848b918c47cb7fc5065eaa626e3c151b0f7d5d5ede1db8ff",
+      "locators": [
+        {
+          "locator": "Validated Modules, opening paragraph on Certificate Detail, paragraph beginning “It is important to note”, and final two paragraphs beginning “Users in Federal Government organizations” and “When selecting a module”.",
+          "passage": "The program issues certificates to modules. The certificate entry identifies versions and applicable operating environments, links the Security Policy and algorithm information, and allows comparison with the supplier’s signed identification of the module in its product."
+        }
+      ],
+      "limits": "Database documentation establishes what can be checked. No specific product, certificate, operating mode or test connection was inspected."
+    }
+  ]
+}

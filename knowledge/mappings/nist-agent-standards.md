@@ -21,7 +21,7 @@ stale_after: "2026-12-18"
 | Delegated access | [OAuth token exchange](../ietf/oauth-token-exchange.md) | Section 1.1 distinguishes delegation and impersonation; deployment policy is still needed[^rfc8693] |
 | Evidence | [SCITT](../ietf/scitt.md) | Evaluate signed statements and transparency; claim truth needs separate assessment[^rfc9943] |
 
-For engineers: use [the NIST initiative record](../policy/nist-agent-identity.md) to identify questions the project is investigating. For policymakers: these are composable mechanisms at different maturity levels, not one certified agent stack. The statement that these mechanisms might address a deployment need is analytical; the explicit relationship is the source's reference to them.
+The [NIST initiative record](../policy/nist-agent-identity.md) identifies the questions under investigation. The mechanisms address different parts of those questions and are at different stages of development. NIST names them in its research. Whether they work together in a particular deployment remains an open question.
 
 [^nist-comments]: Relevant Standards and its explicit non-endorsement note.
 [^rfc8693]: RFC Section 1.1.

@@ -1,6 +1,7 @@
 import { readFile, mkdir, rm, cp, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { validateBriefings, renderCards, renderArticle } from './lib/briefings.mjs';
+import { validateModels, renderModel } from './lib/models.mjs';
+import { validateBriefings, renderCards, renderArticle, researchPrompt, articleProse } from './lib/briefings.mjs';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
 const config = JSON.parse(await readFile('site/config.json', 'utf8'));
@@ -26,6 +27,9 @@ const template = await readFile('site/index.html', 'utf8');
 const briefings = JSON.parse(await readFile('site/briefings.json', 'utf8'));
 const registry = new Map(JSON.parse(await readFile('automation/tags.json', 'utf8')).tags.map(t => [t.id, t]));
 validateBriefings(briefings, registry);
+const models = JSON.parse(await readFile('site/models.json', 'utf8'));
+validateModels(models, briefings);
+const modelRegistry = new Map(models.map(m => [m.id, m]));
 const html = template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
   if (key === 'briefingCards') return renderCards(briefings, registry);
   if (key === 'jsonld') return JSON.stringify(graph).replace(/</g, '\\u003c');
@@ -53,18 +57,29 @@ for (const file of runtimeFiles) {
   }
 }
 let guide = await readFile('brand/guide.html', 'utf8');
+// Fill the static design examples with the same default as their article.
+guide = guide.replace(/(<pre\b[^>]*data-briefing-prompt="([^"]+)"[^>]*>)[\s\S]*?(<\/pre>)/g,
+  (_, opening, slug, closing) => {
+    const brief = briefings.find(record => record.slug === slug);
+    if (!brief) throw new Error(`Unknown briefing in brand guide: ${slug}`);
+    const articleURL = new URL(`${brief.urlMonth}/${slug}/`, base).href;
+    return opening + escape(researchPrompt(articleURL)) + closing;
+  });
 guide = guide.replaceAll('href="../dist/index.html"', 'href="../index.html"')
   .replaceAll('href="../knowledge/', 'href="https://github.com/OR13/ietf.si/blob/main/knowledge/');
-await writeFile('dist/brand/guide.html', guide);
+guide = guide.replace('</head>', `<link rel="canonical" href="${escape(new URL('brand/', base).href)}">\n</head>`);
+await writeFile('dist/brand/index.html', guide);
 await writeFile('dist/index.html', html);
 const articleTemplate = await readFile('site/article.html', 'utf8');
 const articleURLs = [];
 for (const [index, brief] of briefings.entries()) {
-  const articleURL = new URL(`briefings/${brief.slug}/`, base).href;
+  const articleURL = new URL(`${brief.urlMonth}/${brief.slug}/`, base).href;
   articleURLs.push(articleURL);
   const articleGraph = { '@context': 'https://schema.org', '@type': 'Article',
     '@id': `${articleURL}#article`, url: articleURL, mainEntityOfPage: articleURL,
-    headline: brief.title, description: brief.summary, articleBody: brief.body,
+    headline: brief.title, description: brief.summary,
+    articleBody: articleProse(brief).join('\n\n'),
+    ...(brief.publishedAt ? { datePublished: brief.publishedAt } : {}),
     inLanguage: config.language, image,
     publisher: { '@type': 'Organization', name: config.name, url: base },
     keywords: brief.tags.map(id => registry.get(id).label),
@@ -72,20 +87,39 @@ for (const [index, brief] of briefings.entries()) {
   };
   // asOf records evidence freshness, not a fabricated publication/modification date.
   const articleValues = { ...values, url: articleURL, title: `${brief.title} — ${config.name}`, description: brief.summary };
-  const neighbors = [briefings[index - 1], briefings[index + 1]].filter(Boolean).map(other => `<a href="../${escape(other.slug)}/">${escape(other.title)}</a>`).join('');
+  const next = briefings.length > 1 ? briefings[(index + 1) % briefings.length] : null;
+  const neighbors = next ? `<a class="article-next" href="../../${escape(next.urlMonth)}/${escape(next.slug)}/"><span class="article-next-label">Up next:</span><span>${escape(next.title)} <span aria-hidden="true">→</span></span></a>` : '';
   const article = articleTemplate.replace(/\{\{(\w+)\}\}/g, (_, key) => {
     if (key === 'jsonld') return JSON.stringify(articleGraph).replace(/</g, '\\u003c');
-    if (key === 'articleBody') return renderArticle(brief, registry);
+    if (key === 'articleBody') return renderArticle(brief, registry, articleURL, modelRegistry);
     if (key === 'articleNeighbors') return neighbors;
     if (!(key in articleValues)) throw new Error(`Unknown article template key: ${key}`);
     return escape(articleValues[key]);
   });
-  await mkdir(`dist/briefings/${brief.slug}`, { recursive: true });
-  await writeFile(`dist/briefings/${brief.slug}/index.html`, article);
+  await mkdir(`dist/${brief.urlMonth}/${brief.slug}`, { recursive: true });
+  await writeFile(`dist/${brief.urlMonth}/${brief.slug}/index.html`, article);
+}
+const modelTemplate = await readFile('site/model.html', 'utf8');
+const modelURLs = [];
+for (const model of models) {
+  const modelURL = new URL(`models/${model.id}/`, base).href;
+  modelURLs.push(modelURL);
+  const modelValues = { ...values, url: modelURL, title: `${model.name} — Model profile — ${config.name}`, description: model.description };
+  const modelGraph = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${modelURL}#webpage`, url: modelURL, name: modelValues.title, description: model.description,
+    about: { '@type': 'SoftwareApplication', name: model.name, identifier: model.id, applicationCategory: 'Artificial intelligence model', publisher: { '@type': 'Organization', name: model.provider } },
+    citation: model.sources.map(s => s.url) };
+  const page = modelTemplate.replace(/\{\{(\w+)\}\}/g, (_, key) => {
+    if (key === 'jsonld') return JSON.stringify(modelGraph).replace(/</g, '\\u003c');
+    if (key === 'modelBody') return renderModel(model, briefings);
+    if (!(key in modelValues)) throw new Error(`Unknown model template key: ${key}`);
+    return escape(modelValues[key]);
+  });
+  await mkdir(`dist/models/${model.id}`, { recursive: true });
+  await writeFile(`dist/models/${model.id}/index.html`, page);
 }
 await writeFile('dist/.nojekyll', '');
 await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}sitemap.xml\n`);
-await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[base, ...articleURLs].map(page => `<url><loc>${escape(page)}</loc></url>`).join('')}</urlset>\n`);
+await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[base, ...articleURLs, ...modelURLs].map(page => `<url><loc>${escape(page)}</loc></url>`).join('')}</urlset>\n`);
 // Pages serves this document with a 404 status. Do not canonicalize missing URLs to home.
 await writeFile('dist/404.html', '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Not found</title></head><body><main><h1>Page not found</h1><p>The requested page is unavailable.</p><a href="' + escape(base) + '">Return home</a></main></body></html>\n');
 console.log(`Built dist/ for ${base}`);

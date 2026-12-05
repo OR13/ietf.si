@@ -1,0 +1,74 @@
+{
+  "slug": "post-quantum-protection-for-ai-agents",
+  "title": "Post-quantum protection for AI agents",
+  "summary": "How post-quantum proposals for connections and application messages affect agents handling medical records and bank payments.",
+  "body": "Post-quantum migration is a chain of upgrades. An agent sending a medical record or payment instruction may rely on TLS to authenticate a connection and JOSE to encrypt the message itself. November’s IETF 127 agendas included work on both layers: composite signatures for TLS authentication and post-quantum encryption options for JOSE. These drafts address different dependencies; deploying one does not establish readiness across the whole service. OMB’s June memorandum directs federal agencies to prioritize sensitive systems, excludes national security systems, and does not set a blanket deadline for hospitals or banks. For an evaluator, the useful question is which connections, credentials and messages remain dependent on vulnerable algorithms. Require evidence for each relevant layer, including compatibility with the receiving service. Algorithm support alone neither demonstrates deployment nor grants an agent permission to share data or move money.",
+  "asOf": "2026-12-05",
+  "tags": [
+    "ietf:tls",
+    "ietf:jose",
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "title": "OMB migration guidance",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "referenceTitle": "Execution of the Migration to Post-Quantum Cryptography",
+      "referenceDetails": "Office of Management and Budget. Memorandum M-26-15, June 24, 2026. §§1, 3."
+    },
+    {
+      "title": "TLS at IETF 127",
+      "url": "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05",
+      "referenceTitle": "TLS working group agenda, IETF 127",
+      "referenceDetails": "Internet Engineering Task Force. November 18–19, 2026. Revision 05."
+    },
+    {
+      "title": "JOSE at IETF 127",
+      "url": "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01",
+      "referenceTitle": "JOSE working group agenda, IETF 127",
+      "referenceDetails": "Internet Engineering Task Force. November 2026. Revision 01."
+    },
+    {
+      "title": "TLS composite signatures · draft 00",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-tls-composite-mldsa-00#section-2",
+      "referenceTitle": "Use of Composite ML-DSA in TLS 1.3",
+      "referenceDetails": "Internet-Draft draft-ietf-tls-composite-mldsa-00, October 20, 2026. §2. Work in progress."
+    },
+    {
+      "title": "JOSE encryption · draft 02",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jose-hpke-pq-pqt-02#section-1",
+      "referenceTitle": "JOSE HPKE PQ & PQ/T Algorithm Registrations",
+      "referenceDetails": "Internet-Draft draft-ietf-jose-hpke-pq-pqt-02, October 25, 2026. §§1–3. Work in progress."
+    }
+  ],
+  "prompt": "Test what post-quantum migration would protect in an agent-mediated medical-record transfer or bank payment. Trace the connection, signed or encrypted application data, and authorization decision separately. Verify which cited federal provisions apply to the actor in the example. Identify one migration dependency and the evidence needed to assess it; do not assume cryptographic protection grants permission to act.",
+  "urlMonth": "2026-12",
+  "analysis": {
+    "judgment": "Post-quantum readiness requires separate evidence for connection authentication and application-data encryption.",
+    "assumption": "The service uses both TLS connections and separately protected application messages.",
+    "limits": "The selected sources describe policy and proposed mechanisms, not deployment readiness. A service using different protocols needs a different migration map.",
+    "watch": "Interoperability results and changes to certificate, key-management or message-encryption requirements.",
+    "citations": [
+      {
+        "after": "for JOSE.",
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "after": "hospitals or banks.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "generationModel": "GPT-6",
+  "publishedAt": null,
+  "generatedAt": "2026-12-05T17:46:19Z",
+  "generationModelPrecision": "family",
+  "generationModelId": "gpt-6"
+}

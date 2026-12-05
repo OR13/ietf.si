@@ -1,0 +1,31 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "/root/impact_ietf",
+  "inputs": {
+    "candidateSha256": "1880a38841fb615dd2f5b7be7cb366b9315484f48bc45d70022b2c9bf5fc3ef7",
+    "evidenceSha256": "cf9ee1f1605f3bf04a53dd399790af10016abdfc80eb051c11891a73df2eade2",
+    "claimMapSha256": "00431cc5a7ea81dccf1774078b380ddfcdeffb39828cf1b20ee796e91be36693",
+    "handoffSha256": "ac88921be9f4cc4c353083a308a945b68afa768429fc31144d34c5d8e99c3fbd"
+  },
+  "disposition": "accept",
+  "checks": [
+    {
+      "claim": "A service can support TLS 1.3 and still use conventional key exchange. An upgrade cannot retrospectively change the protection on recorded traffic.",
+      "evidence": "OMB M-26-15 §2, §3.C.2 and Appendix A §§3–4; RFC 10024 §§1–3, 4.1–4.3 and 6.",
+      "result": "The deck explains the purpose of TLS and makes future decryption conditional on a sufficiently capable quantum computer. The lead uses 2030 as a horizon for data sensitivity. An observer who retained the conventional exchange and corresponding ciphertext would still have the original recording after a service upgrade. The revised claim map records both assumptions. IETF-1 is resolved by removing the comparative pilot recommendation. IETF-2 remains resolved in the retained final evidence and revised claim map."
+    },
+    {
+      "claim": "A conventional-only TLS 1.3 browser encounters different outcomes when a site makes hybrid available or requires it.",
+      "evidence": "OMB Appendix A §§3–4; RFC 10024 §§2 and 4.1–4.3; protocol cross-check from the original review in RFC 9846 §§4.2.1, 4.3.7–4.3.8. December joint statement pp. 1–2.",
+      "result": "The handoff invites a conditional comparison that a reader can answer with the public records. When the site also enables a mutually supported conventional group, that browser can complete an otherwise compatible handshake. A site enforcing hybrid exchange cannot complete that exchange with this browser. The service-level term offers describes making an option available. In the handshake, the client advertises supported groups and the server selects. The question assumes no actual deployment, outage or count of affected visitors. IETF-3 is resolved."
+    },
+    {
+      "claim": "Protocol basis, status and references in the full rendered article.",
+      "evidence": "RFC 10024 status block, §§2–4 and 6; RFC Editor information and Datatracker history independently inspected for the original report.",
+      "result": "The body accurately identifies three mechanisms and explains what remains protected if only the conventional secret is recovered. The measurement is confined to completed full handshakes. The bibliography correctly gives the August 2026 IETF-stream Standards Track publication at Proposed Standard maturity. The rendered prompt matches the frozen text with its final newline."
+    }
+  ],
+  "renderedArticleSha256": "9c390a286cea29d897dc93aae4d41118c1c08b69168f4ec3fae076e5d4c645db",
+  "issues": []
+}

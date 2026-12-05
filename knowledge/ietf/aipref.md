@@ -18,7 +18,7 @@ AIPREF's approved charter covers vocabulary, attachment of preferences to conten
 
 # Translation
 
-Engineers can evaluate a common way to express desired content use. Policymakers should distinguish that signal from the legal effect of a preference and from enforcement. “Crawler opt-out standard” is too broad without those qualifications. No binding US policy mapping is established in this record.
+A publisher could use the proposed vocabulary to say how it wants its content used. Whether a crawler follows that preference and what legal weight it carries are separate questions.
 
 [^aipref-charter]: Deliverables and out-of-scope topics.
 [^aipref-vocab]: Document header and abstract, revision 08.

@@ -1,0 +1,68 @@
+{
+  "role": "copy-critic",
+  "version": "2.0",
+  "agent": "/root/impact_copy",
+  "inputs": {
+    "candidateSha256": "407886f862c6a766bf8417c4be6f0457dcf460273a245132e1093a79598d3431",
+    "evidenceSha256": "6bbf2f1e40f7abeceba611de411b6126d5bc9bb6846e450c22b3ac3a0e0d80d4",
+    "claimMapSha256": "1a345b61a0553fe4a3a001496a3ceb225c992a56f9a65a377c4fff2c8f2d81c4",
+    "handoffSha256": "6f43b3e681e7c050c03d5d4b16cae3880b4cd2fa184a8d5a9782eeaa49c0fc11"
+  },
+  "disposition": "revise",
+  "checks": {
+    "sourceAccess": "Independently read both retained primary PDFs and the RFC Editor HTML, after matching their byte hashes to the evidence packet. Read the assembled article, inspected how the home page and shared description use its fields, and edited a copy of the default handoff in isolation.",
+    "consequence": "A director choosing between comparable migration pilots can use how long the traffic must remain confidential to break the tie. A later change cannot protect a copy of an earlier vulnerable session. An architect can report which full connections selected a hybrid exchange. Neither the statement nor the RFC establishes what any given service negotiates.",
+    "loadBearingPassages": "The opening names the pilot decision. “A TLS 1.3 client and server can agree on a traditional elliptic-curve exchange” supplies the reason the version deadline is an incomplete measure. The sentence about combining secrets explains why the group selection matters. Keep the last sentence’s restriction to full handshakes. The text needs a stronger connection between that protocol choice and the decision in the opening.",
+    "countercase": "A service with longer-lived information may already require hybrid exchange. A different service may carry a larger volume of still-vulnerable sensitive information or present the greater mission risk. The director needs to know when the proposed ordering could reverse. No source inspected names a service, measures a deployment, or dates the arrival of a sufficiently powerful quantum computer.",
+    "readingOrder": "Title introduces the exposure, deck supplies the December news, lead introduces the pilot choice, the first body paragraph supplies the legal scope and dates, and the second explains the negotiated exchange and a measurable outcome. There is no redundant pair of body sentences to cut. The weak point is the gap between the deck and the lead on a shared preview.",
+    "readerHandoff": "Replacing [public benefits service] with [tax filing portal] once yields an intelligible new case. The cited memo and RFC travel with it. Replacing the estimate sentence with a request for a range also works once. The question is consequential for people who depend on the service. The default evidence and answer need a tighter relationship (COPY-05).",
+    "attribution": "The named offices, December 2 statement, June 24 OMB memo, August RFC and source links match the original records. The references identify Proposed Standard maturity. A statement about acceleration, a requirement for TLS version support and a recommended planning phase have different effects. COPY-02 and COPY-03 address how a reader could conflate them."
+  },
+  "issues": [
+    {
+      "id": "COPY-01",
+      "severity": "major",
+      "field": "analysis.judgment",
+      "passage": "If two high-priority services are ready for a pilot, an agency should start with the one whose traffic must stay confidential longer.",
+      "reason": "Both services can qualify as high priority and be ready while differing sharply in mission risk or in how much traffic still uses vulnerable key exchange. The author’s narrower tie-breaker is consequential and defensible. The public version makes longevity decisive in more cases than the claim map supports.",
+      "evidence": "OMB §3.C.2 and §3.D phase 2; RFC 10024 §§2, 4.3 and 6.",
+      "remedy": "Limit the advice to services with comparable mission risk and exposure that still use conventional exchange. Explain that a recording of today’s conventionally protected traffic could be decrypted while the information still matters. Place the OMB and RFC references at this inference."
+    },
+    {
+      "id": "COPY-02",
+      "severity": "major",
+      "field": "body, first paragraph",
+      "passage": "It places pilots in 2027–28 and asks agencies to include systems holding data expected to remain sensitive in 2030.",
+      "reason": "After “requires” and an exact deadline, “places” reads like another compulsory start date. “Include” can also sound as if OMB asks that every such system be included specifically in a pilot.",
+      "evidence": "OMB §3.D phase 2 recommends a focus for agency plans in 2027–28. Section 3.C.2 separately addresses inclusion in risk-based migration plans.",
+      "remedy": "Say OMB recommends pilots in 2027–28. Say separately that agencies should account in their migration plans for data expected to remain mission-sensitive in 2030. Preserve the distinct January 2 deadline for version support."
+    },
+    {
+      "id": "COPY-03",
+      "severity": "major",
+      "field": "title and summary as standalone preview",
+      "passage": "A federal TLS upgrade can leave sensitive traffic open to future decryption / On December 2, federal cybersecurity officials cited advances in AI as a reason to accelerate the move to post-quantum cryptography.",
+      "reason": "The headline raises a threat, then the deck supplies AI as its only apparent mechanism. A reader who sees only those fields could miss the future quantum-computer condition and the ability of TLS 1.3 peers to choose conventional exchange. The article’s strongest assessment is missing from the preview.",
+      "evidence": "Joint statement, p. 1 final paragraph and p. 2 opening paragraph; OMB §2 and Appendix A §§3–4; RFC 10024 §§2, 4.3 and 6.",
+      "remedy": "Give the deck one concrete link between the version upgrade and the exposure of recorded traffic, or use it to identify the pilot decision and its reason. If moving the December peg into the body, retain its attribution and distinguish the offices’ assessment from a demonstrated capability."
+    },
+    {
+      "id": "COPY-04",
+      "severity": "minor",
+      "field": "evidence.sources[omb].locators[1]",
+      "passage": "The memo identifies the risk of traffic being collected now for later decryption",
+      "reason": "OMB §2 says a sufficiently powerful future quantum computer could decrypt conventionally protected data. It does not say anyone is collecting traffic or describe a recording. A researcher checking this locator cannot find the recorded-traffic scenario there.",
+      "evidence": "OMB §2, printed p. 2; RFC 10024 §6, paragraph on passive observers and ECDH ephemeral scalars.",
+      "remedy": "Describe §2’s actual future-computer assessment in the source metadata. Retain the exposure of previously recorded sessions in the inference, citing RFC §6 alongside the memo."
+    },
+    {
+      "id": "COPY-05",
+      "severity": "major",
+      "field": "prompt and handoff",
+      "passage": "Use [the service’s aggregate handshake counts and supported-client test results] to estimate the share of connections affected.",
+      "reason": "A client that selected conventional exchange might also support hybrid. The same observed counts can therefore coexist with very different outage rates. Supported-client tests may omit deployed client types. Asking for an affected share without a condition invites false precision even when the reader later names an unknown population.",
+      "evidence": "OMB Appendix A §4, ClientHello/ServerHello; RFC 10024 §§2 and 4.1–4.2 identify what endpoints negotiated. Neither source supplies the service-specific client mix.",
+      "remedy": "Ask for a defensible estimate or bounds from evidence of groups offered or hybrid-only compatibility tests weighted by observed client traffic. If the data are insufficient, ask which missing observation would decide the estimate. Keep the service and evidence easy to replace and the requested answer in one place."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "role": "policy-critic",
+  "version": "2.0",
+  "agent": "/root/impact_policy",
+  "inputs": {
+    "candidateSha256": "407886f862c6a766bf8417c4be6f0457dcf460273a245132e1093a79598d3431",
+    "evidenceSha256": "6bbf2f1e40f7abeceba611de411b6126d5bc9bb6846e450c22b3ac3a0e0d80d4",
+    "claimMapSha256": "1a345b61a0553fe4a3a001496a3ceb225c992a56f9a65a377c4fff2c8f2d81c4",
+    "handoffSha256": "6f43b3e681e7c050c03d5d4b16cae3880b4cd2fa184a8d5a9782eeaa49c0fc11"
+  },
+  "disposition": "revise",
+  "centralClaimTested": "An agency choosing among ready, high-priority pilots should favor the service whose traffic needs confidentiality for longer.",
+  "result": "Supported as an editorial tie-breaker between otherwise comparable risks. The June memorandum leaves sequence within risk-based priorities to the agency. Readiness and broad priority class alone do not establish comparable risk. An agency CIO or service owner could choose a different first pilot if exposure, mission consequences or cost to beneficiaries differ.",
+  "checks": [
+    "I read the assembled article, its references and exact reader prompt. I opened the two federal PDFs at the issuer URLs, inspected the retained PDFs, confirmed their SHA-256 values, and checked the official OMB memorandum index and a search for subsequent modification. The index lists M-26-15 and identifies no later revision or rescission of it as of December 5. I inspected the RFC Editor HTML, especially §§2–4.3 and 6. No essential retrieval failed.",
+    "The December 2 ONCD, NSA and CISA statement, p. 1 final paragraph and p. 2 first substantive paragraph, reports the administration further accelerated the existing effort as frontier models advanced. It assesses the discoveries as presenting no immediate and widespread threat to the cryptography discussed. It sets no new deadline. It supplies no evidence that AI can decrypt the conventional TLS sessions in this example.",
+    "M-26-15, June 24, 2026, addresses heads of executive departments and agencies. §§1 and 3.A concern systems the agencies own or operate, with national security systems excluded. Appendix A §4 sets the TLS version-support deadline. §3.A separately sets the objective of mitigating as much quantum risk as feasible by December 31, 2030. §3.D recommends phased implementation. The article claims no rules for all public benefits providers, private operators or beneficiaries.",
+    "Appendix A §§3–4 explicitly discusses hybrid TLS and leaves use of a hybrid architecture to each agency’s risk assessment and technical requirements. The connection to the three specific groups in the later RFC is an inferred implementation option. The documents support no specified group selection, deployed coverage, or product validation. No current validation requirement is asserted in the candidate, so a validation-program ruling is unnecessary for this story.",
+    "The prompt expressly asks about a hypothetical service-specific enforcement decision. Disrupted access would be a downstream client consequence conditional on enforcing hybrid and on actual client capabilities. Aggregate observed group choices alone cannot establish incompatible-client counts. Evidence from supported-client testing can inform a bound or estimate if it maps to the service population. A defensible answer may have to leave that number unknown."
+  ],
+  "issues": [
+    {
+      "id": "POL-1",
+      "severity": "major",
+      "passage": "analysis.judgment, “If two high-priority services are ready for a pilot, an agency should start with the one whose traffic must stay confidential longer.”",
+      "reason": "Both qualification tests in the article can be met even if one service faces much greater exposure or much greater harm from failure. The claim map limits the recommendation to otherwise comparable candidates, but the published lead omits that material condition. This changes how an agency would choose its first service.",
+      "evidence": "M-26-15 §3.C.2, printed p. 3, requires prioritization by risk and names several priority categories. Its last sub-bullet concerns data expected to remain mission-sensitive in 2030. Appendix A §3 leaves hybrid selection to agency risk and technical assessments.",
+      "remedy": "Make comparable risk or comparable exposure and mission impact a condition of the tie-breaker. Identify the advice as the briefing’s judgment and preserve the agency’s choice of architecture. The records contain no comparative measurements for any actual pair of services."
+    },
+    {
+      "id": "POL-2",
+      "severity": "major",
+      "passage": "body, “It places pilots in 2027–28 and asks agencies to include systems holding data expected to remain sensitive in 2030.”",
+      "reason": "The sentence can make 2027–28 sound like a fixed window and the second clause like an instruction to include all such systems in those pilots. The latter criterion belongs to prioritization in migration plans. It concerns continuing sensitivity to the agency mission.",
+      "evidence": "M-26-15 §3.C.2, last sub-bullet, printed p. 3; §3.D, phase 2, printed p. 4. Executing a prioritized migration and filing the plan are mandatory. The phase description uses “should”.",
+      "remedy": "Say OMB recommends pilots in 2027–28 and asks planners to prioritize systems containing data expected to remain sensitive to their mission in 2030. The memo does not select any particular pilot."
+    },
+    {
+      "id": "POL-3",
+      "severity": "minor",
+      "passage": "evidence.json, omb.locators[1], “The memo identifies the risk of traffic being collected now for later decryption”; claims.json, inferences[1].dependency.",
+      "reason": "OMB §2 discusses eventual decryption by a sufficiently capable quantum computer. It does not describe collection of traffic now. The reasoning about a recording is legitimate, but the evidence packet credits the complete scenario to a passage that provides only one premise.",
+      "evidence": "M-26-15 §2, printed p. 2, opening paragraph; RFC 10024 §6, paragraph beginning “In contrast, the ECDH ephemeral scalars” and §3 on hybrid security.",
+      "remedy": "Describe §2 as supplying the conditional future decryption capability and §6 as supplying passive recovery of the traditional ephemeral scalar. Identify retention of the conventional handshake and traffic as the scenario assumption. The headline’s conditional claim can survive."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "role": "policy-critic",
+  "version": "2.0",
+  "agent": "/root/impact_policy",
+  "inputs": {
+    "candidateSha256": "e3f25007c62af42ae493c588eadfeab6427ced4b8494144203bfc2c5ab27c22c",
+    "evidenceSha256": "cf9ee1f1605f3bf04a53dd399790af10016abdfc80eb051c11891a73df2eade2",
+    "claimMapSha256": "0d1bbd40065e996e710e6cae56426cb794c4cdacd9df1fcba13b5c628c340f34",
+    "handoffSha256": "505d23a2d2958a66cf55712667ea7e95d76859862e1a0a1d3ffb27fc6dd470f9"
+  },
+  "disposition": "accept",
+  "centralClaimTested": "When two pilot-ready services face similar mission risks and carry comparable volumes of sensitive traffic using conventional key exchange, a longer confidentiality requirement increases the consequence of waiting.",
+  "checks": [
+    "POL-1 resolved. The revised lead makes exposure, readiness and mission risk comparable and presents the remaining confidentiality difference as a conditional consequence. M-26-15 §3.C.2 supports treating enduring mission sensitivity as one planning consideration. The article expressly leaves hybrid selection to agencies, consistent with Appendix A §3.",
+    "POL-2 resolved. The published body treats pilots in 2027–28 as a recommendation under §3.D phase 2 and ties mission-sensitive data in 2030 to migration priorities under §3.C.2. It preserves the Appendix A §4 deadline for protocol support and the §1 national security systems exclusion.",
+    "POL-3 resolved. The revised evidence and claim map identify OMB §2 as the source for the conditional future capability, RFC 10024 §6 as the source for passive recovery of the traditional scalar, and capture and retention as assumptions. The article does not report observation of any real service.",
+    "The December 2 joint assessment, its limits and the absence of a new deadline remain accurately attributed. The revised deck distinguishes agency-level version support from the choice of key exchange.",
+    "I checked the final rendered article, references and exact handoff. The handoff presents interruption of benefits-service access as conditional on a hypothetical agency implementation and asks for population-specific evidence before quantifying the impact. All four input hashes identify the revision reviewed."
+  ],
+  "issues": []
+}

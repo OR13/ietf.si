@@ -1,36 +1,100 @@
 [
   {
-    "slug": "agent-security",
-    "title": "How do we protect the care and money people entrust to agents?",
-    "summary": "Protecting medical records and banking tasks as TLS, JOSE and federal policy move toward post-quantum cryptography.",
-    "body": "An agent helping someone share medical records or manage a bank payment handles information and actions that need protection now and in the future. TLS protects connections; JOSE provides formats for signing and encrypting data passed between services. At IETF 127, related work covered trust anchors, post-quantum encryption, and signatures combining traditional and post-quantum algorithms. Federal migration guidance adds urgency to planning for long-lived sensitive data, though its agency requirements are not a blanket rule for hospitals or banks. For these agent use cases, the question is how to protect records and instructions as they move between systems while keeping services usable. Strong cryptography is one part: permission to share a record or move money must still be checked.",
+    "urlMonth": "2026-12",
+    "slug": "federal-post-quantum-tls-migration",
     "asOf": "2026-12-05",
+    "generationModel": "GPT-6.2 Astra",
+    "generationModelId": "gpt-6.2-astra",
+    "generationModelPrecision": "variant",
+    "generationReasoningEffort": "ultra",
+    "generationModelSnapshot": null,
+    "generationRunId": "2026-12-05-hybrid-tls-impact",
+    "generatedAt": "2026-12-05T19:08:17Z",
+    "publishedAt": null,
+    "title": "Why some federal services need post-quantum protection sooner",
+    "summary": "Transport Layer Security (TLS) protects web connections. An agency can meet the 2030 deadline for supporting version 1.3 and still use a key exchange that a powerful enough future quantum computer could break.",
+    "analysis": {
+      "judgment": "Information sent to a federal service today may still be sensitive in 2030. If someone records the encrypted traffic, a later upgrade cannot change how that copy is protected.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "how that copy is protected.",
+          "sources": [
+            2,
+            3
+          ]
+        },
+        {
+          "after": "and set no new deadline.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "Its memo excludes national security systems.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "they expect to remain mission-sensitive in 2030.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "Recovering the conventional secret alone leaves the traffic keys protected.",
+          "sources": [
+            2,
+            3
+          ]
+        },
+        {
+          "after": "what share used hybrid exchange.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
+    "body": "On December 2, federal cybersecurity officials said advances in AI had accelerated the move to post-quantum cryptography. They saw no immediate, widespread threat to the cryptography they discussed and set no new deadline.\n\nThe Office of Management and Budget requires executive agencies to support TLS 1.3 or a successor as soon as practicable and by January 2, 2030. Its memo excludes national security systems. OMB recommends pilots in 2027–28. When setting migration priorities, agencies should include systems holding data they expect to remain mission-sensitive in 2030.\n\nAgencies can choose hybrid key exchange. The IETF’s RFC 10024 defines three ways for clients and servers to combine an elliptic-curve secret with a post-quantum secret from ML-KEM. Recovering the conventional secret alone leaves the traffic keys protected. A pilot team can tally the groups selected in completed full handshakes to see what share used hybrid exchange.",
     "tags": [
       "ietf:tls",
-      "ietf:jose",
       "us:omb"
     ],
     "sources": [
       {
-        "title": "OMB migration guidance",
-        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"
+        "title": "December joint statement",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+        "referenceTitle": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+        "referenceDetails": "Office of the National Cyber Director, NSA and CISA, December 2, 2026. Pages 1–2, Government-Industry Collaboration and Increased Coordination and Commitment. Retrieved December 5, 2026."
       },
       {
-        "title": "TLS at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/agenda-127-tls-05"
+        "title": "OMB migration memorandum",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+        "referenceTitle": "Execution of the Migration to Post-Quantum Cryptography",
+        "referenceDetails": "OMB M-26-15, June 24, 2026. Sections 1–2, 3.A, 3.C.2 and 3.D, including phases 2–3. Appendix A, sections 3–4. Retrieved December 5, 2026."
       },
       {
-        "title": "JOSE at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/agenda-127-jose-01"
+        "title": "IETF hybrid key exchange",
+        "url": "https://www.rfc-editor.org/rfc/rfc10024.html",
+        "referenceTitle": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+        "referenceDetails": "RFC 10024, August 2026. IETF stream, Standards Track, Proposed Standard. Sections 1–3, 4.1–4.3 and 6. Retrieved December 5, 2026."
       }
     ],
-    "prompt": "Use ietf-si-reader-map. Explain what current post-quantum migration work means for agents handling medical records and bank payments. Connect recent U.S. government announcements to TLS and JOSE work. Separate protection of data from permission to act, and distinguish federal agency requirements from private-sector obligations. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context."
+    "prompt": "Would [a federal benefits website] have to turn away a visitor whose browser supports TLS 1.3 but only conventional key exchange?\nCompare what happens if the site offers hybrid key exchange with what happens if it requires it. Use the December AI statement, OMB’s memo and the IETF standard to explain which choices federal policy leaves open.",
+    "promptSources": [
+      1,
+      2,
+      3
+    ],
+    "format": "briefing"
   },
   {
-    "slug": "agent-access",
-    "title": "What may an agent read and reuse?",
-    "summary": "Where content preferences, bot authentication and a person’s right to access information meet.",
-    "body": "An agent reading a page for someone must navigate the publisher’s preferences, the person’s access, and the service’s rules. At IETF 127, AIPREF examined how to express content-use preferences, distinguish user-directed use, and work with existing crawlers; WebBotAuth explored how bots prove their identity through signed requests. Together, these efforts could help services understand who is asking and how content may be used, but a preference is not access control and an authenticated bot does not automatically have permission. The White House’s March 2026 legislative recommendations leave disputes over training and fair use to the courts. The practical challenge is to respect content choices without unnecessarily excluding assistive tools, independent crawlers, or people using agents to reach information.",
+    "slug": "ai-content-preferences-and-bot-authentication",
+    "title": "AI content preferences and bot authentication",
+    "summary": "How publisher preferences and signed bot requests inform access decisions—and where user permissions and copyright remain unresolved.",
+    "body": "An assistant asking for a page presents three separate questions: who sent the request, whether the site should serve it, and what uses of the content are permitted. AIPREF proposes a vocabulary for content-use preferences. WebBotAuth proposes signed requests that a site can verify against an agent’s published key; that verification does not grant access. At IETF 127 in November, participants debated user-directed use, crawler compatibility and operational barriers for independent bots. Neither draft defines a complete access system. The White House’s March legislative recommendations support leaving the AI-training fair-use question to courts; a technical preference signal cannot resolve that dispute. Services should therefore evaluate authentication, access permission and reuse separately. A useful deployment test is whether a person using an assistant or accessibility tool retains legitimate access without the service treating a valid signature as blanket permission.",
     "asOf": "2026-12-05",
     "tags": [
       "ietf:aipref",
@@ -40,24 +104,77 @@
     "sources": [
       {
         "title": "White House recommendations",
-        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+        "referenceTitle": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
+        "referenceDetails": "The White House. March 2026. §III."
       },
       {
         "title": "AIPREF at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00"
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-aipref-00",
+        "referenceTitle": "AIPREF working group minutes, IETF 127",
+        "referenceDetails": "Internet Engineering Task Force. November 16 and 19, 2026. Revision 00."
       },
       {
         "title": "WebBotAuth at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00"
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-webbotauth-00",
+        "referenceTitle": "WebBotAuth working group minutes, IETF 127",
+        "referenceDetails": "Internet Engineering Task Force. November 2026. Revision 00. §§2–3."
+      },
+      {
+        "title": "AI preferences · draft 08",
+        "url": "https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.txt",
+        "referenceTitle": "A Vocabulary For Expressing AI Usage Preferences",
+        "referenceDetails": "Internet-Draft draft-ietf-aipref-vocab-08, September 14, 2026. §§1, 3. Work in progress."
+      },
+      {
+        "title": "Bot authentication · draft 01",
+        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-webbotauth-httpsig-protocol-01#section-4",
+        "referenceTitle": "HTTP Message Signatures for automated traffic",
+        "referenceDetails": "Internet-Draft draft-ietf-webbotauth-httpsig-protocol-01, October 29, 2026. §4. Work in progress."
       }
     ],
-    "prompt": "Use ietf-si-reader-map. Explain what current AIPREF and WebBotAuth work means for an assistant reading a page for someone. Connect the recent technical work to current U.S. policy on content use. Separate publisher preferences, bot authentication, access permission and legal rights. Include accessibility where directly relevant. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context."
+    "prompt": "Trace an assistant requesting a page for a person: how could the service learn the publisher’s content-use preferences, authenticate the bot, and decide whether to grant access? Explain what AIPREF and WebBotAuth each establish, and what they leave unresolved. Test the implications for an assistive tool against the actual policy scope; separate preferences, authentication, authorization and legal rights.",
+    "urlMonth": "2026-12",
+    "analysis": {
+      "judgment": "A verified bot identity does not establish a right to access or reuse content.",
+      "assumption": "A service makes its own access decision after receiving the bot’s identity and any content-use preferences.",
+      "limits": "The drafts do not settle legal rights or define a combined access system. Existing accounts or contracts may supply permissions outside these mechanisms.",
+      "watch": "Changes to user-directed-use definitions and deployment evidence showing whether access rules exclude assistive tools.",
+      "sourceNote": "Draft texts define the proposed signals. Meeting records identify open questions, not settled consensus. The White House document states legislative recommendations, not enacted law.",
+      "citations": [
+        {
+          "after": "grant access.",
+          "sources": [
+            4,
+            5
+          ]
+        },
+        {
+          "after": "independent bots.",
+          "sources": [
+            2,
+            3
+          ]
+        },
+        {
+          "after": "that dispute.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    "generationModel": "GPT-6",
+    "publishedAt": null,
+    "generatedAt": "2026-12-05T17:46:19Z",
+    "generationModelPrecision": "family",
+    "generationModelId": "gpt-6"
   },
   {
-    "slug": "agent-identity",
-    "title": "Who is acting, and who gave them permission?",
-    "summary": "How workload identity and delegated authority limit what agents may do across services.",
-    "body": "An employee may let an agent prepare a change without allowing it to deploy that change. Services need to identify the agent, establish whose authority it carries, and check each requested action. At IETF 127, WIMSE and OAuth explored how workload identity and delegated authority fit together across services, including a concrete conflict between carrying workload authentication and an OAuth access token in the same request header. Related work includes WIMSE’s agent identity framework, OAuth authentication using SPIFFE identities, and grants based on identity assertions. NIST’s agentic identity research examines how existing standards can support this work; it is not a procurement mandate. The remaining question is how to preserve limits, revoke authority, and retain useful evidence as one agent calls another service.",
+    "slug": "agent-identity-and-delegated-authority",
+    "title": "Agent identity and delegated authority",
+    "summary": "How services distinguish an agent’s identity from the authority it carries, and preserve permission limits across delegated tasks.",
+    "body": "An agent may have permission to prepare a change without permission to deploy it. The next service must distinguish the calling workload from the authority carried for that task. November’s IETF 127 WIMSE discussion exposed an integration constraint: its Workload Proof Token occupies the HTTP Authorization field normally used for an OAuth bearer token. The draft permits separate fields for tokens carrying user and authorization context, while the meeting left the header design under discussion. This is a credential-composition problem, not evidence that identifying an agent establishes its permissions. NIST’s comment summary identifies delegation across trust boundaries as a research concern, rather than prescribing an architecture. Evaluators should ask where each receiving service checks the task’s authority, whether delegation narrows permissions, and how access is withdrawn. A recognized identity is insufficient evidence that those controls work.",
     "asOf": "2026-12-05",
     "tags": [
       "ietf:wimse",
@@ -67,17 +184,51 @@
     "sources": [
       {
         "title": "NIST identity research",
-        "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html"
+        "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+        "referenceTitle": "Summary of Comments on the Concept Paper",
+        "referenceDetails": "NIST National Cybersecurity Center of Excellence. Agentic identity and authorization project. “Crossing Trust Boundaries” and “Task Scoped & Contextual Authorization.”"
       },
       {
         "title": "WIMSE and OAuth at IETF 127",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01"
+        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-wimse-202611182200-01",
+        "referenceTitle": "WIMSE IETF 127 Meeting Notes — Session 1",
+        "referenceDetails": "Internet Engineering Task Force. November 18, 2026. Revision 01. Workload Proof Token discussion."
       },
       {
-        "title": "OAuth session notes",
-        "url": "https://datatracker.ietf.org/meeting/127/materials/minutes-127-oauth-00"
+        "title": "Workload proof · draft 02",
+        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-wpt-02#section-2.2",
+        "referenceTitle": "WIMSE Workload Proof Token",
+        "referenceDetails": "Internet-Draft draft-ietf-wimse-wpt-02, August 27, 2026. §2.2. Work in progress."
       }
     ],
-    "prompt": "Use ietf-si-reader-map. Explain how current WIMSE and OAuth work helps an agent prepare a change without permission to deploy it. Connect NIST’s identity research to the recent joint WIMSE/OAuth discussion. Separate agent identity, delegated authority and enforcement. Write one paragraph of at most 150 words, as of today. Use no more than five primary sources in the working context and final citations. Prefer recent material; retain older authority only when still operative and necessary. Select relevant sections rather than loading whole archives. Verify dates, policy scope and draft status. Distinguish meeting discussion from later revisions and label inferred connections. If evidence needs more sources, narrow the topic rather than expand the context."
+    "prompt": "Trace an agent allowed to prepare a change but not deploy it. Identify the workload identity, delegated authority, enforcement point and revocation path across one service boundary. Test which parts WIMSE and OAuth actually specify and which remain deployment choices. Verify the role and status of the cited NIST research. End with evidence an evaluator would need to test that the limit survives delegation.",
+    "urlMonth": "2026-12",
+    "analysis": {
+      "judgment": "Agent identity and delegated authority must remain distinguishable at each service boundary.",
+      "assumption": "The receiving service can identify the caller separately from the authority carried for a user or task.",
+      "limits": "The cited WIMSE design remained under discussion. Other authentication arrangements may avoid this header conflict; they still need explicit authorization enforcement.",
+      "watch": "Resolution of credential coexistence and tests of permission narrowing and withdrawal across service calls.",
+      "sourceNote": "The WPT draft defines credential handling; WIMSE notes record the design dispute. NIST summarizes research input. None of these sources validates a particular deployment.",
+      "citations": [
+        {
+          "after": "under discussion.",
+          "sources": [
+            2,
+            3
+          ]
+        },
+        {
+          "after": "an architecture.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    "generationModel": "GPT-6",
+    "publishedAt": null,
+    "generatedAt": "2026-12-05T17:46:19Z",
+    "generationModelPrecision": "family",
+    "generationModelId": "gpt-6"
   }
 ]

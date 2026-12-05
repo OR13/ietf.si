@@ -1,0 +1,48 @@
+{
+  "role": "copy-critic",
+  "version": "1.2",
+  "agent": "/root/copy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Runtime selection reported by the commissioning orchestrator for this reviewer. No immutable snapshot was exposed.",
+  "inputs": {
+    "candidateSha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84",
+    "handoffSha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+  },
+  "disposition": "accept",
+  "coldRead": {
+    "covered": "All three groups can qualify. The reviewer needs evidence for the deployed module and its negotiated group.",
+    "uncovered": "A reviewer who receives a certificate for P-256 key agreement still needs evidence of validation for the combined P-256/ML-KEM service. The finding identifies what that particular certificate can establish and what remains open.",
+    "words": "“covers the traditional part” and “may still lack validation for the combined exchange”"
+  },
+  "checks": [
+    {
+      "check": "Narrow revision and rendered handoff",
+      "result": "Compared the frozen candidate and rendered handoff to the independently reviewed prior pair. Only the finding and applicability text changed. The handoff repeats both revised fields verbatim."
+    },
+    {
+      "check": "COPY-J1, certificate scope",
+      "result": "Resolved. “P-256 key agreement” names the operation covered by the example certificate. The possibility of a gap in hybrid validation is conditional. RFC 10024 §§ 2 and 4.3 describe the two components. CMVP implementation guidance D.S, Scenario 2 and Additional Comment 8(a), and Validated Modules support the need for module-level evidence of the combined service."
+    },
+    {
+      "check": "COPY-J2, policy instrument",
+      "result": "Resolved. “June OMB migration memo” accurately identifies the issuer and subject of M-26-15. The applicability sentence remains limited to covered agencies that chose hybrid TLS and face a supplier claim."
+    },
+    {
+      "check": "Explainer and decision relevance",
+      "result": "The finding supplies a decision a reader could make with the article card alone. It neither assumes a failed validation nor certifies a hypothetical gateway. The body and copied investigation retain the specific module and supplier records needed to resolve the question."
+    }
+  ],
+  "issues": [],
+  "personaFeedback": {
+    "decision": "Accept this exact candidate and handoff as a dated explainer. Both earlier copy observations are resolved.",
+    "sourceLimit": "The article evaluates what a component certificate can establish. No particular supplier, gateway or module was verified."
+  },
+  "previousReport": {
+    "path": "initial-recheck-copy.json",
+    "sha256": "7621375071b8106caeefff6713960fede058c947f1de3ef6a458c6d9c32c5bc0"
+  }
+}

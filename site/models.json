@@ -1,0 +1,189 @@
+[
+  {
+    "id": "gpt-6",
+    "name": "GPT-6 (variant not recorded)",
+    "provider": "OpenAI",
+    "description": "GPT-6 is a family of OpenAI models. These briefings record the family, but not the exact model variant or snapshot used to generate them.",
+    "scope": "This is a family-level attribution record. The URL identifier is local to this publication, not a verified API model ID. Variant-specific specifications will be added once the generating model is identified.",
+    "checkedAt": "2026-12-05",
+    "facts": [
+      {
+        "label": "Recorded model family",
+        "value": "OpenAI GPT-6. The family contains distinct models with different capabilities.",
+        "sources": [
+          "family"
+        ]
+      },
+      {
+        "label": "Exact model ID and snapshot",
+        "value": "Not recorded in the article generation metadata.",
+        "sources": []
+      },
+      {
+        "label": "Launch date",
+        "value": "Not assigned: the generating variant has not been identified.",
+        "sources": []
+      },
+      {
+        "label": "Deprecation announced",
+        "value": "Not determined for the unidentified variant. Deprecation and shutdown are separate lifecycle events.",
+        "sources": [
+          "deprecations"
+        ]
+      },
+      {
+        "label": "Shutdown date",
+        "value": "Not determined for the unidentified variant.",
+        "sources": []
+      },
+      {
+        "label": "Parameter count",
+        "value": "Not disclosed in the cited family guide. No estimate is used.",
+        "sources": [
+          "family"
+        ]
+      },
+      {
+        "label": "Context window",
+        "value": "Variant-specific; not assigned to this record. API limits and application limits must be recorded separately.",
+        "sources": []
+      },
+      {
+        "label": "Maximum input and output",
+        "value": "Not assigned until the exact model is identified.",
+        "sources": []
+      },
+      {
+        "label": "Knowledge cutoff and modalities",
+        "value": "Not assigned until the exact model is identified.",
+        "sources": []
+      },
+      {
+        "label": "Reasoning effort and service tier",
+        "value": "Not recorded for these generation runs. These settings are separate from model identity.",
+        "sources": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "family",
+        "title": "OpenAI — A model guide for the GPT-6 family (October 2, 2026)",
+        "url": "https://openai.com/index/practical-guide-building-gpt-6/"
+      },
+      {
+        "id": "deprecations",
+        "title": "OpenAI API — Deprecations (checked December 5, 2026)",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      }
+    ]
+  },
+  {
+    "id": "gpt-6.2-astra",
+    "name": "GPT-6.2 Astra",
+    "provider": "OpenAI",
+    "description": "OpenAI’s GPT-6.2 Astra is a reasoning model for complex coding, computer use, and document work. It accepts text and images and produces text.",
+    "scope": "Specifications below describe the OpenAI API model. Application context limits may differ. Briefing run records identify the selected model and reasoning setting; an immutable model snapshot is not exposed by this agent runtime.",
+    "checkedAt": "2026-12-05",
+    "facts": [
+      {
+        "label": "Vendor model ID",
+        "value": "gpt-6.2-astra",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "API launch",
+        "value": "November 17, 2026",
+        "sources": [
+          "launch"
+        ]
+      },
+      {
+        "label": "Deprecation announced",
+        "value": "No announcement found in the checked deprecations list as of December 5, 2026.",
+        "sources": [
+          "lifecycle"
+        ]
+      },
+      {
+        "label": "Shutdown date",
+        "value": "No shutdown date listed as of December 5, 2026.",
+        "sources": [
+          "lifecycle"
+        ]
+      },
+      {
+        "label": "Parameter count",
+        "value": "Not disclosed in the cited model specifications.",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "API context window",
+        "value": "1,050,000 tokens",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Maximum API input",
+        "value": "922,000 tokens",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Maximum API output",
+        "value": "128,000 tokens",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Knowledge cutoff",
+        "value": "May 18, 2026",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Modalities",
+        "value": "Text and image input; text output. Audio and video are not supported.",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Reasoning",
+        "value": "Supports reasoning tokens. Reasoning effort is a per-run setting, not part of the model ID.",
+        "sources": [
+          "spec"
+        ]
+      },
+      {
+        "label": "Immutable snapshot",
+        "value": "Not exposed in the agent run metadata; no snapshot is inferred.",
+        "sources": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "spec",
+        "title": "OpenAI API — GPT-6.2 Astra model specifications",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+      },
+      {
+        "id": "launch",
+        "title": "OpenAI API changelog — November 17, 2026",
+        "url": "https://developers.openai.com/api/docs/changelog"
+      },
+      {
+        "id": "lifecycle",
+        "title": "OpenAI API — Deprecations (checked December 5, 2026)",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      }
+    ]
+  }
+]

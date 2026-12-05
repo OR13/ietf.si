@@ -1,0 +1,104 @@
+{
+  "role": "editor",
+  "version": "2.0",
+  "agent": "/root/impact_editor",
+  "disposition": "revise",
+  "inputs": {
+    "candidateSha256": "407886f862c6a766bf8417c4be6f0457dcf460273a245132e1093a79598d3431",
+    "evidenceSha256": "6bbf2f1e40f7abeceba611de411b6126d5bc9bb6846e450c22b3ac3a0e0d80d4",
+    "claimMapSha256": "1a345b61a0553fe4a3a001496a3ceb225c992a56f9a65a377c4fff2c8f2d81c4",
+    "handoffSha256": "6f43b3e681e7c050c03d5d4b16cae3880b4cd2fa184a8d5a9782eeaa49c0fc11"
+  },
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "evidenceChecked": "Independently opened the two retained federal PDFs and the RFC, and compared source file hashes with the selected evidence. Read the December 2 statement, pp. 1–2, OMB §§1–3.D and Appendix A §§2–4, and RFC §§1–4, 6. Checked Proposed Standard on the live RFC Editor information page and opened all three original issuer URLs. Each critic reviewed the same four original files. The corrections retain all three primary sources.",
+  "issueResolutions": [
+    {
+      "id": "IETF-1",
+      "action": "accept correction",
+      "field": "analysis.judgment",
+      "result": "An upgrade comes too late for traffic someone has already recorded. Two services may be equally ready for a pilot and face similar mission risks. If they send comparable amounts of sensitive traffic using conventional key exchange, the service whose data must stay private longer has more to lose by waiting.",
+      "reason": "The comparison now begins with services that still carry sensitive traffic under conventional key exchange. RFC 10024 §§2–4 and 6 explain why that exposure varies among services. A service that already requires hybrid falls outside the comparison."
+    },
+    {
+      "id": "IETF-2",
+      "action": "accept correction",
+      "field": "final-evidence.json, OMB locator 2",
+      "result": "Section 2 describes what a sufficiently powerful quantum computer could decrypt. It says such a computer is not known to exist. Section 3.C.2 directs agencies to prioritize systems by risk and recommends including systems or components holding data expected to remain mission-sensitive in 2030. Section 3.D recommends pilots and early migrations in 2027–28 and prioritized key-establishment migration in 2028–30 as phases of agency plans.",
+      "reason": "OMB §2 establishes a conditional future capability. RFC 10024 §6 supplies the passive observer’s ability to recover a conventional scalar. The retention of a handshake and encrypted traffic is a scenario assumption in the final claim map."
+    },
+    {
+      "id": "IETF-3",
+      "action": "accept correction",
+      "field": "prompt",
+      "result": "Who might lose access if [a federal public benefits service] required hybrid TLS 1.3 key exchange?\nUse [the key exchanges clients offer and results of tests with hybrid required]. Match those observations to each client population’s share of traffic. Give a range for the share of connections that would fail if the data support one. Identify any clients the evidence misses and the observation needed to assess their access.",
+      "reason": "RFC 10024 §4 describes group negotiation. A conventional selection on a successful connection leaves open the possibility that the same client could complete a hybrid exchange. The prompt calls for evidence from client offers and compatibility testing plus traffic shares and allows the estimate to remain unknown."
+    },
+    {
+      "id": "POL-1",
+      "action": "accept correction",
+      "field": "analysis.judgment",
+      "result": "An upgrade comes too late for traffic someone has already recorded. Two services may be equally ready for a pilot and face similar mission risks. If they send comparable amounts of sensitive traffic using conventional key exchange, the service whose data must stay private longer has more to lose by waiting.",
+      "reason": "OMB §3.C.2 requires risk-based prioritization. The lead offers a tie-breaker only after comparable mission risk and continuing exposure are established among ready services. The policy paragraph gives the issuer’s directions in its own terms."
+    },
+    {
+      "id": "POL-2",
+      "action": "accept correction",
+      "field": "body, second paragraph",
+      "result": "OMB recommends pilots in 2027–28. When setting migration priorities, agencies should include systems holding data they expect to remain mission-sensitive in 2030.",
+      "reason": "Section 3.D phase 2 recommends a 2027–28 focus for pilots. The separate §3.C.2 recommended inclusion concerns risk priorities in migration plans and continuing sensitivity to the mission. Each now has its own sentence."
+    },
+    {
+      "id": "POL-3",
+      "action": "accept correction",
+      "field": "final-evidence.json, OMB locator 2, and final-claims.json, second inference",
+      "result": "OMB §2 supplies the conditional future capability. RFC 10024 §6 explains how a passive observer with that capability can recover an ephemeral elliptic-curve scalar. The scenario assumes the observer retained the conventional handshake and enough encrypted traffic. A later service upgrade cannot change the observer’s recording.",
+      "reason": "I verified the correction against OMB §2 and RFC 10024 §6. The hypothetical observer retains both handshake and traffic. No evidence here establishes collection of any federal session."
+    },
+    {
+      "id": "COPY-01",
+      "action": "accept correction",
+      "field": "analysis.judgment",
+      "result": "An upgrade comes too late for traffic someone has already recorded. Two services may be equally ready for a pilot and face similar mission risks. If they send comparable amounts of sensitive traffic using conventional key exchange, the service whose data must stay private longer has more to lose by waiting.",
+      "reason": "The lead names the affected agency, the comparison, the decision and the limit of a later deployment. The reference on the judgment links OMB’s priority guidance and the RFC’s mechanism. A difference in current exposure or risk to the mission can reverse the choice."
+    },
+    {
+      "id": "COPY-02",
+      "action": "accept correction",
+      "field": "body, second paragraph",
+      "result": "OMB recommends pilots in 2027–28. When setting migration priorities, agencies should include systems holding data they expect to remain mission-sensitive in 2030.",
+      "reason": "The words ‘recommends pilots’ implement §3.D’s planning language. The distinct sentence on setting priorities follows §3.C.2. The deadline earlier in the paragraph applies to version support."
+    },
+    {
+      "id": "COPY-03",
+      "action": "accept correction",
+      "field": "title and summary",
+      "result": {
+        "title": "Why some federal services need post-quantum protection sooner",
+        "summary": "An agency can meet the 2030 deadline for TLS 1.3 support while its services still use a conventional key exchange that a powerful enough future quantum computer could break."
+      },
+      "reason": "The headline raises the agency’s timing decision. The deck explains how meeting the version-support deadline leaves a conventional choice available and identifies the future quantum capability that would matter. The opening then gives the irreversible consequence for a recording and a conditional reason to favor one pilot. It presents an assessment without leading with an instruction. The December AI assessment is attributed and qualified in the body."
+    },
+    {
+      "id": "COPY-04",
+      "action": "accept correction",
+      "field": "final-evidence.json, OMB locator 2",
+      "result": "Section 2 describes what a sufficiently powerful quantum computer could decrypt. It says such a computer is not known to exist. Section 3.C.2 directs agencies to prioritize systems by risk and recommends including systems or components holding data expected to remain mission-sensitive in 2030. Section 3.D recommends pilots and early migrations in 2027–28 and prioritized key-establishment migration in 2028–30 as phases of agency plans.",
+      "reason": "The corrected paraphrase confines §2 to what a future computer could do. RFC §6 supports the passive recovery premise, and the retained-recording scenario appears separately among editorial inferences."
+    },
+    {
+      "id": "COPY-05",
+      "action": "accept correction",
+      "field": "prompt",
+      "result": "Who might lose access if [a federal public benefits service] required hybrid TLS 1.3 key exchange?\nUse [the key exchanges clients offer and results of tests with hybrid required]. Match those observations to each client population’s share of traffic. Give a range for the share of connections that would fail if the data support one. Identify any clients the evidence misses and the observation needed to assess their access.",
+      "reason": "The question preserves the access of service users as the consequence. A useful answer now needs information on offers and compatibility, weighted by the observed traffic mix. Unknown populations and insufficient data have an explicit place in the answer."
+    }
+  ],
+  "decisionOwned": "The exposure of traffic already sent is the reason an agency might move one service ahead of another. OMB’s version-support requirement allows a conventional exchange. Provided the observer kept sufficient traffic, a future quantum computer able to recover the conventional secret could let that observer read it while it is still sensitive. OMB §3.C.2 makes remaining mission sensitivity relevant to the migration plan. Its ranking among otherwise comparable services is the publication’s judgment.",
+  "scope": "The conclusion concerns prospective choices for covered executive-agency systems, a specific conventional key exchange and the privacy of traffic already recorded. No service, collection, outage, or future quantum date is asserted as observed. The protocol metric covers successful full handshakes sampled. OMB leaves the choice of hybrid architecture to the agency.",
+  "pending": "The revised central inference, narrower comparison and new reader task affect all three remits. All three critics must recheck the final candidate, exact generated prompt, final claim map and corrected evidence, followed by the editor’s decision on the final bytes."
+}

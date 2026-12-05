@@ -1,0 +1,79 @@
+{
+  "asOf": "2026-12-05",
+  "authorRole": "author v2.0",
+  "affectedReaders": "Anyone interested in both Internet standards and U.S. AI policy, including people whose information goes to a federal service and those who want to understand how migration choices could affect privacy and access.",
+  "facts": [
+    {
+      "claim": "The December 2 statement attributes accelerated migration efforts to advances in frontier models. It describes neither a new agency deadline nor an immediate and widespread threat to the cryptography discussed.",
+      "sources": [
+        "joint"
+      ],
+      "locator": "p. 1, Government-Industry Collaboration, last paragraph, and p. 2, Increased Coordination and Commitment, first paragraph.",
+      "boundary": "The offices report an assessment. The briefing attributes it and makes no claim of a current cryptographic break."
+    },
+    {
+      "claim": "OMB directs heads of executive departments and agencies to execute prioritized migration of cryptography in systems they own or operate and excludes national security systems. It requires support for TLS 1.3 or a successor as soon as practicable and by January 2, 2030.",
+      "sources": [
+        "omb"
+      ],
+      "locator": "Addressees and §1, final sentence, p. 1. §3.A, first paragraph, p. 2. Appendix A §4, first paragraph, printed appendix p. 3 (PDF p. 8).",
+      "boundary": "January 2 is the latest date for version support. The distinct §3.A objective is to mitigate as much quantum risk as feasible by December 31, 2030. It does not require every connection to use a particular hybrid group by either date."
+    },
+    {
+      "claim": "OMB asks agencies to prioritize high-impact systems, high-value assets and other high-risk systems. It identifies information that will remain mission-sensitive in 2030 as a factor in planning.",
+      "sources": [
+        "omb"
+      ],
+      "locator": "§3.C.2, Risk-Based Prioritization, including the final sub-bullet, printed p. 3.",
+      "boundary": "The longevity of the data is one consideration. OMB does not order agencies to rank pilot candidates on that basis alone."
+    },
+    {
+      "claim": "OMB recommends that plans focus on pilots and early migrations in 2027–28.",
+      "sources": [
+        "omb"
+      ],
+      "locator": "§3.D, Plan Submission, Phase 2, printed p. 4.",
+      "boundary": "A planning phase does not establish that any specific pilot was funded, initiated, or completed."
+    },
+    {
+      "claim": "A powerful enough quantum computer could compromise conventional public-key protection. The IETF standard specifies three TLS 1.3 hybrid groups for which the jointly derived secret includes both ephemeral elliptic-curve and ML-KEM secrets.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "locator": "OMB §2, printed p. 2, and Appendix A §§2–4, printed appendix pp. 2–3. RFC 10024 §§1–2, 4.1–4.3 and 6, particularly the paragraph on recovery of elliptic-curve ephemeral scalars by a passive observer with a cryptographically relevant quantum computer.",
+      "boundary": "This concerns full handshakes using these forms of key establishment, with correctly implemented cryptography. The document makes no assurance about other ways of compromising a connection, endpoint, or stored record."
+    }
+  ],
+  "inferences": [
+    {
+      "claim": "The version-support milestone can be met while some connections still rely entirely on traditional key exchange.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "dependency": "OMB Appendix A §§3–4 makes hybrid architecture discretionary and requires version support. RFC 10024 §§1–2 and 4 specify negotiable hybrid groups.",
+      "alternative": "A service may already require a hybrid group. Neither its configuration nor any deployment was inspected."
+    },
+    {
+      "claim": "Information sent to a covered federal service today may need to remain confidential in 2030. A later service upgrade cannot change the protection on a recording made while a connection relied on conventional key exchange.",
+      "sources": [
+        "omb",
+        "rfc10024"
+      ],
+      "dependency": "OMB §3.C.2 identifies data expected to remain mission-sensitive in 2030 as a planning consideration. OMB §2 establishes what a sufficiently capable future quantum computer could do. RFC 10024 §6 explains how a passive observer with that capability could recover the conventional ephemeral scalar. The example assumes retention of sufficient conventional handshake and encrypted traffic. It draws no conclusion about any actual federal connection.",
+      "boundary": "The year 2030 marks the memo’s planning horizon for ongoing mission sensitivity. Neither the article nor its sources predict that a cryptographically relevant quantum computer will exist then. The scenario illustrates a privacy stake and makes no comparative recommendation about which agency pilot goes first."
+    },
+    {
+      "claim": "The groups selected in observed, completed full handshakes show what share of that sample negotiated hybrid key exchange.",
+      "sources": [
+        "rfc10024"
+      ],
+      "dependency": "RFC 10024 §§2 and 4.1–4.3 fix the negotiated groups and how implementations derive the shared secret. This observation describes protocol selection, not module validation.",
+      "boundary": "Counts describe only the sample. A client that negotiated a conventional exchange may also be able to negotiate a hybrid group. Determining which clients would lose access requires evidence about offers and compatibility in the service’s actual traffic mix."
+    }
+  ],
+  "recommendations": [],
+  "openQuestion": "Would a federal benefits website have to turn away a visitor whose browser supports TLS 1.3 but only conventional key exchange? The question compares two hypothetical server configurations using the three public records. OMB Appendix A §§3–4 makes hybrid discretionary. RFC 10024 §§2 and 4 explain negotiation by both endpoints. Offering a compatible conventional exchange could allow such a visitor to connect, while requiring a hybrid exchange would preclude that browser. This comparison assumes the browser and site are otherwise compatible. It claims no configuration, population or outage for an actual service.",
+  "editorRole": "editor v2.0"
+}

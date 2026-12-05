@@ -12,3 +12,7 @@ Bind all release artifacts to the same source commit and record whether the work
 The current release command prepares local artifacts; it does not publish a GitHub Release, install a skill globally, send mail, or automatically promote research. Use only the configured publication workflow. Never infer that a successful build proves successful deployment.
 
 After deployment, verify HTTPS, page content, canonical URLs, JSON-LD, share image, downloads, and matching release IDs. Preserve the last known good artifacts. If verification fails, follow the configured rollback mechanism; if none exists, report rollback unavailable rather than claiming recovery. Apply bounded retries and keep a durable run report.
+
+For article releases, follow [the briefing workflow](../../../docs/briefing-workflow.md). Check that copied prompts contain the built canonical URL, evidence date, source URLs and an article-specific investigation. Verify reader skills work without the repository or a nonexistent resource index. Do not describe structural tests as semantic review; current research promotion remains disabled.
+
+Article provenance uses `generationModel` from the writing run and `publishedAt` as the recorded first-publication UTC timestamp. Do not substitute evidence dates, URL months, build time or preview creation for publication. The publisher must record the initial timestamp when publishing and preserve it on later builds; no automatic publisher currently populates these fields. Unknown values remain null.

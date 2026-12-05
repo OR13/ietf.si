@@ -1,0 +1,105 @@
+{
+  "role": "author",
+  "roleVersion": "1.0",
+  "persona": "skills/ops/ietf-si-ops-briefing/references/author.md",
+  "personaSha256": "e7c39487db8c10eb0ebf324ccbde0a23ac1a981f294738decc716d98fe0b137b",
+  "agent": "/root/source_author",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "modelIdentityBasis": "Role commission records the orchestrator-selected named model and effort. The runtime did not expose an immutable snapshot to this author.",
+  "roleResult": "submitted-for-independent-review",
+  "generationRunId": "2026-12-05-pqc-source-led",
+  "generatedAt": "2026-12-05T18:12:02Z",
+  "inputFiles": [
+    {
+      "path": "author-evidence.json",
+      "sha256": "811c0a86da45533dfc3d86d6f366331865eac3e745c0fe6d5197f27d75befc3a"
+    },
+    {
+      "path": "fetched/joint.pdf",
+      "source": "joint",
+      "sha256": "c86f37b10ca9c821de6167155619e20656e21c3e1a5d88727f3f3c087f58ffe2",
+      "matchesPacket": true
+    },
+    {
+      "path": "fetched/eo.pdf",
+      "source": "order",
+      "sha256": "b444eef342ad85f31f0e3bd5ca2485e7d58fed6f92c7abc47b9c1259df8496aa",
+      "matchesPacket": true
+    },
+    {
+      "path": "fetched/omb.pdf",
+      "source": "omb",
+      "sha256": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c",
+      "matchesPacket": true
+    },
+    {
+      "path": "fetched/rfc10024.html",
+      "source": "rfc10024",
+      "sha256": "844c9bcb3bb43926ef408d3747fe614f9bf3a720d9e4c81a5e07d97cc5fbfd73",
+      "matchesPacket": true
+    },
+    {
+      "path": "fetched/tls.html",
+      "source": "tls-draft",
+      "sha256": "3dea51b93eeac4b890b9fe61ee58df9f0534d859b2893c31e634848e7da95ea4",
+      "matchesPacket": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "author-candidate.json",
+      "sha256": "abba6a742f316e90c0ed92e769c10a74c7fa66ffb11f03d69a902134e6fa6f3f"
+    },
+    {
+      "path": "author-claims.json",
+      "sha256": "d08112f48d6952ee8fd4bc88c24cb367e68d3ba1e268dacb924fa4302790904e"
+    }
+  ],
+  "sourcesInspected": [
+    {
+      "id": "joint",
+      "locators": "Both pages of the December 2 statement, including the qualified threat assessment on p. 1 and reported acceleration on p. 2."
+    },
+    {
+      "id": "order",
+      "locators": "EO 14412, pp. 38483–38485, especially §§ 1, 2(i), 4(b), 6(b)–(c)."
+    },
+    {
+      "id": "omb",
+      "locators": "M-26-15, §§ 1, 3.A–D and Appendix A §§ 3–4, with Appendix B’s sample technical lead role."
+    },
+    {
+      "id": "rfc10024",
+      "locators": "August 2026 IETF Standards Track title and status block, abstract, §§ 2, 4.1–4.3 and 5. Verified the secret ordering in § 4.3 independently of the certification examples in § 5."
+    },
+    {
+      "id": "tls-draft",
+      "locators": "October 20, 2026, working-group draft title and status block, §§ 1–3, including CertificateVerify negotiation and certificate-only signature schemes."
+    }
+  ],
+  "checks": [
+    "Matched all five original files to the SHA-256 supplied in the author packet. Read the retained PDFs with pdftotext and the retained HTML directly.",
+    "Checked OMB’s scope exclusion and distinction between hybrid choice and agency migration requirements. Checked the December joint statement’s qualified threat assessment and attributed acceleration.",
+    "Verified scheme-specific ordering, informal § 5 guidance, and the scope of the certified implementation condition against the RFC itself. Inspected the signature draft before excluding it from the key-derivation finding.",
+    "Ran repository validateBriefings on the candidate with the repository tag registry. Verified 135 words in one paragraph, three cited primary records, five unique citation anchors, and valid source indices. Rendered article and handoff and checked that all candidate source URLs appear in the generated prompt."
+  ],
+  "limitations": [
+    "The author inspected retained originals collected December 5 and the packet’s retrieval metadata. No independent live refetch or separate status registry check by this role.",
+    "Federal certification here is the RFC authors’ informal account of federal key-derivation standards. The packet includes neither underlying NIST normative publications nor a product validation record. No agency deployment or implementation certificate was verified.",
+    "No specialist, final-editor or human review is represented by this author receipt."
+  ],
+  "sourceDisposition": {
+    "cited": [
+      "joint",
+      "omb",
+      "rfc10024"
+    ],
+    "consideredButUncited": [
+      "order",
+      "tls-draft"
+    ]
+  },
+  "withheldContext": "No earlier briefing, stable URL metadata from that briefing, discovery notes, previous reviews or suggested headline were opened."
+}

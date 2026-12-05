@@ -1,0 +1,243 @@
+{
+  "runId": "2026-12-05-hybrid-tls-impact",
+  "previousRunId": "2026-12-05-pqc-source-led",
+  "articleId": "federal-post-quantum-tls-migration",
+  "articleURL": "https://ietf.si/2026-12/federal-post-quantum-tls-migration/",
+  "generatedAt": "2026-12-05T19:08:17Z",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "copy-critic",
+    "ietf-critic",
+    "policy-critic"
+  ],
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.0",
+      "agent": "/root/impact_author",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit variant and reasoning effort selected in the independent agent invocation.",
+      "instructions": "roles/author.md",
+      "inputs": [
+        "author-evidence.json"
+      ],
+      "outputs": [
+        "author.json",
+        "claims.json"
+      ]
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "/root/impact_ietf",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit variant and reasoning effort selected in the independent agent invocation.",
+      "instructions": "roles/ietf-critic.md",
+      "inputs": [
+        "candidate.json",
+        "claims.json",
+        "evidence.json",
+        "handoff.txt"
+      ],
+      "outputs": [
+        "review-ietf.json",
+        "recheck-ietf.json"
+      ],
+      "recheckInputs": [
+        "final.json",
+        "final-evidence.json",
+        "final-claims.json",
+        "final-handoff.txt"
+      ]
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.0",
+      "agent": "/root/impact_policy",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit variant and reasoning effort selected in the independent agent invocation.",
+      "instructions": "roles/policy-critic.md",
+      "inputs": [
+        "candidate.json",
+        "claims.json",
+        "evidence.json",
+        "handoff.txt"
+      ],
+      "outputs": [
+        "review-policy.json",
+        "recheck-policy.json"
+      ],
+      "recheckInputs": [
+        "final.json",
+        "final-evidence.json",
+        "final-claims.json",
+        "final-handoff.txt"
+      ]
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.0",
+      "agent": "/root/impact_copy",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit variant and reasoning effort selected in the independent agent invocation.",
+      "instructions": "roles/copy-critic.md",
+      "inputs": [
+        "candidate.json",
+        "claims.json",
+        "evidence.json",
+        "handoff.txt"
+      ],
+      "outputs": [
+        "review-copy.json",
+        "recheck-copy.json"
+      ],
+      "recheckInputs": [
+        "final.json",
+        "final-evidence.json",
+        "final-claims.json",
+        "final-handoff.txt"
+      ]
+    },
+    {
+      "role": "editor",
+      "version": "2.0",
+      "agent": "/root/impact_editor",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "ultra",
+      "modelSnapshot": null,
+      "identityBasis": "Explicit variant and reasoning effort selected in the independent agent invocation.",
+      "instructions": "roles/editor.md",
+      "inputs": [
+        "candidate.json",
+        "claims.json",
+        "evidence.json",
+        "handoff.txt",
+        "review-ietf.json",
+        "review-policy.json",
+        "review-copy.json",
+        "recheck-copy.json",
+        "recheck-ietf.json",
+        "recheck-policy.json"
+      ],
+      "outputs": [
+        "decision.json",
+        "final.json"
+      ]
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "6bbf2f1e40f7abeceba611de411b6126d5bc9bb6846e450c22b3ac3a0e0d80d4"
+    },
+    "authorInputs": {
+      "path": "author-evidence.json",
+      "sha256": "4c1213c6753fbf84e1c8202f74d9de4c6602c05855e4d0af384bb59f66078d6f"
+    },
+    "authorDraft": {
+      "path": "author.json",
+      "sha256": "0af1f9c540282dfa19d5b105a5ca68fd74ab275f31759aab69d155f27bbc5e6a"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "1a345b61a0553fe4a3a001496a3ceb225c992a56f9a65a377c4fff2c8f2d81c4"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "407886f862c6a766bf8417c4be6f0457dcf460273a245132e1093a79598d3431"
+    },
+    "reviewedHandoff": {
+      "path": "handoff.txt",
+      "sha256": "6f43b3e681e7c050c03d5d4b16cae3880b4cd2fa184a8d5a9782eeaa49c0fc11"
+    },
+    "adjudication": {
+      "path": "decision.json",
+      "sha256": "f85eed993a1e6c6ffd0c434c6b90f077fb89c669349e210785aebcf988038cb7"
+    },
+    "finalCandidate": {
+      "path": "final.json",
+      "sha256": "e3f25007c62af42ae493c588eadfeab6427ced4b8494144203bfc2c5ab27c22c"
+    },
+    "finalHandoff": {
+      "path": "final-handoff.txt",
+      "sha256": "505d23a2d2958a66cf55712667ea7e95d76859862e1a0a1d3ffb27fc6dd470f9"
+    },
+    "reviews": [
+      {
+        "path": "review-ietf.json",
+        "sha256": "5bbf496475c72e294072e0fc25aeb787920cd346c701ec59f32552ec24f25ffe"
+      },
+      {
+        "path": "review-policy.json",
+        "sha256": "1c4fad93c799865bcf79b224db5971f2024f0e27e459c9fefe0af00022b1daaf"
+      },
+      {
+        "path": "review-copy.json",
+        "sha256": "ae857d0679ad32e961d4a480961ee1750ab63aaea9dc529d047243d7b8577227"
+      }
+    ],
+    "roleCards": [
+      {
+        "path": "roles/author.md",
+        "sha256": "9a9236ce96cd7621253724e2b2c4707ebee329d0a0ab76603dd2fb24a3ae980c"
+      },
+      {
+        "path": "roles/ietf-critic.md",
+        "sha256": "6b5966f30f493bca66b3f639f66498abdbc76f1f66b37791875205c71d934f74"
+      },
+      {
+        "path": "roles/policy-critic.md",
+        "sha256": "21133044b79d9612b8ce68b0206d76c710af2972bf609f8d8497e8cf6e4813e8"
+      },
+      {
+        "path": "roles/copy-critic.md",
+        "sha256": "9223bc5ecb9dfdc37da93ac1afbd8b87a99c15b436af3e8bddb4cea1240024fa"
+      },
+      {
+        "path": "roles/editor.md",
+        "sha256": "fc32a1742130db254cd46f99c9613b22b563f04c11afb6837399bc1e6bab29ad"
+      }
+    ],
+    "finalClaimMap": {
+      "path": "final-claims.json",
+      "sha256": "0d1bbd40065e996e710e6cae56426cb794c4cdacd9df1fcba13b5c628c340f34"
+    },
+    "finalEvidence": {
+      "path": "final-evidence.json",
+      "sha256": "cf9ee1f1605f3bf04a53dd399790af10016abdfc80eb051c11891a73df2eade2"
+    },
+    "rechecks": [
+      {
+        "path": "recheck-copy.json",
+        "sha256": "1ad19c90bd61b46e792f9dfa08c9b21b530ed570864212c54492dae517bbc4dc"
+      },
+      {
+        "path": "recheck-ietf.json",
+        "sha256": "02b3936147e0549c8cfb1e05dae2fd7c67a12528b5cc92dcedc6307b1dd2d75c"
+      },
+      {
+        "path": "recheck-policy.json",
+        "sha256": "5a5d526dfe68ccb4939395e19720883e8b71c2f128f0b747f97e907a38a32379"
+      }
+    ],
+    "editNote": {
+      "path": "revision.json",
+      "sha256": "3e047b0a7bbdd0eae4125c82571ae062fd17641a12baf63fb53049a51a23fa2a"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "e3f25007c62af42ae493c588eadfeab6427ced4b8494144203bfc2c5ab27c22c",
+    "handoffSha256": "505d23a2d2958a66cf55712667ea7e95d76859862e1a0a1d3ffb27fc6dd470f9",
+    "decisionAt": "2026-12-05T19:18:36Z"
+  }
+}

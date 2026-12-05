@@ -1,0 +1,40 @@
+{
+  "role": "ietf-critic",
+  "agent": "/root/ietf_critic",
+  "version": "1.0",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Same orchestrator agent and explicitly selected configuration as the original IETF review. The archived IETF critic v1.0 card was used.",
+  "inputs": {
+    "candidateSha256": "fd50ccd7dde7f6df17f860c9b81e011ffa4c46c38178bd71b887e566ae2791e2",
+    "handoffSha256": "87033c21a1c7eb3af35fb63a930d3481174c5d624be56574d6078a749bd00521",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+  },
+  "disposition": "revise",
+  "checks": [
+    {
+      "subject": "New Finding about a P-256 algorithm certificate",
+      "sourceAccess": "Reopened RFC 10024 §§ 2, 4.3 in the retained HTML, IG D.S pp. 228–229 in the retained December 3 PDF, M-26-15 Appendix A's algorithm/function table, and the final two vendor-verification paragraphs on the retained CMVP Validated Modules page.",
+      "result": "The conclusion about the insufficiency of one algorithm certificate is sound. The first sentence omits which P-256 operation the certificate covers. A signature-only certificate and a key-agreement certificate support different conclusions. The RFC group uses ECDHE over P-256. The guidance identifies key-agreement testing for its traditional component and separately documents the module-level hybrid service. See IETF-J1."
+    },
+    {
+      "subject": "Scope, explainer framing and follow-up",
+      "sourceAccess": "Compared the complete frozen article and handoff with the previously accepted versions, verified all four input hashes, and regenerated researchPrompt using the production base URL. The rendered prompt equaled the proposed handoff byte for byte. All local source and artifact accesses succeeded.",
+      "result": "The new explainer label fits a dated account of protocol requirements and vendor verification. The applicability, evidence-limit and recheck labels properly bound the example. The body and references preserve the RFC's IETF stream and Proposed Standard maturity, the group-specific secret order and the program's module-level criteria. The copied prompt focuses on the correct P-256-first key-agreement group. Correcting the finding will repair its copy in the handoff."
+    }
+  ],
+  "issues": [
+    {
+      "id": "IETF-J1",
+      "severity": "major",
+      "field": "analysis.judgment and handoff Finding",
+      "passage": "A supplier’s P-256 algorithm certificate covers one component of a hybrid TLS exchange.",
+      "finding": "P-256 identifies a curve. A certificate limited to ECDSA signatures on that curve covers no key-agreement component of SecP256r1MLKEM768. The claim holds for validation evidence covering the relevant P-256 key-agreement implementation.",
+      "impact": "The reader could give an unrelated signing certificate credit as partial evidence for the gateway's hybrid key establishment.",
+      "evidence": "RFC 10024 §§ 2 and 4.3 specify ECDHE and ML-KEM. FIPS 140-3 IG D.S, Scenario 2, CAVP Testing Option 1, p. 229 identifies KAS or KAS-SSC testing for an approved non-ML-KEM component. M-26-15 Appendix A distinguishes elliptic-curve key agreement from digital signatures.",
+      "requestedFix": "Name the tested operation. For example, ‘A certificate for P-256 key agreement alone cannot establish that a gateway’s module was validated for the hybrid exchange with ML-KEM.’ Regenerate the handoff from the corrected finding."
+    }
+  ]
+}

@@ -23,6 +23,9 @@ sources:
     resource: https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/
     title: Executive Order 14434, September 29, 2026, sections 1–3
     x-ietf-si-retrieved: "2026-12-04"
+  - id: audience-direction
+    resource: User instructions in this repository conversation, December 5, 2026
+    title: Readers interested in both Internet standards and U.S. AI policy
   - id: user-direction
     resource: User instructions in this repository conversation, December 4, 2026
     title: AI for understanding between Internet architects and policymakers; revised hero names
@@ -38,9 +41,9 @@ The si.gov homepage presents a national policy destination, with initiative link
 
 # Positioning decision
 
-Help the two audiences understand each other. AI is the method. Shared understanding is the value. IETF work and U.S. policy are the subject. This is an editorial recommendation responding to the user, not a claim made by either institution.[^user-direction]
+Write for anyone interested in both Internet standards and U.S. AI policy. Explain how the two connect and why the connection matters. AI helps readers explore the primary sources and ask their own questions.[^audience-direction]
 
-Use the IETF’s practical, inspectable approach as an editorial model. Treat government language as something to explain. Do not adopt a national-leadership claim, speak for either institution, or imply that AI creates consensus. Neither audience needs to be framed as ignorant. Both bring knowledge the other needs.
+Use the IETF’s practical, inspectable approach as an editorial model. Treat government language as something to explain. Do not adopt a national-leadership claim, speak for either institution, or imply that AI creates consensus. Introduce institutions and technical terms where a reader first needs them.
 
 # Copy
 
@@ -58,14 +61,14 @@ Use the IETF’s practical, inspectable approach as an editorial model. Treat go
 | Transparency | How do we make decisions easier to understand and question? |
 | Trust line | Independent analysis. |
 | Link to sample | See the connection |
-| Website description | AI tools for shared understanding of Internet standards and U.S. policy. |
+| Website description | Independent briefings on Internet standards and U.S. AI policy. Read the primary sources and explore the evidence with AI. |
 | Reader skill pack description | Explore IETF work and U.S. AI policy with your AI assistant. |
 
 The skill-pack line is proposed packaging copy, not a change to skill behavior. The preview demonstrates positioning; the public launch remains coming soon. Model-based unattended research is not active merely because the copy describes the intended product.
 
 # Writing rules
 
-Use short sentences and familiar verbs: read, compare, explain, ask, check. Keep policy and engineering terms when precision needs them; explain them once. Prefer policymakers as one word. Use AI in general explanatory copy, and retain each source’s terminology in titles and quotations. Explain Super Intelligence when discussing the federal framing. The chosen name Super Intelligent is a brand, not a measured capability claim.
+The user requested terse English for the project copy.[^user-direction] Use short sentences and familiar verbs: read, compare, explain, ask, check. Keep policy and engineering terms when precision needs them; explain them once. Prefer policymakers as one word. Use AI in general explanatory copy, and retain each source’s terminology in titles and quotations. Explain Super Intelligence when discussing the federal framing. The chosen name Super Intelligent is a brand, not a measured capability claim.
 
 Avoid intelligence hub, translational layer, ecosystem, actionable intelligence, and claims that a protocol guarantees legal compliance. Keep sources, dates, disagreements, and unknowns available beneath terse summaries. Never remove a meaningful qualification just to shorten a sentence.
 
@@ -73,4 +76,5 @@ Avoid intelligence hub, translational layer, ecosystem, actionable intelligence,
 [^ietf-brand]: Overview and Statement of Work, pages 2 and 5 of the PDF; historical RFP, not evidence that a particular new brand system was adopted.
 [^si-home]: Homepage headline, initiative navigation, resource links, and signup inspected December 4, 2026. No government visual assets are adopted.
 [^si-order]: Executive Order 14434, sections 1, 2(a)–(b), and 3(a). This record explains the published order’s framing; it does not assert that no later legal changes exist.
+[^audience-direction]: The user clarified the readership on December 5. Interest in both subjects defines the audience regardless of occupation or affiliation.
 [^user-direction]: User requested extremely terse English, AI-facilitated understanding, Super Intelligent in the header, and Internet Standards in the hero label.

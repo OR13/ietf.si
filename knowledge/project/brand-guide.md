@@ -64,7 +64,7 @@ sources:
 
 Use **Super Intelligent** as the visible name and **Internet Standards** as the hero label. The domain remains **ietf.si**. The headline is **Make sense of what’s next.** Supporting copy: **Use AI to explore Internet standards and policy together.** This is the project’s intended value, not a claim that autonomous research and publishing are already operating.
 
-The audience is Internet architects and policymakers. The work connects IETF standards and U.S. AI policy. The method is AI-assisted reading and comparison of sources. The benefit is shared understanding of goals, mechanisms, limits, and open questions. See the [positioning research](brand-positioning.md).
+The audience is anyone interested in both Internet standards and U.S. AI policy. Explain how a policy and a protocol connect, who is affected, and what the evidence leaves open. See the [positioning research](brand-positioning.md).
 
 The identity section reads **Understand the Internet. Help shape its future.** Supporting line: **Explore how Internet standards and policy shape privacy, access, and transparency in the age of artificial intelligence.** Its three questions concern personal choice, barriers to participation, and decisions people can understand and question. These are questions to explore, not claims about implemented privacy features.
 
@@ -105,7 +105,7 @@ Set body text to at least 16 px with a line height near 1.6 and a reading measur
 # Components
 
 - Masthead: wordmark, independent-analysis label, restrained navigation.
-- Brief: dated source change, technical explanation, Why Washington cares, limits, and primary sources.
+- Briefing. State a sourced conclusion about what a policy or standards development means for the people affected. Show the reasoning and primary references.
 - Crosswalk: policy instrument/version, provision, technical document/version, relationship, mechanism, gap, and as-of date.
 - Evidence badges: Explicit reference, Inferred, Speculative; separate badges for document maturity and freshness.
 - Share card: 1200 × 630 PNG, 64 px safe area, concise truthful headline, wordmark, resource type, and Independent analysis.
@@ -115,13 +115,13 @@ Set body text to at least 16 px with a line height near 1.6 and a reading measur
 
 **Clear language. Rigorous analysis.**
 
-Positioning: Independent analysis of Internet standards and AI policy. Understand what changed, how it works, and what it means for decisions.
+Independent briefings on Internet standards and U.S. AI policy.
 
-Write for expert readers making consequential decisions across disciplines: researchers, Internet architects, senior policymakers, executives and boards. Assume intelligence and judgment; explain unfamiliar domain language. Make assumptions visible, explain disagreement precisely and enable independent conclusions.
+Assume curiosity and judgment. Explain unfamiliar terms where they matter. Name who sets a policy, who builds a protocol, and who experiences the effects. Give readers enough evidence to question the conclusion.
 
-Lead with the material change; explain the mechanism and consequences; use precise terms and direct sentences; separate evidence, interpretation and recommendation. Compare policy intent with technical capability, identify scope and tradeoffs, examine relevant counterevidence, and state uncertainty and what would change the assessment.
+Lead with the consequence that makes a development worth covering. Explain the mechanism in direct sentences. Attribute facts and make the basis of an inference clear. Compare policy intent with technical capability, identify scope and tradeoffs, examine relevant counterevidence, and state uncertainty and what would change the assessment.
 
-Each brief makes one defensible analytical point: what changed, how it works, what follows and what limits that conclusion. Retain one paragraph, at most 150 words and five primary sources. See repository instructions in `docs/editorial.md` for generation and review, and [positioning research](editorial-positioning.md) for the Ground News comparison. Interface accessibility guidance remains in the following section rather than mixed into editorial voice.
+Each brief makes one defensible analytical point. Keep the core body within 150 words and the evidence packet within five primary sources. See repository instructions in `docs/editorial.md` for generation and review, and [positioning research](editorial-positioning.md) for the Ground News comparison. Interface accessibility guidance remains in the following section rather than mixed into editorial voice.
 
 # Accessibility and interaction
 
@@ -192,11 +192,11 @@ The identity section no longer includes the globe disclosure or visual-reference
 
 ## Editorial examples
 
-The local specimen presents Agent Security, Agent Access, and Agent Identity as three vertically stacked briefs. Each has a plain-English heading, one dense paragraph combining use cases, policy context, IETF 127 work and remaining limits, followed by tags and primary-source links. Stable fragment slugs are agent-security, agent-access and agent-identity. Show a quiet date right-aligned on the same row as tags and sources, wrapping on narrow screens, with no metadata row above the heading. Move the linked topic label inline immediately before Sources beneath the paragraph. Use Agent Security, Agent Access and Agent Identity as plain inline topic labels, linked to their slugs, without chip borders. Omit separate medical, banking and protocol tag rows. Place sources in a quiet inline attribution beneath the paragraph. Keep the skill action at the lower right without an internal divider. Security leads with protecting medical records and banking tasks entrusted to agents; distinguish cryptographic protection from authorization and federal-agency guidance from sector obligations. A lower-right “Explore with agent skills” button slides the brief left to show a click-to-copy research prompt naming the reader mapping skill. Back to brief and Escape restore the brief. Respect reduced motion and keep both panels readable without JavaScript. Keep source status and meeting-versus-current draft revisions explicit in deeper research.
+Stack three briefs in the brand specimen. Give each a plain-English headline, a compact excerpt from the accepted article and links to the relevant entities and primary records. Place “Explore with agent skills” at the lower right. The action reveals a short, copyable research prompt that starts with the article URL. Back to brief and Escape restore the reading view. Respect reduced motion and keep both the article and research task accessible without JavaScript.
 
-Keep individual briefs to one paragraph of at most 150 words and five primary sources in the drafting context and citations. Prefer current developments; include older authority only when still operative and essential. Give older meeting coverage an explicit date rather than presenting it as new.
+The full article can break the core body into short paragraphs. Include older material when it is still operative or needed to establish what changed. Date older meeting coverage explicitly. Subject, examples and implications follow from each article’s sources.
 
-Public article tags follow the controlled entity registry in `automation/tags.json` and `docs/tags.md`: IETF WGs, IRTF RGs and U.S. government entities only. This supersedes the earlier Agent Security/Access/Identity topic labels as tags; those remain article slugs and editorial categories. Tags sit before Sources with identical link styling.
+Public article tags use the controlled entity registry in `automation/tags.json` and `docs/tags.md`. Use IETF working groups, IRTF research groups and U.S. government entities. Render tags before Sources with matching link styles and a quiet date on the same row. On narrow screens, wrap the metadata.
 
 Brief headings and paragraphs use the full article panel width; avoid narrower nested reading-width limits in this specimen.
 
@@ -224,7 +224,7 @@ Place the photo credit inside the text panel, directly below Independent analysi
 
 ## Who we are
 
-Identify ietf.si as an independent project by Orie Steele, linking his name to https://or13.io/. Explain the purpose as using AI to help Internet architects and policymakers understand each other, connecting Internet standards and U.S. AI policy through clear, evidence-based analysis. Retain the institutional independence disclosure as secondary text. Omit publishing instructions from the visible section. Attribution supplied by the user.
+Identify ietf.si as an independent project by Orie Steele, linking his name to https://or13.io/. Name the audience as anyone interested in Internet standards and U.S. AI policy. Mention the source links and the question readers can explore with AI. Retain the institutional independence disclosure as secondary text. Omit publishing instructions from the visible section. Attribution supplied by the user.
 
 ## Header and footer
 
@@ -236,4 +236,20 @@ The user authorized the home page on December 5, 2026. It contains briefings and
 
 ## Home briefing list
 
-Follow the globe hero with a vertically scrollable list of briefing previews. Each entire entry is a native link to `/briefings/{slug}/`, with a title, short summary, entity labels and evidence date. Put the globe above the briefings; keep Purpose and About off the home page. Article pages keep the short body, citations, copyable agent prompt and adjacent-article links. Render pages and Article JSON-LD at build time from `site/briefings.json`; preserve distinct canonicals and sitemap entries. Evidence dates are not publication timestamps.
+Follow the globe hero with a vertically scrollable list of briefing previews. Each entire entry is a native link to `/YYYY-MM/{slug}/`, with a title, short summary, entity labels and evidence date. Put the globe above the briefings; keep Purpose and About off the home page. Article pages keep the short body, citations, copyable agent prompt and adjacent-article links. Render pages and Article JSON-LD at build time from `site/briefings.json`; preserve distinct canonicals and sitemap entries. Evidence dates are not publication timestamps.
+
+## Article references
+
+Briefing detail pages end with a numbered References list, using bracketed numbers and hanging indents. Show linked document titles, institutional or document identification, known dates, exact draft revisions and relevant sections. Keep draft status visible. References sit outside the sliding agent-prompt panel so they remain available in both views and without JavaScript. Tags and the evidence date stay with the article; omit the former inline source row.
+
+## Full-page analytic brief
+
+Give the headline and deck room to introduce the subject. Lead the analysis with the consequence for the people or institutions involved. Keep the reasoning and its important qualification in reading order. Readers should be able to follow the argument from headline to numbered references, including on a narrow screen. The [intelligence standards record](intelligence-briefing-standards.md) explains the editorial basis.
+
+## Article provenance dateline
+
+Place the linked writing model and generation or publication time above the headline. Let the two items wrap on narrow screens. Put entity tags below the deck. Use the shared page width and responsive gutters for the headline, deck, article text and references. Show the evidence cutoff beside the references.
+
+## Regenerated article layout
+
+Read the title, deck and opening together and remove repeated conclusions. Keep references scannable with linked titles and smaller metadata for dates, versions and sections. Use one “Up next:” link, rotating through the current briefing collection. Unpublished local drafts with a real generation timestamp display “Generated … ago”; published articles use publication time.

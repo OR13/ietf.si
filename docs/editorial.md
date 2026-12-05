@@ -2,9 +2,9 @@
 
 ## Positioning
 
-Independent analysis of Internet standards and AI policy. Understand what changed, how it works, and what it means for decisions.
+Independent briefings on Internet standards and U.S. AI policy.
 
-Write for expert readers making consequential decisions across disciplines: researchers, Internet architects, senior policymakers, executives and boards. Assume intelligence and judgment; explain unfamiliar domain language. Academic rigor comes from precise distinctions, causal reasoning and evidence, not jargon or long sentences.
+Write for people who care about both subjects, whatever their background. Explain what a policy asks, how the technology works, and why the connection matters. Introduce unfamiliar terms in context. Give interested readers enough precision to check the analysis themselves.
 
 ## Voice
 
@@ -14,7 +14,7 @@ Write for readers who need to understand the mechanism, assess the evidence, and
 
 How we write:
 
-- Lead with the material change.
+- Lead with the consequence that makes the development worth covering.
 - Explain the mechanism and its consequences.
 - Use precise terms and direct sentences. Define unfamiliar acronyms on first use.
 - Separate evidence, interpretation and recommendation.
@@ -28,14 +28,11 @@ How we reason:
 
 ## Brief generation
 
-Make one defensible analytical point in one paragraph, at most 150 words. Select at most five primary sources for the drafting context and citations, following automation/policy.yaml. Prefer current developments; keep older authority only when still operative and necessary. Narrow or split a topic that cannot be supported within that budget.
+Make one defensible analytical point. Keep the core body within 150 words and use short paragraphs in the full view as the argument requires. Select at most five primary sources for the drafting context and citations, following automation/policy.yaml. Prefer current developments; keep older authority only when still operative and necessary. Narrow or split a topic that cannot be supported within that budget.
 
-Answer these questions in connected prose, not four mandatory visible headings:
+Establish who is affected and what the engineering or policy evidence changes for them. A decision can change because a new option becomes available, a duty reaches a different group, or a technical limitation narrows what a decision-maker can promise. Identify the actor and the real effect in their own terms. Privacy, accessibility and transparency can guide the reporting when the sources show whose choices, participation or ability to challenge a decision are at stake.
 
-1. What changed? Identify the specific development, date and status.
-2. How does it work? Explain the mechanism connecting policy and engineering; a shared keyword is not a connection.
-3. What follows? Identify a supported change to a decision, exposure or dependency, and who it affects. Label inferred implications and recommendations.
-4. What limits that conclusion? Name the most consequential uncertainty, exception or deployment assumption. Do not append generic caveats that add no information.
+Build a short argument. Give readers the subject and context in the deck, the assessment in the opening, then the records and reasoning needed to evaluate it. Locate uncertainty beside the claim it qualifies. A procedure for checking one deployment usually belongs in a separate reader investigation. The article itself must explain why the result matters.
 
 Use precise verbs: a draft proposes, a rule requires within its scope, an implementation demonstrates under stated conditions. Distinguish announcement from effective requirement, adoption from deployment, and protocol support from compliance. A version timestamp alone is not substantive news. If nothing material changed, report that rather than manufacturing a development.
 
@@ -45,12 +42,8 @@ Use AI to compare sources and explain differences. Describe actual checks and au
 
 ## Review
 
-Check the four questions against the evidence packet. Return concrete reasons for rejection: unsupported causal link, missing applicability, stale framing, concealed counterevidence, overstated maturity, or an implication that does not follow. Rework a weak brief instead of making it sound more authoritative. No reading-level score, degree label or vocabulary quota substitutes for this review.
+Read the headline, deck and opening together. Could a reader explain who is affected and how the policy and protocol bear on that outcome? Check that account against the passages. Cut an invented comparison when a direct account conveys the same fact and consequence. Identify the unsupported link, missing applicability, stale framing, contrary evidence or maturity claim behind a revision. Rework a weak brief instead of making it sound more authoritative. No reading-level score, degree label or vocabulary quota substitutes for this review.
 
-## Calibration
+## Full article and reader handoff
 
-Generic: “Post-quantum migration is increasingly important for agent security.”
-
-Analytical framing: “A migration deadline does not establish deployment readiness. Connection encryption, certificate validation, and signed application data have different dependencies; procurement needs evidence for each.”
-
-This is an illustrative editorial example, not a sourced finding to publish unchanged. Check each substantive claim against the selected sources.
+Use [the intelligence-standards record](../knowledge/project/intelligence-briefing-standards.md) and [the briefing workflow](briefing-workflow.md) to assess relevance, reasoning, source quality and uncertainty. In the article, attach references to supported passages and explain a significant limitation once. The default reader prompt asks for recent developments and primary-source attribution. A reader may investigate beyond 150 words while retaining the default five-source budget.

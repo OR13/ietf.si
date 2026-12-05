@@ -1,0 +1,18 @@
+Would [a federal benefits website] have to turn away a visitor whose browser supports TLS 1.3 but only conventional key exchange?
+Compare what happens if the site offers hybrid key exchange with what happens if it requires it. Use the December AI statement, OMB’s memo and the IETF standard to explain which choices federal policy leaves open.
+
+Use ietf-si-reader-map. Cite the sections you rely on and flag any evidence you could not verify.
+
+Briefing · evidence as of 2026-12-05
+Why some federal services need post-quantum protection sooner
+https://ietf.si/2026-12/federal-post-quantum-tls-migration/
+
+Primary sources
+December joint statement
+https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf
+
+OMB migration memorandum
+https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf
+
+IETF hybrid key exchange
+https://www.rfc-editor.org/rfc/rfc10024.html

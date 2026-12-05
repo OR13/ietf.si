@@ -1,0 +1,37 @@
+{
+  "id": "cmvp-ig",
+  "title": "Implementation Guidance for FIPS 140-3 and the Cryptographic Module Validation Program",
+  "issuer": "National Institute of Standards and Technology and Canadian Centre for Cyber Security, Cryptographic Module Validation Program",
+  "url": "https://csrc.nist.gov/csrc/media/Projects/cryptographic-module-validation-program/documents/fips%20140-3/FIPS%20140-3%20IG.pdf",
+  "version": "December 3, 2026 compilation. D.S originally published and effective September 2, 2025, last modified November 20, 2026.",
+  "published": "2026-12-03",
+  "retrieved": "2026-12-05",
+  "retrievedAt": "2026-12-05T18:14:34Z",
+  "statusChecked": "2026-12-05",
+  "status": "Published CMVP implementation guidance for module validation. The version date on the downloaded title page is December 3, 2026.",
+  "representation": "PDF, 273 pages, 3923121 bytes. PDF page numbers and printed page numbers agree for the cited passages.",
+  "fetchedArtifact": "fetched/cmvp-ig.pdf",
+  "sha256": "9b51f2ed300e39d425813f0cfd5fa65862f93d5b0dd2a32704e8757d807a95d4",
+  "httpStatus": 200,
+  "contentType": "application/pdf",
+  "lastModified": "Thu, 03 Dec 2026 14:50:13 GMT",
+  "locators": [
+    {
+      "locator": "D.S, Key Encapsulation Mechanisms, Scenario 2, pp. 227–228",
+      "passage": "For a KEM-Hybrid or KEM-Hybrid-Full claim, the module implements approved ML-KEM, one or more non-ML-KEM components and an approved combiner. It enforces the supported sets and controls sequencing. The module Security Policy records the claim."
+    },
+    {
+      "locator": "D.S, Approved Key Combiner (Scenario 2), item 1, p. 228",
+      "passage": "The guidance permits either secret order for its SP 800-56C combiner and describes the approved-first rule as previous. The module still enforces the order specified by the selected group. HKDF qualifies. For TLS 1.3, the TLS 1.3 KDF CVL can be used under IG 2.4.B."
+    },
+    {
+      "locator": "D.S, CAVP Testing, Scenario 2 and Approved Key Combiner, p. 229",
+      "passage": "The testing options cover the hybrid construction or its components and combiner. The validation laboratory checks aspects beyond algorithm testing, including concatenation order."
+    },
+    {
+      "locator": "D.S, Additional Comment 8(a), p. 230",
+      "passage": "The guidance expressly identifies RFC 10024 and all three named groups. TLS 1.3 hybrid key exchange can satisfy Scenario 2 with the TLS 1.3 KDF CVL as the approved combiner, conditional on meeting the scenario requirements."
+    }
+  ],
+  "limits": "This document sets out CMVP criteria. It does not identify the module or version installed on an individual gateway or establish that it has a current validation covering this service. The PDF is distributed at a rolling URL. A web-search representation returned the April 9 edition at that same URL. The retained direct download, title page, section dates and hash identify the version inspected."
+}

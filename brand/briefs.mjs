@@ -36,21 +36,35 @@ for (const brief of document.querySelectorAll('.agent-brief')) {
   observer.observe(instructions);
 }
 
-for (const button of document.querySelectorAll('button.skill-prompt')) {
-  const text = button.querySelector('.prompt-text');
-  const status = document.getElementById(button.getAttribute('aria-describedby'));
+for (const editor of document.querySelectorAll('.skill-content')) {
+  const block = editor.querySelector('.prompt-text');
+  const button = editor.querySelector('button.skill-prompt');
+  const status = editor.querySelector('.copy-status');
+  if (!block || !button || !status) continue;
+
+  let resetLabel;
   button.addEventListener('click', async () => {
+    clearTimeout(resetLabel);
+    button.textContent = 'Copy';
+    status.classList.remove('copy-error');
     status.textContent = '';
     try {
-      await navigator.clipboard.writeText(text.textContent.trim());
-      status.textContent = 'Prompt copied.';
+      await navigator.clipboard.writeText(block.textContent);
     } catch {
-      const range = document.createRange();
-      range.selectNodeContents(text);
+      status.classList.add('copy-error');
       const selection = window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-      status.textContent = 'Could not copy automatically. The prompt is selected; copy it manually.';
+      if (!selection) {
+        status.textContent = 'Select and copy the prompt.';
+        return;
+      }
+      selection.selectAllChildren(block);
+      status.textContent = 'Prompt selected. Use your device’s Copy command.';
+      return;
     }
+    button.textContent = 'Prompt copied.';
+    status.textContent = 'Prompt copied.';
+    clearTimeout(resetLabel);
+    resetLabel = setTimeout(() => { button.textContent = 'Copy'; }, 1500);
   });
+  button.hidden = false;
 }

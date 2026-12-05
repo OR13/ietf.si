@@ -1,0 +1,58 @@
+{
+  "role": "policy-critic",
+  "version": "1.0",
+  "agent": "/root/policy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Original orchestration selection for this independent critic, resumed under the same agent handle. The runtime did not expose an immutable snapshot.",
+  "reviewType": "focused recheck of revised finding and reader handoff",
+  "inputs": {
+    "candidateSha256": "83205fde6e19e33296bef2debce662637e6652124cfe7fa7b3b9b65a2473e57a",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1",
+    "handoffSha256": "05ac8347264fe5757d095f7288f0e5f1f1b99b60bbc2287867d6a803ae285d10"
+  },
+  "disposition": "accept",
+  "centralClaimTested": {
+    "claim": "A negotiated group identifies which exchange a reviewer should investigate. Evaluating a supplier’s approved-mode claim requires evidence about the deployed module and whether its documented hybrid service covers that exchange.",
+    "result": "Supported. For SecP256r1MLKEM768, the traditional secret comes first under the RFC. CMVP Scenario 2 still requires approved ML-KEM and the other conditions on the module and its hybrid service. All three RFC groups can qualify under the stated conditions. The revised article directs a gateway evaluator to supplier deployment evidence, the module validation entry and its Security Policy.",
+    "decisionAffected": "A covered agency can use the module and service records to assess the supplier’s representation. A group name and a first-component algorithm record alone leave that question unresolved."
+  },
+  "checks": [
+    {
+      "source": "Frozen files and all five retained primary records",
+      "method": "Read the archived policy-critic v1.0 persona. Independently verified the SHA-256 values of the four final inputs and every fetched source in the final evidence packet. Read the headline, summary, body, references, analytical fields, citations, prompt, and the corresponding F1–F5 claims. Regenerated the handoff using researchPrompt and the production URL and compared its complete text to the supplied handoff.",
+      "result": "The hashes matched. The generated handoff matched byte for byte and carried the revised finding, assumptions, limits, counterexample and all five primary URLs. All five retained originals were accessible."
+    },
+    {
+      "source": "joint and omb",
+      "method": "Reopened the retained PDF passages at the December 2 statement pp. 1–2 and M-26-15 § 1, § 3.A and Appendix A § 3. Compared the revised attribution and applicability language with the issuers’ wording.",
+      "result": "The three offices themselves associated model advances with acceleration. The briefing preserves this attribution without asserting a demonstrated cryptographic break or a new requirement. Covered agencies may choose hybrid architectures based on risk and technical considerations for covered systems. The memo excludes national security systems. General migration remains directed. No private-sector obligation or national-security-system deadline is inferred."
+    },
+    {
+      "source": "rfc10024 and cmvp-ig",
+      "method": "Compared retained RFC §§ 4.3 and 5 with the directly downloaded December 3 CMVP guidance, D.S Scenario 2 pp. 227–228, Approved Key Combiner item 1 p. 228, testing p. 229 and Additional Comment 8(a) p. 230. Rechecked the D.S modification date and the list of three RFC groups.",
+      "result": "The P-256 and X25519 examples correctly illustrate fixed group-specific ordering. For the relevant combiner, the validation program permits either ordering across groups. Each implemented set still has to enforce its specified order. D.S expressly identifies RFC 10024 and conditionally permits its groups under Scenario 2. The text labels December 3 as the edition date. It makes no claim that the approved-first requirement changed on that date."
+    },
+    {
+      "source": "cmvp-search and cmvp-ig",
+      "method": "Read NIST’s retained Validated Modules HTML, including the December 4 displayed update date, Certificate Detail paragraph, explanation of modular certificates and final two verification paragraphs. Compared those passages with D.S p. 228 on KEM-Hybrid and KEM-Hybrid-Full claims in the Security Policy.",
+      "result": "The validation entry identifies covered versions and applicable operating environments and links the Security Policy. The program recommends obtaining a certificate number and product-to-module evidence from the vendor. The brief treats the supplier claim as hypothetical. Its question properly leaves use of the claimed approved service on the tested deployment open."
+    }
+  ],
+  "originalIssueResolutions": [
+    {
+      "id": "POLICY-1",
+      "result": "resolved",
+      "reason": "The revised finding retires the inference from a component’s position to the required certificate. The primary program guidance now supports the conditional hybrid-service criteria and the separate database guide supports comparison with vendor and module evidence. The headline, summary, judgment and handoff carry that change."
+    },
+    {
+      "id": "POLICY-2",
+      "result": "resolved",
+      "reason": "The operative sentence limits OMB’s hybrid choice to covered agencies and non-national-security systems."
+    }
+  ],
+  "issues": [],
+  "personaFeedback": []
+}

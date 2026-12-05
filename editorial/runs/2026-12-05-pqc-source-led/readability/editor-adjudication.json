@@ -1,0 +1,125 @@
+{
+  "role": "editor",
+  "version": "1.4",
+  "agent": "/root/editor",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "The orchestrator resumed the same editor with the selected model variant and effort. An immutable snapshot was unavailable.",
+  "persona": {
+    "path": "skills/ops/ietf-si-ops-briefing/references/editor.md",
+    "sha256": "56ed85a369e2aa84c7e1d80e34fd3ba63c8ed1b088590a0a7ab78d3ce93878c4"
+  },
+  "runId": "2026-12-05-pqc-source-led",
+  "scope": "Focused edit of deck, supplementary notes and editable reader handoff.",
+  "disposition": "accept",
+  "decisionAt": "2026-12-05T18:48:37Z",
+  "decision": "Accept the shorter explainer and its default prompt. The cover text establishes that all three groups can qualify. The original finding identifies the unanswered supplier question for a P-256 key-agreement certificate. The original assessment explains the governing conditions and the records to request. The one remaining note gives readers a distinct reason to check again.",
+  "retainedBoundaries": "Covered agencies, optional hybrid use and the national-security-systems exception remain in the assessment. The conditional finding makes clear that the status of a particular deployed hybrid service is open. The supplier check and update note connect the service to a specific module, version and environment. Removing the separate scope and limits notes preserves those distinctions.",
+  "evidence": "RFC 10024 §§ 4.3 and 5, CMVP D.S pp. 227–230 and the official Validated Modules guidance support the unchanged mechanism and user decision. The five article sources are preserved. The detached prompt selects the three primary records relevant to the hypothetical gateway and still supplies the canonical article and evidence date.",
+  "editTest": "Read the full frozen handoff and changed the described connection to an earlier X25519 test in memory. The operation is specified in one place, the three requested outputs remain legible, and the first one now requires identifying the applicable validation edition and section. The dated primary lead and unverified-evidence instruction allow the reader to report a gap.",
+  "issueDispositions": [
+    {
+      "id": "COPY-RD1",
+      "action": "Resolved. The editor revised the first requested output and the copy critic rechecked it.",
+      "result": "- Compare RFC 10024 § 5 on secret order with the guidance applicable to the module’s FIPS 140-3 validation. Name the edition and section you used.",
+      "reason": "A rolling guidance URL can represent different editions on different dates. The version applicable to the module’s validation must be established when assessing an earlier claim. The default now asks for that determination."
+    }
+  ],
+  "previousTechnicalReview": {
+    "base": "Original generation run directory",
+    "previousDecision": {
+      "path": "explainer/editor-adjudication.json",
+      "sha256": "027b90659e8503a682052df1f51ac041d0b059ea2412edd2c821df3078960919"
+    },
+    "candidate": {
+      "path": "explainer/final-candidate.json",
+      "sha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84"
+    },
+    "handoff": {
+      "path": "explainer/final-handoff.txt",
+      "sha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+    },
+    "unchangedEvidence": {
+      "path": "final-evidence.json",
+      "sha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1"
+    },
+    "unchangedClaimMap": {
+      "path": "final-claims.json",
+      "sha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+    },
+    "reports": [
+      {
+        "path": "explainer/recheck-ietf.json",
+        "sha256": "7ea2d638dfc1d7d7ea179685f899e19bbcc6e34d3216d794350338b946673b31",
+        "role": "ietf-critic",
+        "agent": "/root/ietf_critic",
+        "candidateSha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84",
+        "handoffSha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+      },
+      {
+        "path": "explainer/recheck-policy.json",
+        "sha256": "cf9b5a5bcc47279bb404bdaef5c3f12e2271dc69e4b755e8a880cbb0b3b9228d",
+        "role": "policy-critic",
+        "agent": "/root/policy_critic",
+        "candidateSha256": "589dc61f32db6ad891699366d3387a9068355be276f3fcd530a549704287ad84",
+        "handoffSha256": "7fa4cc7776d4d527100ccc664b54a4bfae877ace68a4a65e132be55351ec0c9b"
+      }
+    ],
+    "applicability": "These domain reports cover the earlier accepted wording and its source basis. The present revision retains its technical finding, body, citations, source list, and degree of certainty. Only the copy critic independently assessed the two freezes for this focused revision."
+  },
+  "focusedReview": {
+    "initial": {
+      "candidate": {
+        "path": "initial-final-candidate.json",
+        "sha256": "57077c7b55b728f12c290165715c03a05e52d5f496447378949f2b71081e399a"
+      },
+      "handoff": {
+        "path": "initial-final-handoff.txt",
+        "sha256": "3c535a211ba564da96369a08a0f8e5385b28fef812d9231d51fecd52edd85db4"
+      },
+      "report": {
+        "path": "initial-recheck-copy.json",
+        "sha256": "b136ba0df388374b5cc69035b06aaec2577e89f25446e7ad68984c684d2e7121"
+      }
+    },
+    "finalReport": {
+      "path": "recheck-copy.json",
+      "sha256": "497008bd6d38f2b7b54d05cea27f095b1064084b26698338143e5cc1109faaf9"
+    },
+    "finalInputs": {
+      "candidateSha256": "b944041f0e14e5900c8b7c190f4e0231a812d4cc0d6e75c8a846504f5f9f2753",
+      "handoffSha256": "609abd4f6c80a4e2ca5bf41d50d14cb0715cb4bcb4ce959b3bab7b9d87bd04a6",
+      "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+      "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+    },
+    "returnedDisposition": "accept",
+    "reviewer": "/root/copy_critic",
+    "version": "1.4"
+  },
+  "artifacts": {
+    "candidate": {
+      "path": "final-candidate.json",
+      "sha256": "b944041f0e14e5900c8b7c190f4e0231a812d4cc0d6e75c8a846504f5f9f2753"
+    },
+    "handoff": {
+      "path": "final-handoff.txt",
+      "sha256": "609abd4f6c80a4e2ca5bf41d50d14cb0715cb4bcb4ce959b3bab7b9d87bd04a6"
+    },
+    "note": {
+      "path": "editor-note.json",
+      "sha256": "74afe8d3470a320f0f5ba4a00fc8bf9ecb4274b2bad1b6be37f4f888d5f18a62"
+    }
+  },
+  "limits": [
+    "The example establishes how to assess a claim. The evidence identifies no actual gateway, module, vendor, or deployment outcome.",
+    "The approved text and handoff are machine-reviewed. A reader’s edits to the default prompt can introduce a different evidentiary question."
+  ],
+  "finalDecision": {
+    "editor": "/root/editor",
+    "disposition": "accept",
+    "decisionAt": "2026-12-05T18:48:37Z",
+    "candidateSha256": "b944041f0e14e5900c8b7c190f4e0231a812d4cc0d6e75c8a846504f5f9f2753",
+    "handoffSha256": "609abd4f6c80a4e2ca5bf41d50d14cb0715cb4bcb4ce959b3bab7b9d87bd04a6"
+  }
+}

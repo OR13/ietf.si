@@ -1,0 +1,61 @@
+{
+  "role": "copy-critic",
+  "version": "1.2",
+  "agent": "/root/copy_critic",
+  "modelId": "gpt-6.2-astra",
+  "reasoningEffort": "ultra",
+  "modelSnapshot": null,
+  "identityBasis": "Runtime selection reported by the commissioning orchestrator for this reviewer. No immutable snapshot was exposed.",
+  "inputs": {
+    "candidateSha256": "fd50ccd7dde7f6df17f860c9b81e011ffa4c46c38178bd71b887e566ae2791e2",
+    "handoffSha256": "87033c21a1c7eb3af35fb63a930d3481174c5d624be56574d6078a749bd00521",
+    "evidenceSha256": "b3751421c600744559a9696fe57688e0b8e06d99aeda7e49de1c56c6d62b77d1",
+    "claimMapSha256": "25288e010477178de1ae9f9e9341cb9fde09f170b3cbd7d5714097a3ae7560a1"
+  },
+  "disposition": "accept",
+  "coldRead": {
+    "covered": "All three TLS groups can qualify. The gateway reviewer needs evidence covering the module and the group used, but the deck does not say what to do with a component certificate.",
+    "uncovered": "If the gateway supplier tenders a P-256 algorithm certificate, the reviewer still has an open question about the deployed module’s validated P-256/ML-KEM service. A certificate covering the traditional component alone cannot answer that question.",
+    "words": "“covers one component” and “leaves open whether the gateway’s module was validated to use P-256 and the post-quantum algorithm ML-KEM together.”"
+  },
+  "checks": [
+    {
+      "check": "Distinct decision-relevant inference",
+      "result": "The finding passes the cover-and-uncover test. A reader can recognize an insufficient piece of supplier evidence and explain exactly which question remains open. The deck does not reach that decision about a component credential. The short second sentence supplies the inference directly."
+    },
+    {
+      "check": "Primary record and claim-map reconciliation",
+      "result": "Checked the retained RFC 10024 § 2 and § 4.3 group definition, CMVP IG D.S pp. 228–230 (Scenario 2, component testing and Additional Comment 8(a)), and CMVP Validated Modules, paragraphs on acquisition, certificate numbers, versions and operating environments. D.S requires the module to implement and control the combined scheme and to document a hybrid service claim. The program expressly says algorithm certificates alone cannot establish module validation. The finding is a concrete instance of F3–F5, supported by the original five-source packet. It makes no claim about an actual supplier."
+    },
+    {
+      "check": "Fit to format and handoff",
+      "result": "The how-to headline, conditional deck, supplier example and deployed-module check deliver a dated explainer. The new labels separate applicability, evidentiary limits and the condition for a recheck. Read the entire copied handoff. Its P-256-first hypothetical, exact RFC section and request for module records preserve the decision and the open deployment question. The body attributes the AI migration report, dates OMB’s guidance and describes the RFC’s account of federal guidance as informal."
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-J1",
+      "severity": "minor",
+      "field": "analysis.judgment and handoff Finding",
+      "passage": "A supplier’s P-256 algorithm certificate covers one component of a hybrid TLS exchange.",
+      "finding": "The example plainly means the component that performs P-256 key agreement. P-256 names the curve. The operation on the certificate matters to the reviewer.",
+      "impact": "Adding the operation helps a procurement reader recognize the right component record. The next sentence already makes the central judgment about the evidence for the combined service clear.",
+      "evidence": "RFC 10024 § 2 specifies ephemeral elliptic-curve Diffie–Hellman using P-256 in the second group. CMVP IG D.S p. 229 specifies key-agreement algorithm testing for the approved traditional component.",
+      "requestedFix": "Optional precision edit: “A supplier’s algorithm certificate for P-256 key agreement covers one component of the hybrid TLS exchange.” Carry the same wording into the handoff if edited."
+    },
+    {
+      "id": "COPY-J2",
+      "severity": "minor",
+      "field": "analysis.assumption and handoff Applies to",
+      "passage": "the June budget memo",
+      "finding": "The issuer has Budget in its name. The June memo itself concerns post-quantum migration, so 'budget memo' can send a reader looking for a fiscal instrument.",
+      "impact": "The references identify the document, but the shorthand is unnecessarily hard to trace when the handoff is copied on its own.",
+      "evidence": "OMB M-26-15, title and § 1; final evidence omb.",
+      "requestedFix": "Use “the June OMB migration memo” in both locations."
+    }
+  ],
+  "personaFeedback": {
+    "decision": "Accept the explainer on its evidence and reader decision. Both observations are nonblocking precision edits.",
+    "sourceLimit": "The available records establish the published criteria and the evidence a buyer can request. Product-specific evidence remains necessary to verify a particular gateway."
+  }
+}
