@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import { verifyEditorialRun } from './lib/editorial.mjs';
+import { escapeHTML } from './lib/briefings.mjs';
+import { createHash } from 'node:crypto';
 import { readFile, readdir, realpath } from 'node:fs/promises';
 import { resolve, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,26 +22,102 @@ assert(html.includes('https://github.com/OR13/ietf.si/blob/main/docs/globe-sourc
 assert(html.includes('href="brand/"'));
 const canonical = html.match(/rel="canonical" href="([^"]+)"/)[1];
 assert.equal(canonical, base.href);
-const meta = new Map([...html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]*)">/g)].map(m => [m[1], m[2]]));
-for (const key of ['description', 'og:title', 'og:type', 'og:url', 'og:image', 'og:image:alt', 'twitter:card', 'twitter:image']) assert(meta.get(key), `Missing ${key}`);
-assert.equal(meta.get('og:url'), canonical);
-assert.equal(meta.get('og:image'), new URL('assets/social-card.png', base).href);
-assert.equal(meta.get('twitter:image'), meta.get('og:image'));
+function pngDimensions(png) {
+  assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  return [png.readUInt32BE(16), png.readUInt32BE(20)];
+}
+
+async function verifyImage(src, dimensions) {
+  const imageURL = new URL(src);
+  assert.equal(imageURL.origin, base.origin);
+  assert(imageURL.pathname.startsWith(`${base.pathname}assets/`));
+  const filePath = imageURL.pathname.slice(base.pathname.length);
+  const bytes = await readFile(`dist/${filePath}`);
+  assert.deepEqual(pngDimensions(bytes), dimensions);
+  assert.equal(imageURL.searchParams.get('v'), createHash('sha256').update(bytes).digest('hex').slice(0, 12));
+}
+
 const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(graph['@context'], 'https://schema.org');
 for (const item of graph['@graph']) assert.equal(item.url, canonical);
 assert.equal(graph['@graph'][1].isPartOf['@id'], graph['@graph'][0]['@id']);
-const png = await readFile('dist/assets/social-card.png');
-assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
-assert.equal(png.readUInt32BE(16), 1200);
-assert.equal(png.readUInt32BE(20), 630);
+assert.equal(graph['@graph'][0].publisher['@id'], graph['@graph'][2]['@id']);
+assert.equal(graph['@graph'][2].logo.url, new URL('apple-touch-icon.png', base).href);
+assert.deepEqual(pngDimensions(await readFile('dist/favicon.png')), [96, 96]);
+assert.deepEqual(pngDimensions(await readFile('dist/apple-touch-icon.png')), [180, 180]);
+const ico = await readFile('dist/favicon.ico');
+assert.equal(ico.readUInt16LE(2), 1);
+assert.equal(ico.readUInt16LE(4), 3);
+for (const [index, size] of [16, 32, 48].entries()) {
+  const entry = 6 + index * 16;
+  const start = ico.readUInt32LE(entry + 12);
+  assert.deepEqual(pngDimensions(ico.subarray(start, start + ico.readUInt32LE(entry + 8))), [size, size]);
+}
 assert((await read('dist/sitemap.xml')).includes(`<loc>${canonical}</loc>`));
 assert((await read('dist/robots.txt')).includes(`Sitemap: ${canonical}sitemap.xml`));
 assert((await read('dist/404.html')).includes('content="noindex"'));
 const briefingRecords = JSON.parse(await read('site/briefings.json'));
 for (const brief of briefingRecords) await verifyEditorialRun(brief, config.url);
+const publications = JSON.parse(await read('site/briefing-publications.json'));
+for (const publication of Object.values(publications)) {
+  assert.match(publication.deployment, /^https:\/\/github\.com\/OR13\/ietf\.si\/actions\/runs\/\d+$/);
+}
 const months = [...new Set(briefingRecords.map(b => b.urlMonth))];
-assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'models', ...months, 'index.html', 'install-reader-skills.sh', 'robots.txt', 'sitemap.xml'].sort());
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'apple-touch-icon.png', 'assets', 'brand', 'favicon.ico', 'favicon.png', 'models', ...months, 'index.html', 'install-reader-skills.sh', 'robots.txt', 'sitemap.xml'].sort());
+const profiles = JSON.parse(await read('site/models.json'));
+const publicPages = [
+  { route: '', kind: 'website', index: true },
+  { route: 'brand/', kind: 'website', index: false },
+  ...briefingRecords.map(b => ({ route: `${b.urlMonth}/${b.slug}/`, kind: 'article', index: true,
+    publishedAt: publications[b.slug]?.publishedAt ?? b.publishedAt })),
+  ...profiles.map(model => ({ route: `models/${model.id}/`, kind: 'website', index: true }))
+];
+const shareImages = new Set();
+for (const page of publicPages) {
+  const body = await read(`dist/${page.route}index.html`);
+  const pageURL = new URL(page.route, base).href;
+  assert.equal(body.match(/rel="canonical" href="([^"]+)"/)[1], pageURL);
+  const meta = new Map([...body.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]*)">/g)].map(match => [match[1], match[2]]));
+  for (const key of ['description', 'og:title', 'og:site_name', 'og:image:alt', 'twitter:image:alt']) {
+    assert(meta.get(key), `${page.route || '/'} is missing ${key}`);
+  }
+  assert.equal(meta.get('robots'), page.index ? 'index, follow, max-image-preview:large' : 'noindex');
+  assert.equal(meta.get('og:type'), page.kind);
+  assert.equal(meta.get('og:url'), pageURL);
+  assert.equal(meta.get('og:description'), meta.get('description'));
+  assert.equal(meta.get('og:image:secure_url'), meta.get('og:image'));
+  assert.equal(meta.get('og:image:type'), 'image/png');
+  assert.equal(meta.get('og:image:width'), '1200');
+  assert.equal(meta.get('og:image:height'), '630');
+  assert.equal(meta.get('twitter:card'), 'summary_large_image');
+  assert.equal(meta.get('twitter:title'), meta.get('og:title'));
+  assert.equal(meta.get('twitter:description'), meta.get('og:description'));
+  assert.equal(meta.get('twitter:image:alt'), meta.get('og:image:alt'));
+  assert(!shareImages.has(meta.get('og:image')), `Repeated share card on ${pageURL}`);
+  shareImages.add(meta.get('og:image'));
+  await verifyImage(meta.get('og:image'), [1200, 630]);
+  await verifyImage(meta.get('twitter:image'), [1200, 600]);
+  const pageGraph = JSON.parse(body.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  if (page.kind === 'article') {
+    assert.equal(pageGraph.url, pageURL);
+    assert.equal(pageGraph.mainEntityOfPage, pageURL);
+    assert.equal(pageGraph.image[0].url, meta.get('og:image'));
+    assert.equal(pageGraph.datePublished, page.publishedAt || undefined);
+    assert.equal(meta.get('article:published_time'), page.publishedAt || undefined);
+    assert.deepEqual([...body.matchAll(/property="article:tag" content="([^"]+)"/g)].map(([, tag]) => tag),
+      pageGraph.keywords.map(escapeHTML));
+    assert.equal(pageGraph.image.length, 4);
+    for (const [i, dimensions] of [[1200, 675], [1200, 900], [1200, 1200]].entries()) {
+      const image = pageGraph.image[i + 1];
+      assert.deepEqual([image.width, image.height], dimensions);
+      await verifyImage(image.url, dimensions);
+    }
+  } else {
+    const structuredPage = pageGraph['@graph']?.find(node => node['@type'] === 'WebPage') ?? pageGraph;
+    assert.equal(structuredPage.url, pageURL);
+    assert.equal(structuredPage.primaryImageOfPage.url, meta.get('og:image'));
+  }
+}
 function frontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   assert(match, `Missing frontmatter: ${file}`);
@@ -93,7 +171,7 @@ for (const family of ['ops', 'reader']) {
 }
 assert.equal(new Set(names).size, names.length, 'Duplicate skill names');
 for (const agent of ['.agents', '.claude']) assert.deepEqual((await readdir(`${agent}/skills`)).sort(), [...names].sort(), 'Stale skill discovery links');
-console.log('Checked home content, metadata, PNG, sitemap, deployment boundary, OKF structure, and skill discovery links.');
+console.log('Checked public metadata, share images, favicons, sitemap, deployment boundary, OKF structure, and skill discovery links.');
 
 // Public article tags are controlled entity references, not free-form topics.
 const tagRegistry = JSON.parse(await read('automation/tags.json'));

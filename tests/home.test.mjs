@@ -39,6 +39,7 @@ test('public browser modules resolve and raw research stays outside deployment',
 
 test('briefing links lead to unique, shareable static articles', async () => {
   const briefs = JSON.parse(await readFile('site/briefings.json', 'utf8'));
+  const publications = JSON.parse(await readFile('site/briefing-publications.json', 'utf8'));
   const tagOverrides = JSON.parse(await readFile('site/briefing-tags.json', 'utf8'));
   const registry = JSON.parse(await readFile('automation/tags.json', 'utf8')).tags;
   const home = await readFile('dist/index.html', 'utf8');
@@ -100,8 +101,9 @@ test('briefing links lead to unique, shareable static articles', async () => {
     assert(article.includes('Up next:'));
     assert(article.includes('class="reference-details"'));
     assert(article.includes(`Generated with <a href="../../models/${b.generationModelId}/">`));
-    assert(article.includes(`datetime="${b.generatedAt}"`));
-    if (!b.publishedAt) assert(!('datePublished' in graph));
+    const publishedAt = publications[b.slug]?.publishedAt ?? b.publishedAt;
+    assert(article.includes(`datetime="${publishedAt ?? b.generatedAt}"`));
+    assert.equal(graph.datePublished, publishedAt || undefined);
     for (const match of article.matchAll(/href="#reference-(\d+)"/g)) {
       assert(article.includes(`id="reference-${match[1]}"`));
     }

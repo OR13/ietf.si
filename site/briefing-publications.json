@@ -1,0 +1,14 @@
+{
+  "federal-post-quantum-tls-migration": {
+    "publishedAt": "2026-12-05T22:10:12Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/47575270284"
+  },
+  "ai-content-preferences-and-bot-authentication": {
+    "publishedAt": "2026-12-05T22:10:12Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/47575270284"
+  },
+  "agent-identity-and-delegated-authority": {
+    "publishedAt": "2026-12-05T22:10:12Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/47575270284"
+  }
+}

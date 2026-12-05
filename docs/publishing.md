@@ -30,7 +30,9 @@ In the repository's Pages settings, set the custom domain to `ietf.si`. Configur
 ## Search and sharing checks
 
 - Use https://validator.schema.org/ to inspect the live Schema.org graph. WebSite/WebPage markup does not promise a Google rich result.
-- Inspect live OpenGraph metadata using the target platform's sharing debugger (for example https://developers.facebook.com/tools/debug/). The PNG is 1200 × 630 with explicit type, dimensions, and alternative text. Platforms decide whether and when to show previews and may cache them.
+- Inspect live Open Graph metadata using the target platform's sharing debugger (for example https://developers.facebook.com/tools/debug/). The build renders title cards for the homepage, briefings, brand specification, and model profiles. Open Graph uses a 1200 × 630 PNG and X uses a 1200 × 600 PNG. Both supply alternative text, and image URLs include a content version for cache refreshes. Platforms decide when to re-read a page's metadata.
+- Check the SI icon at `/favicon.png` and the Apple touch icon at `/apple-touch-icon.png`. The homepage, briefings, brand specification, and model profiles all link to them. Briefing JSON-LD supplies 16:9, 4:3, and 1:1 image variants alongside the share card and includes a publication date only when recorded.
+- Record the first successful deployment of a briefing in `site/briefing-publications.json` when the date is verified after the editorial record was sealed. The timestamp comes from the public deployment record and remains stable when the briefing is regenerated.
 - Verify the site in Google Search Console and submit the absolute sitemap URL after deployment. On a project URL, `robots.txt` under `/ietf.si/` is not origin-level robots policy; Google reads `/robots.txt` at the host root. A custom domain removes this limitation.
 - Future resources should get stable paths, unique titles/descriptions and share images, relevant Schema.org types, citations, and truthful dates. Add only real published URLs to the sitemap, keep missing paths as 404s, and arrange redirects when paths change.
 
