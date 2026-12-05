@@ -6,6 +6,7 @@ import { parse } from 'yaml';
 import { collectFiles, zipFiles, artifact } from './lib/package.mjs';
 import { sha256 } from './lib/fetch-source.mjs';
 import { concepts } from './lib/knowledge.mjs';
+import { readerInstallerName } from './lib/reader-installer.mjs';
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
 const policy = parse(await readFile('automation/policy.yaml', 'utf8'));
 const sourceCommit = execFileSync('git', ['rev-parse','HEAD'], { encoding: 'utf8' }).trim();
@@ -34,6 +35,7 @@ const resources = { schemaVersion: 1, releaseId, sourceCommit, dirty, status: 'p
 const outputs = {
   'website.zip': zipFiles(website),
   'reader-skills.zip': zipFiles(readerFiles),
+  [readerInstallerName]: website[readerInstallerName],
   'knowledge.zip': zipFiles(knowledgeFiles),
   'resources.json': Buffer.from(JSON.stringify(resources, null, 2) + '\n')
 };

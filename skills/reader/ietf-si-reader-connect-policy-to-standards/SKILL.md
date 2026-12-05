@@ -1,5 +1,5 @@
 ---
-name: ietf-si-reader-map
+name: ietf-si-reader-connect-policy-to-standards
 description: Explore how U.S. AI policy relates to IETF work using primary sources, protocol details and a clear account of what the evidence supports.
 ---
 

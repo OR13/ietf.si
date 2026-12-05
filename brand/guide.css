@@ -166,7 +166,7 @@ footer p { font-size: .8rem; color: var(--muted); }
 .brief-slider .brief-panel { flex: 0 0 100%; padding: 4px; }
 .brief-slider.is-exploring .brief-track { transform: translateX(-100%); }
 .agent-brief :is(a, button):focus-visible { outline-offset: 2px; }
-.agent-brief [hidden] { display: none; }
+.agent-brief [hidden], .skill-content [hidden] { display: none; }
 .prompt-block { position: relative; }
 .prompt-text {
   margin: 0;

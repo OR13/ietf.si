@@ -1,4 +1,13 @@
 const relative = new Intl.RelativeTimeFormat('en', { numeric: 'always' });
+const relativeDate = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+const dayMs = 86400000;
+
+export function checkedDateLabel(date, now = Date.now()) {
+  const checked = Date.parse(date);
+  if (!Number.isFinite(checked)) return null;
+  const days = Math.floor(checked / dayMs) - Math.floor(now / dayMs);
+  return `Checked ${relativeDate.format(days, 'day')}`;
+}
 
 export function publicationLabel(timestamp, now = Date.now()) {
   const published = Date.parse(timestamp);
@@ -12,14 +21,17 @@ export function publicationLabel(timestamp, now = Date.now()) {
 }
 
 if (typeof document !== 'undefined') {
-  const elements = [...document.querySelectorAll('time[data-publication-time]')];
+  const elements = [...document.querySelectorAll('time[data-publication-time], time[data-checked-date]')];
   const refresh = () => {
     for (const element of elements) {
       const timestamp = element.dateTime;
-      let label = publicationLabel(timestamp);
+      const dateOnly = element.hasAttribute('data-checked-date');
+      let label = dateOnly ? checkedDateLabel(timestamp) : publicationLabel(timestamp);
       if (element.dataset.timeKind === 'generated' && label) label = label.replace(/^Published/, 'Generated').replace(/^Publishes/, 'Generates').replace(/^Publishing/, 'Generating');
       if (!label) continue;
-      const exact = new Date(timestamp).toLocaleString(undefined, { dateStyle: 'full', timeStyle: 'long' });
+      const exact = new Date(timestamp).toLocaleString(undefined, dateOnly
+        ? { dateStyle: 'full', timeZone: 'UTC' }
+        : { dateStyle: 'full', timeStyle: 'long' });
       element.textContent = label;
       element.title = exact;
       element.setAttribute('aria-label', `${label}. ${exact}`);

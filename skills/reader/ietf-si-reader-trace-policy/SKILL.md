@@ -1,5 +1,5 @@
 ---
-name: ietf-si-reader-policy
+name: ietf-si-reader-trace-policy
 description: Research US AI policy instruments and explain their status, scope, and implications for Internet technology.
 ---
 

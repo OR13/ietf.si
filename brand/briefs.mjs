@@ -42,6 +42,7 @@ for (const editor of document.querySelectorAll('.skill-content')) {
   const status = editor.querySelector('.copy-status');
   if (!block || !button || !status) continue;
 
+  const copiedMessage = editor.dataset.copiedMessage || 'Prompt copied.';
   let resetLabel;
   button.addEventListener('click', async () => {
     clearTimeout(resetLabel);
@@ -54,15 +55,15 @@ for (const editor of document.querySelectorAll('.skill-content')) {
       status.classList.add('copy-error');
       const selection = window.getSelection();
       if (!selection) {
-        status.textContent = 'Select and copy the prompt.';
+        status.textContent = 'Select and copy the text.';
         return;
       }
       selection.selectAllChildren(block);
-      status.textContent = 'Prompt selected. Use your device’s Copy command.';
+      status.textContent = 'Text selected. Use your device’s Copy command.';
       return;
     }
-    button.textContent = 'Prompt copied.';
-    status.textContent = 'Prompt copied.';
+    button.textContent = copiedMessage;
+    status.textContent = copiedMessage;
     clearTimeout(resetLabel);
     resetLabel = setTimeout(() => { button.textContent = 'Copy'; }, 1500);
   });

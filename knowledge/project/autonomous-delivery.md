@@ -34,11 +34,11 @@ Use the prefix in the folder name, `SKILL.md` name, and invocation so the audien
 | Internal | `ietf-si-ops-review` | Assess evidence, document status, mapping quality, and freshness |
 | Internal | `ietf-si-ops-site` | Maintain static rendering, navigation, accessibility, SEO, and sharing metadata |
 | Internal | `ietf-si-ops-release` | Package reader skills and knowledge, publish the site, verify delivery, and roll back failures |
-| Consumer | `ietf-si-reader-policy` | Explain US AI policy and its engineering implications |
-| Consumer | `ietf-si-reader-ietf` | Explain IETF mechanisms, maturity, and participation |
-| Consumer | `ietf-si-reader-map` | Connect policy provisions to technical work with evidence and gaps |
+| Consumer | `ietf-si-reader-trace-policy` | Explain US AI policy and its engineering implications |
+| Consumer | `ietf-si-reader-explain-standards` | Explain IETF mechanisms, maturity, and participation |
+| Consumer | `ietf-si-reader-connect-policy-to-standards` | Connect policy provisions to technical work with evidence and gaps |
 
-Migrate `us-ai-policy` to `ietf-si-reader-policy`, `ietf-work` to `ietf-si-reader-ietf`, and `policy-ietf-bridge` to `ietf-si-reader-map`. Move repository-writing procedures into the operations skills. Reader skills must remain portable and must not require repository maintenance permissions.
+Migrate `us-ai-policy` to `ietf-si-reader-trace-policy`, `ietf-work` to `ietf-si-reader-explain-standards`, and `policy-ietf-bridge` to `ietf-si-reader-connect-policy-to-standards`. Move repository-writing procedures into the operations skills. Reader skills must remain portable and must not require repository maintenance permissions.
 
 # Planned repository structure
 
@@ -50,9 +50,9 @@ skills/
     ietf-si-ops-site/SKILL.md
     ietf-si-ops-release/SKILL.md
   reader/
-    ietf-si-reader-policy/SKILL.md
-    ietf-si-reader-ietf/SKILL.md
-    ietf-si-reader-map/SKILL.md
+    ietf-si-reader-trace-policy/SKILL.md
+    ietf-si-reader-explain-standards/SKILL.md
+    ietf-si-reader-connect-policy-to-standards/SKILL.md
 
 automation/
   sources.yaml

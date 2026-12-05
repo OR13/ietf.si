@@ -36,7 +36,7 @@ assert((await read('dist/404.html')).includes('content="noindex"'));
 const briefingRecords = JSON.parse(await read('site/briefings.json'));
 for (const brief of briefingRecords) await verifyEditorialRun(brief, config.url);
 const months = [...new Set(briefingRecords.map(b => b.urlMonth))];
-assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'models', ...months, 'index.html', 'robots.txt', 'sitemap.xml'].sort());
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'models', ...months, 'index.html', 'install-reader-skills.sh', 'robots.txt', 'sitemap.xml'].sort());
 function frontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   assert(match, `Missing frontmatter: ${file}`);

@@ -12,6 +12,7 @@ test('model profiles have canonical metadata, citations, and article backlinks',
     const canonical = html.match(/rel="canonical" href="([^"]+)"/)[1];
     assert(canonical.endsWith(`/models/${model.id}/`));
     assert(sitemap.includes(canonical));
+    assert(html.includes(`<time data-checked-date datetime="${model.checkedAt}">Checked ${model.checkedAt}</time>`));
     assert(!html.includes('{{'));
     const graph = JSON.parse(html.match(/type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     assert.equal(graph.url, canonical);

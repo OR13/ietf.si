@@ -1,5 +1,5 @@
 ---
-name: ietf-si-reader-ietf
+name: ietf-si-reader-explain-standards
 description: Research IETF work and explain protocol mechanisms, document maturity, and participation opportunities for readers exploring Internet standards and AI policy.
 ---
 

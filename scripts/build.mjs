@@ -1,6 +1,7 @@
 import { readFile, mkdir, rm, cp, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { validateModels, renderModel } from './lib/models.mjs';
+import { buildReaderInstaller } from './lib/reader-installer.mjs';
 import { validateBriefings, renderCards, renderArticle, researchPrompt, articleProse } from './lib/briefings.mjs';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
@@ -39,6 +40,7 @@ const html = template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist', { recursive: true });
 await cp('site/assets', 'dist/assets', { recursive: true });
+await buildReaderInstaller('dist');
 // Copy only browser runtime assets, never raw research or preparation scripts.
 const runtimeFiles = [
   'tokens.css', 'guide.css', 'globe.mjs', 'globe-geometry.mjs', 'backbone.mjs',

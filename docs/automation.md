@@ -10,7 +10,7 @@ The accepted direction is in `knowledge/project/autonomous-delivery.md`. The ope
 | Research corpus | Source-linked initial research drafts checked December 4, 2026; no fabricated human verification |
 | Semantic generation/review | Skills specify the procedure; model runtime and execution adapter are not configured |
 | Automatic promotion | Disabled; collection does not accept or publish claims |
-| Release packaging | Local website ZIP, reader skill ZIP, OKF ZIP, JSON resource index, and checksum manifest |
+| Release packaging | Local website ZIP, reader skill ZIP, reader Bash installer, OKF ZIP, JSON resource index, and checksum manifest |
 | Website | Existing Pages workflow; content home page authorized; automatic research promotion remains disabled |
 | Live verification/rollback | Not implemented; do not claim recovery automation is active |
 | Email/social distribution | Not configured or authorized for sending |
@@ -40,6 +40,7 @@ npm run release:prepare
 The ignored `release/` directory contains:
 
 - `website.zip`: the static home build.
+- `install-reader-skills.sh`: the self-contained reader installer included in the Pages build, with its SHA-256 listed in the release manifest.
 - `reader-skills.zip`: only the three portable reader skill folders and a notice.
 - `knowledge.zip`: policy, IETF, and mapping records with a self-contained OKF root index.
 - `resources.json`: local resource paths, status, freshness, relationships, and sources.
