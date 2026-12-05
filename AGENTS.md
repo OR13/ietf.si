@@ -4,7 +4,7 @@ This independent project connects emerging US AI policy with work at the IETF fo
 
 ## Repository contract
 
-- `site/` is the public website source; `dist/` is generated and ignored. Keep the visible launch page exactly `coming soon...` until the user requests more content.
+- `site/` is the public website source; `dist/` is generated and ignored. The user authorized the content home page on December 5, 2026. Keep the home page focused on the project, short briefings and About; maintain the full visual specimen separately.
 - `knowledge/` is an Open Knowledge Format (OKF) 0.3 bundle. Start with its `index.md`; follow `docs/knowledge.md` when adding concepts.
 - `skills/ops/` contains internal `ietf-si-ops-*` skills; `skills/reader/` contains portable `ietf-si-reader-*` skills. Only the reader family ships to consumers. `.agents/skills/` and `.claude/skills/` link to it. Edit the canonical files, not copies.
 - `site/config.json` owns the fallback production URL. CI uses the URL returned by GitHub Pages so metadata follows the configured domain.

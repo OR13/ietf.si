@@ -15,7 +15,7 @@ The remote is `OR13/ietf.si` and the default branch is `main`. The custom domain
    ```
 
 4. Open https://github.com/OR13/ietf.si/actions. Watch **Deploy GitHub Pages** complete. If necessary, select the workflow and **Run workflow → main**. The deployment job links to the published URL.
-5. Open the URL and verify HTTPS, the single “coming soon...” message, `/assets/social-card.png`, and `/sitemap.xml` beneath the site's base path. View page source to confirm canonical, `og:url`, image URLs, and JSON-LD all use the published address.
+5. Open the URL and verify HTTPS, the home page, its globe, briefings, navigation and footer, `/assets/social-card.png`, and `/sitemap.xml` beneath the site's base path. View page source to confirm canonical, `og:url`, image URLs, and JSON-LD all use the published address.
 
 PRs validate without deploying. Pushes to `main` build and deploy. Pages permissions are scoped to the deployment job; only `dist/` is uploaded. No personal access token is required for this workflow. See [GitHub's custom workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 

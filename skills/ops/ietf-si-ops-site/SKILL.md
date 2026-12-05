@@ -5,7 +5,7 @@ description: Maintain the ietf.si static site, brand system, accessibility, meta
 
 # ietf-si-ops-site
 
-Read AGENTS.md, knowledge/project/brand-guide.md, brand/tokens.css, and docs/publishing.md. Keep the launch page at coming soon until the site's content launch is authorized. Use the local brand specimen for design work while launch mode is placeholder.
+Read AGENTS.md, knowledge/project/brand-guide.md, brand/tokens.css, and docs/publishing.md. The content home page is authorized. Keep `site/index.html` focused on readers and `brand/guide.html` as the visual specification. Globe provenance belongs in `docs/globe-sources.md`, linked on GitHub.
 
 Keep GitHub Pages static. Render substantive content and JSON-LD at build time; client search may progressively enhance an accessible static index. Use the production base URL consistently in canonicals, OpenGraph, feeds, and sitemaps. Keep stable resource paths and truthful publication/modification dates. Do not claim GovernmentOrganization status or borrow institutional seals.
 

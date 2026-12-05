@@ -10,7 +10,10 @@ const base = new URL(process.env.SITE_URL || config.url);
 base.pathname = base.pathname.replace(/\/?$/, '/');
 const html = await read('dist/index.html');
 assert(!html.includes('{{'), 'Unexpanded template');
-assert.equal(html.match(/<body>([\s\S]*?)<\/body>/)[1].replace(/<[^>]*>/g, '').trim(), 'coming soon...');
+assert(html.includes('Make sense of') && html.includes('id="editorial"') && html.includes('id="about"'), 'Missing home content');
+assert(!html.includes('coming soon...'), 'Placeholder remains on home page');
+assert(html.includes('https://github.com/OR13/ietf.si/blob/main/docs/globe-sources.md'));
+assert(html.includes('href="brand/guide.html"'));
 const canonical = html.match(/rel="canonical" href="([^"]+)"/)[1];
 assert.equal(canonical, base.href);
 const meta = new Map([...html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]*)">/g)].map(m => [m[1], m[2]]));
@@ -29,7 +32,7 @@ assert.equal(png.readUInt32BE(20), 630);
 assert((await read('dist/sitemap.xml')).includes(`<loc>${canonical}</loc>`));
 assert((await read('dist/robots.txt')).includes(`Sitemap: ${canonical}sitemap.xml`));
 assert((await read('dist/404.html')).includes('content="noindex"'));
-assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'index.html', 'robots.txt', 'sitemap.xml']);
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'assets', 'brand', 'index.html', 'robots.txt', 'sitemap.xml']);
 function frontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   assert(match, `Missing frontmatter: ${file}`);
@@ -83,7 +86,7 @@ for (const family of ['ops', 'reader']) {
 }
 assert.equal(new Set(names).size, names.length, 'Duplicate skill names');
 for (const agent of ['.agents', '.claude']) assert.deepEqual((await readdir(`${agent}/skills`)).sort(), [...names].sort(), 'Stale skill discovery links');
-console.log('Checked launch content, metadata, PNG, sitemap, deployment boundary, OKF structure, and skill discovery links.');
+console.log('Checked home content, metadata, PNG, sitemap, deployment boundary, OKF structure, and skill discovery links.');
 
 // Public article tags are controlled entity references, not free-form topics.
 const tagRegistry = JSON.parse(await read('automation/tags.json'));

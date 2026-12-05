@@ -229,3 +229,7 @@ Identify ietf.si as an independent project by Orie Steele, linking his name to h
 ## Header and footer
 
 Keep the header sticky with project-document links beside the wordmark and a separate section-navigation row. Highlight the section in view with an underline and `aria-current="location"`; offset anchors by the measured header height. On small screens, let section links scroll horizontally. Place the institutional affiliation disclosure in the footer rather than repeating it in About.
+
+## Content home page
+
+The user authorized the home page on December 5, 2026. It contains the hero/globe, purpose, briefings and About. Product strategy in the guide links to home. The static build includes a separate brand guide and only allowlisted browser assets. Globe source documentation lives in `docs/globe-sources.md` on GitHub; remove the separate website source page. The affiliation disclosure remains in the footer.

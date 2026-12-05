@@ -1,6 +1,6 @@
 # ietf.si
 
-An independent project connecting emerging US AI policy to work inside the IETF, helping Internet engineers and policymakers understand each other. The initial public website displays only **coming soon...**.
+An independent project connecting emerging US AI policy to work inside the IETF, helping Internet engineers and policymakers understand each other. The home page presents the project, globe, short briefings and About section.
 
 ## Structure
 
@@ -32,7 +32,7 @@ Open http://localhost:8080. The build is static HTML/CSS with no browser JavaScr
 
 The fallback production address is `https://ietf.si/`. Override it with `SITE_URL` for a project-subpath build; CI takes the actual configured Pages URL. See [publishing](docs/publishing.md).
 
-Structured data uses Schema.org JSON-LD. JSON-LD and HTML Microdata are distinct encodings; this scaffold uses JSON-LD, plus OpenGraph and Twitter card metadata. It does not duplicate the same data in HTML Microdata. The launch metadata describes the actual placeholder, not research that has not been published. A placeholder cannot deliver meaningful topical SEO; future published resources need unique titles, descriptions, stable URLs, substantive visible content, and page-specific metadata.
+Structured data uses Schema.org JSON-LD. JSON-LD and HTML Microdata are distinct encodings; this scaffold uses JSON-LD, plus OpenGraph and Twitter card metadata. It does not duplicate the same data in HTML Microdata. The home page has matching canonical, OpenGraph, Twitter-card and JSON-LD metadata. Future standalone briefs need unique titles, descriptions, stable URLs and page-specific metadata.
 
 Start with [knowledge authoring](docs/knowledge.md) and [the skill pack](docs/skills.md). The bundle includes 14 dated research drafts and crosswalks. They distinguish explicit source references from analytical inferences; none is an approved public release.
 
@@ -40,7 +40,7 @@ No project license has been selected yet. Choose code, skill, and knowledge-cont
 
 ## Brand and delivery setup
 
-For the animated [local brand guide](brand/guide.html), run `npm run brand:preview` and visit `http://localhost:8081/brand/guide.html`. The specimen follows [the brand specification](knowledge/project/brand-guide.md), informed by si.gov's visual language with a distinct independent-publication identity. The preview server serves the repository locally; it is not the public Pages artifact.
+For the animated [local brand guide](brand/guide.html), run `npm run brand:preview` and visit `http://localhost:8081/brand/guide.html`. The specimen follows [the brand specification](knowledge/project/brand-guide.md), informed by si.gov's visual language with a distinct independent-publication identity. The preview server serves the repository locally; the Product strategy link opens the built home at `dist/index.html`. Run `npm run build` first. The Pages build includes the home and a separate `brand/guide.html`, with globe provenance linked to [GitHub](https://github.com/OR13/ietf.si/blob/main/docs/globe-sources.md).
 
 `npm run refresh` collects approved primary sources into ignored `.state/` files and reports changed, unchanged, or unconfirmed observations. The daily Actions workflow becomes active when pushed. It does not generate, accept, or publish new claims.
 

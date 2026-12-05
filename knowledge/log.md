@@ -2,6 +2,8 @@
 
 ## 2026-12-05
 
+- **Home page**: Replaced the placeholder with the approved hero, purpose, briefings and About; linked Product strategy to home, updated share metadata/image, and moved globe source documentation to GitHub. Automatic research promotion remains disabled.
+
 - **Sticky section navigation**: Moved brand/product links to the header and the affiliation note to the footer; added section tracking and responsive anchor offsets.
 
 - **Who we are**: Named Orie Steele with a backlink to or13.io, replaced instructional About copy with project purpose, and retained the independence disclosure.
