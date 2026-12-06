@@ -2,6 +2,8 @@
 
 Independent briefings for anyone interested in how Internet standards and U.S. AI policy connect. Each article links to the primary sources and includes a question to explore with AI. The home page leads with the globe hero, followed by a scrolling briefing list. Each briefing opens a static detail page at `/YYYY-MM/{slug}/`; `site/briefings.json` owns the published article content.
 
+We manage project work in [GitHub Issues](https://github.com/OR13/ietf.si/issues). See [Contributing](CONTRIBUTING.md) for how to help and the [security policy](SECURITY.md) for private vulnerability reporting.
+
 ## Structure
 
 | Path | Purpose |
