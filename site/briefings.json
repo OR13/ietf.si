@@ -198,9 +198,9 @@
   {
     "slug": "agent-identity-and-delegated-authority",
     "urlMonth": "2026-12",
-    "title": "What a service can verify when an AI assistant acts for a buyer",
-    "summary": "In an IETF delegated OAuth setup, a trusted access token tells a vendor which assistant and buyer a request represents, while the token alone cannot show whether the requested permissions match the buyer's instruction.",
-    "body": "Suppose a procurement buyer's AI assistant contacts a vendor's order service to increase quantities on an open purchase order. In a delegated OAuth setup, the vendor can validate an access token from an issuer it trusts to read the assistant's client identifier and the buyer's separate subject identifier, then apply its own rules on which changes to allow.\n\nA November 2, 2026 IETF working-group draft documents this delegated architecture using existing OAuth mechanisms and leaves the step that turns a user's task into requested permissions out of scope.\n\nThat boundary aligns with open questions in a September 29, 2026 comment summary from NIST's National Cybersecurity Center of Excellence, which listed the earlier -00 draft among approaches raised in public input without agency endorsement. Commenters asked for examples of how authorizations cross organizational boundaries and suggested that user and agent identities may need to travel with the assistant.",
+    "title": "An OAuth token can identify who an AI assistant represents, not what the person asked",
+    "summary": "An IETF draft explains delegated access. A NIST comment summary records calls for ways to share evidence of consent across organizations.",
+    "body": "Suppose an AI assistant asks an order service to double a buyer’s order. A November 2026 IETF working-group draft describes how an OAuth access token can identify the software client and the person it represents. The service still applies its own rules to decide whether to allow the change.\n\nThe token alone does not show that the buyer asked to double the order. The draft leaves it out of scope to translate a person’s instructions into the permissions the assistant needs.\n\nIn September 2026, NIST’s National Cybersecurity Center of Excellence summarized public feedback for a future project. It linked to an earlier version of the IETF draft and reported requests for examples of how organizations could share agent and user identity, scope, and evidence of consent.",
     "tags": [
       "ietf:wimse",
       "ietf:oauth",
@@ -221,35 +221,29 @@
       }
     ],
     "analysis": {
-      "judgment": "In a delegated OAuth setup, a service modifying an order for an AI assistant can validate a token from a trusted issuer to read asserted identifiers for the assistant and the person it acts for, then apply its own access rules; the token alone does not show whether the request matches the user's instruction.",
+      "judgment": "A service can use an OAuth access token to identify the assistant’s client and the person it represents. That token alone does not prove what the person told the assistant to do.",
       "citations": [
         {
-          "after": "show whether the request matches the user's instruction.",
-          "sources": [
-            1
-          ],
-          "field": "judgment"
-        },
-        {
-          "after": "its own rules on which changes to allow.",
+          "field": "judgment",
+          "after": "told the assistant to do.",
           "sources": [
             1
           ]
         },
         {
-          "after": "user's task into requested permissions out of scope.",
+          "after": "decide whether to allow the change.",
           "sources": [
             1
           ]
         },
         {
-          "after": "approaches raised in public input without agency endorsement.",
+          "after": "the permissions the assistant needs.",
           "sources": [
-            2
+            1
           ]
         },
         {
-          "after": "identities may need to travel with the assistant.",
+          "after": "scope, and evidence of consent.",
           "sources": [
             2
           ]
@@ -260,11 +254,11 @@
     "format": "briefing",
     "generationModel": "Gemini 4 Carbon",
     "generationModelPrecision": "variant",
-    "generationModelId": "gemini-4-carbon-low",
-    "generationReasoningEffort": "low",
+    "generationModelId": "gemini-4-carbon-high",
+    "generationReasoningEffort": "high",
     "generationModelSnapshot": null,
-    "generationRunId": "2026-12-05-gemini-identity",
-    "generatedAt": "2026-12-05T21:04:40Z",
+    "generationRunId": "2026-12-05-gemini-carbon-high-identity",
+    "generatedAt": "2026-12-06T00:51:27Z",
     "publishedAt": null
   }
 ]

@@ -126,6 +126,55 @@
     ]
   },
   {
+    "id": "gemini-4-carbon-high",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google DeepMind",
+    "description": "Reasoning model for long-running agent tasks and research.",
+    "checkedAt": "2026-12-05",
+    "facts": {
+      "identifier": {
+        "value": "gemini-4-carbon-high",
+        "sources": []
+      },
+      "release": {
+        "value": "November 10, 2026",
+        "sources": [
+          "launch"
+        ]
+      },
+      "context": {
+        "value": "Up to 1,000,000 tokens combined, per model card",
+        "sources": [
+          "card"
+        ]
+      },
+      "cutoff": {
+        "value": "March 2026",
+        "sources": [
+          "card"
+        ]
+      },
+      "modalities": {
+        "value": "Text, image, audio, and video input. Text output.",
+        "sources": [
+          "card"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "card",
+        "title": "Google DeepMind model card",
+        "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+      },
+      {
+        "id": "launch",
+        "title": "Google launch announcement",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+      }
+    ]
+  },
+  {
     "id": "claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "provider": "Anthropic",

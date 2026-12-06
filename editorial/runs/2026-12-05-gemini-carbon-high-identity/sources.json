@@ -1,0 +1,25 @@
+{
+  "asOf": "2026-12-05",
+  "sources": [
+    {
+      "title": "WIMSE agent identity draft",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01",
+      "referenceTitle": "AI Identity Management System",
+      "referenceDetails": "IETF WIMSE working-group Internet-Draft draft-ietf-wimse-aims-01, November 2, 2026. Intended Informational. Abstract and sections 10.1–10.4. Retrieved December 5, 2026.",
+      "fetchedAt": "2026-12-05T20:42:41.485Z",
+      "effectiveURL": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01",
+      "bytes": 185591,
+      "sha256": "b8c621c0319204ab0ae1f50281d9e65da48298d214962fc7ac88fc26b47969f0"
+    },
+    {
+      "title": "NIST public comment summary",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "referenceTitle": "Summary of Comments on the Concept Paper",
+      "referenceDetails": "NIST National Cybersecurity Center of Excellence, September 29, 2026. Conceptual Models and Crossing Trust Boundaries. Retrieved December 5, 2026.",
+      "fetchedAt": "2026-12-05T20:42:41.488Z",
+      "effectiveURL": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "bytes": 101833,
+      "sha256": "62584f1a8da0b82b3fec21f5ccd6f4f6253575ff71215df4327f29621a9f2b84"
+    }
+  ]
+}

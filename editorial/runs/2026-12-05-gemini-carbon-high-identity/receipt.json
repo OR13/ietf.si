@@ -1,0 +1,139 @@
+{
+  "runId": "2026-12-05-gemini-carbon-high-identity",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "revisionType": "substantive",
+  "handoffFormat": "briefing-update",
+  "roles": [
+    {
+      "role": "author",
+      "agent": "agy-cli:e313fd95-3c0f-4bf2-8c52-5c81812ab2c8",
+      "modelId": "gemini-4-carbon-high",
+      "modelSnapshot": null,
+      "reasoningEffort": "high",
+      "version": "2.2",
+      "identityBasis": "Explicit Carbon High CLI invocation captured in the completed Antigravity run."
+    },
+    {
+      "role": "ietf-critic",
+      "agent": "agy-subagent:9e2bd4a9-fb5a-4e27-b97a-b2e797f14193",
+      "modelId": "gemini-4-argon-medium",
+      "modelSnapshot": null,
+      "reasoningEffort": "medium",
+      "version": "2.0",
+      "identityBasis": "Independent Antigravity subagent inheriting the coordinating session model (gemini-4-argon-medium), confirmed in transcript."
+    },
+    {
+      "role": "policy-critic",
+      "agent": "agy-subagent:a6bfae0b-5685-4e59-a239-ec0c4463969d",
+      "modelId": "gemini-4-argon-medium",
+      "modelSnapshot": null,
+      "reasoningEffort": "medium",
+      "version": "2.1",
+      "identityBasis": "Independent Antigravity subagent inheriting the coordinating session model (gemini-4-argon-medium), confirmed in transcript."
+    },
+    {
+      "role": "copy-critic",
+      "agent": "agy-subagent:571bc45f-67e9-40da-aef8-5cb40cb06fad",
+      "modelId": "gemini-4-argon-medium",
+      "modelSnapshot": null,
+      "reasoningEffort": "medium",
+      "version": "2.2",
+      "identityBasis": "Independent Antigravity subagent inheriting the coordinating session model (gemini-4-argon-medium), confirmed in transcript."
+    },
+    {
+      "role": "editor",
+      "agent": "agy-cli:63a76bb5-4e30-4835-a2de-6afeb0adc641",
+      "modelId": "gemini-4-carbon-high",
+      "modelSnapshot": null,
+      "reasoningEffort": "high",
+      "version": "2.2",
+      "identityBasis": "Explicit Gemini 4 Carbon High CLI invocation reviewed the candidate, handoff and returned critic rechecks."
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "sources.json",
+      "sha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864"
+    },
+    "claimMap": {
+      "path": "evidence.md",
+      "sha256": "9705b661e7307e64f53526d2eeefab13c1bdf709e7e1f0c06ed8373743b3c38d"
+    },
+    "reviewedCandidate": {
+      "path": "frozen.json",
+      "sha256": "6fc23b33519b8b0b57f78b5e7e9e7727e004cf13df316cbe8a6e6844c0387b58"
+    },
+    "reviewedHandoff": {
+      "path": "handoff.txt",
+      "sha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+    },
+    "assignment": {
+      "path": "assignment.txt",
+      "sha256": "6960ac88db6b258488690b9a7e203e8ea19105c317bbba31dae8e45a9f16c325"
+    },
+    "authorOutput": {
+      "path": "author-output.json",
+      "sha256": "13b6dd7c2b1a0c03b3cfd512935b3d31eefd5f12c79bfcf30c798a805a93d8f7"
+    },
+    "finalCandidate": {
+      "path": "revised.json",
+      "sha256": "10fc76be5e47ab2f995bcde45e67dc79ceb49fb4f59c70bcc17771e4826c3d02"
+    },
+    "finalHandoff": {
+      "path": "handoff.txt",
+      "sha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+    },
+    "finalEvidence": {
+      "path": "sources.json",
+      "sha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864"
+    },
+    "finalClaimMap": {
+      "path": "revised-evidence.md",
+      "sha256": "11a22090307ea672472a4e000a094b53b2696d773db40e19e88a30bcf2651366"
+    },
+    "reviews": [
+      {
+        "path": "ietf-review.json",
+        "sha256": "39ad6084d8fc4fea9bff3d9dae5fe99beb7834918e1799f805ea423fc0a96110"
+      },
+      {
+        "path": "policy-review.json",
+        "sha256": "855202f31776dd65d845a3ce202c440d525b12bfecdba67d8c0441a9058eb29b"
+      },
+      {
+        "path": "copy-review.json",
+        "sha256": "590d7bd57c06460fdabcc99d257cea67b7d10f02d0471cdc70d294287526e684"
+      }
+    ],
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "a76f6a231372aa5e9a7468c2e0d325fec51c890ed75afcc11c3c3b3b2f46dccc"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "38b766af5e66f2dde7556915cb609ec32ccb567745069db676999184979767ad"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "fdc41eac875dbabd74336051d8c247ad8bfd270d85e0af4c3d6a0074ead50ed5"
+      }
+    ],
+    "adjudication": {
+      "path": "decision.json",
+      "sha256": "ac1ab3d5e423a7628d3e6ac8543e8df7edfae962ec2848fadb2edd12d5a82364"
+    }
+  },
+  "finalDecision": {
+    "decision": "accept",
+    "candidateSha256": "10fc76be5e47ab2f995bcde45e67dc79ceb49fb4f59c70bcc17771e4826c3d02",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4",
+    "decisionAt": "2026-12-06T01:17:09Z"
+  },
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ]
+}

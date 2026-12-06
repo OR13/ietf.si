@@ -1,0 +1,66 @@
+{
+  "slug": "agent-identity-and-delegated-authority",
+  "urlMonth": "2026-12",
+  "title": "An OAuth token can identify who an AI assistant represents, not what the person asked",
+  "summary": "An IETF draft explains delegated access. A NIST comment summary records calls for ways to share evidence of consent across organizations.",
+  "body": "Suppose an AI assistant asks an order service to double a buyer’s order. A November 2026 IETF working-group draft describes how an OAuth access token can identify the software client and the person it represents. The service still applies its own rules to decide whether to allow the change.\n\nThe token alone does not show that the buyer asked to double the order. The draft leaves it out of scope to translate a person’s instructions into the permissions the assistant needs.\n\nIn September 2026, NIST’s National Cybersecurity Center of Excellence summarized public feedback for a future project. It linked to an earlier version of the IETF draft and reported requests for examples of how organizations could share agent and user identity, scope, and evidence of consent.",
+  "tags": [
+    "ietf:wimse",
+    "ietf:oauth",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "WIMSE agent identity draft",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-wimse-aims-01",
+      "referenceTitle": "AI Identity Management System",
+      "referenceDetails": "IETF WIMSE working-group Internet-Draft draft-ietf-wimse-aims-01, November 2, 2026. Intended Informational. Abstract and sections 10.1–10.4. Retrieved December 5, 2026."
+    },
+    {
+      "title": "NIST public comment summary",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "referenceTitle": "Summary of Comments on the Concept Paper",
+      "referenceDetails": "NIST National Cybersecurity Center of Excellence, September 29, 2026. Conceptual Models and Crossing Trust Boundaries. Retrieved December 5, 2026."
+    }
+  ],
+  "analysis": {
+    "judgment": "A service can use an OAuth access token to identify the assistant’s client and the person it represents. That token alone does not prove what the person told the assistant to do.",
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "told the assistant to do.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "decide whether to allow the change.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "the permissions the assistant needs.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "scope, and evidence of consent.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-05",
+  "format": "briefing",
+  "generationModel": "Gemini 4 Carbon",
+  "generationModelPrecision": "variant",
+  "generationModelId": "gemini-4-carbon-high",
+  "generationReasoningEffort": "high",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-05-gemini-carbon-high-identity",
+  "generatedAt": "2026-12-06T00:51:27Z",
+  "publishedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "agent": "agy-cli:63a76bb5-4e30-4835-a2de-6afeb0adc641",
+  "disposition": "accept",
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "findings": [
+    "COPY-01: Resolved and accepted. Title ('An OAuth token can identify who an AI assistant represents, not what the person asked') uses sentence-style capitalization and scopes the headline directly to OAuth tokens, matching [1] draft-ietf-wimse-aims-01 Abstract and sections 10.1-10.4.",
+    "COPY-02: Resolved and accepted. Judgment ('A service can use an OAuth access token to identify the assistant’s client and the person it represents. That token alone does not prove what the person told the assistant to do.') attaches citation [1], scopes the limitation to the token alone, and cleanly separates token claims (section 10.3) from the service's own local authorization rules in body paragraph 1 (section 10.4).",
+    "COPY-03: Resolved and accepted. Body paragraph 2 ('The token alone does not show that the buyer asked to double the order. The draft leaves it out of scope to translate a person’s instructions into the permissions the assistant needs.') scopes the limitation to the token alone with citation [1], matching [1] draft-ietf-wimse-aims-01 sections 10.1 and 10.8 without ruling out separate out-of-band confirmation.",
+    "COPY-04: Resolved and accepted. Body paragraph 3 spells out 'NIST’s National Cybersecurity Center of Excellence' on first reference and accurately attributes the September 2026 public-feedback summary, its link to the earlier IETF draft, and commenter requests on sharing agent and user identity, scope, and evidence of consent with citation [2], while the reader handoff matches the canonical URL and evidence-date update prompt."
+  ],
+  "finalDecision": {
+    "decision": "accept",
+    "candidateSha256": "10fc76be5e47ab2f995bcde45e67dc79ceb49fb4f59c70bcc17771e4826c3d02",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4",
+    "decisionAt": "2026-12-06T01:17:09Z"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "agy-subagent:571bc45f-67e9-40da-aef8-5cb40cb06fad",
+  "modelId": "gemini-4-argon-medium",
+  "reasoningEffort": "medium",
+  "modelSnapshot": null,
+  "identityBasis": "Independent Antigravity subagent inheriting the coordinating session model (gemini-4-argon-medium), confirmed in transcript.",
+  "inputs": {
+    "candidateSha256": "6fc23b33519b8b0b57f78b5e7e9e7727e004cf13df316cbe8a6e6844c0387b58",
+    "evidenceSha256": "be50550bd1040b2a5b34a560eb3247c3b582be7aaf1a2af7b65876c82f777864",
+    "claimMapSha256": "9705b661e7307e64f53526d2eeefab13c1bdf709e7e1f0c06ed8373743b3c38d",
+    "handoffSha256": "86083f508a4f1f35906714656800b7b67b23fbb0f3831bfe03cdc7c76def5be4"
+  },
+  "disposition": "revise",
+  "checks": [
+    {
+      "claim": "Title uses sentence-style headline capitalization.",
+      "evidence": "Title: 'Online Services Can Verify Who an AI Assistant Represents, Not What the Person Asked'",
+      "result": "fail"
+    },
+    {
+      "claim": "Opening judgment carries an attached citation to primary evidence.",
+      "evidence": "Judgment: 'When an AI assistant acts for a person, an online service can use existing OAuth tokens to verify which client is calling, whom it represents, and whether local policy allows the request, but not whether the person actually gave that instruction.' (no citation attached)",
+      "result": "fail"
+    },
+    {
+      "claim": "The limitation on verifying human instruction is scoped to the OAuth token alone rather than ruling out out-of-band confirmation.",
+      "evidence": "Body paragraph 2 states 'What the buyer actually instructed remains unknown.' without scoping that limitation to what the token itself carries; [1] draft-ietf-wimse-aims-01 §§10.1–10.4, 10.8 scopes the gap to token claims and leaves mission-to-access translation out of scope.",
+      "result": "fail"
+    },
+    {
+      "claim": "NIST's National Cybersecurity Center of Excellence (NCCoE) is spelled out on first reference.",
+      "evidence": "Body paragraph 3 reads 'NIST's cybersecurity center (NCCoE)' instead of 'NIST's National Cybersecurity Center of Excellence (NCCoE)'; [2] NIST National Cybersecurity Center of Excellence (NCCoE) Summary of Comments on the Concept Paper (Sep 29, 2026).",
+      "result": "fail"
+    },
+    {
+      "claim": "Dates, document statuses, and institutional attributions in the body and handoff match the supplied primary evidence.",
+      "evidence": "[1] draft-ietf-wimse-aims-01 (Nov 2, 2026, WIMSE WG Internet-Draft, Intended Informational, not an RFC); [2] NIST NCCoE comment summary (Sep 29, 2026, nonbinding, links AIMS -00 without endorsement).",
+      "result": "pass"
+    }
+  ],
+  "issues": [
+    {
+      "id": "COPY-01",
+      "severity": "major",
+      "field": "title",
+      "passage": "Online Services Can Verify Who an AI Assistant Represents, Not What the Person Asked",
+      "finding": "The headline uses title case instead of sentence-style capitalization, and states the limitation unconditionally rather than scoping it to what the token alone proves.",
+      "evidence": "Publication style requires sentence-style headline capitalization; [1] draft-ietf-wimse-aims-01 §§10.1–10.4, 10.8 scopes the limitation to OAuth token claims.",
+      "resolution": "Change the title to sentence case and scope the claim to the token if appropriate, e.g., 'Online services can verify who an AI assistant represents, not what the person asked'."
+    },
+    {
+      "id": "COPY-02",
+      "severity": "major",
+      "field": "judgment",
+      "passage": "When an AI assistant acts for a person, an online service can use existing OAuth tokens to verify which client is calling, whom it represents, and whether local policy allows the request, but not whether the person actually gave that instruction.",
+      "finding": "The opening judgment makes substantive technical claims about OAuth tokens and instruction verification without an attached citation.",
+      "evidence": "[1] draft-ietf-wimse-aims-01 (Nov 2, 2026, WIMSE WG Internet-Draft, Intended Informational), Abstract & §§10.1–10.4, 10.8.",
+      "resolution": "Attach citation [1] to the end of the opening judgment and ensure the phrasing makes clear that the token alone cannot verify whether the person gave that instruction."
+    },
+    {
+      "id": "COPY-03",
+      "severity": "major",
+      "field": "body",
+      "passage": "What the buyer actually instructed remains unknown. The draft leaves how user instructions turn into access requirements out of scope. [1] Token claims cannot prove that instruction.",
+      "finding": "'What the buyer actually instructed remains unknown' overstates the limitation by implying the service has no way to know even via out-of-band confirmation, rather than scoping the limitation to the OAuth token alone.",
+      "evidence": "[1] draft-ietf-wimse-aims-01 §§10.1–10.4, 10.8 describes what OAuth tokens convey and leaves translation of a user mission into access requirements out of scope.",
+      "resolution": "Scope the statement to the token itself (for example: 'From the token alone, what the buyer actually instructed remains unknown, absent out-of-band confirmation.') and attach citation [1] to the token-claims sentence."
+    },
+    {
+      "id": "COPY-04",
+      "severity": "minor",
+      "field": "body",
+      "passage": "On September 29, 2026, NIST's cybersecurity center (NCCoE) published a nonbinding comment summary for future work, linking to the earlier AIMS -00 draft without endorsement. [2]",
+      "finding": "The abbreviation '(NCCoE)' is introduced after 'NIST's cybersecurity center' instead of spelling out the institution's full name on first reference.",
+      "evidence": "[2] NIST National Cybersecurity Center of Excellence (NCCoE) Summary of Comments on the Concept Paper (Sep 29, 2026).",
+      "result": "Spell out 'NIST's National Cybersecurity Center of Excellence (NCCoE)' on first reference.",
+      "resolution": "Spell out 'NIST's National Cybersecurity Center of Excellence (NCCoE)' on first reference."
+    }
+  ]
+}
