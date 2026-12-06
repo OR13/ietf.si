@@ -50,8 +50,8 @@
 cd ietf.si</code></pre>
     </li>
     <li>
-      <p>Download the locked dependencies into the checkout’s <code>node_modules</code> without running npm installation scripts.</p>
-      <pre><code>npm ci --ignore-scripts</code></pre>
+      <p>Install the reader server’s locked dependencies into this checkout. This skips development packages and does not run npm installation scripts.</p>
+      <pre><code>npm ci --omit=dev --ignore-scripts</code></pre>
     </li>
     <li>
       <p>Create a fresh mount directory and start the reviewed server. Keep this terminal open.</p>

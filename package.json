@@ -16,14 +16,16 @@
   "engines": {
     "node": ">=22"
   },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
   "devDependencies": {
     "@modelcontextprotocol/client": "2.4.0",
-    "@modelcontextprotocol/server": "2.4.0",
     "@napi-rs/canvas": "1.2.1",
     "ajv": "^8.20.0",
     "fflate": "^0.8.3",
     "satellite.js": "^7.2.0",
-    "yaml": "^2.8.2",
-    "zod": "4.6.7"
+    "yaml": "^2.8.2"
   }
 }

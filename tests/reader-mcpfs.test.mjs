@@ -13,10 +13,19 @@ const skillText = name => readFile(`skills/reader/${name}/SKILL.md`, 'utf8');
 test('public setup points to reviewed source and mounts only via MCPFS', async () => {
   const html = await readFile('dist/index.html', 'utf8');
   assert.match(html, /mcpfs-fusefs mount stdio:\/\/ "\$mount_dir" -- node \.\/mcp\/server\.cjs/);
-  assert.match(html, /npm ci --ignore-scripts/);
+  assert.match(html, /npm ci --omit=dev --ignore-scripts<\/code>/);
   assert.match(html, /github\.com\/OR13\/ietf\.si\/blob\/main\/mcp\/server\.cjs/);
   assert.doesNotMatch(html, /install-reader-skills\.sh|READER_PAYLOAD|curl[^<]+\|\s*bash/);
   assert(!(await readdir('dist')).includes('install-reader-skills.sh'));
+});
+
+test('production-only npm install includes the reader runtime, not the build tooling', async () => {
+  const { packages } = JSON.parse(await readFile('package-lock.json', 'utf8'));
+  for (const name of ['@modelcontextprotocol/server', '@modelcontextprotocol/core', 'zod']) {
+    assert(packages[`node_modules/${name}`]);
+    assert.notEqual(packages[`node_modules/${name}`].dev, true);
+  }
+  assert.equal(packages['node_modules/@napi-rs/canvas'].dev, true);
 });
 
 test('MCPFS server serves only the three verified reader skills', async () => {
