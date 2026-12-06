@@ -1,0 +1,68 @@
+{
+  "role": "ietf-critic",
+  "agent": "opencode:release-role:ietf-critic",
+  "disposition": "accept",
+  "findings": [
+    {
+      "id": "deck-m25-22-4e-ato",
+      "locus": "release.json summary, sentence 2: 'One also requires an agency official’s authorization to operate before deploying AI run as an information system by or for an agency.'",
+      "result": "Most consequential claim; all four required elements verify. Authorization: memo 'authorization to operate' = deck 'authorization to operate'. Scope: memo 'AI systems and services operated as an information system by or on behalf of an agency' = deck 'AI run as an information system by or for an agency' (mirrors the provision's own wording; §2 coverage limits remain in body paragraph 2). Time: memo 'prior to deployment' = deck 'before deploying'. Decision-maker: memo 'an appropriate agency official' = deck 'an agency official'. The deck attributes the requirement to the memo per §4(e)(1)'s 'must' without claiming the memo originated ATO (the provision anchors in Circular A-130/FISMA). Traceable as the editor required: claim-map deckDecision names M-25-22 §4(e)(i) and sources[1].referenceDetails now matches the deck's use.",
+      "severity": "verified; two non-blocking compressions: 'One' names neither memo (identity fixed only by claim-map deckDecision), and 'appropriate' is omitted before 'agency official'",
+      "sources": [
+        "M-25-22 §4(e)(1) 'Authorization To Operate Compliance' (review-evidence.md 'Excerpt (§4(e))'; retained sources/m-25-22.pdf SHA-256 e157538371eb9665fabdacff748788fc6afc0575bb3661d15b146f3138084cd8): 'any AI systems and services operated as an information system by or on behalf of an agency must receive an authorization to operate from an appropriate agency official prior to deployment'",
+        "claim-map.json deckDecision: sourceIndices [1,2,3]; primaryLocators[1] 'M-25-22 §§4(d)(E), 4(e)(i)'",
+        "release.json sources[1].referenceDetails: 'April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization'"
+      ]
+    },
+    {
+      "id": "rfc9334-analogy-vs-adoption",
+      "locus": "release.json summary, sentence 3: 'RFC 9334 offers a structural analogy for the distinction between appraisal and decision, not evidence of adoption.'",
+      "result": "Editor's objection resolved: the previously ungrounded division now has both halves stated before the analogy — appraisal (deck sentence 1, agencies evaluate covered AI acquisitions; body paragraph 3 'Agencies appraising vendor claims have a comparable appraisal task') and decision (deck sentence 2, official's authorization to operate). The non-adoption guard survives revision in substance ('not evidence of adoption'), RFC 9334's Informational status and role separation are unchanged in body paragraph 3, and no reader can infer IETF endorsement of federal policy or agency adoption of RATS.",
+      "severity": "verified",
+      "sources": [
+        "RFC 9334 §3 and Figure 1 (review-evidence.md 'Excerpt (§3, Figure 1 and surrounding text)'; retained sources/rfc9334.txt SHA-256 b80d035fb64a00a637d4888d2855772412246230913231301727ef78d4b00540): Verifier 'appraisal of Evidence'; Relying Party 'applying its own appraisal policy to make application-specific decisions, such as authorization decisions'; header: IETF stream, Informational, January 2023",
+        "review-evidence.md coordinator verification note: no 'remote attestation', 'RFC 9334' or 'RATS' matches in either retained OMB memo",
+        "release.json analysis.judgment: 'not an adoption claim... These texts do not require remote attestation or establish legal compliance.'"
+      ]
+    },
+    {
+      "id": "rest-of-release-unchanged",
+      "locus": "release.json vs before-recheck.json: title, body, sources, promptSources, prompt, analysis.judgment, analysis.citations, tags, asOf, urlMonth, slug",
+      "result": "Every field outside the summary is unchanged from the frozen prior candidate; the three body paragraphs are identical and publishedAt advanced to 2026-12-06T21:27:49Z. Present-tense claims remain packet-supported: M-26-05 p. 1 rescinds M-22-18/M-23-16, M-25-22 remains listed per the coordinator note, and the RFC 9334 header records IETF stream, Informational, January 2023. The editor's copy-critic-2 locator concern resolves by the path the editor specified: '§4(e): deployment authorization' in sources[1].referenceDetails now matches the deck's use.",
+      "severity": "verified",
+      "sources": [
+        "before-recheck.json (frozen prior candidate, publishedAt 2026-12-06T21:20:26Z)",
+        "M-26-05 p. 1 (review-evidence.md 'Excerpt (p. 1)'; retained sources/m-26-05.pdf SHA-256 54d5132e19ab394b20fad0fbec57a945320a7cda1918f499fb594ad9af2167ab): 'OMB Memoranda M-22-18 and M-23-16... are hereby rescinded'",
+        "review-evidence.md: 'The OMB index still lists M-25-22.'"
+      ]
+    },
+    {
+      "id": "handoff-still-valid",
+      "locus": "handoff.txt: 'Read this briefing and find what has changed since its evidence date: https://ietf.si/2026-12/federal-ai-acquisition-and-remote-attestation/'",
+      "result": "Handoff unchanged from the version the editor passed. The URL matches slug and urlMonth; the request for developments since the evidence date matches asOf 2026-12-06; it asks for people, products, organizations, roles, and dated, linked primary sources. The deck revision alters nothing the handoff depends on. Packet-only recheck, consistent with the bounded contract: no finding rests on live-page or byte-level verification.",
+      "severity": "verified",
+      "sources": [
+        "handoff.txt",
+        "release.json slug 'federal-ai-acquisition-and-remote-attestation'; urlMonth '2026-12'; asOf '2026-12-06'"
+      ]
+    },
+    {
+      "id": "minor-summary-compressions",
+      "locus": "release.json summary sentence 1: 'Two Office of Management and Budget memos make federal agencies responsible for software assurance and able to evaluate covered AI acquisitions.'",
+      "result": "Three compressions, none a defect. (1) 'software assurance' narrows M-26-05's 'software and hardware'; the full object survives in body paragraph 1 ('software and hardware permitted on their networks'). (2) 'able to evaluate' compresses §4(d)(E)'s contract-terms modality; body paragraph 2 retains 'must be possible under covered contract terms'. (3) The §4(e) claim appears only in the deck — analysis.citations has no deck entry — so traceability runs through claim-map.json deckDecision and sources[1].referenceDetails, the path the editor's copy-critic-2 contemplated. No actor, authority, scope-as-stated, timing, adoption or compliance claim changes.",
+      "severity": "minor, non-blocking",
+      "sources": [
+        "M-26-05 p. 1: 'Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency’s network'",
+        "M-25-22 §4(d)(E): 'Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate (e.g., on a quarterly or biannual basis, based on the needs of the program)'"
+      ]
+    }
+  ],
+  "summary": "Accept. The revised deck names the split: agencies appraise; an agency official must authorize to operate before deployment (M-25-22 §4(e)(1) matches on ATO, scope, timing, decision-maker). RFC 9334 remains an explicit analogy, 'not evidence of adoption.' Body, sources, judgment and handoff are unchanged and valid. Minor compressions noted; none blocking.",
+  "inputs": {
+    "candidateSha256": "98b321544cf8ad68b5421fb82ab6ccfee9715e996c0d44eeafe0a57c41323800",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "evidenceSha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084",
+    "claimMapSha256": "25836fcb9ac30c9480616bc180a63a982ef4e82412a0122c30996b91c2c58de0",
+    "excerptPacketSha256": "2bbaee909f23768b0e7c63b2e528b2f4bb02392d424bd66db01dec4009807d80"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "role": "policy-critic",
+  "agent": "opencode:release-role:policy-critic",
+  "disposition": "accept",
+  "findings": [
+    {
+      "evidence": "Packet M-26-05 excerpt (p. 1, dated 2026-01-23): 'OMB Memoranda M-22-18 and M-23-16, a companion policy, are hereby rescinded'; 'Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network'; 'shall continue to maintain a complete inventory'; 'may choose to use ... the Secure Software Development Attestation Form'; 'may also choose to adopt contractual terms that require a ... software bill of materials (SBOM) upon request'. The candidate preserves issuer, addressee (agency heads) and shall/may modality, and omits the memo's loaded characterization of M-22-18, so the framing would read the same under any administration.",
+      "locus": "release.json body paragraph 1 and summary sentence 1 (M-26-05)"
+    },
+    {
+      "evidence": "Packet M-25-22 excerpts: §2(a)-(d) covered agencies with Intelligence Community and National Security System exclusions and the §2(c) 180-day trigger for future contracts and renewals/extensions; §4(d)(E): 'Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate'; 'Agencies must use data they have defined'; data 'should not be accessible to the vendor'; 'agencies may allow vendors to complete that testing ... but must closely monitor ... require testing results detailed enough ... if practicable'. The candidate's must/should/may distinctions match the operative provisions exactly, and 'subject to its scope and exceptions' defers to the §2 qualifiers without misstating them. Non-blocking: sources[1].referenceDetails also cites §4(e) 'deployment authorization', which the body does not use.",
+      "locus": "release.json body paragraph 2 and summary sentence 2 (M-25-22)"
+    },
+    {
+      "evidence": "Packet RFC 9334 excerpts: Status of This Memo ('not an Internet Standards Track specification', IETF product, January 2023) and §3/Figure 1 (Attesters create Evidence; Verifier conducts the 'appraisal of Evidence'; Relying Party 'uses Attestation Results by applying its own appraisal policy to make application-specific decisions'). The candidate classifies the policy-to-protocol link as a structural analogy, explicitly disclaims adoption and legal compliance, consistent with the coordinator's packet-recorded finding of no 'remote attestation', 'RFC 9334' or 'RATS' matches in either memorandum. Handoff URL matches slug 'federal-ai-acquisition-and-remote-attestation' and urlMonth '2026-12', and its post-evidence-date request matches asOf 2026-12-06 without implying adoption. My verification is limited to this packet; I performed no outside retrieval.",
+      "locus": "release.json body paragraph 3, title, analysis.judgment; handoff.txt"
+    }
+  ],
+  "summary": "Every operative claim traces to packet excerpts: M-26-05 rescission, agency-head responsibility, and optional attestation-form/SBOM terms; M-25-22 scope with preserved must/should/may testing provisions; RFC 9334 roles. The analogy stays explicitly bounded with no adoption or compliance claim, and the handoff matches slug and evidence date.",
+  "inputs": {
+    "candidateSha256": "913a92ade823de83080d37739569ea9a38c9906339dbe9d60ca9bf758db325df",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "evidenceSha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084",
+    "claimMapSha256": "128b1e458e5f29dddca10a3c2be516ca6828e2853a1ca8d0dab80ae5670cc725",
+    "excerptPacketSha256": "2bbaee909f23768b0e7c63b2e528b2f4bb02392d424bd66db01dec4009807d80"
+  }
+}

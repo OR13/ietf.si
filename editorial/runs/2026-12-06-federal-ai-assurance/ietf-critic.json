@@ -1,0 +1,39 @@
+{
+  "role": "ietf-critic",
+  "agent": "opencode:release-role:ietf-critic",
+  "disposition": "accept",
+  "findings": [
+    {
+      "evidence": "Most consequential standards claim, verified against the retained RFC 9334 passage: header reads \"Internet Engineering Task Force (IETF)\", \"Category: Informational\", \"January 2023\"; Status of This Memo: \"not an Internet Standards Track specification\"; §3 assigns Attesters to \"create Evidence\", names the Verifier procedure the \"appraisal of Evidence\", and the Relying Party procedure the \"appraisal of Attestation Results\" for \"application-specific decisions\". Status, stream, date, and the Verifier/Relying Party role separation are stated accurately; the parallel is framed as an analogy, and no adoption, deployment, endorsement, or compliance is claimed. No repair needed.",
+      "locus": "release.json body paragraph 3 (\"RFC 9334 (Informational, 2023): Attesters produce Evidence, Verifiers appraise it, and Relying Parties appraise Attestation Results for application-specific decisions. Agencies appraising vendor claims have a comparable appraisal task.\") and summary (\"...offers a structural analogy for that division — not an adoption claim.\")"
+    },
+    {
+      "evidence": "Non-adoption disclaimers match the packet record: the coordinator note reports bounded searches of both complete retained OMB memoranda for \"remote attestation\", \"RFC 9334\", and \"RATS\" with no matches, and itself states this is a textual result, not proof of absence of adoption. The candidate nowhere asserts OMB use of RATS, IETF endorsement of policy, or that protocol use yields legal compliance.",
+      "locus": "release.json analysis.judgment (\"These texts do not require remote attestation or establish legal compliance.\") and summary (\"not an adoption claim\")"
+    },
+    {
+      "evidence": "Verified against the retained M-26-05 p. 1 excerpt: \"M-22-18 and M-23-16 ... are hereby rescinded\"; \"Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network\"; \"Agencies shall continue to maintain a complete inventory of software and hardware and develop software and hardware assurance policies and processes that match their risk determinations\"; agencies \"may choose to use\" resources \"such as the Secure Software Development Attestation Form\" and \"may also choose to adopt contractual terms\" for a SBOM \"upon request\". Optionality is preserved. Non-blocking compressions: \"remain responsible for software and hardware permitted on their networks\" drops \"assuring the security of\"; the memo's \"such as\" example list is narrowed to the form itself.",
+      "locus": "release.json body paragraph 1 (M-26-05 claims)"
+    },
+    {
+      "evidence": "Verified against retained M-25-22 §§2 and 4(d)(E): \"Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate\"; agencies \"must use data they have defined ... when conducting any independent evaluations\"; such data \"should not be accessible to the vendor\"; \"agencies may allow vendors to complete that testing when most appropriate, but must closely monitor such instances and require testing results detailed enough for the testing to be independently verified or reproduced, if practicable\". The must/should/may force is preserved and correctly attached. §2(c) applies the memorandum to solicitations issued and renewals/extensions exercised after \"the date that is 180 days after issuance\"; that threshold elapsed before the 2026-12-06 evidence date, so present-tense \"applies to covered acquisitions and renewals/extensions\" is accurate, with \"subject to its scope and exceptions\" covering the §2 exclusions. Non-blocking: the 180-day condition itself is unstated.",
+      "locus": "release.json body paragraph 2 (M-25-22 claims)"
+    },
+    {
+      "evidence": "Internal consistency verified: sources.json SHA-256 values match the review-evidence.md recorded hashes for all three sources; document dates match the retained passages (2026-01-23, 2025-04-03, 2023-01); the handoff URL matches slug \"federal-ai-acquisition-and-remote-attestation\" and urlMonth \"2026-12\"; the prompt is a consistent forward-looking operationalization of the canonical handoff. Non-blocking notes: the cited title \"Remote Attestation Procedures Architecture\" is a conventional expansion of the retained title \"Remote ATtestation procedureS (RATS) Architecture\"; the M-25-22 locator cites §4(e) \"deployment authorization\", which the body does not claim (locator wider than use, not a false claim); the prompt's \"federal use of remote attestation\" is an open post-date monitoring question, not an assertion of use.",
+      "locus": "release.json sources[2] (RFC 9334 citation), sources[1].referenceDetails (M-25-22 locator), prompt field, handoff.txt"
+    },
+    {
+      "evidence": "Packet-only review: the candidate and handoff were checked against the supplied verbatim passages, the recorded retrieval dates and hashes, and the coordinator verification note. I did not check the live page, the OMB index, Datatracker, or the retained files' on-disk bytes (a shell hash check was blocked by configuration policy); no finding rests on such checks. No decisive source or applicability question was unverifiable from the packet.",
+      "locus": "review scope (entire review)"
+    }
+  ],
+  "summary": "Packet-only check passed: every body, summary, and judgment claim matches the supplied passages — M-26-05 rescissions and agency-head responsibility, M-25-22 sections 2 and 4(d)(E) duties with must/should/may preserved, RFC 9334's Informational status and Verifier/Relying Party separation kept as a disclaimed analogy. Non-blocking compression notes recorded; accept.",
+  "inputs": {
+    "candidateSha256": "913a92ade823de83080d37739569ea9a38c9906339dbe9d60ca9bf758db325df",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "evidenceSha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084",
+    "claimMapSha256": "128b1e458e5f29dddca10a3c2be516ca6828e2853a1ca8d0dab80ae5670cc725",
+    "excerptPacketSha256": "2bbaee909f23768b0e7c63b2e528b2f4bb02392d424bd66db01dec4009807d80"
+  }
+}

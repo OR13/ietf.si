@@ -235,5 +235,33 @@
         "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
       }
     ]
+  },
+  {
+    "id": "ollama-glm-5.3-cloud",
+    "name": "GLM-5.3 (Ollama Cloud)",
+    "provider": "Z.ai",
+    "description": "Model selected for the briefing through OpenCode and the Ollama Cloud route. The run did not expose an immutable snapshot or verify a reasoning setting.",
+    "checkedAt": "2026-12-06",
+    "facts": {
+      "identifier": {
+        "value": "glm-5.3:cloud",
+        "sources": [
+          "ollama"
+        ]
+      },
+      "modalities": {
+        "value": "Text",
+        "sources": [
+          "ollama"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "ollama",
+        "title": "Ollama model card for GLM-5.3",
+        "url": "https://ollama.com/library/glm-5.3"
+      }
+    ]
   }
 ]

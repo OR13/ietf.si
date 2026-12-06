@@ -1,0 +1,29 @@
+{
+  "asOf": "2026-12-06",
+  "sources": [
+    {
+      "title": "OMB M-26-05: Adopting a Risk-based Approach to Software and Hardware Security",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf",
+      "referenceDetails": "January 23, 2026, p. 1: agency responsibility, inventories, assurance, and rescission.",
+      "fetchedAt": "2026-12-06T19:05:43Z",
+      "bytes": 250392,
+      "sha256": "54d5132e19ab394b20fad0fbec57a945320a7cda1918f499fb594ad9af2167ab"
+    },
+    {
+      "title": "OMB M-25-22: Driving Efficient Acquisition of Artificial Intelligence in Government",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
+      "referenceDetails": "April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization.",
+      "fetchedAt": "2026-12-06T19:05:43Z",
+      "bytes": 1399862,
+      "sha256": "e157538371eb9665fabdacff748788fc6afc0575bb3661d15b146f3138084cd8"
+    },
+    {
+      "title": "RFC 9334: Remote Attestation Procedures Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9334.txt",
+      "referenceDetails": "IETF stream, Informational, January 2023, § 3 and Figure 1: roles and appraisal.",
+      "fetchedAt": "2026-12-06T19:05:43Z",
+      "bytes": 121810,
+      "sha256": "b80d035fb64a00a637d4888d2855772412246230913231301727ef78d4b00540"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "role": "policy-critic",
+  "agent": "opencode:release-role:policy-critic",
+  "disposition": "accept",
+  "findings": [
+    {
+      "assessment": "All four checked elements are correct. Authorization to operate: named verbatim. Scope: \"AI run as an information system by or for an agency\" faithfully tracks \"AI systems and services operated as an information system by or on behalf of an agency.\" Time: \"before deploying\" equals \"prior to deployment.\" Decision-maker: \"an agency official\" correctly identifies the agency-side authorizer (not the vendor, not OMB); the memo's \"appropriate\" qualifier is compressed but changes no actor, and the claim map locator preserves the provision. Category stays a requirement (\"must\" rendered as \"requires\"). The ATO basis in A-130/FISMA is omitted, but the deck attributes the requirement to the memo's operative text, which is accurate.",
+      "id": "policy-1-ato-provision-verified",
+      "locus": "release.json summary, sentence 2: \"One also requires an agency official's authorization to operate before deploying AI run as an information system by or for an agency.\"",
+      "primarySource": "OMB M-25-22 (2025-04-03), §4(e)(1) \"Authorization To Operate Compliance,\" retained excerpt in review-evidence.md: \"any AI systems and services operated as an information system by or on behalf of an agency must receive an authorization to operate from an appropriate agency official prior to deployment.\""
+    },
+    {
+      "assessment": "The editor's objection is resolved. The split now has a stated antecedent: sentence 1 grounds the appraisal half (agencies \"responsible for software assurance and able to evaluate covered AI acquisitions,\" M-26-05 p. 1 and M-25-22 §4(d)(E)), and sentence 2 grounds the decision half in §4(e)(1). The non-adoption guard survives as \"not evidence of adoption,\" consistent with analysis.judgment (\"not an adoption claim\"; \"These texts do not require remote attestation or establish legal compliance\") and the coordinator's verification note (no \"remote attestation,\" \"RFC 9334,\" or \"RATS\" match in either memo). The link remains explicitly labeled analogy (inferred), never adoption or compliance. If a reader misread this as adoption, vendor compliance positioning would change; the guard blocks that.",
+      "id": "policy-2-analogy-split-and-guard",
+      "locus": "release.json summary, sentence 3: \"RFC 9334 offers a structural analogy for the distinction between appraisal and decision, not evidence of adoption.\"",
+      "primarySource": "RFC 9334 (IETF stream, Informational, 2023-01), §3: Verifier performs \"appraisal of Evidence\"; Relying Party applies its own appraisal policy to Attestation Results to make \"application-specific decisions, such as authorization decisions.\""
+    },
+    {
+      "assessment": "The §4(e)-sourced deck claim is traceable in the claim map with an explicit locator, satisfying the editor's repair condition; the wider source locator now matches its use because the deck draws on §4(e), closing copy-critic-2 as the editor predicted. Minor notation note, non-blocking: the claim map renders the subsection as \"4(e)(i)\" where the retained excerpt prints arabic \"1.\"; the referent (ATO Compliance, first subsection of §4(e)) is unambiguous.",
+      "id": "policy-3-traceability",
+      "locus": "claim-map.json deckDecision: text identical to release.json summary; sourceIndices [1,2,3]; primaryLocators [\"M-26-05 p. 1\", \"M-25-22 §§4(d)(E), 4(e)(i)\", \"RFC 9334 §3\"]. release.json sources[1].referenceDetails: \"April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization.\"",
+      "primarySource": "M-25-22 §4(e) subsection 1, printed as \"1. Authorization To Operate Compliance\" in the retained excerpt."
+    },
+    {
+      "assessment": "Non-blocking observation. The deck drops the memo's hardware scope and \"risk-based\" qualifier that the prior deck carried, compresses \"each agency head\" to \"federal agencies,\" and uses a collective subject that distributes M-26-05's responsibility and M-25-22 §4(d)(E)'s evaluation ability. No false assertion results: the frozen body paragraph 1 retains \"software and hardware permitted on their networks\" with the agency-head actor, and the rescission claim (M-22-18, M-23-16 only, not M-25-22) is unchanged. This is acceptable deck-level compression under the editor's standard (actor, object, responsibility and modality not misstated) and does not change the disposition.",
+      "id": "policy-4-deck-sentence-1-compression-nonblocking",
+      "locus": "release.json summary, sentence 1: \"Two Office of Management and Budget memos make federal agencies responsible for software assurance and able to evaluate covered AI acquisitions.\"",
+      "primarySource": "M-26-05 (2026-01-23), p. 1: \"Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network\"; subject: \"Adopting a Risk-based Approach to Software and Hardware Security.\""
+    },
+    {
+      "assessment": "The rest remains valid: no new present-tense status claims were introduced, M-25-22's continuing listing is supported by the coordinator's index note, and the handoff still matches the briefing URL, the evidence date, and the requirement for dated primary sources with links. Packet-only recheck per the bounded contract: I relied on the retained excerpts, sources.json SHA-256 records and claim map; I made no live fetches, and no finding rests on one.",
+      "id": "policy-5-rest-and-handoff-unchanged",
+      "locus": "release.json versus before-recheck.json: body paragraphs 1–3, title, tags, asOf (2026-12-06), prompt, analysis.judgment, analysis.citations and all three sources are byte-identical; publishedAt 2026-12-06T21:20:26Z → 2026-12-06T21:27:49Z reflects the deck-only repair; handoff.txt unchanged.",
+      "primarySource": "handoff.txt URL https://ietf.si/2026-12/federal-ai-acquisition-and-remote-attestation/ matches slug \"federal-ai-acquisition-and-remote-attestation\" and urlMonth \"2026-12\"; evidence window ends at asOf 2026-12-06."
+    }
+  ],
+  "summary": "Objection resolved. Deck sentence 2 grounds the decision half in M-25-22 §4(e)(1): agency-official authorization to operate, before deployment, information-system scope. Sentence 3 names the appraisal/decision split and preserves the non-adoption guard; claim map and source locator make it traceable. Body, sources, prompt and handoff unchanged. Minor compressions (hardware, \"appropriate\") noted, non-blocking.",
+  "inputs": {
+    "candidateSha256": "98b321544cf8ad68b5421fb82ab6ccfee9715e996c0d44eeafe0a57c41323800",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "evidenceSha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084",
+    "claimMapSha256": "25836fcb9ac30c9480616bc180a63a982ef4e82412a0122c30996b91c2c58de0",
+    "excerptPacketSha256": "2bbaee909f23768b0e7c63b2e528b2f4bb02392d424bd66db01dec4009807d80"
+  }
+}

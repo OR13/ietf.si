@@ -1,0 +1,139 @@
+{
+  "runId": "2026-12-06-federal-ai-assurance",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "revisionType": "substantive",
+  "handoffFormat": "briefing-update",
+  "roles": [
+    {
+      "role": "author",
+      "agent": "opencode:release-role:author",
+      "version": "2.2",
+      "modelId": "ollama-glm-5.3-cloud",
+      "modelSnapshot": null,
+      "reasoningEffort": "not recorded",
+      "identityBasis": "Explicit model and separate sessions verified in native OpenCode. Session identifiers retained locally. Snapshot and reasoning effort not exposed in the recorded run."
+    },
+    {
+      "role": "ietf-critic",
+      "agent": "opencode:release-role:ietf-critic",
+      "version": "2.0",
+      "modelId": "ollama-glm-5.3-cloud",
+      "modelSnapshot": null,
+      "reasoningEffort": "not recorded",
+      "identityBasis": "Explicit model and separate sessions verified in native OpenCode. Session identifiers retained locally. Snapshot and reasoning effort not exposed in the recorded run."
+    },
+    {
+      "role": "policy-critic",
+      "agent": "opencode:release-role:policy-critic",
+      "version": "2.1",
+      "modelId": "ollama-glm-5.3-cloud",
+      "modelSnapshot": null,
+      "reasoningEffort": "not recorded",
+      "identityBasis": "Explicit model and separate sessions verified in native OpenCode. Session identifiers retained locally. Snapshot and reasoning effort not exposed in the recorded run."
+    },
+    {
+      "role": "copy-critic",
+      "agent": "opencode:release-role:copy-critic",
+      "version": "2.2",
+      "modelId": "ollama-glm-5.3-cloud",
+      "modelSnapshot": null,
+      "reasoningEffort": "not recorded",
+      "identityBasis": "Explicit model and separate sessions verified in native OpenCode. Session identifiers retained locally. Snapshot and reasoning effort not exposed in the recorded run."
+    },
+    {
+      "role": "editor",
+      "agent": "opencode:release-role:editor",
+      "version": "2.2",
+      "modelId": "ollama-glm-5.3-cloud",
+      "modelSnapshot": null,
+      "reasoningEffort": "not recorded",
+      "identityBasis": "Explicit model and separate sessions verified in native OpenCode. Session identifiers retained locally. Snapshot and reasoning effort not exposed in the recorded run."
+    }
+  ],
+  "artifacts": {
+    "assignment": {
+      "path": "revision-assignment.txt",
+      "sha256": "18b460008224d2ad5dc306b98f0158f69eca972eb82fe333c3245ba1f793ab8c"
+    },
+    "evidence": {
+      "path": "sources.json",
+      "sha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084"
+    },
+    "claimMap": {
+      "path": "reviewed-claims.json",
+      "sha256": "128b1e458e5f29dddca10a3c2be516ca6828e2853a1ca8d0dab80ae5670cc725"
+    },
+    "reviewedCandidate": {
+      "path": "reviewed.json",
+      "sha256": "913a92ade823de83080d37739569ea9a38c9906339dbe9d60ca9bf758db325df"
+    },
+    "reviewedHandoff": {
+      "path": "handoff.txt",
+      "sha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "d891bd6f81ff1ab2269b45e0613ff8b89926ff665658b016a27a4b3c5e05fd85"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "742598d309d3a19bc192c5cd4a0c5b3836e68cea88d2e986cfd38d84c4139fba"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "03972c05e1a28a3b53e57bb400d667bb8c6bc786b4c5f90fd4b0751f5805f966"
+      }
+    ],
+    "priorAdjudication": {
+      "path": "editor-requested-revision.json",
+      "sha256": "e33599ba69f9790d51494c2c367e2014bc0601d8df2a6362430c162547d8128f"
+    },
+    "adjudication": {
+      "path": "editor.json",
+      "sha256": "e922d56b9b8703193f1cb844a0ca3395b1aa4629c6a2b972a174f2862d4fe306"
+    },
+    "finalEvidence": {
+      "path": "sources.json",
+      "sha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084"
+    },
+    "finalClaimMap": {
+      "path": "claim-map.json",
+      "sha256": "25836fcb9ac30c9480616bc180a63a982ef4e82412a0122c30996b91c2c58de0"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "9eed0532207e50708389c98abebf8acf1350defc707afe9cd734308c6de74080"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "e6689c54f48818ae61f6646ecaaad65014a1a36a09771059f498a126bc5fa281"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "cee6355685f05581fdd62449247470bcdf3a8666052c247a9c778eba5ca256a5"
+      }
+    ],
+    "finalCandidate": {
+      "path": "candidate.json",
+      "sha256": "98b321544cf8ad68b5421fb82ab6ccfee9715e996c0d44eeafe0a57c41323800"
+    },
+    "finalHandoff": {
+      "path": "handoff.txt",
+      "sha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46"
+    }
+  },
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "finalDecision": {
+    "decision": "accept",
+    "candidateSha256": "98b321544cf8ad68b5421fb82ab6ccfee9715e996c0d44eeafe0a57c41323800",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "decisionAt": "2026-12-06T21:30:40Z"
+  }
+}

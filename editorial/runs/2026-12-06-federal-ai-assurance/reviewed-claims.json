@@ -1,0 +1,22 @@
+{
+  "judgment": "Read this as a structural analogy, not an adoption claim: M-26-05 leaves each agency the author of its own assurance judgments, M-25-22 requires that monitoring and evaluation be possible under covered contract terms, and RFC 9334 keeps appraisal separate from application-specific decisions. These texts do not require remote attestation or establish legal compliance.",
+  "paragraphs": [
+    {
+      "text": "The Office of Management and Budget's M-26-05 (January 23, 2026) rescinds M-22-18 and M-23-16. Agency heads remain responsible for software and hardware permitted on their networks, with inventories and assurance policies matching their risk determinations. Agencies may choose to use the Secure Software Development Attestation Form or add contract terms for an on-request software bill of materials.",
+      "sourceIndex": 1,
+      "primaryLocator": "January 23, 2026, p. 1: agency responsibility, inventories, assurance, and rescission."
+    },
+    {
+      "text": "M-25-22 (April 3, 2025) applies to covered acquisitions and renewals/extensions, subject to its scope and exceptions; monitoring and evaluation must be possible under covered contract terms. Independent evaluation must use agency-defined data that should stay inaccessible to the vendor; alternatively, closely monitored vendor testing may be allowed with sufficiently detailed results, if practicable.",
+      "sourceIndex": 2,
+      "primaryLocator": "April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization."
+    },
+    {
+      "text": "RFC 9334 (Informational, 2023): Attesters produce Evidence, Verifiers appraise it, and Relying Parties appraise Attestation Results for application-specific decisions. Agencies appraising vendor claims have a comparable appraisal task.",
+      "sourceIndex": 3,
+      "primaryLocator": "IETF stream, Informational, January 2023, § 3 and Figure 1: roles and appraisal."
+    }
+  ],
+  "readerQuestion": "What dated primary sources published after December 6, 2026 — Office of Management and Budget memoranda, Federal Register notices, agency policies, or IETF records — show a material change in what M-26-05 directs, what M-25-22 requires of covered acquisitions, or federal use of remote attestation? Cite each source's date and relevant provisions.",
+  "boundary": "Comparison of the named records, not a deployment, compliance or current procurement-policy determination."
+}

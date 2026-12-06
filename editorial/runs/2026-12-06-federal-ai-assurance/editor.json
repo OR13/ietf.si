@@ -1,0 +1,45 @@
+{
+  "role": "editor",
+  "agent": "opencode:release-role:editor",
+  "adjudication": [
+    {
+      "decision": "Resolved; the verified change satisfies the named repair on primary text, and no further repair is necessary.",
+      "evidence": "M-25-22 §4(e)(1) (review-evidence.md §4(e) excerpt; retained m-25-22.pdf SHA-256 e157538371eb9665fabdacff748788fc6afc0575bb3661d15b146f3138084cd8): 'any AI systems and services operated as an information system by or on behalf of an agency must receive an authorization to operate from an appropriate agency official prior to deployment.' Deck sentence 2 verifies on all four elements: 'authorization to operate' verbatim; 'an agency official' as decision-maker (dropped 'appropriate' does not imply any official suffices); 'before deploying' = 'prior to deployment'; 'AI run as an information system by or for an agency' mirrors 'by or on behalf of an agency'. Sentence 1 now states the appraisal half (M-26-05 p. 1; M-25-22 §4(d)(E)), so sentence 3's 'distinction between appraisal and decision' — the previously ungrounded 'that division' — has a stated antecedent, and 'not evidence of adoption' preserves the non-adoption guard, matching RFC 9334 §3 (Verifier 'appraisal of Evidence'; Relying Party 'application-specific decisions, such as authorization decisions') and the coordinator note that neither memo contains 'remote attestation', 'RFC 9334' or 'RATS'. Read without the reports, the reader can now say who appraises and who must authorize deployment; the words carrying it are 'authorization to operate before deploying', dependent on §4(e)(1).",
+      "id": "copy-critic-1-recheck",
+      "locus": "release.json summary, sentences 1–3; claim-map.json deckDecision."
+    },
+    {
+      "decision": "Resolved on the pre-cleared path; the source locator now matches the deck's use.",
+      "evidence": "Because the deck now draws on §4(e), sources[1].referenceDetails — 'April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization' — matches its use, exactly the path the prior adjudication contemplated ('If the deck names officials' authorization decisions from §4(e) per copy-critic-1, the locator matches its use'). claim-map.json deckDecision is byte-identical to the release.json summary and locates 'M-25-22 §§4(d)(E), 4(e)(i)'; the '(i)' notation against the excerpt's printed '1.' is unambiguous as to referent (Authorization To Operate Compliance). Traceability in the claim map and citations is satisfied as the repair required; the deck's §4(e) claim rests where the repair placed it.",
+      "id": "copy-critic-2-recheck",
+      "locus": "release.json sources[1].referenceDetails; claim-map.json deckDecision.primaryLocators."
+    },
+    {
+      "decision": "All three focused rechecks are valid and return accept; the decision rests on primary text, not vote count.",
+      "evidence": "The three reports quote the same summary sentences, the same publishedAt 2026-12-06T21:27:49Z, the same claim-map locators and the same recorded hashes (M-26-05 54d5132e19ab394b20fad0fbec57a945320a7cda1918f499fb594ad9af2167ab; M-25-22 e157538371eb9665fabdacff748788fc6afc0575bb3661d15b146f3138084cd8; RFC 9334 b80d035fb64a00a637d4888d2855772412246230913231301727ef78d4b00540), and each rechecked both artifacts within its remit. Every field outside the summary — title, body, sources, prompt, promptSources, judgment, citations, tags, asOf — is unchanged from the frozen before-recheck.json (publishedAt 2026-12-06T21:20:26Z), with publishedAt advanced only. I independently verified §4(e)(1), M-26-05 p. 1 and RFC 9334 §3 against the final bytes.",
+      "id": "recheck-scope-and-independence"
+    },
+    {
+      "decision": "Acceptable deck-level compression; non-blocking; no repair specified.",
+      "evidence": "M-26-05 p. 1: 'Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network'; M-25-22 §4(d)(E): 'Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate … performance, risks, and effectiveness of an AI system or service.' Sentence 1's 'software assurance' narrows the software-and-hardware object and 'able to evaluate' compresses the contract-terms modality, but body paragraphs 1–2 retain the full object, the agency-head actor and the mechanism; 'federal agencies' distributes responsibility without misstating it; 'One' names neither memo, but the body's M-25-22 paragraph (April 3, 2025) and the claim-map deckDecision fix identity. None of these changes who acts, when, with what authority or with what certainty.",
+      "id": "deck-sentence-1-and-minor-compressions"
+    },
+    {
+      "decision": "Pass; the frozen canonical handoff is unchanged and valid, and this accept is advisory under the packet-only contract.",
+      "evidence": "handoff.txt uses https://ietf.si/2026-12/federal-ai-acquisition-and-remote-attestation/, matching slug 'federal-ai-acquisition-and-remote-attestation' and urlMonth '2026-12'; it asks for developments since the evidence date (asOf 2026-12-06), names people, products and organizations with roles, and requires each update attributed to a dated, linked primary source. The original freeze and reports are retained, the rechecked hashes are recorded, and the final pair (release.json and handoff.txt) was read together before binding this decision to their bytes. No finding rests on live-page or byte-level verification; publication remains a separate action.",
+      "id": "handoff-and-bounded-contract"
+    },
+    {
+      "decision": "Stands rejected as optional polish; not a condition of the disposition.",
+      "evidence": "sources[2].title 'RFC 9334: Remote Attestation Procedures Architecture' remains a conventional expansion of the retained header's 'Remote ATtestation procedureS (RATS) Architecture'; URL, IETF stream, Informational category, January 2023 date and SHA-256 b80d035fb64a00a637d4888d2855772412246230913231301727ef78d4b00540 agree across sources.json and review-evidence.md. No claim, actor, authority or certainty changes.",
+      "id": "copy-critic-3-standing"
+    }
+  ],
+  "disposition": "accept",
+  "summary": "Objection resolved: the final bytes name both halves — agencies appraise vendor AI; an agency official's authorization to operate must precede deployment (M-25-22 §4(e)(1)) — and keep 'not evidence of adoption.' Claim map and source locator make it traceable; body, sources, prompt and handoff unchanged. All three rechecks verified the same bytes. Accept; advisory only — publication is a separate action.",
+  "finalDecision": {
+    "candidateSha256": "98b321544cf8ad68b5421fb82ab6ccfee9715e996c0d44eeafe0a57c41323800",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46"
+  },
+  "decisionAt": "2026-12-06T21:30:40Z"
+}

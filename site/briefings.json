@@ -1,5 +1,80 @@
 [
   {
+    "slug": "federal-ai-acquisition-and-remote-attestation",
+    "urlMonth": "2026-12",
+    "format": "briefing",
+    "title": "Agency Appraisal: The Office of Management and Budget's Assurance Shift and an RFC 9334 Analogy",
+    "summary": "Two Office of Management and Budget memos make federal agencies responsible for software assurance and able to evaluate covered AI acquisitions. One also requires an agency official’s authorization to operate before deploying AI run as an information system by or for an agency. RFC 9334 offers a structural analogy for the distinction between appraisal and decision, not evidence of adoption.",
+    "body": "The Office of Management and Budget's M-26-05 (January 23, 2026) rescinds M-22-18 and M-23-16. Agency heads remain responsible for software and hardware permitted on their networks, with inventories and assurance policies matching their risk determinations. Agencies may choose to use the Secure Software Development Attestation Form or add contract terms for an on-request software bill of materials.\n\nM-25-22 (April 3, 2025) applies to covered acquisitions and renewals/extensions, subject to its scope and exceptions; monitoring and evaluation must be possible under covered contract terms. Independent evaluation must use agency-defined data that should stay inaccessible to the vendor; alternatively, closely monitored vendor testing may be allowed with sufficiently detailed results, if practicable.\n\nRFC 9334 (Informational, 2023): Attesters produce Evidence, Verifiers appraise it, and Relying Parties appraise Attestation Results for application-specific decisions. Agencies appraising vendor claims have a comparable appraisal task.",
+    "tags": [
+      "us:omb"
+    ],
+    "asOf": "2026-12-06",
+    "publishedAt": "2026-12-06T21:27:49Z",
+    "generatedAt": "2026-12-06T21:20:17Z",
+    "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+    "generationModelId": "ollama-glm-5.3-cloud",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null,
+    "generationRunId": "2026-12-06-federal-ai-assurance",
+    "sources": [
+      {
+        "title": "OMB M-26-05: Adopting a Risk-based Approach to Software and Hardware Security",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf",
+        "referenceDetails": "January 23, 2026, p. 1: agency responsibility, inventories, assurance, and rescission."
+      },
+      {
+        "title": "OMB M-25-22: Driving Efficient Acquisition of Artificial Intelligence in Government",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
+        "referenceDetails": "April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization."
+      },
+      {
+        "title": "RFC 9334: Remote Attestation Procedures Architecture",
+        "url": "https://www.rfc-editor.org/rfc/rfc9334.txt",
+        "referenceDetails": "IETF stream, Informational, January 2023, § 3 and Figure 1: roles and appraisal."
+      }
+    ],
+    "promptSources": [
+      1,
+      2,
+      3
+    ],
+    "prompt": "What dated primary sources published after December 6, 2026 — Office of Management and Budget memoranda, Federal Register notices, agency policies, or IETF records — show a material change in what M-26-05 directs, what M-25-22 requires of covered acquisitions, or federal use of remote attestation? Cite each source's date and relevant provisions.",
+    "analysis": {
+      "judgment": "Read this as a structural analogy, not an adoption claim: M-26-05 leaves each agency the author of its own assurance judgments, M-25-22 requires that monitoring and evaluation be possible under covered contract terms, and RFC 9334 keeps appraisal separate from application-specific decisions. These texts do not require remote attestation or establish legal compliance.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "Read this as a structural analogy, not an adoption claim: M-26-05 leaves each agency the author of its own assurance judgments, M-25-22 requires that monitoring and evaluation be possible under covered contract terms, and RFC 9334 keeps appraisal separate from application-specific decisions. These texts do not require remote attestation or establish legal compliance.",
+          "sources": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "after": "The Office of Management and Budget's M-26-05 (January 23, 2026) rescinds M-22-18 and M-23-16. Agency heads remain responsible for software and hardware permitted on their networks, with inventories and assurance policies matching their risk determinations. Agencies may choose to use the Secure Software Development Attestation Form or add contract terms for an on-request software bill of materials.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "M-25-22 (April 3, 2025) applies to covered acquisitions and renewals/extensions, subject to its scope and exceptions; monitoring and evaluation must be possible under covered contract terms. Independent evaluation must use agency-defined data that should stay inaccessible to the vendor; alternatively, closely monitored vendor testing may be allowed with sufficiently detailed results, if practicable.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "RFC 9334 (Informational, 2023): Attesters produce Evidence, Verifiers appraise it, and Relying Parties appraise Attestation Results for application-specific decisions. Agencies appraising vendor claims have a comparable appraisal task.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
     "urlMonth": "2026-12",
     "slug": "federal-post-quantum-tls-migration",
     "asOf": "2026-12-05",

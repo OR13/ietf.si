@@ -1,0 +1,33 @@
+{
+  "role": "copy-critic",
+  "agent": "opencode:release-role:copy-critic",
+  "disposition": "revise",
+  "findings": [
+    {
+      "correction": "Name the division in the deck, e.g. \"...offers a structural analogy for the split between agencies' appraisal of vendor claims and officials' authorization decisions — not an adoption claim.\"",
+      "evidence": "Supplied M-25-22 §4(e) excerpt: an AI system or service \"must receive an authorization to operate from an appropriate agency official prior to deployment\"; supplied M-26-05 p. 1: software and hardware \"permitted to operate on the agency's network\"; coordinator note: no \"remote attestation\", \"RFC 9334\", or \"RATS\" match in either memorandum.",
+      "issue": "\"That division\" has no determinate antecedent: the preceding sentence describes two memoranda's requirements, not a division, and no body sentence names the decision-side counterpart of the Relying Party role. The only grounded half is body paragraph 3's \"Agencies appraising vendor claims have a comparable appraisal task.\" The reader must supply the mapping at the exact point where the non-adoption guard needs precision. The \"— not an adoption claim\" qualifier is accurate and must be preserved.",
+      "locus": "release.json summary, sentence 2: \"RFC 9334's separation of Verifier appraisal from Relying Party decisions offers a structural analogy for that division — not an adoption claim.\""
+    },
+    {
+      "correction": "Either ground the analogy's decision half in §4(e) per the first finding, or narrow the locator to \"§§ 2, 4(d)(E)\".",
+      "evidence": "release.json body paragraph 2 compared with the supplied M-25-22 §2, §4(d)(E), and §4(e) excerpts.",
+      "issue": "The locator cites §4(e) for \"deployment authorization\", but body paragraph 2 draws only on §2 (applicability, including renewals/extensions) and §4(d)(E) (ongoing testing and monitoring); no sentence uses §4(e). The attached citation is broader than the copy it supports.",
+      "locus": "release.json sources, prompt source 2 (M-25-22) referenceDetails, mirrored in claim-map.json paragraphs[1].primaryLocator: \"April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization.\""
+    },
+    {
+      "correction": "Optional: use the official title.",
+      "evidence": "Supplied RFC 9334 header excerpt; sources.json matches review-evidence.md on URL, date, and hash.",
+      "issue": "Minor: normalized title differs from the RFC's official title per the retained header, \"Remote ATtestation procedureS (RATS) Architecture\". URL, IETF stream, Informational category, and January 2023 date are correct, and the packet's two records agree on URL, date, and sha256.",
+      "locus": "release.json sources, prompt source 3 (RFC 9334) title, mirrored in sources.json: \"RFC 9334: Remote Attestation Procedures Architecture\"."
+    }
+  ],
+  "summary": "All candidate facts, dates, and must/should qualifiers verify against the supplied passages; the handoff carries the right article URL, a page-supplied cutoff, and material-change, roles, and dated-primary-source requests. Revise one deck defect: \"that division\" lacks a stated antecedent and the analogy's decision half is ungrounded although §4(e) — already in the locator — supplies it.",
+  "inputs": {
+    "candidateSha256": "913a92ade823de83080d37739569ea9a38c9906339dbe9d60ca9bf758db325df",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "evidenceSha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084",
+    "claimMapSha256": "128b1e458e5f29dddca10a3c2be516ca6828e2853a1ca8d0dab80ae5670cc725",
+    "excerptPacketSha256": "2bbaee909f23768b0e7c63b2e528b2f4bb02392d424bd66db01dec4009807d80"
+  }
+}

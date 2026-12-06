@@ -1,0 +1,37 @@
+{
+  "adjudication": [
+    {
+      "decision": "Accept as a necessary correction; the disputed proposition with the two accepting critics is decided on primary text, not votes, and it drives the revise disposition.",
+      "evidence": "Disputed proposition: whether the deck's claimed division is grounded in the frozen candidate. Deck sentence 1 states two agency-side requirements and names no decision-maker; body paragraph 3 grounds only \"Agencies appraising vendor claims have a comparable appraisal task\"; no sentence states the Relying Party counterpart, so the reader must invent the mapping exactly where the non-adoption guard needs precision. Read without the reports, the deck says who appraises (each agency head) but never who decides to deploy. The packet supplies the missing half: M-25-22 §4(e) — \"any AI systems and services operated as an information system by or on behalf of an agency must receive an authorization to operate from an appropriate agency official prior to deployment\" — beside M-26-05 p. 1: \"Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network.\"",
+      "id": "copy-critic-1",
+      "locus": "release.json summary, sentence 2: \"RFC 9334's separation of Verifier appraisal from Relying Party decisions offers a structural analogy for that division — not an adoption claim.\"",
+      "named_repair": "Deck sentence 2 must name the division while preserving \"— not an adoption claim\": \"...offers a structural analogy for the split between agencies' appraisal of vendor claims and officials' authorization decisions — not an adoption claim.\" The §4(e)-sourced claim must be traceable in the claim map and citations. Advisory repair; no rewrite is bound here."
+    },
+    {
+      "decision": "Accept as non-blocking; resolved by the copy-critic-1 repair rather than by narrowing.",
+      "evidence": "Body paragraph 2 draws only on §2 (covered acquisitions, renewals/extensions, scope exceptions) and §4(d)(E) (monitoring and evaluation, agency-defined data, closely monitored vendor testing), so the locator is wider than the copy it supports; both accepting critics logged the same mismatch as non-blocking. If the deck names officials' authorization decisions from §4(e) per copy-critic-1, the locator matches its use; only if the deck is repaired differently should the locator narrow to \"§§ 2, 4(d)(E)\".",
+      "id": "copy-critic-2",
+      "locus": "release.json sources[1].referenceDetails, mirrored in claim-map.json paragraphs[1].primaryLocator: \"April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization.\""
+    },
+    {
+      "decision": "Reject as a required correction; optional polish, not a condition of this disposition.",
+      "evidence": "The retained header's official title is \"Remote ATtestation procedureS (RATS) Architecture\"; the expansion is conventional, no field presents it as the official title, and URL, IETF stream, Informational category, January 2023 date and recorded SHA-256 agree between sources.json and review-evidence.md. It changes no claim, actor, authority or certainty — optional phrasing, distinct from the necessary repair above.",
+      "id": "copy-critic-3",
+      "locus": "release.json sources[2].title, mirrored in sources.json: \"RFC 9334: Remote Attestation Procedures Architecture.\""
+    },
+    {
+      "decision": "Reject as required corrections; acceptable compression, substantively checked.",
+      "evidence": "M-26-05 p. 1: \"Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network\"; agencies \"may choose to use the government-wide secure software development resources developed under M-22-18, such as the Secure Software Development Attestation Form.\" Actor, object, responsibility and modality survive the compression; the deck's \"risk-based software and hardware assurance\" and the same paragraph's \"assurance policies\" carry the security sense. No change to who acts, when, with what authority or certainty.",
+      "id": "accepting-critics-compression-notes",
+      "locus": "release.json body paragraph 1: \"Agency heads remain responsible for software and hardware permitted on their networks\" and \"the Secure Software Development Attestation Form\"."
+    },
+    {
+      "decision": "Pass; the frozen canonical handoff needs no repair.",
+      "evidence": "The handoff uses the briefing URL matching slug \"federal-ai-acquisition-and-remote-attestation\" and urlMonth \"2026-12\", asks the reader's agent for developments since the evidence date (asOf 2026-12-06), and requires people, products and organizations with roles, each update attributed to a dated primary source with a link. All three critics saw the same candidate and packet: quoted passages, document dates and recorded SHA-256 values are consistent across the three reports, sources.json and review-evidence.md. Packet-only check; I did not verify the live page or the retained files' bytes, and no finding rests on such checks.",
+      "id": "editor-checks",
+      "locus": "handoff.txt and the three review results."
+    }
+  ],
+  "disposition": "revise",
+  "summary": "Every operative claim, date and must/should/may qualifier verifies against the packet passages, and the frozen handoff matches the briefing URL and evidence date. One necessary repair: the deck's \"that division\" lacks a stated antecedent and the analogy's decision half is ungrounded — name the appraisal-versus-authorization split from M-25-22 §4(e), preserving the non-adoption guard. Revise; publication remains a separate action."
+}

@@ -1,0 +1,45 @@
+{
+  "role": "copy-critic",
+  "agent": "opencode:release-role:copy-critic",
+  "disposition": "accept",
+  "findings": [
+    {
+      "evidence": "M-25-22 §4(e)(1), review-evidence.md excerpt §4(e): \"any AI systems and services operated as an information system by or on behalf of an agency must receive an authorization to operate from an appropriate agency official prior to deployment.\" All four recheck elements verify: the term (\"authorization to operate\", exact), the decision-maker (\"an agency official\"; the dropped \"appropriate\" does not imply any official suffices, and the editor's own repair said \"officials' authorization decisions\"), the time (\"before deploying\" = \"prior to deployment\"), and the scope (\"AI run as an information system by or for an agency\" preserves both branches of \"by or on behalf of an agency\").",
+      "id": "deck-ato-accuracy",
+      "locus": "release.json summary, sentence 2: \"One also requires an agency official's authorization to operate before deploying AI run as an information system by or for an agency.\"",
+      "verdict": "correct; editor's copy-critic-1 repair satisfied"
+    },
+    {
+      "evidence": "RFC 9334 §3 (review-evidence.md): the Verifier applies \"an Appraisal Policy for Evidence\" (\"appraisal of Evidence\") while the Relying Party \"uses Attestation Results by applying its own appraisal policy to make application-specific decisions, such as authorization decisions\" — the appraisal/decision split the deck names is the RFC's own. \"not evidence of adoption\" preserves the non-adoption guard (the editor bound no exact wording: \"Advisory repair; no rewrite is bound here\") and matches analysis.judgment: \"These texts do not require remote attestation or establish legal compliance.\" The before-recheck defect — \"that division\" with no antecedent — is resolved: sentence 1 supplies the appraisal half (agencies able to evaluate covered AI acquisitions), sentence 2 the decision half, so \"the distinction between appraisal and decision\" now has a stated antecedent. Consistent with the coordinator note (no \"remote attestation\", \"RFC 9334\" or \"RATS\" in either memo).",
+      "id": "analogy-adoption-separation",
+      "locus": "release.json summary, sentence 3: \"RFC 9334 offers a structural analogy for the distinction between appraisal and decision, not evidence of adoption.\"",
+      "verdict": "separated; guard preserved; mapping grounded"
+    },
+    {
+      "evidence": "The §4(e)-sourced deck claim is traceable in the claim map via primaryLocator \"M-25-22 §§4(d)(E), 4(e)(i)\" and in the source citations via referenceDetails naming §4(e) (\"deployment authorization\") — the locator the editor pre-cleared in copy-critic-2: \"If the deck names officials' authorization decisions from §4(e) per copy-critic-1, the locator matches its use.\" Non-blocking note: analysis.citations have never anchored deck text (before-recheck.json carries the same judgment-plus-three-paragraph set), and the deck's §4(e) claim has no body anchor; its support rests on the claim-map locator and source record, where the editor placed the condition.",
+      "id": "ato-traceability",
+      "locus": "claim-map.json deckDecision (text byte-identical to release.json summary; sourceIndices [1,2,3]; primaryLocators [\"M-26-05 p. 1\", \"M-25-22 §§4(d)(E), 4(e)(i)\", \"RFC 9334 §3\"]); release.json sources[1].referenceDetails: \"April 3, 2025, §§ 2, 4(d)(E) and 4(e): applicability, testing alternatives and deployment authorization.\"",
+      "verdict": "traceable; no new defect"
+    },
+    {
+      "evidence": "M-26-05 p. 1: \"Each agency head is ultimately responsible for assuring the security of software and hardware that is permitted to operate on the agency's network.\" M-25-22 §4(d)(E): \"Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate ... performance, risks, and effectiveness of an AI system or service.\" Non-blocking compression notes: \"software assurance\" narrows M-26-05's software-and-hardware scope without misstating it; the deck no longer prints \"M-26-05\"/\"M-25-22\", but the body's first two paragraphs carry both memo numbers and dates, and the institution (Office of Management and Budget) is named in deck and title. Actor, object, responsibility and modality survive the compression — the editor's stated test.",
+      "id": "deck-sentence-1-compression",
+      "locus": "release.json summary, sentence 1: \"Two Office of Management and Budget memos make federal agencies responsible for software assurance and able to evaluate covered AI acquisitions.\"",
+      "verdict": "acceptable compression; no change to actor, authority, timing or certainty"
+    },
+    {
+      "evidence": "Body paragraphs 1–3, the three sources (URLs and referenceDetails), prompt, judgment and title are identical to before-recheck.json; publishedAt advances to 2026-12-06T21:27:49Z, after generatedAt 2026-12-06T21:20:17Z. handoff.txt is unchanged: \"https://ietf.si/2026-12/federal-ai-acquisition-and-remote-attestation/\" matches slug \"federal-ai-acquisition-and-remote-attestation\" and urlMonth \"2026-12\"; it asks for developments since the evidence date (asOf 2026-12-06), people, products and organizations with roles, and dated primary sources with links — the handoff the editor passed unchanged.",
+      "id": "rest-and-handoff-valid",
+      "locus": "release.json body, sources, prompt, analysis.judgment, title, asOf, tags vs before-recheck.json; handoff.txt.",
+      "verdict": "valid"
+    }
+  ],
+  "summary": "Accept. The deck now names both halves — agencies evaluate covered AI acquisitions; an agency official's authorization to operate must precede deploying AI run as an information system by or for an agency — matching §4(e)(1) on all four elements. The non-adoption guard survives; the claim map locates §§4(d)(E), 4(e)(i); body, sources, prompt and handoff are unchanged.",
+  "inputs": {
+    "candidateSha256": "98b321544cf8ad68b5421fb82ab6ccfee9715e996c0d44eeafe0a57c41323800",
+    "handoffSha256": "447082e855d228c84ceff7543f52dba21f7d1408c824f3dea70f95d78a8ceb46",
+    "evidenceSha256": "fee6f571ce96c7a038bbfc017106f64b3dc43ed333edc21564e67c59a6b99084",
+    "claimMapSha256": "25836fcb9ac30c9480616bc180a63a982ef4e82412a0122c30996b91c2c58de0",
+    "excerptPacketSha256": "2bbaee909f23768b0e7c63b2e528b2f4bb02392d424bd66db01dec4009807d80"
+  }
+}
