@@ -19,6 +19,25 @@ test('built home and guide resolve local assets and links without repository fil
   }
 });
 
+test('source and brand links live in the footer across public pages', async () => {
+  const briefings = JSON.parse(await readFile('site/briefings.json', 'utf8'));
+  const models = JSON.parse(await readFile('site/models.json', 'utf8'));
+  const pages = [
+    ['dist/index.html', 'brand/'],
+    ['dist/brand/index.html', 'https://github.com/OR13/ietf.si/blob/main/knowledge/project/brand-guide.md'],
+    ...briefings.map(b => [`dist/${b.urlMonth}/${b.slug}/index.html`, '../../brand/']),
+    ...models.map(m => [`dist/models/${m.id}/index.html`, '../../brand/']),
+  ];
+  for (const [page, brandHref] of pages) {
+    const html = await readFile(page, 'utf8');
+    const header = html.match(/<header class="site-header">([\s\S]*?)<\/header>/)[1];
+    const footer = html.match(/<footer>([\s\S]*?)<\/footer>/)[1];
+    assert(!header.includes(`href="${brandHref}"`), `${page}: brand link remains in the header`);
+    assert(footer.includes(`href="${brandHref}"`), `${page}: brand link missing from the footer`);
+    assert(footer.includes('href="https://github.com/OR13/ietf.si">GitHub source</a>'), `${page}: source link missing`);
+  }
+});
+
 test('public browser modules resolve and raw research stays outside deployment', async () => {
   async function walk(dir) {
     for (const item of await readdir(dir, { withFileTypes: true })) {
