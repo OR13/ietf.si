@@ -1,0 +1,21 @@
+model = "qwen3.6:35b-mlx"
+model_provider = "ietf-si-local"
+model_catalog_json = "local-models.json"
+sandbox_mode = "read-only"
+web_search = "disabled"
+
+[features]
+apps = false
+browser_use_external = false
+
+[model_providers.ietf-si-local]
+name = "ietf.si local Ollama"
+base_url = "http://127.0.0.1:11434/v1"
+wire_api = "responses"
+
+[mcp_servers.ietf_si_ahu]
+command = "./scripts/ahu-local.sh"
+args = ["mcp"]
+env_vars = ["AHU_CHECKOUT"]
+enabled_tools = ["ahu_context"]
+startup_timeout_sec = 120

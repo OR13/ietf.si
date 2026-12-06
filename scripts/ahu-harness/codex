@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+
+export OLLAMA_HOST=http://127.0.0.1:11434
+export CODEX_OSS_BASE_URL=http://127.0.0.1:11434/v1
+exec "$AHU_PILOT_HARNESS" --oss --local-provider ollama --model qwen3.6:35b-mlx \
+    --sandbox read-only --disable apps --disable browser_use_external \
+    -c 'web_search="disabled"' -c 'model_catalog_json=".codex/local-models.json"' "$@"

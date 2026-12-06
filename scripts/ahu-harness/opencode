@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+
+exec "$AHU_PILOT_HARNESS" --standalone "$@"

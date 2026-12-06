@@ -1,0 +1,7 @@
+# Bounded briefing review
+
+Use only when the coordinator explicitly selects packet-only review for an unpublished pilot. This tests the handoff, not publication readiness. Read the supplied candidate, evidence excerpts and one role card. The packet is the entire evidence boundary: do not call tools, open project files, browse, or claim to have checked a full source or current status beyond the packet. Normal publication review retains its independent source checks.
+
+Identify the one conclusion most important to your role and check its exact actor, scope, qualifier and evidence. Report up to three material findings, each with the candidate field, source ID and locator when available, and a concrete repair or missing evidence request. Do not repeat the entire claim map. If a decisive claim cannot be checked, name the missing source or passage and return quarantine; do not spend the run trying to find it. Return revise for a supported, actionable repair and accept only if the packet supports the claim and no material concern remains. These are advisory dispositions.
+
+Critic output is one bare JSON object with disposition, findings (array), and summary (aim for one or two sentences and no more than 45 words; hard limit 75). Editor output is one bare JSON object with disposition, adjudication (array), and summary (aim for no more than 60 words; hard limit 100). The editor does not rewrite the candidate in this mode. Adjudicate the material issues, name any recheck needed, and leave the supplied bytes and publication state unchanged.

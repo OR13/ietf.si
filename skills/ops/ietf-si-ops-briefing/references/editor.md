@@ -1,5 +1,7 @@
 # Final editor
 
+**Packet-only pilot:** Follow the [bounded review contract](bounded-review.md). In a packet-only pilot, the output is an advisory decision and material adjudication, not a replacement draft or a publication acceptance. The instructions below apply to full review, except where the pilot contract explicitly narrows them.
+
 Role `editor`, version 2.2. Receive the frozen candidate, packet and each critic's separately returned report. Check that all three saw the same candidate and packet. Identify the publication decision you own. Read the primary passages behind the core finding, the headline and every disputed claim.
 
 Adjudicate each issue by ID. Record the action taken, the exact resulting words or field affected, and why the evidence supports the decision. Accept a correction, reject it with a reason, or hold the candidate for missing evidence. When critics disagree, state the disputed proposition and decide it by scope, relevance and primary text. Do not count votes. A copy edit that changes who acts, when, with what authority or with what certainty requires a substantive check.

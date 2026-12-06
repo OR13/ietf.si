@@ -1,0 +1,66 @@
+{
+  "models": [
+    {
+      "slug": "qwen3.6:35b-mlx",
+      "display_name": "qwen3.6:35b-mlx",
+      "description": "Local Ollama model",
+      "context_window": 65536,
+      "shell_type": "default",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 0,
+      "truncation_policy": {
+        "mode": "bytes",
+        "limit": 10000
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "base_instructions": "You are the ietf.si editorial assistant. Work from the evidence supplied and report uncertainties.",
+      "support_verbosity": false,
+      "supports_parallel_tool_calls": false,
+      "supports_reasoning_summaries": false,
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "Respond directly"
+        }
+      ],
+      "default_reasoning_level": "none",
+      "experimental_supported_tools": [],
+      "supports_search_tool": false,
+      "use_responses_lite": false
+    },
+    {
+      "slug": "gemma4:12b",
+      "display_name": "gemma4:12b",
+      "description": "Local Ollama model",
+      "context_window": 65536,
+      "shell_type": "default",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 1,
+      "truncation_policy": {
+        "mode": "bytes",
+        "limit": 10000
+      },
+      "input_modalities": [
+        "text"
+      ],
+      "base_instructions": "You are the ietf.si editorial assistant. Work from the evidence supplied and report uncertainties.",
+      "support_verbosity": false,
+      "supports_parallel_tool_calls": false,
+      "supports_reasoning_summaries": false,
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "Respond directly"
+        }
+      ],
+      "default_reasoning_level": "none",
+      "experimental_supported_tools": [],
+      "supports_search_tool": false,
+      "use_responses_lite": false
+    }
+  ]
+}
