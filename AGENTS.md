@@ -2,6 +2,10 @@
 
 This independent project is for anyone interested in both Internet standards and U.S. AI policy. Explain what the IETF and government bodies do without assuming the reader works for either. Do not imply IETF or US government endorsement.
 
+## Agent worktrees
+
+Use the worktree your harness assigns. If the harness leaves worktree setup to you, use `git worktree add` to create a task worktree under `~/github.com/OR13/ietf.si/worktrees/`. Do edits and checks in that worktree. Use `.state/` for research and pilot artifacts.
+
 ## Repository contract
 
 - `site/` is the public website source; `dist/` is generated and ignored. The user authorized the content home page on December 5, 2026. Keep the home page focused on briefings and the globe; Purpose and About belong outside the home page; maintain the full visual specimen separately.
