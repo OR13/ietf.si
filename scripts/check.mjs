@@ -63,7 +63,7 @@ for (const publication of Object.values(publications)) {
   assert.match(publication.deployment, /^https:\/\/github\.com\/OR13\/ietf\.si\/actions\/runs\/\d+$/);
 }
 const months = [...new Set(briefingRecords.map(b => b.urlMonth))];
-assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'apple-touch-icon.png', 'assets', 'brand', 'favicon.ico', 'favicon.png', 'models', ...months, 'index.html', 'install-reader-skills.sh', 'robots.txt', 'sitemap.xml'].sort());
+assert.deepEqual((await readdir('dist')).sort(), ['.nojekyll', '404.html', 'apple-touch-icon.png', 'assets', 'brand', 'favicon.ico', 'favicon.png', 'models', ...months, 'index.html', 'robots.txt', 'sitemap.xml'].sort());
 const profiles = JSON.parse(await read('site/models.json'));
 const publicPages = [
   { route: '', kind: 'website', index: true },

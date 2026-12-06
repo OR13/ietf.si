@@ -10,7 +10,7 @@ This independent project is for anyone interested in both Internet standards and
 - `site/config.json` owns the fallback production URL. CI uses the URL returned by GitHub Pages so metadata follows the configured domain.
 - `brand/guide.html` is a local visual specimen; `brand/tokens.css` and `knowledge/project/brand-guide.md` define the publication identity. Keep government and IETF institutional assets out of the brand.
 - `automation/policy.yaml` records actual activation state. Source collection is not semantic review or permission to publish. Never fabricate verification or advance freshness after a failed source check.
-- Run `npm ci` and `npm test` before shipping. Build artifacts may contain public site files and the reader skills installer. Keep the knowledge bundle, operations skills and repository documentation out of the Pages build.
+- Run `npm ci` and `npm test` before shipping. Build artifacts contain public site files only. Reader MCP setup uses MCPFS and auditable source from the repository; do not ship an executable installer. Keep the knowledge bundle, operations skills and repository documentation out of the Pages build.
 
 ## Evidence and editorial rules
 

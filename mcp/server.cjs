@@ -6,7 +6,7 @@ const { loadSkills } = require('@modelcontextprotocol/server/ext/skills/node');
 const { z } = require('zod');
 
 async function main() {
-  const skillDirectory = join(__dirname, '../skills');
+  const skillDirectory = join(__dirname, '../skills/reader');
   const catalog = await loadSkills(skillDirectory, { strict: true });
   serveStdio(() => {
     const server = new McpServer({ name: 'ietf-si-reader', version: '0.1.0' });

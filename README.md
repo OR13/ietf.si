@@ -34,7 +34,7 @@ The fallback production address is `https://ietf.si/`. Override it with `SITE_UR
 
 Structured data uses Schema.org JSON-LD. JSON-LD and HTML Microdata are distinct encodings; this scaffold uses JSON-LD, plus OpenGraph and Twitter card metadata. It does not duplicate the same data in HTML Microdata. The home page has matching canonical, OpenGraph, Twitter-card and JSON-LD metadata. Future standalone briefs need unique titles, descriptions, stable URLs and page-specific metadata.
 
-Start with [knowledge authoring](docs/knowledge.md) and [the skill pack](docs/skills.md). The bundle includes 14 dated research drafts and crosswalks. They distinguish explicit source references from analytical inferences; none is an approved public release.
+Start with [knowledge authoring](docs/knowledge.md) and [the skill pack](docs/skills.md). To use the reader skills, [review and mount them with MCPFS](https://ietf.si/#install). The bundle includes 14 dated research drafts and crosswalks. They distinguish explicit source references from analytical inferences; none is an approved public release.
 
 No project license has been selected yet. Choose code, skill, and knowledge-content licenses before distributing releases for reuse; third-party source material retains its own terms.
 

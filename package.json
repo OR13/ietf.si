@@ -21,7 +21,6 @@
     "@modelcontextprotocol/server": "2.4.0",
     "@napi-rs/canvas": "1.2.1",
     "ajv": "^8.20.0",
-    "esbuild": "0.28.2",
     "fflate": "^0.8.3",
     "satellite.js": "^7.2.0",
     "yaml": "^2.8.2",

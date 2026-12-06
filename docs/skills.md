@@ -15,29 +15,13 @@ Folder names distinguish the publication’s internal operations from the skills
 
 Canonical folders live in `skills/ops/` and `skills/reader/`. `.agents/skills/` and `.claude/skills/` link to them for this checkout. `CLAUDE.md` imports `AGENTS.md`. Edit canonical sources, not duplicate copies.
 
-When upgrading an existing installation, remove any folders using the old names `ietf-si-reader-policy`, `ietf-si-reader-ietf`, and `ietf-si-reader-map` to avoid duplicate discovery.
+## Use reader skills through MCPFS
 
-## Install reader skills in another project
+Follow the [reader setup on ietf.si](https://ietf.si/#install). It shows what the process can do, which files to review, and separate commands for cloning, installing locked dependencies without npm lifecycle scripts, mounting, and unmounting. This is the only supported reader MCP setup. The public site does not offer an executable installer.
 
-The [homepage install section](https://ietf.si/#install) has one Bash command for installing the reader skills in the current project. It places the skills in `.agents/skills/` for Codex, [OpenCode](https://opencode.ai/docs/skills#discovery), and [Antigravity CLI](https://antigravity.google/docs/skills?tab=cli), and in `.claude/skills/` for Claude Code. The installer leaves conflicting files in place. Run the saved script with `--serve` for a stdio MCP server, or use `--mcpfs MOUNT_DIRECTORY` with Node.js 20 or later and OpenAI mcpfs on Linux.
+The [reader server](../mcp/server.cjs) exposes the three [reader skill sources](../skills/reader/) as read-only content. It runs locally under Node.js and communicates with MCPFS over standard input and output. It neither installs skills in an agent’s configuration nor receives credentials. The mounted view is read-only; this does not restrict what reviewed Node.js code could do with your account permissions. No account or remote MCP endpoint is needed.
 
-The server supports native MCP skill discovery and digest verification in compatible Claude Code sessions. Codex can retrieve the same instructions through the read-only `get_reader_skill` MCP tool.
-
-From this repository, replace `/path/to/project` with the target project:
-
-```sh
-mkdir -p /path/to/project/.agents/skills /path/to/project/.claude/skills
-cp -R skills/reader/ietf-si-reader-* /path/to/project/.agents/skills/
-cp -R skills/reader/ietf-si-reader-* /path/to/project/.claude/skills/
-```
-
-Inspect existing same-named folders before overwriting them. Restart the agent session after installation. On systems that do not preserve repository symlinks, copy the canonical folders into the discovery directories instead.
-
-For a portable local archive, run `npm run release:prepare` and inspect `release/reader-skills.zip`. It includes actual files, not repository-relative symlinks. This preview is not yet a licensed public release.
-
-Example Codex request: “Use $ietf-si-reader-connect-policy-to-standards to assess this provision against this draft, with sources and gaps.”
-
-Example Claude Code request: `/ietf-si-reader-connect-policy-to-standards Assess this policy provision against this IETF draft.`
+Example request: “Read `skills/ietf-si-reader-connect-policy-to-standards/SKILL.md` under my MCPFS mount and use it to assess this policy provision against the IETF draft, with sources and gaps.” Supply the full path to the mounted file.
 
 Reader skills start from an article URL, pasted text or the copied research prompt. The default prompt directs the agent to the article for its evidence date and references, then asks for recent developments, the people, products and organizations involved, and primary-source attribution.
 

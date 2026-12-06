@@ -15,13 +15,9 @@
 .reader-install { border-top: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4rem); scroll-margin-top: calc(var(--header-height, 8rem) + 1rem); }
 .reader-install h2 { margin: 0 0 1rem; }
 .reader-install p { max-width: none; }
-@media (min-width: 640px) {
-  .reader-install .prompt-block:has(.skill-prompt:not([hidden])) .prompt-text {
-    padding-top: clamp(.75rem, 2vw, 1.25rem);
-    padding-inline-end: 9rem;
-  }
-  .reader-install .skill-prompt { align-items: center; }
-}
+.reader-steps { padding-inline-start: 1.5rem; }
+.reader-steps li { margin-block: 1rem; }
+.reader-steps pre { overflow-x: auto; padding: .8rem; border: 1px solid var(--line); font-size: .875rem; }
 .briefing-intro { margin-bottom: 2rem; }
 .briefing-intro h2 { max-width: none; font-size: clamp(2.5rem, 5vw, 4rem); margin: 0 0 1rem; letter-spacing: -.035em; }
 .briefing-intro p { margin: 0; color: var(--muted); }

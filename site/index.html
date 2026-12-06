@@ -37,15 +37,32 @@
 </section>
 
 <section class="wrap reader-install" id="install" aria-labelledby="install-heading">
-  <h2 id="install-heading">Install the reader skills</h2>
-  <p>Use the reader skills with your own AI assistant to check sources and follow what changed after a briefing was published.</p>
-  <div class="skill-content" data-copied-message="Command copied.">
-    <div class="prompt-block">
-      <pre class="prompt-text">curl -fsSL {{url}}install-reader-skills.sh | bash</pre>
-      <button type="button" class="skill-prompt" aria-label="Copy install command" hidden>Copy</button>
-    </div>
-    <p class="copy-status small" role="status"></p>
-  </div>
+  <h2 id="install-heading">Use the reader skills with MCPFS</h2>
+  <p>The three reader skills help your AI assistant check sources and follow what changed after a briefing was published. MCPFS mounts them as ordinary, read-only files on Linux.</p>
+  <p><strong>Before you run anything:</strong> Inspect the <a href="https://github.com/OR13/ietf.si/blob/main/mcp/server.cjs">server source</a>, the <a href="https://github.com/OR13/ietf.si/tree/main/skills/reader">three skill files</a>, and the <a href="https://github.com/OR13/ietf.si/blob/main/package-lock.json">dependency lockfile</a>. Mounting starts a local Node.js process with your permissions. This server exposes the three skill files in this checkout and a read-only lookup for those same files; it does not ask for credentials, open a network listener, or edit agent settings. MCPFS makes the mounted files read-only; it does not sandbox the server.</p>
+  <ol class="reader-steps">
+    <li>
+      <p>On Linux, install <a href="https://github.com/openai/mcpfs#mount-with-fuse">OpenAI MCPFS</a> and make sure <code>mcpfs-fusefs</code> is on your PATH. You also need Git, Node.js 22 or later, and access to FUSE with <code>fusermount3</code>.</p>
+    </li>
+    <li>
+      <p>Clone the public repository. Review the files above in your checkout before continuing.</p>
+      <pre><code>git clone https://github.com/OR13/ietf.si.git
+cd ietf.si</code></pre>
+    </li>
+    <li>
+      <p>Download the locked dependencies into the checkout’s <code>node_modules</code> without running npm installation scripts.</p>
+      <pre><code>npm ci --ignore-scripts</code></pre>
+    </li>
+    <li>
+      <p>Create a fresh mount directory and start the reviewed server. Keep this terminal open.</p>
+      <pre><code>mount_dir=$(mktemp -d /tmp/ietf-si-reader.XXXXXX)
+printf 'Reader skills mount: %s\n' "$mount_dir"
+mcpfs-fusefs mount stdio:// "$mount_dir" -- node ./mcp/server.cjs</code></pre>
+    </li>
+    <li>
+      <p>Open <code>skills/</code> under the printed mount path and read any <code>SKILL.md</code>. Point your assistant at that file to use it. When finished, run <code>fusermount3 -u -- /path/to/mount</code> in another terminal, using the printed mount path.</p>
+    </li>
+  </ol>
 </section>
 
 </main><footer><div class="wrap"><a class="wordmark" href="./">Super Intelligent</a><nav class="footer-nav" aria-label="Footer"><a href="brand/">Brand guide</a><a href="https://github.com/OR13/ietf.si">GitHub source</a></nav><p class="small">This project is not affiliated with, endorsed by, or sponsored by the Internet Engineering Task Force (IETF), the Internet Society (ISOC), IETF Administration LLC, the IETF IPMC, or any government agency.</p></div></footer>
