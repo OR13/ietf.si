@@ -15,7 +15,6 @@ Use the worktree your harness assigns. If the harness leaves worktree setup to y
 - `brand/guide.html` is a local visual specimen; `brand/tokens.css` and `knowledge/project/brand-guide.md` define the publication identity. Keep government and IETF institutional assets out of the brand.
 - `automation/policy.yaml` records actual activation state. Source collection is not semantic review or permission to publish. Never fabricate verification or advance freshness after a failed source check.
 - Run `npm ci` and `npm test` before shipping. Build artifacts contain public site files only. Reader MCP setup uses MCPFS and auditable source from the repository; do not ship an executable installer. Keep the knowledge bundle, operations skills and repository documentation out of the Pages build.
-- Use the [local ahu pilot](docs/ahu-pilot.md) for experimental drafting and review with the project agents. Store pilot artifacts under `.state/` and follow the regular evidence and editorial rules for any proposed publication.
 
 ## Evidence and editorial rules
 
