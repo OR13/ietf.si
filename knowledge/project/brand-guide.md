@@ -196,7 +196,7 @@ Stack three briefs in the brand specimen. Give each a plain-English headline, a 
 
 The full article can break the core body into short paragraphs. Include older material when it is still operative or needed to establish what changed. Date older meeting coverage explicitly. Subject, examples and implications follow from each article’s sources.
 
-Public article tags use the controlled entity registry in `automation/tags.json` and `docs/tags.md`. Use IETF working groups, IRTF research groups and U.S. government entities. Render tags before Sources with matching link styles and a quiet date on the same row. On narrow screens, wrap the metadata.
+Public article tags use the controlled entity registry in `automation/tags.json` and `docs/tags.md`. Use verified IETF RFC numbers and areas, plus relevant U.S. government entities. An adopted WG draft gets only its area; do not tag working groups or drafts. Render tags before Sources with matching link styles and a quiet date on the same row. On narrow screens, wrap the metadata.
 
 Brief headings and paragraphs use the full article panel width; avoid narrower nested reading-width limits in this specimen.
 

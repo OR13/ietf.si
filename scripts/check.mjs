@@ -1,3 +1,4 @@
+import { tagRegistry, validateIetfSources, deriveBriefingTags } from './lib/briefing-tags.mjs';
 import assert from 'node:assert/strict';
 import { verifyEditorialRun } from './lib/editorial.mjs';
 import { escapeHTML } from './lib/briefings.mjs';
@@ -173,22 +174,10 @@ assert.equal(new Set(names).size, names.length, 'Duplicate skill names');
 for (const agent of ['.agents', '.claude']) assert.deepEqual((await readdir(`${agent}/skills`)).sort(), [...names].sort(), 'Stale skill discovery links');
 console.log('Checked public metadata, share images, favicons, sitemap, deployment boundary, OKF structure, and skill discovery links.');
 
-// Public article tags are controlled entity references, not free-form topics.
-const tagRegistry = JSON.parse(await read('automation/tags.json'));
-const tagKinds = new Set(['ietf-wg', 'irtf-rg', 'us-government-entity']);
-const tags = new Map();
-for (const tag of tagRegistry.tags) {
-  assert(tagKinds.has(tag.kind), `Invalid tag kind: ${tag.kind}`);
-  const prefix = tag.kind === 'ietf-wg' ? 'ietf' : tag.kind === 'irtf-rg' ? 'irtf' : 'us';
-  assert(new RegExp(`^${prefix}:[a-z0-9]+(?:-[a-z0-9]+)*$`).test(tag.id), `Invalid tag ID: ${tag.id}`);
-  assert(!tags.has(tag.id), `Duplicate tag: ${tag.id}`);
-  assert(tag.label && tag.name && /^\d{4}-\d{2}-\d{2}$/.test(tag.checkedAt), `Incomplete tag: ${tag.id}`);
-  const url = new URL(tag.url);
-  assert(url.protocol === 'https:' && !url.username && !url.password, `Invalid tag URL: ${tag.id}`);
-  if (prefix === 'us') assert(/\.(gov|mil)$/.test(url.hostname), `Non-government tag URL: ${tag.id}`);
-  else assert(url.hostname === 'datatracker.ietf.org' && /^\/group\/[a-z0-9-]+\/about\/$/.test(url.pathname), `Invalid group URL: ${tag.id}`);
-  tags.set(tag.id, tag);
-}
+// Check the specimen against the same citation-backed tag policy as briefings.
+const tags = tagRegistry(JSON.parse(await read('automation/tags.json')));
+const ietfSources = JSON.parse(await read('automation/ietf-sources.json'));
+validateIetfSources(ietfSources, tags);
 const specimen = await read('brand/guide.html');
 for (const article of specimen.matchAll(/<article class="agent-brief"[^>]*>([\s\S]*?)<\/article>/g)) {
   const used = new Set();
@@ -200,5 +189,8 @@ for (const article of specimen.matchAll(/<article class="agent-brief"[^>]*>([\s\
     assert.equal(match[3], tag.label);
     used.add(tag.id);
   }
-  assert(used.size > 0, 'Article must have registered entity tags');
+  const sources = [...article[1].matchAll(/aria-label="Article sources">([\s\S]*?)<\/ul>/g)]
+    .flatMap(([, list]) => [...list.matchAll(/href="([^"]+)"/g)].map(([, url]) => ({ url })));
+  const governmentTags = [...used].filter(id => tags.get(id).kind === 'us-government-entity');
+  assert.deepEqual([...used], deriveBriefingTags(sources, governmentTags, { registry: tags, ietfSources }, 'Brand specimen'));
 }

@@ -10,4 +10,6 @@ Write in ordinary paragraphs. Explain the term or institutional step a reader ne
 
 Use the brand's questions about privacy, accessibility and transparency to notice effects that matter. A connection to agents, a sector or one of these values earns space when the records support it.
 
+Use only the reviewed IETF RFCs and adopted working group draft revisions in the evidence packet; individual draft submissions are not eligible. Supply only registered U.S. government IDs as manual tags. RFC and area tags are derived from cited, verified IETF documents.
+
 Return the requested article fields, references attached to supported passages and a separate claim map for review. In the map, identify the directly reported facts, each consequential inference and its dependency, the people affected and the alternative or gap that would most change the judgment. Describe a real limitation when a record cannot answer the question. Distinguish advice from an issuer's direction.

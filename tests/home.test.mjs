@@ -1,3 +1,4 @@
+import { deriveBriefingTags } from '../scripts/lib/briefing-tags.mjs';
 import { test } from 'node:test';
 import { articleProse, escapeHTML, renderArticle, researchPrompt, validateBriefings } from '../scripts/lib/briefings.mjs';
 import assert from 'node:assert/strict';
@@ -61,6 +62,16 @@ test('briefing links lead to unique, shareable static articles', async () => {
   const publications = JSON.parse(await readFile('site/briefing-publications.json', 'utf8'));
   const tagOverrides = JSON.parse(await readFile('site/briefing-tags.json', 'utf8'));
   const registry = JSON.parse(await readFile('automation/tags.json', 'utf8')).tags;
+  const expectedStandardsTags = {
+    'security-txt-federal-disclosure': ['ietf-rfc:9116', 'ietf-area:sec'],
+    'ai-model-provenance-and-transparency-receipts': ['ietf-rfc:9942', 'ietf-area:sec'],
+    'federal-ai-acquisition-and-remote-attestation': ['ietf-rfc:9334', 'ietf-area:sec'],
+    'federal-post-quantum-tls-migration': ['ietf-rfc:10024', 'ietf-area:sec'],
+    'ai-content-preferences-and-bot-authentication': ['ietf-area:wit'],
+    'agent-identity-and-delegated-authority': ['ietf-area:art']
+  };
+  const tagContext = { registry: new Map(registry.map(t => [t.id, t])), ietfSources: JSON.parse(await readFile('automation/ietf-sources.json')) };
+
   const home = await readFile('dist/index.html', 'utf8');
   const brand = await readFile('dist/brand/index.html', 'utf8');
   const sitemap = await readFile('dist/sitemap.xml', 'utf8');
@@ -68,7 +79,11 @@ test('briefing links lead to unique, shareable static articles', async () => {
   const canonicals = new Set();
   for (const b of briefs) {
     assert(home.includes(`href="${b.urlMonth}/${b.slug}/"`));
-    const tags = (tagOverrides[b.slug] ?? b.tags).map(id => registry.find(tag => tag.id === id));
+    const govt = tagOverrides[b.slug] ?? b.tags;
+    const tagIds = expectedStandardsTags[b.slug] ? [...expectedStandardsTags[b.slug], ...govt]
+      : deriveBriefingTags(b.sources, govt, tagContext, b.slug);
+    const tags = tagIds.map(id => tagContext.registry.get(id));
+    assert(tags.some(tag => tag.kind === 'ietf-area'));
     const marker = `id="${b.slug}"`;
     const cardStart = home.indexOf(marker);
     const card = home.slice(cardStart, home.indexOf('</article>', cardStart));
@@ -88,6 +103,7 @@ test('briefing links lead to unique, shareable static articles', async () => {
     assert.deepEqual(graph.citation, b.sources.map(s => s.url));
     assert.deepEqual(graph.keywords, tags.map(tag => tag.label));
     const tagList = article.match(/aria-label="Article tags">([\s\S]*?)<\/ul>/)[1];
+    for (const tag of tags) assert(tagList.includes(`data-tag="${tag.id}" href="${escapeHTML(tag.url)}"`));
     assert.deepEqual([...tagList.matchAll(/data-tag="([^"]+)"/g)].map(([, id]) => id), tags.map(tag => tag.id));
     assert(article.includes('class="skill-prompt"'));
     const field = article.match(/<pre\b[^>]*class="prompt-text"[^>]*>([\s\S]*?)<\/pre>/);
