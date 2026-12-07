@@ -1,0 +1,54 @@
+{
+  "rfc9116": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "rfc9942": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "rfc9334": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "rfc10024": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "draft-ietf-webbotauth-httpsig-protocol-01": {
+    "area": "ietf-area:wit",
+    "status": "adopted-wg-draft",
+    "group": "webbotauth",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "draft-ietf-aipref-vocab-08": {
+    "area": "ietf-area:wit",
+    "status": "adopted-wg-draft",
+    "group": "aipref",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "draft-ietf-aipref-attach-05": {
+    "area": "ietf-area:wit",
+    "status": "adopted-wg-draft",
+    "group": "aipref",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  },
+  "draft-ietf-wimse-aims-01": {
+    "area": "ietf-area:art",
+    "status": "adopted-wg-draft",
+    "group": "wimse",
+    "stream": "ietf",
+    "checkedAt": "2026-12-07"
+  }
+}

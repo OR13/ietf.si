@@ -1,0 +1,27 @@
+{
+  "audience": "Readers following US policy and Internet standards; define acronyms.",
+  "question": "When software discovers a federal website’s vulnerability-reporting contact, what can it learn from a machine-readable file and what remains a question for an agency’s policy?",
+  "evidence_cutoff": "2026-12-07",
+  "sources": [
+    {
+      "id": "CISA",
+      "title": "CISA Binding Operational Directive 20-01",
+      "url": "https://www.cisa.gov/sites/default/files/bod-20-01.pdf",
+      "version": "September 2, 2020 binding operational directive",
+      "location": "p. 1; Required Actions 3(a)(i–iii), p. 4",
+      "excerpt": "The directive applies to federal executive branch departments and agencies within its scope, with exclusions named in the directive. An applicable agency publishes a vulnerability disclosure policy and supporting reporting procedures. Policies tell the public where to submit a report, which testing and systems are authorized, and what response to expect. Do not infer agency-by-agency compliance or authorization. Required Action 3 says applicable agencies must publish the policy at the /vulnerability-disclosure-policy path of their primary .gov website. This is a prescribed location, not evidence any arbitrary agency or subdomain complies.",
+      "retrieved": "2026-12-07",
+      "sha256": "0e29a75cbf0ce1303ee3134c618de3f2a0588c5c81b7f4794ce0a207a2055ef4"
+    },
+    {
+      "id": "RFC",
+      "title": "RFC 9116: A File Format to Aid in Security Vulnerability Disclosure",
+      "url": "https://www.rfc-editor.org/rfc/rfc9116.txt",
+      "version": "IETF stream, Informational, April 2022",
+      "location": "§§2.5.3, 2.5.5, 2.5.7, 3, 5.1 and 5.5",
+      "excerpt": "A security.txt file provides a machine-readable route for reporting. Contact and Expires are required; Policy is optional and points to disclosure policy. Presence or absence of the file does not imply permission for testing. Do not infer a requirement for the format from the directive. Check scope and freshness before using a contact. The file is a starting point, not a guarantee. RFC 9116 §5.5 distinguishes disclosure contacts from testing permission. RFC 9116 §5.5 says permission may be indicated in disclosure policy or a new field; the presence or absence of the file alone does not authorize or forbid testing.",
+      "retrieved": "2026-12-07",
+      "sha256": "79d19ce7a4a35496981095a27fd992797a9fc4d6f3649c2a1e14f494607c61f9"
+    }
+  ]
+}

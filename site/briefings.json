@@ -1,5 +1,69 @@
 [
   {
+    "format": "briefing",
+    "slug": "security-txt-federal-disclosure",
+    "urlMonth": "2026-12",
+    "title": "A Reporting Contact Is Not Permission",
+    "summary": "The Cybersecurity and Infrastructure Security Agency requires covered agencies to publish a testing policy; RFC 9116 security.txt points software to reporting contacts.",
+    "body": "RFC 9116, an Informational document of the Internet Engineering Task Force, defines security.txt. Its Contact field tells software where to send a report; its optional Policy field can point to the disclosure policy. The file's presence or absence does not imply testing permission.\n\nCISA's Binding Operational Directive 20-01 requires covered federal executive branch agencies to publish a vulnerability disclosure policy at /vulnerability-disclosure-policy on each agency's primary .gov website. The policy states in-scope systems and which kinds of testing are allowed.",
+    "analysis": {
+      "judgment": "A listed contact tells you where to report, not what testing is authorized.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "A listed contact tells you where to report, not what testing is authorized.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "field": "body",
+          "after": "RFC 9116, an Informational document of the Internet Engineering Task Force, defines security.txt. Its Contact field tells software where to send a report; its optional Policy field can point to the disclosure policy. The file's presence or absence does not imply testing permission.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "field": "body",
+          "after": "CISA's Binding Operational Directive 20-01 requires covered federal executive branch agencies to publish a vulnerability disclosure policy at /vulnerability-disclosure-policy on each agency's primary .gov website. The policy states in-scope systems and which kinds of testing are allowed.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    "prompt": "How do you tell what testing an agency authorizes when its security.txt lists a reporting contact?",
+    "asOf": "2026-12-07",
+    "publishedAt": null,
+    "generatedAt": "2026-12-07T15:01:22Z",
+    "tags": [
+      "us:cisa"
+    ],
+    "sources": [
+      {
+        "title": "CISA Binding Operational Directive 20-01",
+        "url": "https://www.cisa.gov/sites/default/files/bod-20-01.pdf",
+        "referenceDetails": "September 2, 2020 binding operational directive; p. 1; Required Actions 3(a)(i–iii), p. 4"
+      },
+      {
+        "title": "RFC 9116: A File Format to Aid in Security Vulnerability Disclosure",
+        "url": "https://www.rfc-editor.org/rfc/rfc9116.txt",
+        "referenceDetails": "IETF stream, Informational, April 2022; §§2.5.3, 2.5.5, 2.5.7, 3, 5.1 and 5.5"
+      }
+    ],
+    "promptSources": [
+      1,
+      2
+    ],
+    "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+    "generationModelId": "ollama-glm-5.3-cloud",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null,
+    "generationRunId": "2026-12-07-human-release-rehearsal"
+  },
+  {
     "slug": "ai-model-provenance-and-transparency-receipts",
     "urlMonth": "2026-12",
     "format": "briefing",

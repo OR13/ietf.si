@@ -1,0 +1,29 @@
+Exact reader-facing briefing:
+
+A Reporting Contact Is Not Permission
+
+The Cybersecurity and Infrastructure Security Agency requires covered agencies to publish a testing policy; RFC 9116 security.txt points software to reporting contacts.
+
+A listed contact tells you where to report, not what testing is authorized.
+
+RFC 9116, an Informational document of the Internet Engineering Task Force, defines security.txt. Its Contact field tells software where to send a report; its optional Policy field can point to the disclosure policy. The file's presence or absence does not imply testing permission.
+
+CISA's Binding Operational Directive 20-01 requires covered federal executive branch agencies to publish a vulnerability disclosure policy at /vulnerability-disclosure-policy on each agency's primary .gov website. The policy states in-scope systems and which kinds of testing are allowed.
+
+How do you tell what testing an agency authorizes when its security.txt lists a reporting contact?
+
+Exact reader handoff:
+Read this briefing and find what has changed since its evidence date:
+https://ietf.si/2026-12/security-txt-federal-disclosure/
+
+Summarize the latest developments. Name the people, products, and organizations involved and explain their roles. Attribute each update to a dated primary source and link to it.
+
+Numbered primary evidence:
+Question: How can software distinguish a listed vulnerability reporting contact from permission to test? Readers know neither standards nor federal acronyms.
+[1] CISA Binding Operational Directive 20-01, Sept 2020, Required Action 3(a)(i–iii): covered federal executive branch agencies must publish a vulnerability disclosure policy at /vulnerability-disclosure-policy on their primary .gov website. The policy describes systems in scope, which kinds of testing are allowed, and reporting channels. The directive does not require security.txt, tie its prescribed path to a missing Policy field, or prove site compliance.
+[2] RFC 9116, IETF stream, Informational, Apr 2022, §§2.5.3, 2.5.5, 2.5.7, 5.5: security.txt requires Contact and Expires; Policy is optional. Presence or absence does not imply testing permission. A usable current file can point software to a reporting channel; a contact is not a guarantee of validity or authorization.
+
+Regression evidence [2], RFC 9116 §5.5: the file's presence or absence does not grant or deny testing permission; permission may be indicated in the disclosure policy or another field. Do not claim the policy is the only possible indication. Evidence [1] sets the policy's location for covered executive branch agencies; it does not prescribe a security.txt fallback.
+
+[1] CISA Binding Operational Directive 20-01 | https://www.cisa.gov/sites/default/files/bod-20-01.pdf | September 2, 2020 binding operational directive; p. 1; Required Actions 3(a)(i–iii), p. 4
+[2] RFC 9116: A File Format to Aid in Security Vulnerability Disclosure | https://www.rfc-editor.org/rfc/rfc9116.txt | IETF stream, Informational, April 2022; §§2.5.3, 2.5.5, 2.5.7, 3, 5.1 and 5.5

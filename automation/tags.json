@@ -1,66 +1,61 @@
 {
-  "version": 1,
-  "allowedKinds": [
-    "ietf-wg",
-    "irtf-rg",
-    "us-government-entity"
-  ],
+  "version": 2,
   "tags": [
     {
-      "id": "ietf:agentproto",
-      "label": "AgentProto",
-      "name": "Agent Communication Protocols",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/agentproto/about/",
+      "id": "ietf-rfc:9116",
+      "label": "RFC 9116",
+      "name": "A File Format to Aid in Security Vulnerability Disclosure",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9116",
       "checkedAt": "2026-12-07"
     },
     {
-      "id": "ietf:tls",
-      "label": "TLS",
-      "name": "Transport Layer Security",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/tls/about/",
-      "checkedAt": "2026-12-05"
+      "id": "ietf-rfc:9942",
+      "label": "RFC 9942",
+      "name": "CBOR Object Signing and Encryption (COSE) Receipts",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9942",
+      "checkedAt": "2026-12-07"
     },
     {
-      "id": "ietf:jose",
-      "label": "JOSE",
-      "name": "Javascript Object Signing and Encryption",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/jose/about/",
-      "checkedAt": "2026-12-05"
+      "id": "ietf-rfc:9334",
+      "label": "RFC 9334",
+      "name": "Remote ATtestation procedureS (RATS) Architecture",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9334",
+      "checkedAt": "2026-12-07"
     },
     {
-      "id": "ietf:aipref",
-      "label": "AIPREF",
-      "name": "AI Preferences",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/aipref/about/",
-      "checkedAt": "2026-12-05"
+      "id": "ietf-rfc:10024",
+      "label": "RFC 10024",
+      "name": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc10024",
+      "checkedAt": "2026-12-07"
     },
     {
-      "id": "ietf:webbotauth",
-      "label": "WebBotAuth",
-      "name": "Web Bot Auth",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/webbotauth/about/",
-      "checkedAt": "2026-12-05"
+      "id": "ietf-area:sec",
+      "label": "Security Area",
+      "name": "Security Area",
+      "kind": "ietf-area",
+      "url": "https://datatracker.ietf.org/group/sec/about/",
+      "checkedAt": "2026-12-07"
     },
     {
-      "id": "ietf:wimse",
-      "label": "WIMSE",
-      "name": "Workload Identity in Multi System Environments",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/wimse/about/",
-      "checkedAt": "2026-12-05"
+      "id": "ietf-area:wit",
+      "label": "Web and Internet Transport",
+      "name": "Web and Internet Transport",
+      "kind": "ietf-area",
+      "url": "https://datatracker.ietf.org/group/wit/about/",
+      "checkedAt": "2026-12-07"
     },
     {
-      "id": "ietf:oauth",
-      "label": "OAuth",
-      "name": "Web Authorization Protocol",
-      "kind": "ietf-wg",
-      "url": "https://datatracker.ietf.org/group/oauth/about/",
-      "checkedAt": "2026-12-05"
+      "id": "ietf-area:art",
+      "label": "Applications and Real-Time Area",
+      "name": "Applications and Real-Time Area",
+      "kind": "ietf-area",
+      "url": "https://datatracker.ietf.org/group/art/about/",
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "us:omb",

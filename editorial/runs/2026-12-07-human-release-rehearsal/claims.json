@@ -1,0 +1,17 @@
+{
+  "sourceMapping": [
+    {
+      "paragraph": "rfc",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "paragraph": "directive",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "reviewBasis": "The exact author prose and reader handoff, numbered extracts, and source locators are in the frozen review packet."
+}

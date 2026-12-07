@@ -1,3 +1,4 @@
+import { tagRegistry, validateIetfSources, deriveBriefingTags } from './lib/briefing-tags.mjs';
 import { readFile, mkdir, rm, cp, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { validateModels, renderModel } from './lib/models.mjs';
@@ -23,7 +24,7 @@ const publisher = { '@type': 'Organization', '@id': `${base}#organization`, name
   logo: { '@type': 'ImageObject', url: new URL('apple-touch-icon.png', base).href, width: 180, height: 180 } };
 const template = await readFile('site/index.html', 'utf8');
 const briefings = JSON.parse(await readFile('site/briefings.json', 'utf8'));
-const registry = new Map(JSON.parse(await readFile('automation/tags.json', 'utf8')).tags.map(t => [t.id, t]));
+const registry = tagRegistry(JSON.parse(await readFile('automation/tags.json', 'utf8')));
 const publications = JSON.parse(await readFile('site/briefing-publications.json', 'utf8'));
 for (const [slug, publication] of Object.entries(publications)) {
   const brief = briefings.find(record => record.slug === slug);
@@ -38,6 +39,9 @@ for (const [slug, tags] of Object.entries(tagOverrides)) {
   if (!brief || !Array.isArray(tags)) throw new Error(`Invalid public tag override for briefing: ${slug}`);
   brief.tags = tags;
 }
+const ietfSources = JSON.parse(await readFile('automation/ietf-sources.json', 'utf8'));
+validateIetfSources(ietfSources, registry);
+for (const brief of briefings) brief.tags = deriveBriefingTags(brief.sources, brief.tags, { registry, ietfSources }, brief.slug);
 validateBriefings(briefings, registry);
 const models = JSON.parse(await readFile('site/models.json', 'utf8'));
 validateModels(models, briefings);
