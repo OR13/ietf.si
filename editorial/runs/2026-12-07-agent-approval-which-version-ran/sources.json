@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "title": "IETF AgentProto use cases and requirements (-00)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-agentproto-usecases-requirements-00.html#section-4.3.4",
+      "referenceDetails": "WG Internet-Draft, November 20, 2026, §§4.3.3–4.3.4. Not an RFC.",
+      "sha256": "efe365aba19ffece32304ec6f2588dde8fe308b3ef666d141016255d6adea435",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "title": "Staford Titus Selvaraj’s public AgentProto review",
+      "url": "https://mailarchive.ietf.org/arch/msg/agentproto/hg0MshDPWTBwYyzIqPx207Ke0v0/",
+      "referenceDetails": "December 7, 2026 (UTC), points 2–3. Individual review proposal.",
+      "sha256": "ee25f70b53e4b9ef4157ffbd6a97df3be3595a45f6a2e1b466fa467d1124f3ce",
+      "checked_date": "2026-12-07"
+    }
+  ]
+}

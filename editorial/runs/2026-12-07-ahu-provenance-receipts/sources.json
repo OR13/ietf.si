@@ -1,0 +1,40 @@
+{
+  "question": "What do NIST’s AI-development practices and the IETF’s receipt specification each establish about evidence an AI model acquirer can inspect?",
+  "audience": "People following Internet standards and U.S. AI policy, without assuming specialist knowledge",
+  "evidence_cutoff": "2026-12-07T03:45:48.184673+00:00",
+  "window": "Published records from July 2024 through June 2026",
+  "sources": [
+    {
+      "id": "nist-ai-ssdf",
+      "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+      "issuer": "NIST",
+      "version": "NIST SP 800-218A",
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/a/final",
+      "publication": "July 2024",
+      "status": "Final NIST Special Publication, SSDF community profile",
+      "locator": "Table 1, PS.3.2, AI Model Development R1 and C1",
+      "passage": "R1 recommends tracking provenance of the AI model, components and derivatives, including training libraries, frameworks and pipelines. C1 says to consider disclosing provenance of data used in training, testing, fine-tuning and alignment.",
+      "file": "nist-800-218a.pdf",
+      "representation": "PDF",
+      "retrieved_at": "2026-12-07T03:45:48.184673+00:00",
+      "status_checked": "2026-12-07T03:45:48.184673+00:00",
+      "sha256": "e088c8bc75716824dae7c36a987f408364638561d381ed001b5c12254a7b10d8"
+    },
+    {
+      "id": "ietf-receipts",
+      "title": "CBOR Object Signing and Encryption (COSE) Receipts",
+      "issuer": "IETF",
+      "version": "RFC 9942",
+      "url": "https://www.rfc-editor.org/rfc/rfc9942.html",
+      "publication": "June 2026",
+      "status": "IETF Standards Track RFC (Proposed Standard)",
+      "locator": "§1 and §§5.2–5.2.1",
+      "passage": "Section 1 describes signed proofs about states of a verifiable data structure at issuance, including inclusion and consistency. Sections 5.2–5.2.1 specify the Merkle inclusion proof and the receipt for that proof.",
+      "file": "rfc9942.txt",
+      "representation": "RFC plain text",
+      "retrieved_at": "2026-12-07T03:45:48.184673+00:00",
+      "status_checked": "2026-12-07T03:45:48.184673+00:00",
+      "sha256": "da8ed24ef2d757ece900decf34a003a7b02679a16f4c1f25670ea59435372da0"
+    }
+  ]
+}

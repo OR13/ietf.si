@@ -1,0 +1,253 @@
+{
+  "earlierCandidate": {
+    "slug": "ai-model-provenance-and-transparency-receipts",
+    "urlMonth": "2026-12",
+    "format": "briefing",
+    "title": "What a Model Buyer Can Inspect: NIST's Recommended Provenance and IETF's Signed Receipts",
+    "summary": "Two standards bodies touch the evidence trail behind an AI model from different ends. NIST's July 2024 community profile recommends tracking model provenance and says to consider disclosing data provenance; the IETF's June 2026 receipt specification defines signed, checkable proof of inclusion. Pairing them is this article's inference, and neither text by itself demands disclosure.",
+    "body": "NIST SP 800-218A (July 2024), a voluntary SSDF community profile for generative AI and dual-use foundation models, has PS.3.2 task R1 recommend tracking provenance of the model, its components and derivatives. C1 says only to consider disclosing provenance of training, testing, fine-tuning and alignment data. Neither text by itself demands or guarantees disclosure.\n\nRFC 9942 (June 2026), an IETF Proposed Standard, specifies COSE receipts. Verifying inclusion (§§1, 5.2.1) takes the candidate entry and a trusted receipt issuer key. Inclusion does not establish truth or completeness, and the signer need not be independent or the developer.\n\nNeither record cites the other; pairing them is this article's inference.",
+    "tags": [
+      "us:nist"
+    ],
+    "asOf": "2026-12-07",
+    "publishedAt": null,
+    "generatedAt": "2026-12-07T03:48:02Z",
+    "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+    "generationModelId": "ollama-glm-5.3-cloud",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null,
+    "generationRunId": "2026-12-07-ahu-provenance-receipts",
+    "sources": [
+      {
+        "title": "NIST SP 800-218A: Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+        "url": "https://csrc.nist.gov/pubs/sp/800/218/a/final",
+        "referenceDetails": "July 2024; Table 1, PS.3.2, AI Model Development R1 and C1."
+      },
+      {
+        "title": "RFC 9942: CBOR Object Signing and Encryption (COSE) Receipts",
+        "url": "https://www.rfc-editor.org/rfc/rfc9942.html",
+        "referenceDetails": "June 2026; §1 and §§5.2–5.2.1."
+      }
+    ],
+    "prompt": "Using NIST SP 800-218A (July 2024), Table 1 PS.3.2 tasks R1 and C1, and IETF RFC 9942 (June 2026, Proposed Standard), §1 and §§5.2–5.2.1, explain what provenance evidence NIST recommends developers track or consider disclosing, and what verifying a COSE receipt's inclusion proof requires (the candidate entry and a trusted receipt issuer key) and establishes. Note that inclusion does not prove truth or completeness, and the signer need not be independent or the developer. Treat the pairing of the two documents as the article's inference, not adoption or news, and state evidence as of Dec 7, 2026. Say whether any documented practice connects AI-model provenance to COSE receipts.",
+    "promptSources": [
+      1,
+      2
+    ],
+    "analysis": {
+      "judgment": "Under NIST SP 800-218A, R1 recommends tracking model provenance and C1 says only to consider disclosing data provenance; neither text by itself demands or guarantees disclosure. RFC 9942 inclusion verification needs the candidate entry and a trusted receipt issuer key, and shows inclusion, not truth or completeness; the signer need not be independent or the developer. Connecting the two is this article's inference, since neither record cites the other.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "Under NIST SP 800-218A, R1 recommends tracking model provenance and C1 says only to consider disclosing data provenance; neither text by itself demands or guarantees disclosure. RFC 9942 inclusion verification needs the candidate entry and a trusted receipt issuer key, and shows inclusion, not truth or completeness; the signer need not be independent or the developer. Connecting the two is this article's inference, since neither record cites the other.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "reports": [
+    {
+      "disposition": "accept",
+      "centralClaimTested": "Body ¶2 and analysis.judgment: checking an RFC 9942 Merkle inclusion receipt (§§1, 5.2.1) needs the candidate entry and a trusted receipt issuer key. It shows inclusion, not truth or completeness, and the signer need not be independent or the developer. Body ¶1 and the judgment: NIST SP 800-218A PS.3.2 R1 recommends tracking model provenance and C1 says to consider disclosing data provenance, and neither text by itself demands disclosure. Pairing the two is the article's inference.",
+      "checks": [
+        "Prior IETF-1 is resolved. The phrase 'without trusting the developer's account' is gone. Body ¶2 now ties trust to 'a trusted receipt issuer key' and says 'the signer need not be independent or the developer'. That matches RFC 9942 §5.2.1, where the verifier recomputes the root from the candidate entry, treats it as the COSE_Sign1 payload, and checks the signature, and 'Successful verification confirms the entry's inclusion in the VDS'. The judgment no longer says the developer commits records.",
+        "Prior IETF-2 is resolved well enough. 'says only to consider disclosing' is replaced with 'Neither text by itself demands or guarantees disclosure'. Here 'Neither text' means the R1 and C1 recommendation texts, which are worded as 'Track…' and 'Consider disclosing…' in a voluntary profile. The statement is accurate and no longer understates the cited row.",
+        "NIST paraphrase: R1 ('Track the provenance of an AI model and its components and derivatives…') and C1 ('Consider disclosing the provenance of the training, testing, fine-tuning, and aligning data…') are described accurately. 'voluntary SSDF community profile' and 'July 2024' match the packet.",
+        "RFC status and date: 'IETF Proposed Standard' and 'June 2026' match the packet's status field. The candidate makes no claim about deployment or IETF endorsement of AI use.",
+        "§1 description: 'signed proofs about a verifiable data structure' is consistent with §1's 'signed proofs … about certain states of a Verifiable Data Structure'.",
+        "Inference framing: the summary, body ¶3 and the judgment all say neither record cites the other and the pairing is the article's inference, not adoption. I found no wording that implies coordination.",
+        "Handoff usability: the handoff asks the reader to find changes 'since its evidence date', and asOf is 2026-12-07. That date matches the evidence_cutoff (2026-12-07T03:45:48Z) and generatedAt (03:48:02Z), so it is a single unambiguous date the reader can use, given that the article shows asOf. The handoff itself makes no factual claim. The source window ends in June 2026, so a reader looking for developments after 2026-12-07 will reasonably find gaps. That is expected, not a defect.",
+        "Prompt, promptSources [1, 2], sources and referenceDetails match the packet locators and URLs. The citation in analysis.citations covers the full judgment and cites both sources."
+      ],
+      "consulted": "The revised frozen candidate (every field), the exact handoff, the evidence packet metadata, my prior report, and the RFC 9942 §1/§5.2/§5.2.1 and NIST Table 1 PS.3.2 extracts quoted in that report. I tried to read rfc9942.txt in the review working directory, but the file does not exist, so I did not independently check the raw source bytes or the RFC header. I relied on the packet's status metadata and the extracts I had already seen. I used no new sources.",
+      "issues": [
+        {
+          "id": "IETF-3",
+          "field": "body (paragraph 2)",
+          "finding": "The word 'trusted' and the statement 'signer need not be independent or the developer' are the article's own reading of the RFC. The RFC does not say either. The reading is sound: the RFC requires checking the signature but does not set any rule about who the signer is. Still, 'Per §§1 and 5.2.1' could make readers think the RFC states these points.",
+          "evidence": "RFC 9942 §5.2.1, as quoted in my prior report: 'The verifier checks the COSE_Sign1 signature.' None of the supplied passages describes the issuer's independence or how far the issuer can be trusted.",
+          "remedy": "Optional: limit 'Per §§1 and 5.2.1' to the requirements for the entry and the signature check, and present the point about who the signer is as the article's observation.",
+          "severity": "low"
+        },
+        {
+          "id": "IETF-4",
+          "field": "summary; tags",
+          "finding": "'proof of inclusion for one class of claim' is vague. §1 also covers consistency proofs, and the RFC does not limit receipts to one class of claim. The tags include only 'us:nist', even though the IETF RFC is one of the two main sources.",
+          "evidence": "RFC 9942 §1 ('including inclusion and consistency', per the packet passage). The tags array contains only 'us:nist'.",
+          "remedy": "Optional: change the wording to 'signed, checkable proof that an entry is included in a logged data structure', and add an IETF tag if the site's taxonomy has one.",
+          "severity": "low"
+        }
+      ],
+      "role": "ietf-critic",
+      "inputs": {
+        "candidateSha256": "b263760ef10d26416b88937f908fe3c25e3989b0dd1273f014de2271b75429d4",
+        "evidenceSha256": "e4ab87131e992d2718c062a9f667afb9c2c7d7e770e04a1577c5049563519037",
+        "claimMapSha256": "81ada17ad3149bc9aaba54ba02463447cdc4af0bf3be0bfc65d1e28bb36393ae",
+        "handoffSha256": "8b4707e42e59d6904e6699260c8667521b4e3d91b12e694f2ff19251b3192314"
+      }
+    },
+    {
+      "disposition": "revise",
+      "centralClaimTested": "That NIST SP 800-218A PS.3.2 R1/C1 only recommend tracking and considering disclosure of provenance, and that RFC 9942 inclusion verification needs the candidate entry and a trusted issuer key. It also tests that this shows inclusion, not truth, completeness or signer independence, and that pairing the two is inference. The scoped claims about the receipt and the NIST verbs are supported by the supplied passages. The claim that neither record cites the other, and the currency of the as-of date, are not.",
+      "checks": [
+        "Prior high-severity PC-1 is fixed. 'Without trusting the developer's account' is gone. The body now says verification takes the candidate entry and a trusted receipt issuer key, and that the signer need not be the developer. This matches the RFC 9942 §5.2.1 extract.",
+        "PC-2 is fixed. 'An acquirer can insist on nothing' is replaced by 'neither text by itself demands or guarantees disclosure'. That statement is scoped to the texts and matches the 'Track' and 'Consider disclosing' verbs.",
+        "PC-3 is mostly fixed. The summary now says NIST 'recommends' and no longer attributes an acquirer-facing purpose to the RFC. 'Proof of inclusion for one class of claim' is still vague, because the RFC §1 extract lists several proof types. 'Two standards bodies' still lumps NIST guidance with IETF standards-track work, though the body labels the statuses correctly.",
+        "PC-4 is only partly fixed. Body para 3 and analysis.judgment still state as fact that 'Neither record cites the other'. The supplied passages cannot support that. They show only that the cited passages do not link the two.",
+        "PC-5 is fixed. The prompt's 'whether any documented practice connects' is answered as 'the pairing is this article's inference, not adoption'. The text still does not say that no wider search was done, so a reader could take it to mean no practice exists. That is a minor gap.",
+        "PC-6 is partly open. 'Voluntary' is not in the supplied NIST passage, which gives only R1 and C1 wording. It is plausible but unverified here. The parent PS.3.2 text is still not named.",
+        "Status and currency: status_checked equals retrieved_at (both 2026-12-07T03:45:48Z). The packet records no result of a check for revisions, errata or procurement incorporation. The article never says that no such check was made.",
+        "Handoff asOf usability: the handoff tells the reader to use the evidence date visible in the linked article. The only visible candidate is asOf 2026-12-07, which matches the evidence cutoff day, so a date-level cutoff is usable. The body text contains no date for the evidence, and the page is unpublished (publishedAt null), so I could not confirm the template renders asOf. Even if it does, it marks retrieval, not a confirmed-current status. A reader who runs 'what changed since' from that date would treat Dec 7 as a status-verified date. The window text ('July 2024 through June 2026') is a different, earlier span, and the article does not reconcile the two.",
+        "Public fields checked: title, summary, body, tags, sources, referenceDetails, prompt, analysis.judgment and the handoff."
+      ],
+      "consulted": "Only the revised frozen candidate, the exact handoff, the evidence packet metadata and passages, and the prior policy-critic report supplied in this message. No source-bytes paths were given, so I did not open the retained nist-800-218a.pdf or rfc9942.txt, and I made no live URL checks. The unpublished page could not be inspected. Findings about full-document silence and the rendering of asOf are therefore unverified.",
+      "issues": [
+        {
+          "id": "R-1",
+          "field": "body (para 3); analysis.judgment; summary",
+          "severity": "medium",
+          "finding": "'Neither record cites the other' is a claim about the full documents, but only the cited passages were supplied. The article presents it as fact.",
+          "evidence": "Body: 'Neither record cites the other; the pairing is this article's inference, not adoption.' The evidence passages are §1, §§5.2–5.2.1 and Table 1 PS.3.2 R1/C1 only.",
+          "remedy": "Write 'The cited passages do not refer to each other', or confirm against the full retained documents before keeping the stronger wording."
+        },
+        {
+          "id": "R-2",
+          "field": "asOf; body; handoff",
+          "severity": "medium",
+          "finding": "The handoff depends on a visible evidence date, but the body shows none. asOf equals the retrieval time, and the article does not say whether later revisions or errata were checked. A reader would take 2026-12-07 as a confirmed-current date.",
+          "evidence": "status_checked equals retrieved_at, and the packet records no status result. The body contains no date statement.",
+          "remedy": "Add a sentence such as 'Sources retrieved 2026-12-07; the article did not check for later revisions, errata or procurement use.' Alternatively, confirm the template renders asOf next to that caveat. Reconcile it with the 'July 2024 through June 2026' window."
+        },
+        {
+          "id": "R-3",
+          "field": "body (para 1); summary",
+          "severity": "low",
+          "finding": "'Voluntary' is not supported by the supplied passage. The parent PS.3.2 wording ('share provenance data') is omitted.",
+          "evidence": "Only the R1 and C1 text is in the evidence passage.",
+          "remedy": "Rest 'voluntary' on the recommendation wording, or cite where the profile states it. Optionally name the parent practice."
+        },
+        {
+          "id": "R-4",
+          "field": "summary; prompt",
+          "severity": "low",
+          "finding": "'One class of claim' is ambiguous, and the article does not say that no wider search for documented practice was run.",
+          "evidence": "RFC 9942 §1 lists several proof types. The prompt asks whether any documented practice connects the two.",
+          "remedy": "Say 'inclusion' explicitly. Add a clause that the supplied records show no such practice and no wider search is claimed."
+        }
+      ],
+      "role": "policy-critic",
+      "inputs": {
+        "candidateSha256": "b263760ef10d26416b88937f908fe3c25e3989b0dd1273f014de2271b75429d4",
+        "evidenceSha256": "e4ab87131e992d2718c062a9f667afb9c2c7d7e770e04a1577c5049563519037",
+        "claimMapSha256": "81ada17ad3149bc9aaba54ba02463447cdc4af0bf3be0bfc65d1e28bb36393ae",
+        "handoffSha256": "8b4707e42e59d6904e6699260c8667521b4e3d91b12e694f2ff19251b3192314"
+      }
+    },
+    {
+      "disposition": "revise",
+      "centralClaimTested": "Whether the supplied NIST and RFC passages let an acquirer inspect developer provenance evidence, and whether the pairing is stated at the strength the sources support.",
+      "checks": [
+        {
+          "id": "C-1",
+          "result": "fail",
+          "item": "Headline and summary scope",
+          "note": "The title and summary's opening sentence present the two records as linked. The body and the analysis say the link is inference and that neither record cites the other. See S-1."
+        },
+        {
+          "id": "C-2",
+          "result": "pass",
+          "item": "Qualifiers in the NIST sentences",
+          "note": "'recommends', 'consider disclosing', and 'neither text by itself demands or guarantees disclosure' match the supplied R1 and C1 wording."
+        },
+        {
+          "id": "C-3",
+          "result": "fail",
+          "item": "RFC 9942 mechanism wording",
+          "note": "'without trusting the developer's account' omits that §5.2.1 step 2 requires a COSE_Sign1 signature check. See B-1."
+        },
+        {
+          "id": "C-4",
+          "result": "unverified",
+          "item": "'the signer need not be independent or the developer'",
+          "note": "The supplied §1 and §§5.2–5.2.1 passages do not state this. It is a negative claim about what the spec omits, and it was not checked against the full RFC text. Keep it only as 'the supplied passages do not require', or cite the full RFC section that is silent on it."
+        },
+        {
+          "id": "C-5",
+          "result": "pass",
+          "item": "Source metadata",
+          "note": "NIST SP 800-218A (July 2024), Table 1 PS.3.2, and RFC 9942 (June 2026, Proposed Standard, §1, §§5.2–5.2.1) match the packet."
+        },
+        {
+          "id": "C-6",
+          "result": "pass",
+          "item": "Reader handoff URL",
+          "note": "https://ietf.si/2026-12/ai-model-provenance-and-transparency-receipts/ matches the slug and urlMonth."
+        },
+        {
+          "id": "C-7",
+          "result": "fail",
+          "item": "asOf usability in the default reader handoff",
+          "note": "The handoff tells the reader to use the evidence date visible in the article. The article body does not display asOf (2026-12-07). asOf is date-only, while the evidence cutoff is 2026-12-07T03:45:48Z, so items dated 2026-12-07 are ambiguous. See R-1."
+        },
+        {
+          "id": "C-8",
+          "result": "note",
+          "item": "Date consistency",
+          "note": "generatedAt (2026-12-07T03:48:02Z) and retrieved_at (2026-12-07T03:45:48Z) fall after the stated current date of 2026-12-06 in UTC. They are consistent in US time zones (about 19:45 PST on 2026-12-06), but the packet should state its timezone."
+        },
+        {
+          "id": "C-9",
+          "result": "pass",
+          "item": "No invented sources, dates, or institutions in the packet text",
+          "note": "All named sources and dates trace to the packet's source list."
+        }
+      ],
+      "consulted": "Packet only: candidate fields, the EXACT HANDOFF, the EVIDENCE block, and the retained passages as supplied (NIST SP 800-218A Table 1 PS.3.2 R1/C1; RFC 9942 §1, §§5.2–5.2.1). I reviewed the prior copy-critic report's issues against the supplied text. I did not open nist-800-218a.pdf or rfc9942.txt: no directory path was supplied, and I did not guess one. I did not check the full RFC or NIST text beyond the supplied passages, and I made no hash or byte-level check. No new sources were consulted.",
+      "issues": [
+        {
+          "id": "S-1",
+          "severity": "high",
+          "field": "title; summary (first sentence)",
+          "finding": "The summary states as fact that the two bodies 'touch the evidence trail behind an AI model from different ends.' The body says the pairing is inference and that neither record cites the other. The most-read surface states the connection more firmly than the sources support.",
+          "evidence": "Summary: \"Two standards bodies touch the evidence trail behind an AI model from different ends.\" Body: \"Neither record cites the other; the pairing is this article's inference, not adoption.\"",
+          "remedy": "Rewrite the summary's first sentence to match the body, for example: \"NIST's July 2024 profile recommends that developers track model provenance and only asks them to consider disclosing data provenance. The IETF's June 2026 receipt standard defines signed, checkable inclusion proofs for committed records. Neither record links the two; the connection is this briefing's inference.\""
+        },
+        {
+          "id": "B-1",
+          "severity": "medium",
+          "field": "body, second paragraph (RFC 9942 sentence)",
+          "finding": "'Without trusting the developer's account' overstates the check. Verification requires a COSE signature check against a trusted receipt issuer key, so the buyer must trust that signer. The receipt shifts reliance from the developer's account to the signer's key.",
+          "evidence": "RFC 9942 §5.2.1, step 2 (as supplied): \"The verifier checks the COSE_Sign1 signature. Successful verification confirms the entry's inclusion in the VDS.\" Body: \"let a buyer confirm a record belonged to that committed set without trusting the developer's account.\"",
+          "remedy": "Replace with: \"...let a buyer check, against a trusted issuer key, that a record was included in the set the issuer committed to. The check does not rest on the developer's own account, but it does require trusting the signer.\""
+        },
+        {
+          "id": "C-4",
+          "severity": "low",
+          "field": "body, RFC paragraph (signer clause)",
+          "finding": "'The signer need not be independent or the developer' is not in the supplied §1 or §§5.2–5.2.1 passages. It is a claim about what the spec omits and was not checked against the full RFC.",
+          "evidence": "Body: \"the signer need not be independent or the developer.\" Supplied §5.2.1 text covers the verifier's inputs (candidate entry, trusted issuer key) only.",
+          "remedy": "Either cite the full RFC section where the spec is silent on signer identity, or reword to: \"The supplied passages do not require the signer to be independent of the developer.\""
+        },
+        {
+          "id": "R-1",
+          "severity": "medium",
+          "field": "EXACT HANDOFF; asOf",
+          "finding": "The handoff tells the reader to use the evidence date visible in the article. The article does not show asOf, and asOf is date-only (2026-12-07). The packet's evidence cutoff is 2026-12-07T03:45:48Z, so 'since its evidence date' is ambiguous for anything published on 2026-12-07. The handoff text does not state the cutoff.",
+          "evidence": "Handoff: \"find what has changed since its evidence date\". Candidate: \"asOf\": \"2026-12-07\". Packet: \"evidence_cutoff\": \"2026-12-07T03:45:48.184673+00:00\".",
+          "remedy": "Show the cutoff in the article text (for example, 'Evidence cutoff: 2026-12-07 03:45 UTC') and put the same value in the handoff: 'Report only primary sources dated after 2026-12-07 03:45 UTC, and link each one.' Do not rely on asOf unless it is rendered on the page."
+        }
+      ],
+      "inputs": {
+        "candidateSha256": "b263760ef10d26416b88937f908fe3c25e3989b0dd1273f014de2271b75429d4",
+        "evidenceSha256": "e4ab87131e992d2718c062a9f667afb9c2c7d7e770e04a1577c5049563519037",
+        "claimMapSha256": "81ada17ad3149bc9aaba54ba02463447cdc4af0bf3be0bfc65d1e28bb36393ae",
+        "handoffSha256": "8b4707e42e59d6904e6699260c8667521b4e3d91b12e694f2ff19251b3192314"
+      },
+      "role": "copy-critic"
+    }
+  ]
+}

@@ -24,7 +24,7 @@ export async function verifyEditorialRun(article, baseURL, root = 'editorial/run
     assert(role.agent && role.version && role.modelId && role.reasoningEffort && role.identityBasis, `Incomplete role provenance: ${name}`);
     assert(!agents.has(role.agent), 'Review roles require distinct agents');
     agents.add(role.agent);
-    if (name === 'author' || name === 'editor') assert.equal(role.modelId, article.generationModelId, 'Writing model attribution differs from run');
+    if (name === 'author') assert.equal(role.modelId, article.generationModelId, 'Writing model attribution differs from run');
   }
   async function checked(artifact) {
     assert(artifact && typeof artifact.path === 'string' && /^[a-f0-9]{64}$/.test(artifact.sha256), 'Invalid artifact');

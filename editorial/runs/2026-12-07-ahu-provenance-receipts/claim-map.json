@@ -1,0 +1,43 @@
+[
+  {
+    "claim": "NIST SP 800-218A (July 2024) is a secure-development profile for generative AI.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "claim": "PS.3.2 R1 recommends tracking provenance of the model, its components and derivatives.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "claim": "PS.3.2 C1 says to consider disclosing provenance of training, testing, fine-tuning and alignment data.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "claim": "RFC 9942 (June 2026) is an IETF Proposed Standard specifying COSE receipts.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "claim": "In this briefing's reading of §5.2.1, verifying inclusion needs the candidate entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "claim": "These sources do not document anyone using this receipt format for model provenance.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  {
+    "claim": "Pairing the two records is the article's inference.",
+    "sources": []
+  }
+]

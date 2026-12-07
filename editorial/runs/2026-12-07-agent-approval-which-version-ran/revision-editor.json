@@ -1,0 +1,49 @@
+{
+  "slug": "agent-approval-which-version-ran",
+  "title": "When a person changes an agent’s request, what shows which version ran?",
+  "summary": "An IETF working-group draft proposes requirements for approving an agent’s action with changes. A public review suggests ways to attribute the approval and link the result to the request.",
+  "body": "Hypothetical: an agent asks to transfer a balance to account A, and the person approves account B instead. A reviewer would need to tell which account the approval covered and which one the transfer used.\n\nThe AgentProto working-group Internet-Draft (-00) is not an RFC. B1-3 calls for a message reporting the result but does not require that message to identify the approved request. B2-3 lists approval with modified parameters. B2-4 requires timeout support and halting an unresolved affected subtask; that is not an explicit denial. B2-5 limits authorization to the requested action with approved changes, without specifying a binding mechanism.\n\nSeparately, Staford Titus Selvaraj’s points 2–3 propose attributing and binding the response and pointing the result to the approved request. Those are individual proposals. Our analysis: linkage alone is not proof the transfer happened externally.",
+  "judgment": "The draft calls for result reporting (B1-3) and limits what an approval authorizes (B2-5) without specifying how a result is bound to the approved request. A reviewer separately proposes attribution, binding, and pointing the result to that request. In our analysis, linkage alone is not proof of external execution.",
+  "prompt": "Using the evidence as of December 7, 2026 UTC, check one linkage gap: do B1-3's result-reporting message, B2-5's authorization limit, or Selvaraj's points 2–3 identify which approved request a result belongs to, and what would a recorded result need to contain to close that gap?",
+  "claimMap": [
+    {
+      "claim": "B1-3 calls for a message reporting the result but does not require it to identify the approved request.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "claim": "B2-3 lists approval with modified parameters.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "claim": "B2-4 requires timeout support and halting an unresolved affected subtask; that is not an explicit denial.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "claim": "B2-5 limits authorization to the requested action with approved changes, without specifying a binding mechanism.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "claim": "Selvaraj points 2–3 separately propose attributing and binding the response and pointing the result to the approved request; these are individual proposals.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "claim": "Linkage alone is not proof the transfer happened externally (author analysis).",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "runFingerprint": "89157a74527b84b85bbe46ba65c8db0fc1651e62e5d4e29cf715cb36870acda1",
+  "agent": "claude-code:revision:89157a74527b"
+}

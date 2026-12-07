@@ -1,0 +1,51 @@
+{
+  "slug": "ai-model-provenance-and-transparency-receipts",
+  "urlMonth": "2026-12",
+  "format": "briefing",
+  "title": "NIST's Model Provenance Recommendations and IETF's Signed Receipts: Two Separate Records",
+  "summary": "NIST's July 2024 profile and the IETF's June 2026 receipt specification are separate records. NIST recommends tracking model provenance and considering disclosure of data provenance; RFC 9942 defines signed receipts that let a verifier check inclusion of an entry. These sources do not document use of this receipt format for model provenance. Pairing them is this article's inference.",
+  "body": "NIST SP 800-218A (July 2024), a secure-development profile for generative AI, recommends in PS.3.2 R1 tracking provenance (the record of where components and inputs came from) of the model, its components and derivatives. C1 says to consider disclosing provenance of training, testing, fine-tuning and alignment data.\n\nRFC 9942 (June 2026), an IETF Proposed Standard, specifies COSE receipts: digitally signed proofs that can establish inclusion in a committed set with a trusted signing key. In this briefing's reading of §5.2.1, verification needs the candidate entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete.\n\nThese sources do not document anyone using this receipt format for model provenance. Connecting the two records is this article's inference.",
+  "tags": [
+    "us:nist"
+  ],
+  "asOf": "2026-12-07",
+  "publishedAt": null,
+  "generatedAt": "2026-12-07T03:48:02Z",
+  "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+  "generationModelId": "ollama-glm-5.3-cloud",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null,
+  "generationRunId": "2026-12-07-ahu-provenance-receipts",
+  "sources": [
+    {
+      "title": "NIST SP 800-218A: Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/a/final",
+      "referenceDetails": "July 2024; Table 1, PS.3.2, AI Model Development R1 and C1."
+    },
+    {
+      "title": "RFC 9942: CBOR Object Signing and Encryption (COSE) Receipts",
+      "url": "https://www.rfc-editor.org/rfc/rfc9942.html",
+      "referenceDetails": "June 2026; §1 and §§5.2–5.2.1."
+    }
+  ],
+  "prompt": "As of the Dec 7, 2026 UTC evidence date, using NIST SP 800-218A (July 2024), PS.3.2 tasks R1 and C1, and IETF RFC 9942 (June 2026), §1 and §5.2.1, what evidence could distinguish a receipt showing that an entry was included from evidence that the model-provenance claim is accurate and complete? Explain what NIST recommends tracking and considering disclosing, and what this briefing reads §5.2.1 as requiring and not showing. Treat any pairing of the two records as the article's inference.",
+  "promptSources": [
+    1,
+    2
+  ],
+  "analysis": {
+    "judgment": "NIST SP 800-218A recommends tracking model provenance (the record of where components and inputs came from) and considering disclosure of data provenance. RFC 9942 defines COSE receipts, digitally signed proofs that can establish inclusion in a committed set with a trusted signing key. In this briefing's reading of §5.2.1, verification needs the entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete. These sources do not document anyone using this receipt format for model provenance. Linking the two records is this article's inference.",
+    "limits": "Evidence cutoff: December 7, 2026 (UTC). This briefing compares the cited records; it does not establish deployment.",
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "NIST SP 800-218A recommends tracking model provenance (the record of where components and inputs came from) and considering disclosure of data provenance. RFC 9942 defines COSE receipts, digitally signed proofs that can establish inclusion in a committed set with a trusted signing key. In this briefing's reading of §5.2.1, verification needs the entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete. These sources do not document anyone using this receipt format for model provenance. Linking the two records is this article's inference.",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

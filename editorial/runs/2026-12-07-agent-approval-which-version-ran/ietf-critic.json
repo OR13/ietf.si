@@ -1,0 +1,74 @@
+{
+  "disposition": "accept",
+  "checks": [
+    {
+      "claim": "AgentProto WG Internet-Draft -00, not an RFC, dated November 20, 2026",
+      "result": "pass",
+      "basis": "Excerpt A: draft-ietf-agentproto-...-00, November 2026, expires 24 May 2027. The metadata says it is a WG Internet-Draft with intended status Informational."
+    },
+    {
+      "claim": "B1-3 calls for a result-reporting message but does not require it to identify the approved request",
+      "result": "pass",
+      "basis": "The retained B1-3 row only requires a message that returns completed output. Selvaraj point 3 confirms the gap ('nothing tying it to the approved version')."
+    },
+    {
+      "claim": "B2-3 lists approve with modified parameters",
+      "result": "pass",
+      "basis": "B2-3 row: 'approve, deny, and approve with modified parameters'."
+    },
+    {
+      "claim": "B2-4 requires timeout support and halting an unresolved affected subtask, which is not an explicit denial",
+      "result": "pass",
+      "basis": "B2-4 row says the request is 'treated as unresolved' and the subtask halts. B2-3 requires denial to be an explicit error. So the briefing's contrast is fair."
+    },
+    {
+      "claim": "B2-5 limits authorization to the requested action plus approved changes, with no binding mechanism",
+      "result": "pass",
+      "basis": "B2-5 row: 'authorize only the action in the request it answers, including any approved modification'. No mechanism is given. Selvaraj point 2 says the same."
+    },
+    {
+      "claim": "Selvaraj points 2–3 propose attribution, binding, and a result that points to the approved request, as individual proposals",
+      "result": "pass",
+      "basis": "Excerpt B: proposed B2-7 (attribution plus binding) and an addition to B1-3/B2-5. The candidate labels these as individual proposals, not adopted text."
+    },
+    {
+      "claim": "Opening scenario (account A vs. B)",
+      "result": "pass",
+      "basis": "It is labeled Hypothetical and doesn't claim to be the draft's own example, which has a plain approval. The scenario matches what B2-3 allows (approve with modified parameters)."
+    },
+    {
+      "claim": "'Linkage alone is not proof the transfer happened externally'",
+      "result": "pass",
+      "basis": "The candidate labels this as its own analysis ('Our analysis'), not as a sourced claim."
+    },
+    {
+      "claim": "Evidence window and handoff",
+      "result": "pass",
+      "basis": "asOf, Context cutoff, prompt and limits all say December 7, 2026 UTC. That is consistent with the source dates. A day-level cutoff is enough for the handoff's 'changes since' request."
+    }
+  ],
+  "consulted": [
+    "Retained excerpt A (sha256 efe365ab…): §§4.3.1–4.3.4, Table 4 B2-1–B2-6, and the retained B1-3 row",
+    "Retained excerpt B (sha256 ee25f70b…): Selvaraj review, points 1–3",
+    "Primary metadata and the handoff prompt"
+  ],
+  "issues": [
+    {
+      "severity": "minor/non-blocking",
+      "issue": "The candidate cites §4.2.4 for B1-3. The retained excerpt has the B1-3 row text but not its section heading, and the primary metadata only lists §§4.3.3–4.3.4. The locator is plausible because §4.3.4 says it 'builds on the requirements defined for Section 4.2', but it isn't verified from the retained bytes."
+    },
+    {
+      "severity": "minor/non-blocking",
+      "issue": "The body says Selvaraj proposes 'attributing and binding the response'. Proposed B2-7 actually requires both the request and the response to be attributable, and the response to be bound to the request. The wording is slightly narrower than the source but not wrong."
+    }
+  ],
+  "role": "ietf-critic",
+  "agent": "claude-code:ietf-critic:6c2decff00d9",
+  "inputs": {
+    "candidateSha256": "613dd3d8d395256b00a4440503c638d08a4e878a5f04197761132ce7a87cc779",
+    "evidenceSha256": "5c6bd8dc95d669bca72da1ab799656c7b29d0234227a229dc9dc9d455e84ce58",
+    "claimMapSha256": "bf50c7c695e575e5c3e8452cf0d47dc46eaf58f0b21881c6adb3062c4a13039f",
+    "handoffSha256": "34fd2e4bff359c5c7782f1b25c8e269038b420f63940367f55629c569084d636"
+  },
+  "runFingerprint": "6c2decff00d918f1090b606cce8a2803c88757ca8a5d5953a64ebbd8264bdb0a"
+}

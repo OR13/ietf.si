@@ -1,5 +1,107 @@
 [
   {
+    "slug": "ai-model-provenance-and-transparency-receipts",
+    "urlMonth": "2026-12",
+    "format": "briefing",
+    "title": "NIST's Model Provenance Recommendations and IETF's Signed Receipts: Two Separate Records",
+    "summary": "NIST's July 2024 profile and the IETF's June 2026 receipt specification are separate records. NIST recommends tracking model provenance and considering disclosure of data provenance; RFC 9942 defines signed receipts that let a verifier check inclusion of an entry. These sources do not document use of this receipt format for model provenance. Pairing them is this article's inference.",
+    "body": "NIST SP 800-218A (July 2024), a secure-development profile for generative AI, recommends in PS.3.2 R1 tracking provenance (the record of where components and inputs came from) of the model, its components and derivatives. C1 says to consider disclosing provenance of training, testing, fine-tuning and alignment data.\n\nRFC 9942 (June 2026), an IETF Proposed Standard, specifies COSE receipts: digitally signed proofs that can establish inclusion in a committed set with a trusted signing key. In this briefing's reading of §5.2.1, verification needs the candidate entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete.\n\nThese sources do not document anyone using this receipt format for model provenance. Connecting the two records is this article's inference.",
+    "tags": [
+      "us:nist"
+    ],
+    "asOf": "2026-12-07",
+    "publishedAt": null,
+    "generatedAt": "2026-12-07T03:48:02Z",
+    "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+    "generationModelId": "ollama-glm-5.3-cloud",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null,
+    "generationRunId": "2026-12-07-ahu-provenance-receipts",
+    "sources": [
+      {
+        "title": "NIST SP 800-218A: Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+        "url": "https://csrc.nist.gov/pubs/sp/800/218/a/final",
+        "referenceDetails": "July 2024; Table 1, PS.3.2, AI Model Development R1 and C1."
+      },
+      {
+        "title": "RFC 9942: CBOR Object Signing and Encryption (COSE) Receipts",
+        "url": "https://www.rfc-editor.org/rfc/rfc9942.html",
+        "referenceDetails": "June 2026; §1 and §§5.2–5.2.1."
+      }
+    ],
+    "prompt": "As of the Dec 7, 2026 UTC evidence date, using NIST SP 800-218A (July 2024), PS.3.2 tasks R1 and C1, and IETF RFC 9942 (June 2026), §1 and §5.2.1, what evidence could distinguish a receipt showing that an entry was included from evidence that the model-provenance claim is accurate and complete? Explain what NIST recommends tracking and considering disclosing, and what this briefing reads §5.2.1 as requiring and not showing. Treat any pairing of the two records as the article's inference.",
+    "promptSources": [
+      1,
+      2
+    ],
+    "analysis": {
+      "judgment": "NIST SP 800-218A recommends tracking model provenance (the record of where components and inputs came from) and considering disclosure of data provenance. RFC 9942 defines COSE receipts, digitally signed proofs that can establish inclusion in a committed set with a trusted signing key. In this briefing's reading of §5.2.1, verification needs the entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete. These sources do not document anyone using this receipt format for model provenance. Linking the two records is this article's inference.",
+      "limits": "Evidence cutoff: December 7, 2026 (UTC). This briefing compares the cited records; it does not establish deployment.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "NIST SP 800-218A recommends tracking model provenance (the record of where components and inputs came from) and considering disclosure of data provenance. RFC 9942 defines COSE receipts, digitally signed proofs that can establish inclusion in a committed set with a trusted signing key. In this briefing's reading of §5.2.1, verification needs the entry and a trusted receipt-issuer key, and does not show signer independence or that the claim is accurate or complete. These sources do not document anyone using this receipt format for model provenance. Linking the two records is this article's inference.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "agent-approval-which-version-ran",
+    "urlMonth": "2026-12",
+    "format": "briefing",
+    "title": "When a person changes an agent’s request, what shows which version ran?",
+    "summary": "An IETF working-group draft proposes requirements for approving an agent’s action with changes. A public review suggests ways to attribute the approval and link the result to the request.",
+    "body": "Hypothetical: an agent asks to transfer a balance to account A, and the person approves account B instead. A reviewer would need to tell which account the approval covered and which one the transfer used.\n\nThe AgentProto working-group Internet-Draft (-00) is not an RFC. B1-3 calls for a message reporting the result but does not require that message to identify the approved request. B2-3 lists approval with modified parameters. B2-4 requires timeout support and halting an unresolved affected subtask; that is not an explicit denial. B2-5 limits authorization to the requested action with approved changes, without specifying a binding mechanism.\n\nSeparately, Staford Titus Selvaraj’s points 2–3 propose attributing and binding the response and pointing the result to the approved request. Those are individual proposals. Our analysis: linkage alone is not proof the transfer happened externally.",
+    "tags": [
+      "ietf:agentproto"
+    ],
+    "asOf": "2026-12-07",
+    "generatedAt": "2026-12-07T02:55:19Z",
+    "publishedAt": null,
+    "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+    "generationModelId": "ollama-glm-5.3-cloud",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null,
+    "generationRunId": "2026-12-07-agent-approval-which-version-ran",
+    "sources": [
+      {
+        "title": "IETF AgentProto use cases and requirements (-00)",
+        "url": "https://www.ietf.org/archive/id/draft-ietf-agentproto-usecases-requirements-00.html#section-4.3.4",
+        "referenceDetails": "WG Internet-Draft, November 20, 2026. §4.2.4 (B1-3) and §4.3.4 (B2-3–B2-5). Not an RFC."
+      },
+      {
+        "title": "Staford Titus Selvaraj’s public AgentProto review",
+        "url": "https://mailarchive.ietf.org/arch/msg/agentproto/hg0MshDPWTBwYyzIqPx207Ke0v0/",
+        "referenceDetails": "December 7, 2026 (UTC), points 2–3. Individual review proposal."
+      }
+    ],
+    "promptSources": [
+      1,
+      2
+    ],
+    "prompt": "Using the evidence as of December 7, 2026 UTC, check one linkage gap: do B1-3's result-reporting message, B2-5's authorization limit, or Selvaraj's points 2–3 identify which approved request a result belongs to, and what would a recorded result need to contain to close that gap?",
+    "analysis": {
+      "judgment": "The draft calls for result reporting (B1-3) and limits what an approval authorizes (B2-5) without specifying how a result is bound to the approved request. A reviewer separately proposes attribution, binding, and pointing the result to that request. In our analysis, linkage alone is not proof of external execution.",
+      "limits": "Evidence cutoff: December 7, 2026 (UTC). This briefing compares the cited records; it does not establish deployment.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "The draft calls for result reporting (B1-3) and limits what an approval authorizes (B2-5) without specifying how a result is bound to the approved request. A reviewer separately proposes attribution, binding, and pointing the result to that request. In our analysis, linkage alone is not proof of external execution.",
+          "sources": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  {
     "slug": "federal-ai-acquisition-and-remote-attestation",
     "urlMonth": "2026-12",
     "format": "briefing",

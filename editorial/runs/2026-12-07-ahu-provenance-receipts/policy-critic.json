@@ -1,0 +1,56 @@
+{
+  "disposition": "accept",
+  "checks": [
+    {
+      "check": "NIST R1 and C1 are stated accurately",
+      "result": "pass",
+      "note": "The retained excerpt says R1 is 'Track the provenance of an AI model and its components and derivatives'. It says C1 is 'Consider disclosing the provenance of the training, testing, fine-tuning, and aligning data'. The candidate says 'tracking' and 'consider disclosing', so it makes no mandatory-disclosure or compliance claim. The parenthetical gloss of provenance is explanatory and not misleading."
+    },
+    {
+      "check": "NIST's authority is not overstated",
+      "result": "pass",
+      "note": "The candidate calls SP 800-218A a secure-development profile and uses 'recommends' and 'consider'. It does not describe it as a legal requirement or a procurement rule."
+    },
+    {
+      "check": "RFC 9942 status and function",
+      "result": "pass",
+      "note": "The candidate calls it an IETF Proposed Standard, which matches the metadata. It describes COSE receipts as signed proofs of inclusion. That matches §5.2.1, where the verifier applies the inclusion proof to a candidate entry, the result becomes the COSE_Sign1 payload, and the signature check then 'confirms the entry's inclusion in the VDS'."
+    },
+    {
+      "check": "The 'does not show' limits are hedged and supportable",
+      "result": "pass",
+      "note": "The text is framed as 'this briefing's reading'. §5.2.1 specifies only inclusion-proof and signature verification. It says nothing about signer independence or about whether the underlying claim is accurate or complete, so the limits are a reasonable reading of an absence. The phrase 'trusted receipt-issuer key' is an implicit requirement, because signature verification needs a key. It is acceptable under the hedge."
+    },
+    {
+      "check": "Pairing is flagged as inference and deployment is not claimed",
+      "result": "pass",
+      "note": "The summary, body and limits all say that the pairing is the article's inference and that the sources do not document use of receipts for model provenance. Nothing implies adoption, endorsement or compliance."
+    },
+    {
+      "check": "Date and cutoff consistency",
+      "result": "pass",
+      "note": "The evidence cutoff of 2026-12-07 UTC is stated in the Context field, and asOf matches it. Generation at 03:48Z is after the 03:45Z retrieval, which is fine for a day-level window. The source window of July 2024 to June 2026 matches the two cited publications."
+    },
+    {
+      "check": "Citations and sources",
+      "result": "pass",
+      "note": "Both sources are primary (csrc.nist.gov and rfc-editor.org). The locators match the retained excerpts: Table 1 PS.3.2 R1 and C1, and RFC 9942 §1 and §§5.2–5.2.1."
+    }
+  ],
+  "consulted": [
+    "Candidate JSON (body, summary, analysis, sources)",
+    "Primary metadata (passages, locators, evidence cutoff, window)",
+    "Retained excerpt of NIST SP 800-218A Table 1, PS.3.2",
+    "Retained excerpt of RFC 9942 §5.2.1"
+  ],
+  "issues": [],
+  "role": "policy-critic",
+  "agent": "claude-code:policy-critic:ca09ceaff8ba",
+  "inputs": {
+    "candidateSha256": "35d912aabb446af9fd816410de389b392b9b07349db0637a5e89cf64839689ea",
+    "evidenceSha256": "e4ab87131e992d2718c062a9f667afb9c2c7d7e770e04a1577c5049563519037",
+    "claimMapSha256": "58e4722e7ec268b485c4f5b34df40e773bc4ab341a288338299875f2d82ce703",
+    "handoffSha256": "8b4707e42e59d6904e6699260c8667521b4e3d91b12e694f2ff19251b3192314"
+  },
+  "runFingerprint": "ca09ceaff8baee3130e9f4c0c5fdb9c133460f37b1c303ccf561fe1bdbe3e457"
+}

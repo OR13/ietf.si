@@ -1,0 +1,36 @@
+{
+  "disposition": "accept",
+  "rationale": "Both copy-critic objections are false positives or editorially immaterial on these exact bytes. Neither creates a misleading factual claim about NIST SP 800-218A or RFC 9942. The ietf-critic and policy-critic accepted after checking the same retained evidence. The candidate is accepted unmodified.",
+  "resolutions": [
+    {
+      "objection": "rfc-trusted-key: 'with a trusted signing key' is presented as the RFC's own description rather than as the briefing's reading.",
+      "severity_claimed": "material",
+      "resolution": "false positive / immaterial",
+      "reasoning": "In the retained §5.2.1, step 2 has the verifier check the COSE_Sign1 signature, and 'Successful verification confirms the entry's inclusion in the VDS.' A signature check can only confirm anything relative to a key the verifier relies on, so 'trusted signing key' is a correct plain-English gloss of what the signature step presupposes. It adds no new obligation or property to the RFC. The very next sentence makes the point explicit and labels it: 'In this briefing's reading of §5.2.1, verification needs the candidate entry and a trusted receipt-issuer key.' A reader therefore sees the trust dependency marked as the briefing's interpretation. The gloss is not misleading."
+    },
+    {
+      "objection": "prompt-question-coverage: the body does not name what evidence would distinguish inclusion from an accurate and complete provenance claim.",
+      "severity_claimed": "material",
+      "resolution": "false positive",
+      "reasoning": "The prompt field is a forward reader research question, not a statement that the article already answers it. The body states the boundary the question depends on: per this briefing's reading, a receipt shows inclusion and 'does not show signer independence or that the claim is accurate or complete.' It also states that neither source documents this use. Naming specific distinguishing evidence would go beyond the retained primary sources, which address neither model-provenance verification practice nor receipt deployment, and would add unsourced content. The handoff is a separate 'what changed since' prompt and is unaffected."
+    },
+    {
+      "objection": "rfc-section-1 marked unverified",
+      "severity_claimed": "none raised as issue",
+      "resolution": "immaterial",
+      "reasoning": "The only reliance on §1 is the generic phrase 'inclusion in a committed set', and §5.2.1 independently supports it through inclusion in the VDS with a Merkle root payload. No claim depends solely on unretained §1 text."
+    },
+    {
+      "objection": "date-cutoff and publication-status notes",
+      "severity_claimed": "note",
+      "resolution": "no action",
+      "reasoning": "asOf 2026-12-07 matches the UTC evidence cutoff of 2026-12-07T03:45:48Z. publishedAt is null, as expected before publication."
+    }
+  ],
+  "finalDecision": {
+    "candidateSha256": "35d912aabb446af9fd816410de389b392b9b07349db0637a5e89cf64839689ea",
+    "handoffSha256": "8b4707e42e59d6904e6699260c8667521b4e3d91b12e694f2ff19251b3192314"
+  },
+  "agent": "claude-code:editor:772a46ea4486",
+  "runFingerprint": "772a46ea44860d775b09d1bc84519286c242440ef52d0a0b00a19d1be3c53d48"
+}

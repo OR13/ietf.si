@@ -1,0 +1,56 @@
+{
+  "disposition": "revise",
+  "checks": {
+    "quotes_and_paraphrases_match_retained_excerpts": "pass. B1-3, B2-3, B2-4, B2-5 and the Selvaraj points 2-3 paraphrases match the retained text.",
+    "not_an_rfc": "pass. Excerpt [A] says 'intended Informational' on a -00 Internet-Draft.",
+    "B2-4_not_explicit_denial": "pass. B2-4 is a timeout that treats the request as unresolved and halts the subtask. B2-3 is the only requirement that makes denial an explicit error response.",
+    "B2-3_modified_parameters": "pass. B2-3 lists 'approve with modified parameters'.",
+    "B1-3_does_not_require_request_identification": "pass. The retained B1-3 row requires only a message returning completed output.",
+    "selvaraj_individual_proposal": "pass. Excerpt [B] says 'individual proposal, not adopted'.",
+    "dates": "pass, with a note. Nov 20, 2026 and Dec 7, 2026 UTC match the excerpts. The environment's current date is 2026-12-06, so the Dec 7 UTC cutoff is later than local date. This is consistent with the stated UTC day-cutoff rule, so it is not blocking.",
+    "pinpoint_sections": "fail. The candidate cites '§4.2.4 (B1-3)'. Nothing in the retained bytes or the primary metadata supports §4.2.4. The metadata's reference details say §§4.3.3–4.3.4. B1-3's section is not shown in the excerpts.",
+    "prompt_question_answered": "partial. The prompt asks what a recorded result would need to contain to close the gap. The body says only that the result should be 'pointed' to the approved request and does not state the required contents."
+  },
+  "consulted": [
+    "Candidate JSON, exact current version",
+    "Primary metadata block (sha256 values and reference details)",
+    "Retained excerpt [A]: AgentProto -00, §§4.3.1–4.3.4 and Table 4 (B2-1 to B2-6)",
+    "Retained excerpt [B]: Selvaraj public review, points 1–3, and the retained B1-3 row",
+    "No repository files were opened and no live URLs were fetched. The retained excerpts were treated as the exact bytes."
+  ],
+  "issues": [
+    {
+      "severity": "medium",
+      "location": "sources[0].referenceDetails",
+      "problem": "The §4.2.4 pinpoint for B1-3 is not supported by the retained excerpts or the primary metadata, which cite §§4.3.3–4.3.4.",
+      "fix": "Verify the B1-3 section against the source, then correct the pinpoint. If it cannot be verified, cite the Table 4 requirements or drop the section number."
+    },
+    {
+      "severity": "medium",
+      "location": "body, final paragraph",
+      "problem": "The prompt asks what a recorded result must contain to close the linkage gap. The body does not answer this. It says only that the result should be 'pointed' to the approved request.",
+      "fix": "Add one sentence, attributed as an individual proposal: the recorded result would need to identify the approved request it acted under, including any approved modified parameters (Selvaraj point 3), plus attributable request and response records (point 2). Keep the statement that these are not adopted requirements."
+    },
+    {
+      "severity": "low",
+      "location": "generatedAt / asOf / sources[1].referenceDetails",
+      "problem": "The evidence and generation dates are Dec 7, 2026 UTC, while the environment date is Dec 6, 2026. This matches the day-level UTC cutoff rule, so it is only a note.",
+      "fix": "No change required if the UTC cutoff is intended. Confirm the timezone convention in the publication pipeline."
+    },
+    {
+      "severity": "low",
+      "location": "body, 'Our analysis' sentence",
+      "problem": "'Linkage alone is not proof the transfer happened externally' is a conclusion. It is labeled as analysis, so it is acceptable, but a reader may not see what would count as proof.",
+      "fix": "Optional: name what would be needed, such as a record from the executing side. Not required for disposition."
+    }
+  ],
+  "role": "copy-critic",
+  "agent": "claude-code:copy-critic:77c7dcdfad7e",
+  "inputs": {
+    "candidateSha256": "613dd3d8d395256b00a4440503c638d08a4e878a5f04197761132ce7a87cc779",
+    "evidenceSha256": "5c6bd8dc95d669bca72da1ab799656c7b29d0234227a229dc9dc9d455e84ce58",
+    "claimMapSha256": "bf50c7c695e575e5c3e8452cf0d47dc46eaf58f0b21881c6adb3062c4a13039f",
+    "handoffSha256": "34fd2e4bff359c5c7782f1b25c8e269038b420f63940367f55629c569084d636"
+  },
+  "runFingerprint": "77c7dcdfad7e18416659f08ebfcafe5d3db972d1752c8a09854253f16a872b1a"
+}

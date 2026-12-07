@@ -1,0 +1,111 @@
+{
+  "runId": "2026-12-07-agent-approval-which-version-ran",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "revisionType": "none",
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "ahu:opencode:author:11e0c1d52a13",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not recorded",
+      "modelSnapshot": null,
+      "identityBasis": "Completed Ahu native OpenCode author task; source/model evidence retained."
+    },
+    {
+      "role": "editor",
+      "version": "2.2",
+      "agent": "claude-code:editor:a277c05bdd05",
+      "modelId": "claude-opus-5-5",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Separate native final editor accepted exact final hashes; did not write the original."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "claude-code:ietf-critic:6c2decff00d9",
+      "modelId": "claude-opus-5-5",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Verified fresh native role and exact revised inputs."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "claude-code:policy-critic:69a340f6b855",
+      "modelId": "claude-sonnet-5-5",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Verified fresh native role and exact revised inputs."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.2",
+      "agent": "claude-code:copy-critic:77c7dcdfad7e",
+      "modelId": "claude-haiku-5-5",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Verified fresh native role and exact revised inputs."
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "sources.json",
+      "sha256": "5c6bd8dc95d669bca72da1ab799656c7b29d0234227a229dc9dc9d455e84ce58"
+    },
+    "claimMap": {
+      "path": "claim-map.json",
+      "sha256": "bf50c7c695e575e5c3e8452cf0d47dc46eaf58f0b21881c6adb3062c4a13039f"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "613dd3d8d395256b00a4440503c638d08a4e878a5f04197761132ce7a87cc779"
+    },
+    "reviewedHandoff": {
+      "path": "handoff.txt",
+      "sha256": "34fd2e4bff359c5c7782f1b25c8e269038b420f63940367f55629c569084d636"
+    },
+    "adjudication": {
+      "path": "editor.json",
+      "sha256": "f77197492cd05bc86276b2857efad3bce3a3d30e563fb806bed8aa88a4a18215"
+    },
+    "finalCandidate": {
+      "path": "candidate.json",
+      "sha256": "613dd3d8d395256b00a4440503c638d08a4e878a5f04197761132ce7a87cc779"
+    },
+    "finalHandoff": {
+      "path": "handoff.txt",
+      "sha256": "34fd2e4bff359c5c7782f1b25c8e269038b420f63940367f55629c569084d636"
+    },
+    "revisionEditor": {
+      "path": "revision-editor.json",
+      "sha256": "3d7521b5fc3d4dde6f1c59b86df3eefd9a9f1a5edbd42538148778eac6f5602e"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "efd114e9dbd9c7aaa67f5280ba39901b6c1a958642b884df13127b9241138cf1"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "86b583137f1c95b4171222a7cdb94f55a4777b2d5e418ef0625a1afb55a670e4"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "2dff9c40b9a7f17eeb5867492f9c9e02f134d0066fdf30404ea00b41c7b6da5e"
+      }
+    ],
+    "supersededHistory": {
+      "path": "superseded-history.json",
+      "sha256": "2a34a48686cea8974f860161abaaebf7c4627dcad4b79f6cf4fa2a06d78ee403"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "613dd3d8d395256b00a4440503c638d08a4e878a5f04197761132ce7a87cc779",
+    "handoffSha256": "34fd2e4bff359c5c7782f1b25c8e269038b420f63940367f55629c569084d636"
+  },
+  "provenanceNote": "Ahu authored the original; native Claude Code handled a focused revision and independent final editorial decision after the Ahu editor timed out. This receipt binds the initial and final candidate of the successful final-round review; superseded rounds are retained separately."
+}

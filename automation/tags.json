@@ -7,6 +7,14 @@
   ],
   "tags": [
     {
+      "id": "ietf:agentproto",
+      "label": "AgentProto",
+      "name": "Agent Communication Protocols",
+      "kind": "ietf-wg",
+      "url": "https://datatracker.ietf.org/group/agentproto/about/",
+      "checkedAt": "2026-12-07"
+    },
+    {
       "id": "ietf:tls",
       "label": "TLS",
       "name": "Transport Layer Security",

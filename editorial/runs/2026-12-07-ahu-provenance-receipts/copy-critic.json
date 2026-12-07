@@ -1,0 +1,91 @@
+{
+  "disposition": "revise",
+  "checks": [
+    {
+      "id": "nist-identity-date",
+      "result": "pass",
+      "note": "NIST SP 800-218A, July 2024, PS.3.2 R1 and C1 match the retained table excerpt."
+    },
+    {
+      "id": "nist-r1",
+      "result": "pass",
+      "note": "Excerpt: track provenance of the model and its components and derivatives, including training libraries, frameworks, and pipelines. The candidate's paraphrase matches."
+    },
+    {
+      "id": "nist-c1",
+      "result": "pass",
+      "note": "Excerpt: 'consider disclosing the provenance of the training, testing, fine-tuning, and aligning data.' The candidate's 'alignment data' is an equivalent paraphrase."
+    },
+    {
+      "id": "rfc-identity-date",
+      "result": "pass",
+      "note": "RFC 9942, June 2026, Proposed Standard, COSE Receipts, per the metadata."
+    },
+    {
+      "id": "rfc-5.2.1-two-step",
+      "result": "pass",
+      "note": "Excerpt: the inclusion proof is applied to the candidate entry's bytes, then the COSE_Sign1 signature is checked, and success 'confirms the entry's inclusion in the VDS.' The candidate's account of what verification needs and what it establishes is supported."
+    },
+    {
+      "id": "rfc-trusted-key",
+      "result": "flag",
+      "note": "The body's second paragraph states as the RFC's own description that receipts use 'a trusted signing key.' The excerpt says only that the signature is checked. 'Trusted' is the briefing's reading and should be labeled as such."
+    },
+    {
+      "id": "inference-boundary",
+      "result": "pass",
+      "note": "The body says the sources do not document receipt use for model provenance, and labels the pairing as this article's inference."
+    },
+    {
+      "id": "prompt-question-coverage",
+      "result": "flag",
+      "note": "The prompt asks what evidence could distinguish inclusion from an accurate and complete provenance claim. The body says the receipt does not show accuracy or completeness, but never names what evidence would. A reader is left without the answer the prompt asks for."
+    },
+    {
+      "id": "rfc-section-1",
+      "result": "unverified",
+      "note": "§1 is cited in sources, but its text is not in the retained excerpts. Only the metadata summary supports it, and the body does not rely on it beyond 'committed set,' which is a paraphrase."
+    },
+    {
+      "id": "date-cutoff",
+      "result": "note",
+      "note": "Evidence cutoff is 2026-12-07T03:45:48Z. The environment date is 2026-12-06 local time, so the UTC cutoff falls on the next UTC day. This is consistent with the published UTC-day Context; no action needed."
+    },
+    {
+      "id": "publication-status",
+      "result": "note",
+      "note": "publishedAt is null. I could not fetch the handoff URL, so I could not check the live page."
+    }
+  ],
+  "consulted": [
+    "Candidate JSON (body, summary, sources, prompt, analysis)",
+    "PRIMARY METADATA (source identities, locators, passages, cutoff)",
+    "PRIMARY RETAINED EXCERPTS (NIST Table 1 PS.3.2; RFC 9942 §§5.2.1 text)"
+  ],
+  "not_consulted": [
+    "Retained source files nist-800-218a.pdf and rfc9942.txt: I did not locate them in this worktree, and I have no search tool to find them."
+  ],
+  "issues": [
+    {
+      "severity": "material",
+      "location": "body, RFC 9942 paragraph",
+      "problem": "'with a trusted signing key' is presented as a description of the RFC rather than as the briefing's reading of §5.2.1.",
+      "fix": "Remove 'trusted' from the RFC description, or write: 'In this briefing's reading, verification depends on a trusted receipt-issuer key.'"
+    },
+    {
+      "severity": "material",
+      "location": "body, final sentences",
+      "problem": "The prompt asks what evidence could distinguish inclusion from an accurate and complete provenance claim, and the body does not answer it.",
+      "fix": "Add one sentence naming the missing evidence, for example: evidence of what the entry's claim says, of completeness against the underlying training and fine-tuning records, and of who vouches for the claim."
+    }
+  ],
+  "role": "copy-critic",
+  "agent": "claude-code:copy-critic:0e506a5c6911",
+  "inputs": {
+    "candidateSha256": "35d912aabb446af9fd816410de389b392b9b07349db0637a5e89cf64839689ea",
+    "handoffSha256": "8b4707e42e59d6904e6699260c8667521b4e3d91b12e694f2ff19251b3192314",
+    "evidenceSha256": "e4ab87131e992d2718c062a9f667afb9c2c7d7e770e04a1577c5049563519037",
+    "claimMapSha256": "58e4722e7ec268b485c4f5b34df40e773bc4ab341a288338299875f2d82ce703"
+  },
+  "runFingerprint": "0e506a5c6911f4c7905da247148c5b4984bd0277050c0804acadf3a2601635fd"
+}
