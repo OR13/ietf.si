@@ -1,0 +1,21 @@
+{
+  "role": "editor",
+  "agent": "ahu:opencode:editor:26683412c468c14b",
+  "inputs": {
+    "candidateSha256": "7505779f42d9ddf6a58dab66c22e32594b913f53ff9d8fe90e9f8cf90cfd17da",
+    "evidenceSha256": "77c0d2a46b6d5f7c8c94c633a072110d93423168828350e3b9836ac844d7f999",
+    "claimMapSha256": "1ed69b9b64036bdf305a52343b3eca86f7c99e4273b041277b3bae728398f0be",
+    "handoffSha256": "feb34adfd99c8f0feac3e5ebf13d22487d67645ff1212c0a0b0fc76faccd5c49"
+  },
+  "disposition": "accept",
+  "issues": [
+    {
+      "reason": "The opening line says 'covered agencies' where source [1] specifies covered federal executive branch agencies; the later paragraph states the scope correctly, so this is an imprecision, not a factual error.",
+      "severity": "advisory"
+    }
+  ],
+  "finalDecision": {
+    "candidateSha256": "7505779f42d9ddf6a58dab66c22e32594b913f53ff9d8fe90e9f8cf90cfd17da",
+    "handoffSha256": "feb34adfd99c8f0feac3e5ebf13d22487d67645ff1212c0a0b0fc76faccd5c49"
+  }
+}

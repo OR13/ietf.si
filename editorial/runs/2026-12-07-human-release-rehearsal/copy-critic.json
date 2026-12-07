@@ -1,0 +1,12 @@
+{
+  "role": "copy-critic",
+  "agent": "ahu:opencode:copy-critic:5b003bbc3890b5e0",
+  "inputs": {
+    "candidateSha256": "7505779f42d9ddf6a58dab66c22e32594b913f53ff9d8fe90e9f8cf90cfd17da",
+    "evidenceSha256": "77c0d2a46b6d5f7c8c94c633a072110d93423168828350e3b9836ac844d7f999",
+    "claimMapSha256": "1ed69b9b64036bdf305a52343b3eca86f7c99e4273b041277b3bae728398f0be",
+    "handoffSha256": "feb34adfd99c8f0feac3e5ebf13d22487d67645ff1212c0a0b0fc76faccd5c49"
+  },
+  "disposition": "accept",
+  "issues": []
+}
