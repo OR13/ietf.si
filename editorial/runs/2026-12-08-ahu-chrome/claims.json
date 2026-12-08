@@ -1,0 +1,30 @@
+{
+  "reviewBasis": "Exact candidate and verified evidence; sources in bibliography order.",
+  "sourceMapping": [
+    {
+      "field": "judgment",
+      "after": "Inspect the CA keys in the chain, not just the site's own key.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "after": "RFC 9846 requires P-256 support for key exchange, not its selection for each connection.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "after": "Chrome advises affected operators to work with their CA or host on a replacement certificate.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "after": "NSA separately urges National Security Systems owners, operators, and vendors to inventory cryptographic dependencies.",
+      "sources": [
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "runId": "2026-12-08-ahu-chrome",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "revisionType": "none",
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "ahu:opencode:author:4e3f0f5d483bd678",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not recorded",
+      "modelSnapshot": null,
+      "identityBasis": "A distinct live Ollama-backed OpenCode session dispatched by Ahu; exact input and result retained."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.2",
+      "agent": "ahu:opencode:ietf-critic:75c4b742cef76668",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not recorded",
+      "modelSnapshot": null,
+      "identityBasis": "A distinct live Ollama-backed OpenCode session dispatched by Ahu; exact input and result retained."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.2",
+      "agent": "ahu:opencode:policy-critic:4623bff7d2f71ab2",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not recorded",
+      "modelSnapshot": null,
+      "identityBasis": "A distinct live Ollama-backed OpenCode session dispatched by Ahu; exact input and result retained."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.2",
+      "agent": "ahu:opencode:copy-critic:18b006f69aa60928",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not recorded",
+      "modelSnapshot": null,
+      "identityBasis": "A distinct live Ollama-backed OpenCode session dispatched by Ahu; exact input and result retained."
+    },
+    {
+      "role": "editor",
+      "version": "2.2",
+      "agent": "ahu:opencode:editor:0e558ad623a5bc68",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not recorded",
+      "modelSnapshot": null,
+      "identityBasis": "A distinct live Ollama-backed OpenCode session dispatched by Ahu; exact input and result retained."
+    }
+  ],
+  "finalDecision": {
+    "candidateSha256": "2ecab0ef0e4e7e2717138dccd1cd5bf4249a1e6f80da1f88040b7dfe5197de1b",
+    "handoffSha256": "d4506602143984fac35038c6f64cf0f57814fe00d909b150ada8c6901a84f870"
+  },
+  "artifacts": {
+    "reviewPacket": {
+      "path": "review-packet.txt",
+      "sha256": "cfa31e82954b5cf2a2ab18ae1db180fc4f2167f1ff903606892a8ae29b875159"
+    },
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "94b150c51dcaeb05fff82d1363ed2a328bd00e63cbde88ae25cf97584f598cda"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "789ef99c3d656382442d90f7c2ac27b01857893a4edc42849e3fc802960a7bd7"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "2ecab0ef0e4e7e2717138dccd1cd5bf4249a1e6f80da1f88040b7dfe5197de1b"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "d4506602143984fac35038c6f64cf0f57814fe00d909b150ada8c6901a84f870"
+    },
+    "adjudication": {
+      "path": "editor.json",
+      "sha256": "eb5bcd5b91b68b65374ab7ed99b68a786aeb13b7ed648eba42594f9eacb45e54"
+    },
+    "finalCandidate": {
+      "path": "candidate.json",
+      "sha256": "2ecab0ef0e4e7e2717138dccd1cd5bf4249a1e6f80da1f88040b7dfe5197de1b"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "d4506602143984fac35038c6f64cf0f57814fe00d909b150ada8c6901a84f870"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "0448eee04a590a0bba5398cdd924e0ab76d530938fb684fdc5ef7c1e462bc3b7"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "0fd5135a2190cd98f237b4b48c621aae8db546be6f7e32446b22cf0b85af3723"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "e8020431041c0d3e4ed0c284fba09c30994b95fe4993c029d66e4d3c14b41e63"
+      }
+    ]
+  },
+  "provenanceNote": "Unpublished rehearsal. Ahu/OpenCode GLM authored all the article prose, which was mechanically mapped without manual edits. Four other OpenCode GLM sessions using the isolated relay reviewed the exact reader-facing text and generated handoff with a compact numbered evidence extract. The retained review packet distinguishes that reviewed representation from the archived JSON objects. The Maya run verifies the editor received all three critic reports. No human release approval is recorded."
+}

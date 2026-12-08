@@ -1,0 +1,17 @@
+{
+  "audience": "People following technical standards and U.S. policy",
+  "evidence_cutoff": "2026-12-08 UTC",
+  "sources": [
+    {
+      "title": "RFC 9458: Oblivious HTTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc9458.html",
+      "referenceDetails": "IETF stream, Proposed Standard, January 2024; §§1, 2, 2.1, and 7."
+    },
+    {
+      "title": "NIST AI 600-1: Generative Artificial Intelligence Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "referenceDetails": "July 2024; data privacy and suggested action MP-4.1-005."
+    }
+  ],
+  "verified_extract": "Primary evidence checked on 2026-12-08 UTC (Chicago still December 7).\n[1] RFC 9458, Oblivious HTTP, Proposed Standard on the IETF stream, January 2024; sections 1, 2, 2.1, 7. https://www.rfc-editor.org/rfc/rfc9458.html\nA client encrypts the HTTP request for the gateway and sends it via a relay. The relay sees where the request arrived from and routes it but cannot read the encrypted request; the gateway decrypts it but ordinarily sees the relay's address, not the client's network address. This split relies on separating relay and gateway roles; it is not a guarantee of anonymity. Identifying information in the request can still identify the client to the recipient; timing and traffic correlation also limit protection. The application needs compatible infrastructure. No deployment tested.\n[2] NIST AI 600-1, Generative AI Profile, July 2024; pp. 4, 7, 25–26 (MP-4.1-005). https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf\nVoluntary risk guidance. Data privacy includes leakage, unauthorized disclosure and de-anonymization of personally identifiable or sensitive data. Suggested action MP-4.1-005 calls for policies for collection, retention and minimum quality of data, considering risks including leaks of personally identifiable information. It does not propose Oblivious HTTP or claim transport guarantees anything about the prompt. Applying the two sources to an AI service is our analysis, not NIST's recommendation.\n"
+}

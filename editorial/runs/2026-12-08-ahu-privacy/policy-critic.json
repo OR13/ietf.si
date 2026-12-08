@@ -1,0 +1,12 @@
+{
+  "role": "policy-critic",
+  "agent": "ahu:opencode:policy-critic:cf10afb52066036d",
+  "inputs": {
+    "candidateSha256": "d2f5b27a9628ce6070512a189aa687afde166885e52de06f122e81fc9a921d89",
+    "evidenceSha256": "8cbab02e21d71d39fad58ed3e956b89fad5a335a4accbc3d8451b658e56b06c6",
+    "claimMapSha256": "371ff86801f62265217024f4ff487d5336f0ea09b0bf87cde367944e479a856b",
+    "handoffSha256": "37feae59cf0ea83a3eee038a7e5032d1491bbb56120879aa2cd00e385a8ec871"
+  },
+  "disposition": "accept",
+  "issues": []
+}

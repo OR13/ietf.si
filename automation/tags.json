@@ -120,6 +120,22 @@
       "kind": "us-government-entity",
       "url": "https://www.copyright.gov/",
       "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "ietf-rfc:9846",
+      "label": "RFC 9846",
+      "name": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9846",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "ietf-rfc:9458",
+      "label": "RFC 9458",
+      "name": "Oblivious HTTP",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9458",
+      "checkedAt": "2026-12-08"
     }
   ]
 }

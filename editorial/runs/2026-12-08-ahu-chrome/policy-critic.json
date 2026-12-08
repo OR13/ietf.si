@@ -1,0 +1,19 @@
+{
+  "role": "policy-critic",
+  "agent": "ahu:opencode:policy-critic:4623bff7d2f71ab2",
+  "inputs": {
+    "candidateSha256": "2ecab0ef0e4e7e2717138dccd1cd5bf4249a1e6f80da1f88040b7dfe5197de1b",
+    "evidenceSha256": "94b150c51dcaeb05fff82d1363ed2a328bd00e63cbde88ae25cf97584f598cda",
+    "claimMapSha256": "789ef99c3d656382442d90f7c2ac27b01857893a4edc42849e3fc802960a7bd7",
+    "handoffSha256": "d4506602143984fac35038c6f64cf0f57814fe00d909b150ada8c6901a84f870"
+  },
+  "disposition": "accept",
+  "issues": [
+    {
+      "phrase": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "reason": "The bibliography URL is missing the \".com\" domain suffix; it should read https://blog.google.com/security/keeping-https-connections-safe-in-chrome/ as cited in evidence note [1], otherwise the link will not resolve.",
+      "severity": "low",
+      "source": "Bibliography, entry 1 (Chrome Security Team)"
+    }
+  ]
+}

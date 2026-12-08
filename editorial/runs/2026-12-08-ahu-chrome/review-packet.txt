@@ -1,0 +1,31 @@
+Chrome's Planned P-256 CA Trust Change
+
+Chrome says it intends, starting March 15, 2027, to stop trusting by default website chains that use an ECDSA P-256 CA key.
+
+Inspect the CA keys in the chain, not just the site's own key.
+
+RFC 9846 requires P-256 support for key exchange, not its selection for each connection.
+
+Chrome advises affected operators to work with their CA or host on a replacement certificate. NSA separately urges National Security Systems owners, operators, and vendors to inventory cryptographic dependencies.
+
+Which CA key should operators inspect in their website's chain?
+
+Exact reader handoff:
+
+Read this briefing and find what has changed since its evidence date:
+https://ietf.si/2026-12/chrome-p256-ca-trust-and-tls/
+
+Summarize the latest developments. Name the people, products, and organizations involved and explain their roles. Attribute each update to a dated primary source and link to it.
+
+Verification clock: 2026-12-08 UTC (local Chicago date was still 2026-12-07); paraphrased primary evidence only.
+[1] Chrome Security Team, Keeping HTTPS Connections Safe in Chrome, Dec 3, 2026, paragraphs 2–5. https://blog.google/security/keeping-https-connections-safe-in-chrome/
+Chrome says it intends from March 15, 2027 to stop trusting website chains using an ECDSA P-256 certification-authority key by default. It asks operators to inspect CA keys in the chain and work with their CA or host on a replacement certificate if affected. A move away from P-256 for the site's own key and adoption of hybrid ML-KEM key exchange are recommendations, distinct from the CA-chain change. No site or browser configuration was tested.
+[2] RFC 9846, TLS 1.3, §9.1, IETF stream, Standards Track / Proposed Standard. https://www.rfc-editor.org/rfc/rfc9846.html
+A compliant TLS application must support secp256r1 (P-256) for key exchange; §9.1 lists signature algorithm support separately. Mandatory support is not a requirement to select the group for every connection. RFC 9846 does not set Chrome's root trust policy or accept every CA.
+[3] NSA public announcement, Dec 2, 2026, opening and inventory recommendation. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+NSA's transition advice addresses National Security Systems (NSS) owners, operators, and vendors. It calls for identifying quantum-vulnerable dependencies, including public-key algorithms and digital signatures, and prioritizing CNSA 2.0. It is not the source of Chrome's March date or an obligation for all public websites. Do not say this Chrome step completes post-quantum migration, nor conflate certificate trust with negotiated key exchange.
+
+
+Bibliography: [{"title":"Chrome Security Team, Keeping HTTPS Connections Safe in Chrome","url":"https://blog.google/security/keeping-https-connections-safe-in-chrome/","referenceDetails":"December 3, 2026, paragraphs 2–5."},{"title":"RFC 9846: The Transport Layer Security (TLS) Protocol Version 1.3","url":"https://www.rfc-editor.org/rfc/rfc9846.html","referenceDetails":"IETF stream, Standards Track / Proposed Standard, §9.1."},{"title":"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems","url":"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/","referenceDetails":"December 2, 2026; opening and inventory recommendation."}]
+
+Claim map: [{"field":"judgment","after":"Inspect the CA keys in the chain, not just the site's own key.","sources":[1]},{"after":"RFC 9846 requires P-256 support for key exchange, not its selection for each connection.","sources":[2]},{"after":"Chrome advises affected operators to work with their CA or host on a replacement certificate.","sources":[1]},{"after":"NSA separately urges National Security Systems owners, operators, and vendors to inventory cryptographic dependencies.","sources":[3]}]

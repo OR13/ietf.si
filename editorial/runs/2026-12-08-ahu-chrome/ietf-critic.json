@@ -1,0 +1,12 @@
+{
+  "role": "ietf-critic",
+  "agent": "ahu:opencode:ietf-critic:75c4b742cef76668",
+  "inputs": {
+    "candidateSha256": "2ecab0ef0e4e7e2717138dccd1cd5bf4249a1e6f80da1f88040b7dfe5197de1b",
+    "evidenceSha256": "94b150c51dcaeb05fff82d1363ed2a328bd00e63cbde88ae25cf97584f598cda",
+    "claimMapSha256": "789ef99c3d656382442d90f7c2ac27b01857893a4edc42849e3fc802960a7bd7",
+    "handoffSha256": "d4506602143984fac35038c6f64cf0f57814fe00d909b150ada8c6901a84f870"
+  },
+  "disposition": "accept",
+  "issues": []
+}

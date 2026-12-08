@@ -1,0 +1,31 @@
+{
+  "role": "copy-critic",
+  "agent": "ahu:opencode:copy-critic:57c289573eb7d3ef",
+  "inputs": {
+    "candidateSha256": "d2f5b27a9628ce6070512a189aa687afde166885e52de06f122e81fc9a921d89",
+    "evidenceSha256": "8cbab02e21d71d39fad58ed3e956b89fad5a335a4accbc3d8451b658e56b06c6",
+    "claimMapSha256": "371ff86801f62265217024f4ff487d5336f0ea09b0bf87cde367944e479a856b",
+    "handoffSha256": "37feae59cf0ea83a3eee038a7e5032d1491bbb56120879aa2cd00e385a8ec871"
+  },
+  "disposition": "accept",
+  "issues": [
+    {
+      "phrase": "Chicago still December 7",
+      "reason": "Parenthetical time-zone aside adds noise for an operator skimming the evidence line; the UTC date alone is sufficient. Advisory only.",
+      "severity": "advisory",
+      "source": "review-packet.txt, evidence date line"
+    },
+    {
+      "phrase": "what has changed since its evidence date",
+      "reason": "The handoff asks for named people, products, and organizations with dated primary sources; sensible, but the operator-facing deck never states what the briefing's evidence date is in the packet itself, so the instruction depends on the linked page. Advisory clarity note, not a misunderstanding.",
+      "severity": "advisory",
+      "source": "review-packet.txt, Exact reader handoff"
+    },
+    {
+      "phrase": "Hiding a network address does not decide what the service collects or keeps",
+      "reason": "Correctly framed as analysis; the claim map marks it as inference and the evidence note says applying the sources to an AI service is our analysis, not NIST's. No misunderstanding found; noting the boundary is properly preserved.",
+      "severity": "advisory",
+      "source": "review-packet.txt, deck and analysis boundaries"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "format": "briefing",
+  "slug": "chrome-p256-ca-trust-and-tls",
+  "urlMonth": "2026-12",
+  "asOf": "2026-12-08",
+  "publishedAt": null,
+  "generatedAt": "2026-12-08T01:01:04Z",
+  "tags": [
+    "us:nsa"
+  ],
+  "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+  "generationModelId": "ollama-glm-5.3-cloud",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null,
+  "generationRunId": "2026-12-08-ahu-chrome",
+  "title": "Chrome's Planned P-256 CA Trust Change",
+  "summary": "Chrome says it intends, starting March 15, 2027, to stop trusting by default website chains that use an ECDSA P-256 CA key.",
+  "body": "RFC 9846 requires P-256 support for key exchange, not its selection for each connection.\n\nChrome advises affected operators to work with their CA or host on a replacement certificate. NSA separately urges National Security Systems owners, operators, and vendors to inventory cryptographic dependencies.",
+  "prompt": "Which CA key should operators inspect in their website's chain?",
+  "sources": [
+    {
+      "title": "Chrome Security Team, Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "referenceDetails": "December 3, 2026, paragraphs 2–5."
+    },
+    {
+      "title": "RFC 9846: The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc9846.html",
+      "referenceDetails": "IETF stream, Standards Track / Proposed Standard, §9.1."
+    },
+    {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "referenceDetails": "December 2, 2026; opening and inventory recommendation."
+    }
+  ],
+  "analysis": {
+    "judgment": "Inspect the CA keys in the chain, not just the site's own key.",
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "Inspect the CA keys in the chain, not just the site's own key.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "RFC 9846 requires P-256 support for key exchange, not its selection for each connection.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "Chrome advises affected operators to work with their CA or host on a replacement certificate.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "NSA separately urges National Security Systems owners, operators, and vendors to inventory cryptographic dependencies.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  }
+}

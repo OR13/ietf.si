@@ -50,5 +50,17 @@
     "group": "wimse",
     "stream": "ietf",
     "checkedAt": "2026-12-07"
+  },
+  "rfc9846": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-08"
+  },
+  "rfc9458": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-08"
   }
 }

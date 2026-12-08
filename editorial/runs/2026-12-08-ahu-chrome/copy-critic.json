@@ -1,0 +1,55 @@
+{
+  "role": "copy-critic",
+  "agent": "ahu:opencode:copy-critic:18b006f69aa60928",
+  "inputs": {
+    "candidateSha256": "2ecab0ef0e4e7e2717138dccd1cd5bf4249a1e6f80da1f88040b7dfe5197de1b",
+    "evidenceSha256": "94b150c51dcaeb05fff82d1363ed2a328bd00e63cbde88ae25cf97584f598cda",
+    "claimMapSha256": "789ef99c3d656382442d90f7c2ac27b01857893a4edc42849e3fc802960a7bd7",
+    "handoffSha256": "d4506602143984fac35038c6f64cf0f57814fe00d909b150ada8c6901a84f870"
+  },
+  "disposition": "accept",
+  "issues": [
+    {
+      "phrase": "stop trusting by default website chains that use an ECDSA P-256 CA key",
+      "reason": "Accurate and operator-relevant; clearly scopes the change to the CA key in the chain rather than the site key, which is the most common misreading. No misunderstanding flagged.",
+      "severity": "advisory",
+      "source": "deck"
+    },
+    {
+      "phrase": "Which CA key should operators inspect in their website's chain?",
+      "reason": "Useful actionable framing; prompts the operator to inspect the CA (intermediate and root) public key algorithm. Slightly more useful if it named the likely replacement steps (e.g., confirm which intermediate signs the leaf and check its key type), but the current wording is clear.",
+      "severity": "advisory",
+      "source": "deck"
+    },
+    {
+      "phrase": "Inspect the CA keys in the chain, not just the site's own key.",
+      "reason": "Correctly sourced to the Chrome blog and correctly distinguishes the CA-chain trust change from the site-key and hybrid ML-KEM recommendations, which are noted as distinct in evidence note [1]. Good.",
+      "severity": "advisory",
+      "source": "body, claim map [1]"
+    },
+    {
+      "phrase": "RFC 9846 requires P-256 support for key exchange, not its selection for each connection.",
+      "reason": "Sound: mandatory support of secp256r1 is not a per-connection selection requirement, and the body does not claim RFC 9846 governs root trust. Evidence note [2] makes this explicit. No blocking issue.",
+      "severity": "advisory",
+      "source": "body, claim map [2]"
+    },
+    {
+      "phrase": "NSA separately urges National Security Systems owners, operators, and vendors to inventory cryptographic dependencies.",
+      "reason": "Correctly scoped to NSS and kept separate from the Chrome timeline; the note warns against conflation. Minor advisory: a reader could still infer a connection between the NSA announcement and Chrome's change; the word 'separately' and the scope statement are adequate but a brief 'the two announcements are not coordinated, and the Chrome date applies to all Chrome users' could strengthen it.",
+      "severity": "advisory",
+      "source": "body, claim map [3]"
+    },
+    {
+      "phrase": "Verification clock: 2026-12-08 UTC (local Chicago date was still 2026-12-07)",
+      "reason": "Clear provenance; the parenthetical is unusual but harmless and aids traceability.",
+      "severity": "advisory",
+      "source": "verification note"
+    },
+    {
+      "phrase": "https://blog.google/security/...",
+      "reason": "The bibliography URL ('blog.google/...') appears to be missing the '.com' present in the evidence note. If verifiable, unify to the evidence-note URL; flagging as advisory since I was asked not to use tools to confirm.",
+      "severity": "advisory",
+      "source": "bibliography [1] vs. evidence note [1]"
+    }
+  ]
+}
