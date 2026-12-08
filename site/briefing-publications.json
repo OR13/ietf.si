@@ -18,5 +18,13 @@
   "security-txt-federal-disclosure": {
     "publishedAt": "2026-12-07T15:05:30Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/47849607118"
+  },
+  "chrome-p256-ca-trust-and-tls": {
+    "publishedAt": "2026-12-08T01:06:56Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/47959684455"
+  },
+  "ai-prompt-privacy-and-oblivious-http": {
+    "publishedAt": "2026-12-08T01:06:56Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/47959684455"
   }
 }
