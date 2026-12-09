@@ -1,0 +1,5 @@
+{
+  "disposition": "accept",
+  "findings": [],
+  "summary": "The WebAuthn example correctly explains why a response bound to the impostor’s domain fails at the genuine service. The authorization server binds the token at issuance, the assistant signs the proof for the later request, and the API validates it and checks the key binding. A stolen token alone is insufficient. Replay of a captured token plus proof is a separate case. The candidate keeps human intent and action authorization distinct. The handoff anchors its question to December 8, 2026 and allows a finding of no verified change."
+}

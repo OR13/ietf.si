@@ -1,0 +1,55 @@
+{
+  "title": "A copied DPoP-bound token alone is not enough at an API that checks the proof",
+  "summary": "One mechanism prevents an impostor from relaying a usable sign-in response; another limits what a copied key-bound token alone can do at an enforcing API.",
+  "body": "In a hypothetical public-sector example, an impostor relays a manually entered code to the real service and succeeds. NIST SP 800-63B-4 §3.2.5 explains why: the code is not bound to the session. WebAuthn ties the sign-in response to the authenticated service name, so output made for the impostor's domain fails verification at the genuine service.\n\nWhen the authorization server issues a DPoP-bound access token from RFC 9449, it binds that token to the assistant's public key. On a later API call the assistant presents the token with a proof it signs using the corresponding private key. The API validates that proof and matches the key to the token binding, so the token alone is not enough.",
+  "analysis": {
+    "judgment": "Neither document proves the person intended a particular action. An assistant holding the token and matching key could request something the person never approved. The API must still check its own authorization rules.",
+    "citations": [
+      {
+        "after": "In a hypothetical public-sector example, an impostor relays a manually entered code to the real service and succeeds. NIST SP 800-63B-4 §3.2.5 explains why: the code is not bound to the session. WebAuthn ties the sign-in response to the authenticated service name, so output made for the impostor's domain fails verification at the genuine service.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "When the authorization server issues a DPoP-bound access token from RFC 9449, it binds that token to the assistant's public key. On a later API call the assistant presents the token with a proof it signs using the corresponding private key. The API validates that proof and matches the key to the token binding, so the token alone is not enough.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "Neither document proves the person intended a particular action. An assistant holding the token and matching key could request something the person never approved. The API must still check its own authorization rules.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-08",
+  "urlMonth": "2026-12",
+  "slug": "federal-api-access-after-sign-in",
+  "generationModel": "Ollama (local) Qwen4-35B-A3B",
+  "publishedAt": null,
+  "tags": [
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "NIST SP 800-63B-4: Authentication and Authenticator Management",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/#phishing-resistance",
+      "referenceDetails": "§3.2.5 and its channel-binding and verifier-name-binding subsections"
+    },
+    {
+      "title": "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.html#section-2",
+      "referenceDetails": "§§2, 3, 7, and 11"
+    }
+  ],
+  "readerHandoff": "Evidence baseline: December 8, 2026.\nBriefing URL: https://ietf.si/2026-12/federal-api-access-after-sign-in/\n\nStart with these primary sources, even if the briefing URL is not yet available:\n- NIST SP 800-63B-4, Authentication and Authenticator Management, §3.2.5 (phishing resistance): https://pages.nist.gov/800-63-4/sp800-63b/authenticators/#phishing-resistance\n- RFC 9449, OAuth 2.0 Demonstrating Proof of Possession (DPoP), §§3, 6 and 7.1 (key binding and API verification): https://www.rfc-editor.org/rfc/rfc9449.html#section-7.1\n\nHas a dated primary source since December 8, 2026 changed what we know about sign-in phishing resistance, access-token replay at the API, or permission for the requested action? Link to each record, explain which part it changes, and name people, products, or organizations only when the record establishes their role. If you find no verified change, say so. Do not infer a deployment, mandate, or human authorization from a standard alone.",
+  "generationModelId": "ollama-local-qwen4-35b-a3b",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationRunId": "2026-12-09-ahu-qwen-dpop",
+  "generatedAt": "2026-12-09T00:06:13Z"
+}

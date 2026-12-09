@@ -1,0 +1,15 @@
+{
+  "role": "policy-critic",
+  "agent": "ahu:codex:policy-critic:5add7ab0a4666f78",
+  "disposition": "accept",
+  "findings": [],
+  "summary": "The public-sector scenario is explicitly hypothetical. The WebAuthn example accurately explains NIST’s verifier-name binding guidance. The headline and body limit the replay claim to a copied DPoP-bound token alone at an API that validates the proof and matches its key to the token binding. The judgment distinguishes key possession, human intent, and authorization for the requested action. Neither the candidate nor the handoff claims deployment or a mandate. The handoff links both primary sources and allows a finding of no verified change since December 8, 2026.",
+  "inputs": {
+    "candidateSha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72",
+    "authoredOutputSha256": "e3891c370fd46909aab8a61187aa62dd612c30fcf9023bce55c6bcb3147bd1ae",
+    "evidenceSha256": "64d841a844f3a736006033464ee5b8efb5f818125fb96dd2265322c3ac388386",
+    "claimMapSha256": "af0dd7d0ad8a927247fe3101a73891dbbcd8eec651310f1245f1cd102dcc9de5",
+    "handoffSha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+  },
+  "rawResultSha256": "0403c51f6f3efa63e1f01b13c1904eb0e7d447437fc8a4f64cbcf690ca035395"
+}

@@ -1,0 +1,137 @@
+{
+  "runId": "2026-12-09-ahu-qwen-dpop",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "recorded-briefing-update",
+  "revisionType": "none",
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "ahu:opencode:author:ebe79a0a2f07986d",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "none",
+      "modelSnapshot": null,
+      "identityBasis": "Distinct live ACP session recorded by Ahu; retained output matched the Maya journal digest."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.2",
+      "agent": "ahu:codex:ietf-critic:5a0c551ea73f0a70",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Distinct live ACP session recorded by Ahu; retained output matched the Maya journal digest."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.2",
+      "agent": "ahu:codex:policy-critic:5add7ab0a4666f78",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Distinct live ACP session recorded by Ahu; retained output matched the Maya journal digest."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.2",
+      "agent": "ahu:codex:copy-critic:93eed27bf3db1189",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Distinct live ACP session recorded by Ahu; retained output matched the Maya journal digest."
+    },
+    {
+      "role": "editor",
+      "version": "2.2",
+      "agent": "ahu:codex:editor:b3d9aa5dab8d41ab",
+      "modelId": "gpt-6.2-astra",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Distinct live ACP session recorded by Ahu; retained output matched the Maya journal digest."
+    }
+  ],
+  "finalDecision": {
+    "candidateSha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72",
+    "handoffSha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+  },
+  "artifacts": {
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "e3891c370fd46909aab8a61187aa62dd612c30fcf9023bce55c6bcb3147bd1ae"
+    },
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "64d841a844f3a736006033464ee5b8efb5f818125fb96dd2265322c3ac388386"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "af0dd7d0ad8a927247fe3101a73891dbbcd8eec651310f1245f1cd102dcc9de5"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+    },
+    "finalCandidate": {
+      "path": "candidate.json",
+      "sha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+    },
+    "adjudication": {
+      "path": "editor.json",
+      "sha256": "323594d4140f7c6021b34aa48196e262d978b85c92939b57520598100f5f9c8b"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "22dc04e4594a45c02972edf124a90f4637fcfaa5e40c36865064c32b625589fb"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "15117785439a23a93ce3af920dd49ba2f6d9f9e9238a0d8185150f52004a0dc1"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "c28d0ea0a2bf9a1206351f071e573c72f6fcdc658658d720632fe5bd25883142"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-output.json",
+        "sha256": "41180402d3d48bae2525cdaa198c29d7097c4b14fefa275083c7f192674b1f5f"
+      },
+      {
+        "path": "policy-critic-output.json",
+        "sha256": "0403c51f6f3efa63e1f01b13c1904eb0e7d447437fc8a4f64cbcf690ca035395"
+      },
+      {
+        "path": "copy-critic-output.json",
+        "sha256": "afec0892d3faa8d66515463b1f8369e597a01c5afcc7e5bf338e245340a81e8b"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-output.json",
+      "sha256": "b5be010c12c1716462b74c58d14ab396eb002c5810cf66fe7ec934e15271d717"
+    }
+  },
+  "modelObservation": {
+    "tag": "qwen4:35b-a3b",
+    "manifestSha256": "c5c1a473cc3acd9b7790d10ee144ca5642b9ac3a19965df5f4e99e8c902ac50c",
+    "localRunner": "mlx",
+    "cloudDisabled": true
+  },
+  "publicationApproval": {
+    "scope": "publish-exact-reviewed-briefing",
+    "approvedPackageSha256": "cf8939baf515a29e74e78d61ff6162449a4377482bb5e962c21aea275ac8460a",
+    "candidateSha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72",
+    "handoffSha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+  },
+  "provenanceNote": "This internally linked revision followed earlier revise decisions. This receipt describes only the final review freeze, with no subsequent prose changes. Critics reviewed the byte-exact author output including its embedded claim map, retained evidence, and reader handoff. The editor received the three exact critic reports. Role and input metadata in the report wrappers were added by the coordinator; the unaltered model responses are retained separately. The site candidate maps title, deck, body, and judgment from that approved author output without rewriting."
+}

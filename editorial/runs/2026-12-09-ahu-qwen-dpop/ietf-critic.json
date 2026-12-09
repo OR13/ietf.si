@@ -1,0 +1,15 @@
+{
+  "role": "ietf-critic",
+  "agent": "ahu:codex:ietf-critic:5a0c551ea73f0a70",
+  "disposition": "accept",
+  "findings": [],
+  "summary": "The WebAuthn example correctly explains why a response bound to the impostor’s domain fails at the genuine service. The authorization server binds the token at issuance, the assistant signs the proof for the later request, and the API validates it and checks the key binding. A stolen token alone is insufficient. Replay of a captured token plus proof is a separate case. The candidate keeps human intent and action authorization distinct. The handoff anchors its question to December 8, 2026 and allows a finding of no verified change.",
+  "inputs": {
+    "candidateSha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72",
+    "authoredOutputSha256": "e3891c370fd46909aab8a61187aa62dd612c30fcf9023bce55c6bcb3147bd1ae",
+    "evidenceSha256": "64d841a844f3a736006033464ee5b8efb5f818125fb96dd2265322c3ac388386",
+    "claimMapSha256": "af0dd7d0ad8a927247fe3101a73891dbbcd8eec651310f1245f1cd102dcc9de5",
+    "handoffSha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+  },
+  "rawResultSha256": "41180402d3d48bae2525cdaa198c29d7097c4b14fefa275083c7f192674b1f5f"
+}

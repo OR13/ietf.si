@@ -1,0 +1,11 @@
+{
+  "disposition": "accept",
+  "findings": [
+    {
+      "field": "paragraph2",
+      "issue": "“A DPoP-bound access token from RFC 9449” makes the RFC sound like the token’s issuer. The sentence already identifies the authorization server as the issuer. Naming DPoP in full here and identifying RFC 9449 as its specification would make the first use in the body clearer.",
+      "severity": "optional"
+    }
+  ],
+  "summary": "The headline limits its claim to a copied token alone at an API that checks the proof. The deck and prose explain why a sign-in response bound to the impostor’s domain fails at the genuine service, how the API checks the token and proof, and why key possession leaves human intent and permission for the action unresolved. The handoff gives the December 8, 2026 baseline, links the named NIST and IETF sources, limits attribution to documented roles, and explicitly requests a no-verified-change outcome when warranted."
+}

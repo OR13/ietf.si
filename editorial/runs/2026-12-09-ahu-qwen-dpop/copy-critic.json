@@ -1,0 +1,21 @@
+{
+  "role": "copy-critic",
+  "agent": "ahu:codex:copy-critic:93eed27bf3db1189",
+  "disposition": "accept",
+  "findings": [
+    {
+      "field": "paragraph2",
+      "issue": "“A DPoP-bound access token from RFC 9449” makes the RFC sound like the token’s issuer. The sentence already identifies the authorization server as the issuer. Naming DPoP in full here and identifying RFC 9449 as its specification would make the first use in the body clearer.",
+      "severity": "optional"
+    }
+  ],
+  "summary": "The headline limits its claim to a copied token alone at an API that checks the proof. The deck and prose explain why a sign-in response bound to the impostor’s domain fails at the genuine service, how the API checks the token and proof, and why key possession leaves human intent and permission for the action unresolved. The handoff gives the December 8, 2026 baseline, links the named NIST and IETF sources, limits attribution to documented roles, and explicitly requests a no-verified-change outcome when warranted.",
+  "inputs": {
+    "candidateSha256": "5995aeea70367dc8f18391e79c91bad004911162a4ce735a7cae4388eb0e1a72",
+    "authoredOutputSha256": "e3891c370fd46909aab8a61187aa62dd612c30fcf9023bce55c6bcb3147bd1ae",
+    "evidenceSha256": "64d841a844f3a736006033464ee5b8efb5f818125fb96dd2265322c3ac388386",
+    "claimMapSha256": "af0dd7d0ad8a927247fe3101a73891dbbcd8eec651310f1245f1cd102dcc9de5",
+    "handoffSha256": "61a3b22066230b314a76a5b25ab9f5a52dedef6fc6d5c11f0b789ee385460872"
+  },
+  "rawResultSha256": "afec0892d3faa8d66515463b1f8369e597a01c5afcc7e5bf338e245340a81e8b"
+}

@@ -2,7 +2,7 @@ import { tagRegistry, validateIetfSources, deriveBriefingTags } from './lib/brie
 import { readFile, mkdir, rm, cp, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { validateModels, renderModel } from './lib/models.mjs';
-import { validateBriefings, renderCards, renderArticle, researchPrompt, articleProse } from './lib/briefings.mjs';
+import { validateBriefings, renderCards, renderArticle, briefingResearchPrompt, articleProse } from './lib/briefings.mjs';
 
 import { writeFavicons, writeShareImages } from './lib/share-images.mjs';
 import { faviconLinks, imageObject, pageMetadata } from './lib/page-metadata.mjs';
@@ -97,7 +97,7 @@ guide = guide.replace(/(<pre\b[^>]*data-briefing-prompt="([^"]+)"[^>]*>)[\s\S]*?
     const brief = briefings.find(record => record.slug === slug);
     if (!brief) throw new Error(`Unknown briefing in brand guide: ${slug}`);
     const articleURL = new URL(`${brief.urlMonth}/${slug}/`, base).href;
-    return opening + escape(researchPrompt(articleURL)) + closing;
+    return opening + escape(briefingResearchPrompt(brief, articleURL)) + closing;
   });
 guide = guide.replaceAll('href="../dist/index.html"', 'href="../index.html"')
   .replaceAll('href="../knowledge/', 'href="https://github.com/OR13/ietf.si/blob/main/knowledge/');

@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "NIST SP 800-63B-4: Authentication and Authenticator Management",
+      "section": "\u00a73.2.5 and its channel-binding and verifier-name-binding subsections",
+      "status": "NIST final July 2025; supersedes previous SP 800-63B. Addresses government network authentication.",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/#phishing-resistance",
+      "passage": "In phishing-resistant authentication, a false verifier should not obtain usable authenticator output, without depending on user vigilance. NIST describes binding authentication to the negotiated channel or the authenticated verifier name, and gives WebAuthn as a verifier-name example. Manually entered one-time codes do not bind the output to the specific authentication session.",
+      "raw": "sp800-63b-4-authenticators.html",
+      "statusRaw": "sp800-63b-4-status.html",
+      "checkedAt": "2026-12-08T23:12:49.385084+00:00",
+      "sha256": "c3a1a3d1754c61ffb2fb11364e6d8555b3ef1dffbe38185befa2533cd5e4d418",
+      "statusSha256": "e1372770bbae4e45368eb279a58cf68ab57c91c72c063612e08c08a6a276a96a"
+    },
+    {
+      "id": "S2",
+      "title": "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+      "section": "\u00a7\u00a72, 3, 7, and 11",
+      "status": "September 2023 IETF Standards Track Proposed Standard, OAuth WG, Security Area.",
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.html#section-2",
+      "passage": "DPoP binds OAuth access-token use to a client key. An enforcing resource server checks the proof and the token's association with the key. The token alone is insufficient without that proof. DPoP itself is not a method of client authentication and does not authenticate the human. It does not replace HTTPS or other safeguards; this is a protocol, not evidence of a deployment or requirement.",
+      "raw": "rfc9449.txt",
+      "statusRaw": "rfc9449-metadata.html",
+      "checkedAt": "2026-12-08T23:12:49.385467+00:00",
+      "sha256": "3842c58e1f6043389416023b9bb8d765048266024982fbbd90640e05943f4e13",
+      "statusSha256": "f4b0cf4e429d23a1808947b677c266cb94bcd9b24798ae6daa69b4a55c25308e"
+    }
+  ]
+}

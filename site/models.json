@@ -263,5 +263,27 @@
         "url": "https://ollama.com/library/glm-5.3"
       }
     ]
+  },
+  {
+    "id": "ollama-local-qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "provider": "Ollama (local)",
+    "description": "This briefing was written locally using Ollama, with cloud inference disabled. The publication receipt records the exact local model tag and manifest digest.",
+    "checkedAt": "2026-12-08",
+    "facts": {
+      "identifier": {
+        "value": "qwen4:35b-a3b",
+        "sources": [
+          "ollama-runtime"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "ollama-runtime",
+        "title": "Ollama documentation for identifying running models",
+        "url": "https://docs.ollama.com/api/ps"
+      }
+    ]
   }
 ]

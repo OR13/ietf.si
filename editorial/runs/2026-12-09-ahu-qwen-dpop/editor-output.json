@@ -1,0 +1,11 @@
+{
+  "disposition": "accept",
+  "findings": [
+    {
+      "field": "paragraph2",
+      "issue": "Optionally expand DPoP as “Demonstrating Proof of Possession” and identify RFC 9449 as its specification. The sentence already identifies the authorization server as the token issuer.",
+      "severity": "optional"
+    }
+  ],
+  "summary": "NIST §3.2.5 supports the domain-bound sign-in example. RFC 9449 §§6 and 7.1 support the headline’s limit: a copied token alone is insufficient when the API validates the proof and matches its key to the token binding. The judgment distinguishes key possession, human intent, and permission for the action. The handoff links both sources, requests dated evidence since December 8, 2026, and allows a finding of no verified change. No material objection remains. Editorial acceptance covers the candidate and handoff. Publication approval and production integration are separate decisions."
+}

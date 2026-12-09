@@ -1,0 +1,56 @@
+[
+  {
+    "claim": "A copied DPoP-bound access token alone is insufficient at an API that requires and validates the matching proof.",
+    "field": "headline",
+    "locator": "S2 §§6, 7.1",
+    "sourceIds": [
+      "S2"
+    ],
+    "type": "fact"
+  },
+  {
+    "claim": "Manually entered one-time codes are not phishing-resistant because the output is not bound to the session; an impostor verifier can relay the code to the genuine verifier and succeed.",
+    "field": "paragraph1",
+    "locator": "S1 §3.2.5",
+    "sourceIds": [
+      "S1"
+    ],
+    "type": "fact"
+  },
+  {
+    "claim": "WebAuthn demonstrates verifier-name binding: the authenticator output is cryptographically bound to the authenticated verifier identifier, so output generated for an impostor's domain fails verification at the genuine service.",
+    "field": "paragraph1",
+    "locator": "S1 §3.2.5, verifier-name-binding subsection",
+    "sourceIds": [
+      "S1"
+    ],
+    "type": "fact"
+  },
+  {
+    "claim": "When the authorization server issues a DPoP-bound access token, it binds that token to the client's public key.",
+    "field": "paragraph2",
+    "locator": "S2 §3",
+    "sourceIds": [
+      "S2"
+    ],
+    "type": "fact"
+  },
+  {
+    "claim": "A resource server accepting a DPoP-bound token must validate the proof and match its public key to the token binding; someone who copies the bound token alone cannot use it at an API that enforces these checks.",
+    "field": "paragraph2",
+    "locator": "S2 §§4.3, 6, 7.1",
+    "sourceIds": [
+      "S2"
+    ],
+    "type": "fact"
+  },
+  {
+    "claim": "A valid DPoP proof does not establish what action the person intended; the API must still apply its own authorization rules to the requested action.",
+    "field": "judgment",
+    "locator": "S2 §7",
+    "sourceIds": [
+      "S2"
+    ],
+    "type": "inference"
+  }
+]

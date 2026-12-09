@@ -61,3 +61,24 @@ test('a critic must review the same reader prompt as the other desks', async () 
     await rm(root, {recursive: true, force: true});
   }
 });
+
+test('a recorded briefing prompt and publication approval stay bound to the exact release', async () => {
+  const brief = reviewed.find(b => b.readerHandoff);
+  assert(brief);
+  const {readerHandoff, ...withoutHandoff} = brief;
+  await assert.rejects(verifyEditorialRun(withoutHandoff, config.url), /matching receipt format/);
+  await assert.rejects(verifyEditorialRun({...brief, readerHandoff: readerHandoff + '\nNew instruction.'}, config.url), /differs from accepted candidate/);
+
+  const root = await mkdtemp(join(tmpdir(), 'ietf-publication-approval-'));
+  try {
+    const dir = join(root, brief.generationRunId);
+    await cp(join('editorial/runs', brief.generationRunId), dir, {recursive: true});
+    const path = join(dir, 'receipt.json');
+    const receipt = JSON.parse(await readFile(path, 'utf8'));
+    delete receipt.publicationApproval;
+    await writeFile(path, JSON.stringify(receipt));
+    await assert.rejects(verifyEditorialRun(brief, config.url, root), /publish-exact-reviewed-briefing/);
+  } finally {
+    await rm(root, {recursive: true, force: true});
+  }
+});

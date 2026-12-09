@@ -17,6 +17,11 @@ export function validateBriefings(briefings, registry) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(b.asOf) || Number.isNaN(Date.parse(b.asOf))) throw new Error('Invalid briefing date');
     if (b.body.trim().split(/\s+/).length > 150) throw new Error('Brief exceeds word limit');
     if (!b.sources.length || b.sources.length > 5) throw new Error('Invalid source count');
+    if (b.readerHandoff !== undefined && (typeof b.readerHandoff !== 'string' || !b.generationRunId ||
+        !b.readerHandoff.trim() || b.readerHandoff.trim() !== b.readerHandoff ||
+        /[\r\u0000]/.test(b.readerHandoff) || b.readerHandoff.length > 5000)) {
+      throw new Error('Invalid reviewed reader handoff');
+    }
     if (b.promptSources !== undefined) {
       const refs = b.promptSources;
       if (!Array.isArray(refs) || !refs.length || new Set(refs).size !== refs.length ||
@@ -70,6 +75,11 @@ export function researchPrompt(articleURL) {
 ${articleURL}
 
 Summarize the latest developments. Name the people, products, and organizations involved and explain their roles. Attribute each update to a dated primary source and link to it.`;
+}
+
+// An explicitly reviewed handoff is frozen, including its production URL.
+export function briefingResearchPrompt(brief, articleURL) {
+  return brief.readerHandoff ?? researchPrompt(articleURL);
 }
 
 // Reproduce the handoff text retained in earlier editorial receipts.
@@ -126,7 +136,7 @@ export function renderArticle(b, registry, articleURL, models = new Map()) {
       <div class="brief-panel brief-instructions" id="skills-${name}" aria-labelledby="skills-title"><button class="brief-back" type="button" hidden>Back to brief</button><h2 id="skills-title">Research prompt</h2>
         <div class="skill-content">
           <div class="prompt-block">
-            <pre class="prompt-text">${e(researchPrompt(articleURL))}</pre>
+            <pre class="prompt-text">${e(briefingResearchPrompt(b, articleURL))}</pre>
             <button type="button" class="skill-prompt" aria-label="Copy prompt" hidden>Copy</button>
           </div>
           <p class="copy-status small" role="status"></p>

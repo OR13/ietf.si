@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve, relative, isAbsolute } from 'node:path';
-import { archivedResearchPrompt, researchPrompt } from './briefings.mjs';
+import { archivedResearchPrompt, briefingResearchPrompt, researchPrompt } from './briefings.mjs';
 
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 
@@ -43,8 +43,15 @@ export async function verifyEditorialRun(article, baseURL, root = 'editorial/run
   if (Number.parseInt(author.version, 10) >= 2) {
     assert(receipt.artifacts.reviewedHandoff, 'Missing the reader prompt supplied to the critics');
   }
+  const recordedHandoff = receipt.handoffFormat === 'recorded-briefing-update';
+  assert.equal(article.readerHandoff !== undefined, recordedHandoff, 'Reader handoff must use its matching receipt format');
   function handoffFor(candidate) {
     const url = new URL(`${candidate.urlMonth}/${candidate.slug}/`, baseURL).href;
+    if (recordedHandoff) {
+      const prompt = briefingResearchPrompt(candidate, url);
+      assert(candidate.readerHandoff && prompt.split('\n').includes('Briefing URL: ' + url), 'Recorded handoff does not identify this article');
+      return prompt + '\n';
+    }
     const prompt = receipt.handoffFormat === 'briefing-update'
       ? researchPrompt(url)
       : archivedResearchPrompt(candidate, url);
@@ -69,9 +76,27 @@ export async function verifyEditorialRun(article, baseURL, root = 'editorial/run
       assert.equal(report.inputs.handoffSha256, receipt.artifacts.reviewedHandoff.sha256, 'Critic reviewed a different reader prompt');
     }
     assert.equal(report.agent, receipt.roles.find(role => role.role === report.role).agent);
+    if (recordedHandoff) {
+      assert.equal(report.disposition, 'accept');
+      assert.equal(report.inputs.authoredOutputSha256, receipt.artifacts.authoredOutput.sha256);
+      const raw = receipt.artifacts.rawReviews?.find(a => a.sha256 === report.rawResultSha256);
+      const {disposition, findings, summary} = report;
+      assert.deepEqual(JSON.parse(await checked(raw)), {disposition, findings, summary});
+    }
   }
   const final = JSON.parse((await checked(receipt.artifacts.finalCandidate)).toString('utf8'));
   assert.deepEqual(article, final, 'Site article differs from accepted candidate');
+  if (recordedHandoff) {
+    const authored = JSON.parse(await checked(receipt.artifacts.authoredOutput));
+    assert.equal(final.title, authored.headline);
+    assert.equal(final.summary, authored.deck);
+    assert.equal(final.body, authored.paragraph1 + '\n\n' + authored.paragraph2);
+    assert.equal(final.analysis.judgment, authored.judgment);
+    assert.deepEqual(JSON.parse(await checked(receipt.artifacts.claimMap)), authored.claims);
+    assert.equal(receipt.publicationApproval?.scope, 'publish-exact-reviewed-briefing');
+    assert.equal(receipt.publicationApproval.candidateSha256, receipt.artifacts.finalCandidate.sha256);
+    assert.equal(receipt.publicationApproval.handoffSha256, receipt.artifacts.finalHandoff.sha256);
+  }
   const retainedPrompt = (await checked(receipt.artifacts.finalHandoff)).toString('utf8');
   assert.equal(retainedPrompt, handoffFor(article), 'Reader handoff differs from accepted prompt');
   if (receipt.revisionType === 'substantive') {
@@ -89,6 +114,13 @@ export async function verifyEditorialRun(article, baseURL, root = 'editorial/run
       assert.equal(report.inputs.claimMapSha256, receipt.artifacts.finalClaimMap.sha256);
       assert.equal(report.inputs.handoffSha256, receipt.artifacts.finalHandoff.sha256, 'Recheck covers a different handoff');
       assert.equal(report.agent, receipt.roles.find(role => role.role === report.role).agent);
+    if (recordedHandoff) {
+      assert.equal(report.disposition, 'accept');
+      assert.equal(report.inputs.authoredOutputSha256, receipt.artifacts.authoredOutput.sha256);
+      const raw = receipt.artifacts.rawReviews?.find(a => a.sha256 === report.rawResultSha256);
+      const {disposition, findings, summary} = report;
+      assert.deepEqual(JSON.parse(await checked(raw)), {disposition, findings, summary});
+    }
     }
   }
   const editor = JSON.parse((await checked(receipt.artifacts.adjudication)).toString('utf8'));
@@ -96,6 +128,12 @@ export async function verifyEditorialRun(article, baseURL, root = 'editorial/run
   assert.equal(editor.agent, receipt.roles.find(role => role.role === 'editor').agent);
   assert.equal(editor.finalDecision.candidateSha256, receipt.artifacts.finalCandidate.sha256);
   assert.equal(editor.finalDecision.handoffSha256, receipt.artifacts.finalHandoff.sha256);
+  if (recordedHandoff) {
+    assert.equal(editor.authoredOutputSha256, receipt.artifacts.authoredOutput.sha256);
+    assert.equal(editor.rawResultSha256, receipt.artifacts.editorOutput.sha256);
+    const {disposition, findings, summary} = editor;
+    assert.deepEqual(JSON.parse(await checked(receipt.artifacts.editorOutput)), {disposition, findings, summary});
+  }
   const evidence = JSON.parse((await checked(receipt.artifacts.finalEvidence || receipt.artifacts.evidence)).toString('utf8'));
   assert(evidence.sources.length > 0 && evidence.sources.length <= 5, 'Editorial evidence exceeds source budget');
   for (const source of article.sources) assert(evidence.sources.some(s => s.url === source.url), 'Cited source missing from reviewed evidence');

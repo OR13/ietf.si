@@ -62,5 +62,11 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2026-12-08"
+  },
+  "rfc9449": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-08"
   }
 }

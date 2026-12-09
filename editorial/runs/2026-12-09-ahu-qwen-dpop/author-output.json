@@ -1,0 +1,65 @@
+{
+  "addresses": "Named RFC 9449 and DPoP; made issuance conditional on the particular token; narrowed the headline to copied-token-alone insufficiency; updated the deck to describe two stages without overpromising.",
+  "claims": [
+    {
+      "claim": "A copied DPoP-bound access token alone is insufficient at an API that requires and validates the matching proof.",
+      "field": "headline",
+      "locator": "S2 §§6, 7.1",
+      "sourceIds": [
+        "S2"
+      ],
+      "type": "fact"
+    },
+    {
+      "claim": "Manually entered one-time codes are not phishing-resistant because the output is not bound to the session; an impostor verifier can relay the code to the genuine verifier and succeed.",
+      "field": "paragraph1",
+      "locator": "S1 §3.2.5",
+      "sourceIds": [
+        "S1"
+      ],
+      "type": "fact"
+    },
+    {
+      "claim": "WebAuthn demonstrates verifier-name binding: the authenticator output is cryptographically bound to the authenticated verifier identifier, so output generated for an impostor's domain fails verification at the genuine service.",
+      "field": "paragraph1",
+      "locator": "S1 §3.2.5, verifier-name-binding subsection",
+      "sourceIds": [
+        "S1"
+      ],
+      "type": "fact"
+    },
+    {
+      "claim": "When the authorization server issues a DPoP-bound access token, it binds that token to the client's public key.",
+      "field": "paragraph2",
+      "locator": "S2 §3",
+      "sourceIds": [
+        "S2"
+      ],
+      "type": "fact"
+    },
+    {
+      "claim": "A resource server accepting a DPoP-bound token must validate the proof and match its public key to the token binding; someone who copies the bound token alone cannot use it at an API that enforces these checks.",
+      "field": "paragraph2",
+      "locator": "S2 §§4.3, 6, 7.1",
+      "sourceIds": [
+        "S2"
+      ],
+      "type": "fact"
+    },
+    {
+      "claim": "A valid DPoP proof does not establish what action the person intended; the API must still apply its own authorization rules to the requested action.",
+      "field": "judgment",
+      "locator": "S2 §7",
+      "sourceIds": [
+        "S2"
+      ],
+      "type": "inference"
+    }
+  ],
+  "deck": "One mechanism prevents an impostor from relaying a usable sign-in response; another limits what a copied key-bound token alone can do at an enforcing API.",
+  "headline": "A copied DPoP-bound token alone is not enough at an API that checks the proof",
+  "judgment": "Neither document proves the person intended a particular action. An assistant holding the token and matching key could request something the person never approved. The API must still check its own authorization rules.",
+  "paragraph1": "In a hypothetical public-sector example, an impostor relays a manually entered code to the real service and succeeds. NIST SP 800-63B-4 §3.2.5 explains why: the code is not bound to the session. WebAuthn ties the sign-in response to the authenticated service name, so output made for the impostor's domain fails verification at the genuine service.",
+  "paragraph2": "When the authorization server issues a DPoP-bound access token from RFC 9449, it binds that token to the assistant's public key. On a later API call the assistant presents the token with a proof it signs using the corresponding private key. The API validates that proof and matches the key to the token binding, so the token alone is not enough.",
+  "readerQuestion": "What do these standards cover when an AI assistant acts on a person's behalf?"
+}

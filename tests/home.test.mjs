@@ -1,6 +1,6 @@
 import { deriveBriefingTags } from '../scripts/lib/briefing-tags.mjs';
 import { test } from 'node:test';
-import { articleProse, escapeHTML, renderArticle, researchPrompt, validateBriefings } from '../scripts/lib/briefings.mjs';
+import { articleProse, briefingResearchPrompt, escapeHTML, renderArticle, validateBriefings } from '../scripts/lib/briefings.mjs';
 import assert from 'node:assert/strict';
 import { readFile, stat, readdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
@@ -60,6 +60,7 @@ test('public browser modules resolve and raw research stays outside deployment',
 test('briefing links lead to unique, shareable static articles', async () => {
   const briefs = JSON.parse(await readFile('site/briefings.json', 'utf8'));
   const publications = JSON.parse(await readFile('site/briefing-publications.json', 'utf8'));
+  const productionURL = JSON.parse(await readFile('site/config.json', 'utf8')).url;
   const tagOverrides = JSON.parse(await readFile('site/briefing-tags.json', 'utf8'));
   const registry = JSON.parse(await readFile('automation/tags.json', 'utf8')).tags;
   const expectedStandardsTags = {
@@ -108,13 +109,21 @@ test('briefing links lead to unique, shareable static articles', async () => {
     assert(article.includes('class="skill-prompt"'));
     const field = article.match(/<pre\b[^>]*class="prompt-text"[^>]*>([\s\S]*?)<\/pre>/);
     assert(field, 'Missing copyable prompt');
-    const prompt = researchPrompt(canonical);
+    const prompt = briefingResearchPrompt(b, canonical);
     assert.equal(field[1], escapeHTML(prompt), 'Copy block differs from the generated handoff');
     const brandFields = [...brand.matchAll(/<pre\b[^>]*data-briefing-prompt="([^"]+)"[^>]*>([\s\S]*?)<\/pre>/g)];
     const specimen = brandFields.find(([, slug]) => slug === b.slug);
     if (specimen) assert.equal(specimen[2], escapeHTML(prompt), 'Brand specimen uses a different prompt');
-    assert(prompt.includes(canonical) && prompt.includes('dated primary source'));
-    assert.deepEqual(prompt.match(/https?:\/\/\S+/g), [canonical]);
+    assert(prompt.includes('dated primary source'));
+    if (b.readerHandoff !== undefined) {
+      const approvedURL = new URL(`${b.urlMonth}/${b.slug}/`, productionURL).href;
+      const exact = await readFile(`editorial/runs/${b.generationRunId}/reader-handoff.txt`, 'utf8');
+      assert.equal(prompt + '\n', exact);
+      assert(prompt.split('\n').includes('Briefing URL: ' + approvedURL));
+      assert(prompt.includes('no verified change'));
+    } else {
+      assert.deepEqual(prompt.match(/https?:\/\/\S+/g), [canonical]);
+    }
     assert(!/<h2>(Finding|How it works|Key judgment|Assessment)<\/h2>|<dt>When to recheck<\/dt>/.test(article));
     assert(!prompt.startsWith(b.analysis.judgment), 'Prompt starts by restating the article lead');
     assert(home.includes(escapeHTML(b.title)));

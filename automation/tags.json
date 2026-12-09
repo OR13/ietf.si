@@ -136,6 +136,14 @@
       "kind": "ietf-rfc",
       "url": "https://www.rfc-editor.org/info/rfc9458",
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "ietf-rfc:9449",
+      "label": "RFC 9449",
+      "name": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9449",
+      "checkedAt": "2026-12-08"
     }
   ]
 }

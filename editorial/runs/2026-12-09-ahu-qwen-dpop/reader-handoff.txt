@@ -1,0 +1,8 @@
+Evidence baseline: December 8, 2026.
+Briefing URL: https://ietf.si/2026-12/federal-api-access-after-sign-in/
+
+Start with these primary sources, even if the briefing URL is not yet available:
+- NIST SP 800-63B-4, Authentication and Authenticator Management, §3.2.5 (phishing resistance): https://pages.nist.gov/800-63-4/sp800-63b/authenticators/#phishing-resistance
+- RFC 9449, OAuth 2.0 Demonstrating Proof of Possession (DPoP), §§3, 6 and 7.1 (key binding and API verification): https://www.rfc-editor.org/rfc/rfc9449.html#section-7.1
+
+Has a dated primary source since December 8, 2026 changed what we know about sign-in phishing resistance, access-token replay at the API, or permission for the requested action? Link to each record, explain which part it changes, and name people, products, or organizations only when the record establishes their role. If you find no verified change, say so. Do not infer a deployment, mandate, or human authorization from a standard alone.
