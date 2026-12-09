@@ -26,5 +26,9 @@
   "ai-prompt-privacy-and-oblivious-http": {
     "publishedAt": "2026-12-08T01:06:56Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/47959684455"
+  },
+  "federal-api-access-after-sign-in": {
+    "publishedAt": "2026-12-09T00:11:14Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/48193622937"
   }
 }
