@@ -1,0 +1,140 @@
+{
+  "runId": "2026-12-11-nspm-19-astra-expansion",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "recorded-briefing-update",
+  "revisionType": "none",
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "codex:01a267dc-1946-72f0-9ece-8d97f46177a5",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Astra revision identity and low effort observed in the retained native Codex generation receipt; immutable snapshot unavailable.",
+      "rawOutputSha256": "6907e506c70e33ac39bfecd0f6d2613ebf363abb2786028ace28a254796bb73f"
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "codex:01a267e1-f6d5-7ee2-a150-b47c2ce56893",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Observed model and effort in the native Codex session configuration and separate thread.started event."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "codex:01a267e1-f6f8-7bb2-b21b-246da936eb13",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Observed model and effort in the native Codex session configuration and separate thread.started event."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.2",
+      "agent": "codex:01a267e1-f710-7580-a0ce-937327ffe3fc",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Observed model and effort in the native Codex session configuration and separate thread.started event."
+    },
+    {
+      "role": "editor",
+      "version": "2.2",
+      "agent": "codex:01a267e2-216b-7db2-8eb7-500cf458e9a7",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "modelSnapshot": null,
+      "identityBasis": "Observed model and effort in the native Codex session configuration and separate thread.started event."
+    }
+  ],
+  "artifacts": {
+    "authoredOutput": {
+      "path": "accepted-copy.json",
+      "sha256": "06514713660cfb6c6c09fc3a9563248601d9d7a839df6b9fba6c4b46017fb1ff"
+    },
+    "rawAuthorRevision": {
+      "path": "astra-author-revision.json",
+      "sha256": "6907e506c70e33ac39bfecd0f6d2613ebf363abb2786028ace28a254796bb73f"
+    },
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "0a5f18122b4b294215d1c10a436c991741e3be01173fcb58667c35a45e502f93"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "97c8aba3c871171a24ae99340a3b9a6960b875701cd7ad049b8e75c2b040d63d"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "800e788627c03dcc514add89ab29d1f4c7a04b2e6ad11d78f5fdf092400d10f3"
+    },
+    "finalCandidate": {
+      "path": "candidate.json",
+      "sha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "f0b25585c3de9489b78745c957e87b888c286cbd2ccc40b1a776371ab0de1421"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "a23ddc024994c4142938318701d1abeefe5eb4f1772121dc0e60cb588dff5156"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "747720e59ee021b04f439a1bce1db6f152686e0936cc9d6ee7bc0f1a2ec1f4f9"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-output.json",
+        "sha256": "ca58e2ff264eacfcb7edfa4170ba9765b19bc77fe6d232b95ded909e897297cb"
+      },
+      {
+        "path": "policy-critic-output.json",
+        "sha256": "77b564115a1d6c22ce4d99e9f6bacde12c800d3cc26e13b6634fc12c2f2872be"
+      },
+      {
+        "path": "copy-critic-output.json",
+        "sha256": "654ee817b5fdd3dbedbb388a7045ac8a4a3122d2073d9c2c54a46b0fe355bb50"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-output.json",
+      "sha256": "34e09d04fd1e2c65cabd46112ebbe08eb43d2ac70a3a92e8cd351b1f443d18b4"
+    },
+    "adjudication": {
+      "path": "editor.json",
+      "sha256": "6a7410bffc9fd114ea9ab13320f442f5e339f5f5c70151ed91cdeac4ad0e126e"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b",
+    "handoffSha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76"
+  },
+  "publicationApproval": {
+    "scope": "publish-exact-reviewed-briefing",
+    "candidateSha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b",
+    "handoffSha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76",
+    "visibleCopySha256": "fcef899e8b81a68ae00e024cffe04e7f883b1cb07dfe4275ec970d1c2c1a757c"
+  },
+  "provenanceNote": "The observed Astra revision is preserved separately. Accepted-copy is a documented rendering projection after two narrow copy corrections, matching the prose approved by the human. Reader handoff adds the actual author question, baseline, canonical URL and the cited sources, with no changes to the prose. Three independent full-release critiques established the source and prose checks; independent rechecks and a final editor accepted this exact freeze after appending the standard no-verified-change sentence. Full original source bytes and role logs are retained locally, not included in this release. Publication approval covers the human-visible article; this receipt also binds the independently reviewed generated reader handoff."
+}

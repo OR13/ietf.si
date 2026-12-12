@@ -1,0 +1,72 @@
+{
+  "audience": "Readers interested in US AI policy and Internet standards, without either institutional background.",
+  "asOf": "2026-12-11",
+  "question": "How do the December 11 memorandum and existing IETF records distinguish the responsibilities involved in finding exposed systems, assessing them, and handling evidence or reports?",
+  "sources": [
+    {
+      "id": "M",
+      "title": "National Security Presidential Memorandum 19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "issuer": "White House",
+      "publication": "2026-12-11",
+      "version": "M",
+      "status": "Presidential memorandum",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "sections": "§§2, 5, 7–8",
+      "retrievedAt": "2026-12-12T01:18:17+00:00",
+      "representation": "html",
+      "sha256": "905a5d735bbcc61530eddf52dace07cd4f34a93f06fc47d2f011218b46071fca"
+    },
+    {
+      "id": "R9472",
+      "title": "RFC 9472: A YANG Data Model for Reporting Software Bills of Materials (SBOMs) and Vulnerability Information",
+      "issuer": "IETF",
+      "publication": "2023-10",
+      "version": "R9472",
+      "status": "IETF stream; Proposed Standard; OPSAWG (Operations and Management Area), https://datatracker.ietf.org/doc/rfc9472/",
+      "url": "https://www.rfc-editor.org/rfc/rfc9472.html#section-1.2",
+      "sections": "Abstract and §§1, 1.2, 1.3, 2–4, 6",
+      "retrievedAt": "2026-12-12T01:18:17+00:00",
+      "representation": "txt",
+      "sha256": "64a6b305c6fcb81a129fe0ac2d4658e70ec3bfc4e05d95d1edcf27bb98886bf3"
+    },
+    {
+      "id": "R9116",
+      "title": "RFC 9116: A File Format to Aid in Security Vulnerability Disclosure",
+      "issuer": "IETF",
+      "publication": "2022-04",
+      "version": "R9116",
+      "status": "IETF stream; Informational; Security Area, https://datatracker.ietf.org/doc/rfc9116/",
+      "url": "https://www.rfc-editor.org/rfc/rfc9116.html#section-5.5",
+      "sections": "Abstract and §§1.1, 2.5.3, 2.5.7, 3.1, 5.5",
+      "retrievedAt": "2026-12-12T01:18:17+00:00",
+      "representation": "txt",
+      "sha256": "79d19ce7a4a35496981095a27fd992797a9fc4d6f3649c2a1e14f494607c61f9"
+    },
+    {
+      "id": "R8348",
+      "title": "RFC 8348: A YANG Data Model for Hardware Management",
+      "issuer": "IETF",
+      "publication": "2018-03",
+      "status": "IETF stream; Proposed Standard; NETMOD (OPS); https://datatracker.ietf.org/doc/rfc8348/",
+      "sections": "Abstract; §§1–2",
+      "url": "https://www.rfc-editor.org/rfc/rfc8348.html#section-2",
+      "version": "RFC 8348",
+      "retrievedAt": "2026-12-12T01:24:55+00:00",
+      "representation": "txt",
+      "sha256": "d2b2f7ab05ec0e6446442df622d8f257559a4339e92af41403bfad4ebcaa56ce"
+    },
+    {
+      "id": "R9334",
+      "title": "RFC 9334: Remote ATtestation procedureS (RATS) Architecture",
+      "issuer": "IETF",
+      "publication": "2023-01",
+      "status": "IETF stream; Informational; RATS (SEC); https://datatracker.ietf.org/doc/rfc9334/",
+      "sections": "Abstract; §§4, 8.1, 10",
+      "url": "https://www.rfc-editor.org/rfc/rfc9334.html#section-4",
+      "version": "RFC 9334",
+      "retrievedAt": "2026-12-12T01:24:55+00:00",
+      "representation": "txt",
+      "sha256": "b80d035fb64a00a637d4888d2855772412246230913231301727ef78d4b00540"
+    }
+  ]
+}

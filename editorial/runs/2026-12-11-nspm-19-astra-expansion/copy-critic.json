@@ -1,0 +1,18 @@
+{
+  "disposition": "accept",
+  "findings": [],
+  "summary": "The added fallback matches both supplied versions of the handoff and appropriately distinguishes finding no verified change from establishing that no change occurred. The article and prompt remain suitable unchanged within the copy-review remit.",
+  "role": "copy-critic",
+  "version": "2.2",
+  "agent": "codex:01a267e1-f710-7580-a0ce-937327ffe3fc",
+  "inputs": {
+    "candidateSha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b",
+    "evidenceSha256": "0a5f18122b4b294215d1c10a436c991741e3be01173fcb58667c35a45e502f93",
+    "claimMapSha256": "97c8aba3c871171a24ae99340a3b9a6960b875701cd7ad049b8e75c2b040d63d",
+    "handoffSha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76",
+    "authoredOutputSha256": "06514713660cfb6c6c09fc3a9563248601d9d7a839df6b9fba6c4b46017fb1ff",
+    "inputSha256": "b8f707ec75b439b0ecea6e3ba27c62c8078d8af02ceee54b9a3d6b636fe985fb",
+    "originalEvidencePacketSha256": "19c86a8f04084c7c78dc1d22e2da16a7b56d4e0dd094ae0f7ff787ae7f6a4f50"
+  },
+  "rawResultSha256": "654ee817b5fdd3dbedbb388a7045ac8a4a3122d2073d9c2c54a46b0fe355bb50"
+}

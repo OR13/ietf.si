@@ -1,0 +1,135 @@
+[
+  {
+    "claim": "The memorandum distinguishes identifying exposed systems from assessing their risks. Four RFCs illustrate the limits of hardware records, software documentation, attestation evidence and disclosure channels.",
+    "sourceIds": [
+      "M",
+      "R8348",
+      "R9472",
+      "R9334",
+      "R9116"
+    ],
+    "locators": [
+      "M §2(a)(i)–(ii), (vii), §5",
+      "R8348 §§1–2",
+      "R9472 §§1, 1.2",
+      "R9334 §§8.1, 10",
+      "R9116 §§2.5.3, 5.5"
+    ],
+    "type": "inference",
+    "limit": "The memorandum mandates none of these RFCs. The records establish neither agency adoption nor compliance with the memorandum."
+  },
+  {
+    "claim": "An internet-facing system overlooked during inventory creation can escape the assessment directed by §2(a)(ii), which expressly covers systems identified through §2(a)(i).",
+    "sourceIds": [
+      "M"
+    ],
+    "locators": [
+      "M §2(a)(i)–(ii), (ix)"
+    ],
+    "type": "inference",
+    "limit": "Agencies must maintain the inventory dynamically and report coverage gaps. Other assessment processes could still identify an omitted system. The memorandum supplies no evidence of actual omissions."
+  },
+  {
+    "claim": "Federal civilian agencies have 30 days from December 11, 2026, to establish the inventory and 90 days from that same date to comprehensively assess every system identified through it.",
+    "sourceIds": [
+      "M"
+    ],
+    "locators": [
+      "M §2(a)(i)–(ii), §7(a), §8(b)"
+    ],
+    "type": "fact",
+    "limit": "Military departments are excluded. Implementation is subject to applicable law and available appropriations. Automated discovery applies where appropriate, and use of super intelligence models and tools is qualified by authorization, appropriateness and effectiveness."
+  },
+  {
+    "claim": "Agencies must prioritize corrective work according to risk.",
+    "sourceIds": [
+      "M"
+    ],
+    "locators": [
+      "M §2(a)(ii)(A)–(C)"
+    ],
+    "type": "fact",
+    "limit": "The 90-day deadline covers assessment. Corrective work follows a risk-prioritized timeline, with documented controls where timely remediation is operationally infeasible and removal of unnecessary internet exposure."
+  },
+  {
+    "claim": "RFC 8348 models hardware identification, configuration and state on one server. Those records alone cannot establish which systems across an agency face the internet.",
+    "sourceIds": [
+      "R8348",
+      "M"
+    ],
+    "locators": [
+      "R8348 Abstract, §§1–2",
+      "M §2(a)(i), (ix)"
+    ],
+    "type": "inference",
+    "limit": "A broader inventory could combine hardware records with independent evidence of exposure. The single-server model cannot establish agency-wide coverage."
+  },
+  {
+    "claim": "RFC 9472 defines a model for locating software bills of materials and vulnerability information. The model itself grants no access to the underlying records.",
+    "sourceIds": [
+      "R9472"
+    ],
+    "locators": [
+      "R9472 Abstract, §§1, 1.2, 3, 6"
+    ],
+    "type": "fact",
+    "limit": "A software bill of materials describes components, versions and dependencies. The model leaves access arrangements open. A record’s location alone cannot establish that it describes the deployed system."
+  },
+  {
+    "claim": "RFC 9334 describes how a verifier evaluates evidence associated with a particular target environment and assesses freshness against a locally defined policy threshold.",
+    "sourceIds": [
+      "R9334"
+    ],
+    "locators": [
+      "R9334 Abstract, §§8.1, 10"
+    ],
+    "type": "fact",
+    "limit": "The architecture sets no universal expiry interval. A verifier may accept cached evidence under its policy, and the measured system may change immediately after evidence is generated."
+  },
+  {
+    "claim": "Fresh evidence about one measured system cannot by itself establish risk across a deployment.",
+    "sourceIds": [
+      "R9334",
+      "M"
+    ],
+    "locators": [
+      "R9334 §§8.1, 10",
+      "M §2(a)(ii), (vi)–(vii)"
+    ],
+    "type": "inference",
+    "limit": "The conclusion depends on the scope of the evidence. Agencies must consider operational context and mission impact when assessing high-impact systems. Freshness alone establishes neither."
+  },
+  {
+    "claim": "RFC 9116 requires a reporting contact in a conforming security.txt file. Researchers cannot infer permission to test from the file’s presence.",
+    "sourceIds": [
+      "R9116"
+    ],
+    "locators": [
+      "R9116 §§2.5.3, 2.5.7, 3.1, 5.5"
+    ],
+    "type": "fact",
+    "limit": "An explicit disclosure policy may address testing authorization. The file’s absence also does not establish whether testing is permitted. Its scope does not automatically extend to parent domains or subdomains."
+  },
+  {
+    "claim": "Section 5 directs the Attorney General and relevant agency heads to exercise enforcement discretion to limit regulatory consequences for good-faith voluntary reporting and facilitate lawful security research and good-faith vulnerability disclosure.",
+    "sourceIds": [
+      "M"
+    ],
+    "locators": [
+      "M §5(a)"
+    ],
+    "type": "fact",
+    "limit": "Discretion must conform to applicable law. Limiting regulatory consequences for voluntary reporting also depends on practicability and consistency with United States interests, including public health and safety."
+  },
+  {
+    "claim": "The memorandum guarantees no immunity and preserves applicable mandatory reporting obligations.",
+    "sourceIds": [
+      "M"
+    ],
+    "locators": [
+      "M §5(a)–(b), §8(c)"
+    ],
+    "type": "inference",
+    "limit": "Where authorized and appropriate, relevant agencies must establish or update conditional civil penalty relief policies within 60 days. Eligibility, prompt correction, verification and exclusions apply. The memorandum creates no enforceable right. Independent protections or subsequent agency policies may affect individual cases."
+  }
+]

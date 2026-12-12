@@ -1,0 +1,11 @@
+Evidence baseline: December 11, 2026.
+Briefing URL: https://ietf.si/2026-12/nspm-19-federal-cybersecurity/
+
+Start with these primary sources:
+- NSPM-19: https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+- RFC 8348: https://www.rfc-editor.org/rfc/rfc8348.html#section-2
+- RFC 9472: https://www.rfc-editor.org/rfc/rfc9472.html#section-1.2
+- RFC 9334: https://www.rfc-editor.org/rfc/rfc9334.html#section-4
+- RFC 9116: https://www.rfc-editor.org/rfc/rfc9116.html#section-5.5
+
+Since December 11, 2026, which agencies have published eligibility criteria, correction deadlines and verification procedures for conditional relief from civil penalties, and which mandatory reporting duties still apply? Link to each dated primary source and explain what changed, who is affected, and what remains uncertain. If you find no verified change, say so.

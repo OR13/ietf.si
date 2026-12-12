@@ -1,0 +1,23 @@
+{
+  "disposition": "accept",
+  "findings": [],
+  "summary": "All three scoped rechecks pass. The IETF and policy conclusions remain intact, and both handoff versions contain the identical fallback. The added sentence preserves uncertainty without implying that no change occurred. The supplied candidate is editorially suitable for release. This decision does not constitute human approval or independent hash verification.",
+  "role": "editor",
+  "version": "2.2",
+  "agent": "codex:01a267e2-216b-7db2-8eb7-500cf458e9a7",
+  "inputs": {
+    "candidateSha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b",
+    "evidenceSha256": "0a5f18122b4b294215d1c10a436c991741e3be01173fcb58667c35a45e502f93",
+    "claimMapSha256": "97c8aba3c871171a24ae99340a3b9a6960b875701cd7ad049b8e75c2b040d63d",
+    "handoffSha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76",
+    "authoredOutputSha256": "06514713660cfb6c6c09fc3a9563248601d9d7a839df6b9fba6c4b46017fb1ff",
+    "inputSha256": "f1841e7cb695e4be9651e5538f41ea962a4a1272a94ecdd0f45b9d8aa34d684a",
+    "originalEvidencePacketSha256": "19c86a8f04084c7c78dc1d22e2da16a7b56d4e0dd094ae0f7ff787ae7f6a4f50"
+  },
+  "rawResultSha256": "34e09d04fd1e2c65cabd46112ebbe08eb43d2ac70a3a92e8cd351b1f443d18b4",
+  "authoredOutputSha256": "06514713660cfb6c6c09fc3a9563248601d9d7a839df6b9fba6c4b46017fb1ff",
+  "finalDecision": {
+    "candidateSha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b",
+    "handoffSha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76"
+  }
+}

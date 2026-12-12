@@ -285,5 +285,45 @@
         "url": "https://docs.ollama.com/api/ps"
       }
     ]
+  },
+  {
+    "id": "gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "description": "Reasoning model used to write the expanded NSPM-19 briefing. Codex reported the model ID and reasoning effort; no immutable snapshot was exposed.",
+    "checkedAt": "2026-12-12",
+    "facts": {
+      "identifier": {
+        "value": "gpt-6.3-astra",
+        "sources": [
+          "spec"
+        ]
+      },
+      "context": {
+        "value": "1,050,000 tokens in the OpenAI API",
+        "sources": [
+          "spec"
+        ]
+      },
+      "cutoff": {
+        "value": "May 18, 2026",
+        "sources": [
+          "spec"
+        ]
+      },
+      "modalities": {
+        "value": "Text input and output; image and audio input in the OpenAI API.",
+        "sources": [
+          "spec"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "spec",
+        "title": "OpenAI API model documentation: GPT-6.3 Astra",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+      }
+    ]
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "disposition": "accept",
+  "findings": [],
+  "summary": "The added fallback appropriately allows a finding of no verified change without implying that no change occurred. The article and prompt remain suitable unchanged within the policy-review remit, based on the supplied materials and preceding source verification.",
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "codex:01a267e1-f6f8-7bb2-b21b-246da936eb13",
+  "inputs": {
+    "candidateSha256": "448803b0cc6dfa6e03d9fe1c682b887efb98cc85d45cda794396727a9d72e42b",
+    "evidenceSha256": "0a5f18122b4b294215d1c10a436c991741e3be01173fcb58667c35a45e502f93",
+    "claimMapSha256": "97c8aba3c871171a24ae99340a3b9a6960b875701cd7ad049b8e75c2b040d63d",
+    "handoffSha256": "da4b8b7fcb26317d697629d7f5abf45fa7f38b1ca9bf578024b2fd5ecde5aa76",
+    "authoredOutputSha256": "06514713660cfb6c6c09fc3a9563248601d9d7a839df6b9fba6c4b46017fb1ff",
+    "inputSha256": "c25640654189da83bf39c397934059e811a410aaf5603818c183bcf0a24a0946",
+    "originalEvidencePacketSha256": "19c86a8f04084c7c78dc1d22e2da16a7b56d4e0dd094ae0f7ff787ae7f6a4f50"
+  },
+  "rawResultSha256": "77b564115a1d6c22ce4d99e9f6bacde12c800d3cc26e13b6634fc12c2f2872be"
+}

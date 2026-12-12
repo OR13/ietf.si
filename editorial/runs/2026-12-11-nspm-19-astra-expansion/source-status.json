@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-12-12T01:31:46.037246+00:00",
+  "checks": {
+    "https://datatracker.ietf.org/api/v1/doc/document/rfc8348/": {
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc8348/",
+      "status": 200,
+      "sha256": "085f2e998ff0fef4ba3085fbfbd2adb68a7a1735e7d49d695c088bb93ea67d31",
+      "details": {
+        "name": "rfc8348",
+        "rfc": "8348",
+        "stream": "/api/v1/name/streamname/ietf/",
+        "std_level": "/api/v1/name/stdlevelname/ps/",
+        "group": "/api/v1/group/group/1638/",
+        "title": "A YANG Data Model for Hardware Management",
+        "states": [
+          "/api/v1/doc/state/177/"
+        ]
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/doc/document/rfc9472/": {
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc9472/",
+      "status": 200,
+      "sha256": "16137ae1f0965e5e60d11190629b98f9b3f7cc35c64fae73f76538c3febae35f",
+      "details": {
+        "name": "rfc9472",
+        "rfc": "9472",
+        "stream": "/api/v1/name/streamname/ietf/",
+        "std_level": "/api/v1/name/stdlevelname/ps/",
+        "group": "/api/v1/group/group/1714/",
+        "title": "A YANG Data Model for Reporting Software Bills of Materials (SBOMs) and Vulnerability Information",
+        "states": [
+          "/api/v1/doc/state/177/"
+        ]
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/doc/document/rfc9334/": {
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc9334/",
+      "status": 200,
+      "sha256": "dc29e13f30d70ba653068f3e73aca9b49447c3a791d0bc7c56e122b1fa5c3a3f",
+      "details": {
+        "name": "rfc9334",
+        "rfc": "9334",
+        "stream": "/api/v1/name/streamname/ietf/",
+        "std_level": "/api/v1/name/stdlevelname/inf/",
+        "group": "/api/v1/group/group/2231/",
+        "title": "Remote ATtestation procedureS (RATS) Architecture",
+        "states": [
+          "/api/v1/doc/state/3/",
+          "/api/v1/doc/state/150/",
+          "/api/v1/doc/state/177/"
+        ]
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/doc/document/rfc9116/": {
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc9116/",
+      "status": 200,
+      "sha256": "93de148b50f5818cd4e312433037c8a85fe5737bc625c2108b1738ac0bd0bb46",
+      "details": {
+        "name": "rfc9116",
+        "rfc": "9116",
+        "stream": "/api/v1/name/streamname/ietf/",
+        "std_level": "/api/v1/name/stdlevelname/inf/",
+        "group": "/api/v1/group/group/1260/",
+        "title": "A File Format to Aid in Security Vulnerability Disclosure",
+        "states": [
+          "/api/v1/doc/state/177/"
+        ]
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/group/group/?acronym=netmod": {
+      "url": "https://datatracker.ietf.org/api/v1/group/group/?acronym=netmod",
+      "status": 200,
+      "sha256": "6c903be2c7ea11e29c8f1cbd797e8473fa223d5cbb1f52a7d65b28b949c9e11d",
+      "details": {
+        "name": "Network Modeling",
+        "acronym": "netmod",
+        "parent": "/api/v1/group/group/1193/"
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/group/group/?acronym=opsawg": {
+      "url": "https://datatracker.ietf.org/api/v1/group/group/?acronym=opsawg",
+      "status": 200,
+      "sha256": "5271ee55a5917dc2de3a59a56b6a9b83f353293fc7f3c94afa9cb03aeed9e43d",
+      "details": {
+        "name": "Operations and Management Area Working Group",
+        "acronym": "opsawg",
+        "parent": "/api/v1/group/group/1193/"
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/group/group/?acronym=rats": {
+      "url": "https://datatracker.ietf.org/api/v1/group/group/?acronym=rats",
+      "status": 200,
+      "sha256": "ca9315445064f94754577bc4a1f14716198d834916beae5c29a3740ad2fb8457",
+      "details": {
+        "name": "Remote ATtestation ProcedureS",
+        "acronym": "rats",
+        "parent": "/api/v1/group/group/1260/"
+      }
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/": {
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "status": 200,
+      "sha256": "905a5d735bbcc61530eddf52dace07cd4f34a93f06fc47d2f011218b46071fca"
+    },
+    "https://ietf.si/2026-12/federal-api-access-after-sign-in/": {
+      "url": "https://ietf.si/2026-12/federal-api-access-after-sign-in/",
+      "status": 200,
+      "sha256": "484c25cdb0e3d591e87ca9577f2ec16c05340c262e52b94b590411d34de1d056"
+    },
+    "https://datatracker.ietf.org/api/v1/group/group/1193/": {
+      "url": "https://datatracker.ietf.org/api/v1/group/group/1193/",
+      "status": 200,
+      "sha256": "6780d8c117e0f9f587a5811cc8e3f839a0d415afe163a6949f5430ae1dfdf429",
+      "details": {
+        "name": "Operations and Management Area",
+        "acronym": "ops",
+        "parent": "/api/v1/group/group/2/"
+      }
+    },
+    "https://datatracker.ietf.org/api/v1/group/group/1260/": {
+      "url": "https://datatracker.ietf.org/api/v1/group/group/1260/",
+      "status": 200,
+      "sha256": "b2f7d1a23721d829fe752b098027b60cc8f3bd988981ddb5b40106f052102f16",
+      "details": {
+        "name": "Security Area",
+        "acronym": "sec",
+        "parent": "/api/v1/group/group/2/"
+      }
+    }
+  }
+}

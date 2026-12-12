@@ -3,7 +3,7 @@
     "area": "ietf-area:sec",
     "status": "published-rfc",
     "stream": "ietf",
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-12"
   },
   "rfc9942": {
     "area": "ietf-area:sec",
@@ -15,7 +15,7 @@
     "area": "ietf-area:sec",
     "status": "published-rfc",
     "stream": "ietf",
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-12"
   },
   "rfc10024": {
     "area": "ietf-area:sec",
@@ -68,5 +68,17 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2026-12-08"
+  },
+  "rfc8348": {
+    "area": "ietf-area:ops",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-12"
+  },
+  "rfc9472": {
+    "area": "ietf-area:ops",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-12"
   }
 }

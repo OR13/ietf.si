@@ -1,0 +1,1 @@
+{"disposition":"accept","findings":[],"summary":"The added fallback appropriately distinguishes finding no verified change from establishing that no change occurred. The supplied article and prompt remain suitable unchanged within the IETF review remit, based on the supplied claim map, source metadata and preceding review."}

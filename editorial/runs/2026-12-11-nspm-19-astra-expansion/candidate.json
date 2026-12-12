@@ -1,0 +1,118 @@
+{
+  "title": "What a federal inventory can tell agencies about cyber risk",
+  "summary": "The White House sets separate deadlines for finding internet-facing systems and assessing them. Four IETF records show where the evidence can fall short.",
+  "body": "RFC 8348 describes one server’s hardware. It cannot establish agency-wide internet exposure. RFC 9472 points to software bills of materials (component lists) and vulnerability information without itself granting access.\n\nUnder RFC 9334, a verifier evaluates evidence about the measured system and its freshness under local policy. Fresh evidence alone cannot establish deployment-wide risk.\n\nRFC 9116’s security.txt lists reporting contacts. Its presence grants no testing permission. The memorandum directs the Attorney General and relevant agency heads to use enforcement discretion consistent with law to facilitate lawful security research and good-faith vulnerability disclosure. Immunity is not guaranteed. Mandatory reporting duties remain.",
+  "analysis": {
+    "judgment": "Inventory gaps can leave systems out of the 90-day risk assessments. From December 11, 2026, NSPM-19 gives federal civilian agencies 30 days to establish a maintained inventory of internet-facing IT and operational technology systems and 90 days to assess each identified system. Risk determines corrective priorities.",
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "Inventory gaps can leave systems out of the 90-day risk assessments.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "From December 11, 2026, NSPM-19 gives federal civilian agencies 30 days to establish a maintained inventory of internet-facing IT and operational technology systems and 90 days to assess each identified system.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "Risk determines corrective priorities.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "RFC 8348 describes one server’s hardware. It cannot establish agency-wide internet exposure.",
+        "sources": [
+          2,
+          1
+        ]
+      },
+      {
+        "after": "RFC 9472 points to software bills of materials (component lists) and vulnerability information without itself granting access.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "Under RFC 9334, a verifier evaluates evidence about the measured system and its freshness under local policy.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "Fresh evidence alone cannot establish deployment-wide risk.",
+        "sources": [
+          4,
+          1
+        ]
+      },
+      {
+        "after": "RFC 9116’s security.txt lists reporting contacts. Its presence grants no testing permission.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "The memorandum directs the Attorney General and relevant agency heads to use enforcement discretion consistent with law to facilitate lawful security research and good-faith vulnerability disclosure.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Immunity is not guaranteed. Mandatory reporting duties remain.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-11",
+  "urlMonth": "2026-12",
+  "slug": "nspm-19-federal-cybersecurity",
+  "format": "briefing",
+  "generationModel": "OpenAI GPT-6.3 Astra",
+  "generatedAt": "2026-12-12T01:27:38Z",
+  "publishedAt": null,
+  "tags": [
+    "us:white-house"
+  ],
+  "sources": [
+    {
+      "title": "National Security Presidential Memorandum 19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "referenceDetails": "§§2, 5, 7–8"
+    },
+    {
+      "title": "RFC 8348: A YANG Data Model for Hardware Management",
+      "url": "https://www.rfc-editor.org/rfc/rfc8348.html#section-2",
+      "referenceDetails": "Abstract; §§1–2"
+    },
+    {
+      "title": "RFC 9472: A YANG Data Model for Reporting Software Bills of Materials (SBOMs) and Vulnerability Information",
+      "url": "https://www.rfc-editor.org/rfc/rfc9472.html#section-1.2",
+      "referenceDetails": "Abstract and §§1, 1.2, 1.3, 2–4, 6"
+    },
+    {
+      "title": "RFC 9334: Remote ATtestation procedureS (RATS) Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9334.html#section-4",
+      "referenceDetails": "Abstract; §§4, 8.1, 10"
+    },
+    {
+      "title": "RFC 9116: A File Format to Aid in Security Vulnerability Disclosure",
+      "url": "https://www.rfc-editor.org/rfc/rfc9116.html#section-5.5",
+      "referenceDetails": "Abstract and §§1.1, 2.5.3, 2.5.7, 3.1, 5.5"
+    }
+  ],
+  "generationRunId": "2026-12-11-nspm-19-astra-expansion",
+  "generationModelId": "gpt-6.3-astra",
+  "generationModelPrecision": "variant",
+  "generationReasoningEffort": "low",
+  "generationModelSnapshot": null,
+  "readerHandoff": "Evidence baseline: December 11, 2026.\nBriefing URL: https://ietf.si/2026-12/nspm-19-federal-cybersecurity/\n\nStart with these primary sources:\n- NSPM-19: https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/\n- RFC 8348: https://www.rfc-editor.org/rfc/rfc8348.html#section-2\n- RFC 9472: https://www.rfc-editor.org/rfc/rfc9472.html#section-1.2\n- RFC 9334: https://www.rfc-editor.org/rfc/rfc9334.html#section-4\n- RFC 9116: https://www.rfc-editor.org/rfc/rfc9116.html#section-5.5\n\nSince December 11, 2026, which agencies have published eligibility criteria, correction deadlines and verification procedures for conditional relief from civil penalties, and which mandatory reporting duties still apply? Link to each dated primary source and explain what changed, who is affected, and what remains uncertain. If you find no verified change, say so."
+}

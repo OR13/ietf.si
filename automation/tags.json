@@ -144,6 +144,30 @@
       "kind": "ietf-rfc",
       "url": "https://www.rfc-editor.org/info/rfc9449",
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "ietf-rfc:8348",
+      "label": "RFC 8348",
+      "name": "A YANG Data Model for Hardware Management",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc8348",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "ietf-rfc:9472",
+      "label": "RFC 9472",
+      "name": "A YANG Data Model for Reporting Software Bills of Materials (SBOMs) and Vulnerability Information",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9472",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "ietf-area:ops",
+      "label": "Operations and Management Area",
+      "name": "Operations and Management Area",
+      "kind": "ietf-area",
+      "url": "https://datatracker.ietf.org/group/ops/about/",
+      "checkedAt": "2026-12-12"
     }
   ]
 }
