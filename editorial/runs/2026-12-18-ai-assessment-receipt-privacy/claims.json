@@ -1,0 +1,32 @@
+[
+  {
+    "claim": "A receipt can support verification of inclusion of the shareable signed statement, not completion, accuracy, or approval of the underlying assessment.",
+    "type": "inference",
+    "source_id": "rfc9942",
+    "locator": "§§1, 5.2.1"
+  },
+  {
+    "claim": "Documented assessment and independent in-agency review are separate from technical proof of inclusion; reviewer comments go in documentation and to the person accepting risk.",
+    "type": "fact",
+    "source_id": "omb",
+    "locator": "Appendix §4(b)(ii)(F)–(G)"
+  },
+  {
+    "claim": "The IESG notice opened a second public comment period through January 7, 2027, on the CCF receipt draft.",
+    "type": "fact",
+    "source_id": "last-call",
+    "locator": "December 17 announcement and comment deadline"
+  },
+  {
+    "claim": "The CCF draft inclusion proof carries revealable evidence in cleartext so a recipient sees any metadata embedded there.",
+    "type": "fact",
+    "source_id": "ccf-08",
+    "locator": "§§2.2, 6"
+  },
+  {
+    "claim": "Review both proof and statement for disclosure, rather than treating the optional design as an OMB requirement.",
+    "type": "advice",
+    "source_id": "rfc9942",
+    "locator": "§6.2"
+  }
+]

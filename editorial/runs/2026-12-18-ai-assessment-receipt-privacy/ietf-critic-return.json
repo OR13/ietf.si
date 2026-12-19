@@ -1,0 +1,7 @@
+{
+  "disposition": "accept",
+  "findings": [
+    "The proof concerns the shareable signed statement, not completion, accuracy or approval; the IESG notice is a comment period, not approval."
+  ],
+  "summary": "Inclusion scope, receipt field visibility and IETF status match the checked sources."
+}

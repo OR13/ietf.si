@@ -1,0 +1,7 @@
+{
+  "disposition": "accept",
+  "findings": [
+    "Nonblocking style notes: OMB could be expanded and proof of inclusion could be glossed."
+  ],
+  "summary": "The revised reader-facing text and prompt distinguish statement from underlying assessment."
+}

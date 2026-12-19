@@ -1,0 +1,7 @@
+{
+  "disposition": "accept",
+  "findings": [
+    "The requirement is scoped to covered uses; reviewer comments stay in the documentation and go to the risk acceptor."
+  ],
+  "summary": "The optional design is separate from OMB minimum practices."
+}

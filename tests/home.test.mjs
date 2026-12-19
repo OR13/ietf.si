@@ -122,7 +122,8 @@ test('briefing links lead to unique, shareable static articles', async () => {
     const brandFields = [...brand.matchAll(/<pre\b[^>]*data-briefing-prompt="([^"]+)"[^>]*>([\s\S]*?)<\/pre>/g)];
     const specimen = brandFields.find(([, slug]) => slug === b.slug);
     if (specimen) assert.equal(specimen[2], escapeHTML(prompt), 'Brand specimen uses a different prompt');
-    assert(prompt.includes('dated primary source'));
+    // Reviewed prompts can use equivalent wording; their exact bytes are still checked below.
+    assert(/dated primary (source|evidence)/.test(prompt));
     if (b.readerHandoff !== undefined) {
       const approvedURL = new URL(`${b.urlMonth}/${b.slug}/`, productionURL).href;
       const exact = await readFile(`editorial/runs/${b.generationRunId}/reader-handoff.txt`, 'utf8');

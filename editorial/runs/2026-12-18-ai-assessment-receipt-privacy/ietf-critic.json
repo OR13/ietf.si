@@ -1,0 +1,18 @@
+{
+  "disposition": "accept",
+  "findings": [
+    "The proof concerns the shareable signed statement, not completion, accuracy or approval; the IESG notice is a comment period, not approval."
+  ],
+  "summary": "Inclusion scope, receipt field visibility and IETF status match the checked sources.",
+  "role": "ietf-critic",
+  "agent": "independent-ietf-critic",
+  "inputs": {
+    "candidateSha256": "2f64a710fa7d9561af35fcce7d9600f274692ba738386f71129644d44051dbc6",
+    "evidenceSha256": "4edd90a1911ca2686a57c69970ef738d85fb4e54e0ffc91003f770308b2140da",
+    "claimMapSha256": "720b0a81359750a076f18ecc73d9af9801f62cd7dfd3ae0ea31738fead9f2475",
+    "handoffSha256": "88e3bba3d17664dfbc34c6eb1ea66704e9a7655977acca018af170ed32e5f6d9",
+    "authoredOutputSha256": "fc4a6d0752a6fd1c29afff4a027245324e238acf80230392820321ac434d167d"
+  },
+  "rawResultSha256": "d854904622d881914940e04312625ab23b8e6134621b4c87ac9920b9f88adf08",
+  "criticCopySha256": "0d1464ffc6fc4a6ccffcd4de506779f753b27bb1d267106f3f685c2fbdc1be41"
+}

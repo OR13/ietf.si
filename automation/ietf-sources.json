@@ -86,5 +86,12 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2026-12-18"
+  },
+  "draft-ietf-scitt-receipts-ccf-profile-08": {
+    "area": "ietf-area:sec",
+    "status": "adopted-wg-draft",
+    "group": "scitt",
+    "stream": "ietf",
+    "checkedAt": "2026-12-18"
   }
 }

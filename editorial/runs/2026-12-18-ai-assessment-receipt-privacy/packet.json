@@ -1,0 +1,64 @@
+{
+  "question": "What do the current CCF receipt proposal and the federal high-impact AI assessment requirements establish about what can be independently checked and what information must be shared with whom?",
+  "audience": "Readers following IETF Internet standards and U.S. AI policy, not presumed to know either.",
+  "cutoff": "2026-12-18 America/Chicago",
+  "sources": [
+    {
+      "id": "last-call",
+      "title": "IESG Last Call: CCF Profile for COSE Receipts",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/BrSuiZatDmB7oWbPNSbZZ2tz6gQ/",
+      "date": "2026-12-17",
+      "status": "IETF Last Call notice",
+      "locator": "announcement and comment deadline",
+      "retrieved_utc": "2026-12-19",
+      "sha256": "3ebb2c0fc63fa38900bffbaf56e28a37eff18d0d61c026b362da8cec6e778321",
+      "passage_paraphrases": [
+        "The IESG is considering the SCITT working-group draft revision -08 for Proposed Standard. It solicits comments by January 7, 2027. The announcement is not an approval or publication."
+      ]
+    },
+    {
+      "id": "ccf-08",
+      "title": "CCF Profile for COSE Receipts, revision 08",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-scitt-receipts-ccf-profile-08",
+      "date": "2026-12-17",
+      "status": "IETF working-group draft in Last Call",
+      "locator": "§§1, 2.2 and 6",
+      "retrieved_utc": "2026-12-19",
+      "sha256": "2955a477ca6d9eeff45a2d7063804ab82330cbd2aaa1a58dc1cd5ac86cfc1c7e",
+      "passage_paraphrases": [
+        "Inclusion proofs attest inclusion of a particular entry at a state of the ledger; consistency proofs address continuity between ledger states.",
+        "An inclusion proof carries the revealable-evidence string itself rather than just its digest. Its application-specific format is open, and the verifier does not interpret it as a policy statement.",
+        "Every inclusion proof exposes this field in cleartext to its verifier, and it can disclose embedded ledger or operational metadata. The field serves a commit-then-reveal purpose; in section 2.2 the draft requires it to be unpredictable before reveal. Receipt producers must analyze what the fields expose."
+      ]
+    },
+    {
+      "id": "rfc9942",
+      "title": "RFC 9942: COSE Receipts",
+      "url": "https://www.rfc-editor.org/rfc/rfc9942.html",
+      "date": "2026-06",
+      "status": "IETF stream, Proposed Standard",
+      "locator": "§§1, 5.2.1, 6",
+      "retrieved_utc": "2026-12-19",
+      "sha256": "da8ed24ef2d757ece900decf34a003a7b02679a16f4c1f25670ea59435372da0",
+      "passage_paraphrases": [
+        "A receipt can prove a property of a verifiable data structure. An inclusion check uses the candidate entry bytes and the proof; successful verification also requires checking the signature.",
+        "Some proofs can disclose log size. Receipt producers must analyze privacy for mandatory profile fields."
+      ]
+    },
+    {
+      "id": "omb",
+      "title": "OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "date": "2025-04-03",
+      "status": "OMB memorandum",
+      "locator": "Appendix §§1(c), 4(a), 4(b)(ii)(B),(C),(F),(G)",
+      "retrieved_utc": "2026-12-19",
+      "sha256": "0aab0aa4eaeac969ed93894d3940c5dc9d0b7377048171b164a439e8b9e49813",
+      "passage_paraphrases": [
+        "National security systems are outside the memorandum's scope. Section 4(a) sets out determinations and waivers for high-impact AI.",
+        "For covered high-impact AI uses the minimum risk-management practices include a documented predeployment impact assessment. It covers the relevant data and potential privacy, civil rights and civil liberties impacts.",
+        "The assessment documents the results of review by someone inside the agency who did not develop the use case. Reviewer comments are included in the documentation and shared with the individual accepting risk. That individual's signature supports risk acceptance. Section 4(b)(ii) does not prescribe a receipt format."
+      ]
+    }
+  ]
+}

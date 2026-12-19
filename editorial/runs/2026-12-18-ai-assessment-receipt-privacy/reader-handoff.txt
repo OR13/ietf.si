@@ -1,0 +1,10 @@
+Evidence baseline: December 18, 2026.
+Briefing URL: https://ietf.si/2026-12/ai-assessment-receipt-privacy/
+
+Start with these primary sources:
+- IESG Last Call: CCF Profile for COSE Receipts: https://mailarchive.ietf.org/arch/msg/ietf-announce/BrSuiZatDmB7oWbPNSbZZ2tz6gQ/
+- CCF Profile for COSE Receipts, revision 08: https://datatracker.ietf.org/doc/html/draft-ietf-scitt-receipts-ccf-profile-08
+- RFC 9942: COSE Receipts: https://www.rfc-editor.org/rfc/rfc9942.html
+- OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust: https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf
+
+How could an outside reviewer verify that the shareable statement was logged without receiving the underlying assessment? Look for dated primary evidence since this baseline. Separate what the proof shows from the claims made in the statement, and say if you find no verified change.

@@ -1,0 +1,74 @@
+{
+  "title": "What a receipt can reveal about an AI assessment",
+  "summary": "Keeping sensitive AI assessment material out of a transparency log is only part of the job: an IETF draft shows what the receipt itself can reveal.",
+  "body": "For high-impact AI uses covered by its minimum practices, OMB requires a predeployment impact assessment. An independent reviewer inside the agency who did not develop the use case flags concerns or gaps. Any comments go in the assessment record and to the person accepting the risk.\n\nOn December 17, the IETF opened a second public comment period on the draft CCF receipt profile, through January 7, 2027. The proposed proof of inclusion carries a field called “revealable evidence” in plain text. Anyone who receives the proof can read any metadata placed there. Review both the statement and the proof before sharing them.",
+  "analysis": {
+    "judgment": "An agency could log a shareable signed statement about an AI assessment while keeping sensitive material in its authorized review process. The receipt would show that the statement was logged, not that the assessment was completed, accurate or approved. OMB does not require this design.",
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "An agency could log a shareable signed statement about an AI assessment while keeping sensitive material in its authorized review process. The receipt would show that the statement was logged, not that the assessment was completed, accurate or approved. OMB does not require this design.",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "after": "For high-impact AI uses covered by its minimum practices, OMB requires a predeployment impact assessment. An independent reviewer inside the agency who did not develop the use case flags concerns or gaps. Any comments go in the assessment record and to the person accepting the risk.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "On December 17, the IETF opened a second public comment period on the draft CCF receipt profile, through January 7, 2027.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": " of inclusion carries a field called “revealable evidence” in plain text. Anyone who receives the proof can read any metadata placed there.",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-18",
+  "urlMonth": "2026-12",
+  "slug": "ai-assessment-receipt-privacy",
+  "format": "briefing",
+  "generationModel": "OpenAI Dot",
+  "generatedAt": "2026-12-19T02:27:58Z",
+  "publishedAt": null,
+  "tags": [
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "title": "IESG Last Call: CCF Profile for COSE Receipts",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/BrSuiZatDmB7oWbPNSbZZ2tz6gQ/",
+      "referenceDetails": "announcement and comment deadline"
+    },
+    {
+      "title": "CCF Profile for COSE Receipts, revision 08",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-scitt-receipts-ccf-profile-08",
+      "referenceDetails": "§§1, 2.2 and 6"
+    },
+    {
+      "title": "RFC 9942: COSE Receipts",
+      "url": "https://www.rfc-editor.org/rfc/rfc9942.html",
+      "referenceDetails": "§§1, 5.2.1, 6"
+    },
+    {
+      "title": "OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "referenceDetails": "Appendix §§1(c), 4(a), 4(b)(ii)(B),(C),(F),(G)"
+    }
+  ],
+  "readerHandoff": "Evidence baseline: December 18, 2026.\nBriefing URL: https://ietf.si/2026-12/ai-assessment-receipt-privacy/\n\nStart with these primary sources:\n- IESG Last Call: CCF Profile for COSE Receipts: https://mailarchive.ietf.org/arch/msg/ietf-announce/BrSuiZatDmB7oWbPNSbZZ2tz6gQ/\n- CCF Profile for COSE Receipts, revision 08: https://datatracker.ietf.org/doc/html/draft-ietf-scitt-receipts-ccf-profile-08\n- RFC 9942: COSE Receipts: https://www.rfc-editor.org/rfc/rfc9942.html\n- OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust: https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf\n\nHow could an outside reviewer verify that the shareable statement was logged without receiving the underlying assessment? Look for dated primary evidence since this baseline. Separate what the proof shows from the claims made in the statement, and say if you find no verified change.",
+  "generationRunId": "2026-12-18-ai-assessment-receipt-privacy",
+  "generationModelId": "openai-dot",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null
+}

@@ -347,5 +347,14 @@
         "url": "https://ollama.com/library/glm-5.4"
       }
     ]
+  },
+  {
+    "id": "openai-dot",
+    "name": "Dot",
+    "provider": "OpenAI",
+    "description": "The OpenAI Dot authored this briefing. The underlying model variant, snapshot, and reasoning effort were not exposed in the authoring session.",
+    "checkedAt": "2026-12-18",
+    "facts": {},
+    "sources": []
   }
 ]
