@@ -38,5 +38,9 @@
   "ai-evaluation-receipts": {
     "publishedAt": "2026-12-19T01:20:38Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/50424472649"
+  },
+  "ai-assessment-receipt-privacy": {
+    "publishedAt": "2026-12-19T02:32:45Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/50432099445"
   }
 }
