@@ -61,3 +61,37 @@ The first automated collection run needs no model credentials. It will not incur
 ## Post-quantum policy context
 
 The source inventory includes a dedicated Federal Register PQC search, GovInfo’s published executive order, NIST research and publication pages, NSA migration guidance, the joint ONCD/NSA/CISA statement, CISA product categories and GSA acquisition context, alongside OMB and TLS/JOSE feeds. The refresh skill’s [source guide](../skills/ops/ietf-si-ops-refresh/references/us-pqc-sources.md) distinguishes authority, affected systems and recent announcements. Search results are bounded discovery; the runtime still collects only and does not parse, review or publish policy conclusions.
+
+## Ollama publishing rehearsal (local only)
+
+Run from an isolated worktree:
+
+```sh
+python3 scripts/rehearse-ollama.py .state/robots-exclusion-rehearsal
+npm ci
+npm test
+npm run release:prepare
+```
+
+Use the current Ollama GLM and Kimi cloud models and a separately installed
+`qwen4:latest` on the local Ollama server. The rehearsal sends only a fixed
+public RFC evidence packet to the configured cloud endpoint; it never sends
+repository contents, secrets, or unreleased research. It checks the included
+Ollama balance, bounds the request count, and does not retry with a different
+model. Record the local tag digest separately when evaluating the result;
+a cloud model name is not an immutable snapshot.
+
+The rehearsal drafts three briefs on one source packet and rotates the
+reviewer model. Every reviewer also receives a deliberately false control and a subtler overstatement.
+Invalid drafts, failed matching-model calls, and missed controls quarantine.
+A passing result is only eligible for preview. The ignored run directory
+contains the source packet, exact candidates, their reviews and SHA-256
+digests. Reported balances may lag and are not a measured charge.
+
+The standard release command packages the checked-out site separately from
+those candidates. No unpublished article is copied into the existing Pages
+workflow. This test is not the full three-critic editorial process. Keep
+scheduled collection and live promotion settings unchanged. Before
+activating a publisher, bind full independent review and the owner's
+approval to the exact artifact hash, keep publish credentials out of the
+model runner, and test live verification and rollback independently.
