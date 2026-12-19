@@ -34,5 +34,9 @@
   "nspm-19-federal-cybersecurity": {
     "publishedAt": "2026-12-12T01:34:29Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/48913641855"
+  },
+  "ai-evaluation-receipts": {
+    "publishedAt": "2026-12-19T01:20:38Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/50424472649"
   }
 }
