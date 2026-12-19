@@ -1,0 +1,134 @@
+{
+  "runId": "2026-12-18-rmf-evaluation-receipts",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "recorded-briefing-update",
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.1",
+      "agent": "draft-author",
+      "modelId": "glm-5.4",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Ahu OpenCode ACP selected pilotcloud/glm-5.4 for initial output; OpenAI Dot revised the candidate after quarantine. Raw initial output retained."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.1",
+      "agent": "independent-ietf-critic",
+      "modelId": "openai-variant-not-exposed",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Separate OpenAI critic session; model variant not exposed. Independently verified primary records and read the exact Markdown and final handoff; the site object is a deterministic presentation conversion. Report normalized by coordinator."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "independent-policy-critic",
+      "modelId": "openai-variant-not-exposed",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Separate OpenAI critic session; model variant not exposed. Independently verified primary records and read the exact Markdown and final handoff; the site object is a deterministic presentation conversion. Report normalized by coordinator."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.1",
+      "agent": "independent-copy-critic",
+      "modelId": "openai-variant-not-exposed",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Separate OpenAI critic session; model variant not exposed. Independently verified primary records and read the exact Markdown and final handoff; the site object is a deterministic presentation conversion. Report normalized by coordinator."
+    },
+    {
+      "role": "editor",
+      "version": "2.1",
+      "agent": "release-editor",
+      "modelId": "openai-variant-not-exposed",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Separate independent editor compared the exact rendered candidate and handoff with the checked sources and accepted reviews; model variant not exposed. The editor's results were normalized by the coordinator. The failed Ahu editor attempts remain separate."
+    }
+  ],
+  "finalDecision": {
+    "candidateSha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6",
+    "handoffSha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb"
+  },
+  "artifacts": {
+    "evidence": {
+      "path": "packet.json",
+      "sha256": "5dd4d70aadb46a83bd63ee7a69f4dc80aacff3762e15cac8414323e81e311cb5"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "ed2523c9233164d0df4a5a02d23290a3bc0bdcb4bdaec0b1340a4cc88169e1cc"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb"
+    },
+    "finalCandidate": {
+      "path": "candidate.json",
+      "sha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb"
+    },
+    "authoredOutput": {
+      "path": "authored-output.json",
+      "sha256": "c40435a23184f56e0d4b61b225c09d0ccae69e77a6bcb419e5a156d622f5b343"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "fa532e3fe659a8a6e93befb75d816473ebffdc43c4b54dba29dcd3006baf8371"
+    },
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "e3f976a173c62d2953209e00645f2350811ee14d5d79be30ac45d0078b8e53eb"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "9b7594721c10ecad7e43c1ebc3f31a0b05b174fa89fb4d1f4beac61b2a83ac1c"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "3b1dd340e9510270553a38b610d8e8cf6647fb0d06e4b11716c7254f2dd51189"
+      }
+    ],
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "c9cdddea43f56b8475217c1c60277daee5a93387b8e24ce9c3d5c1a76d7cb667"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "49afff0d871e6f0d7cd19441dc63bf77e5025cf2725fa3dbe2fe45b01be3963d"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "bf1834511c04793a2f6e68be8bc3cff4d02849c69c434d54480e09f37ee04c05"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-result.json",
+      "sha256": "afaa1962d3c27cd3d734195bdd1eb95ec5eb0f5d27d5eb901693b87344ee5223"
+    },
+    "reviewedCopy": {
+      "path": "reviewed-copy.md",
+      "sha256": "51e22a3c87f789f30b87385168b295a433baed4a2888734d81e883cdf76e0d50"
+    }
+  },
+  "publicationApproval": {
+    "scope": "publish-exact-reviewed-briefing",
+    "candidateSha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6",
+    "handoffSha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb",
+    "approvedAt": "2026-12-19T01:19:16Z",
+    "authority": "site owner"
+  }
+}

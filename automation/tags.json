@@ -18,6 +18,14 @@
       "checkedAt": "2026-12-07"
     },
     {
+      "id": "ietf-rfc:9943",
+      "label": "RFC 9943",
+      "name": "An Architecture for Trustworthy and Transparent Digital Supply Chains",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9943",
+      "checkedAt": "2026-12-18"
+    },
+    {
       "id": "ietf-rfc:9334",
       "label": "RFC 9334",
       "name": "Remote ATtestation procedureS (RATS) Architecture",

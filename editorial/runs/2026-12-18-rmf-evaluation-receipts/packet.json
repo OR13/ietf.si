@@ -1,0 +1,35 @@
+{
+  "cutoff": "2026-12-18",
+  "audience": "Readers working with U.S. AI guidance or Internet standards, especially teams sharing evaluations across organizations.",
+  "question": "How do the December NIST draft's recommendations for documenting evaluations relate to what an IETF transparency receipt verifies, if at all?",
+  "sources": [
+    {
+      "id": "nist-rmf",
+      "version": "NIST SP 2400-101 initial public draft, 2026-12-09",
+      "status": "Draft update for comment through 2027-02-08; intended as a voluntary, flexible resource, not a new obligation.",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+      "sha256": "021f6c17e6752c523c7b940e940b20b55e779e7895501e9f3e4acffab33a614a",
+      "retrieved": "2026-12-18",
+      "passages": {
+        "Notes for Reviewers": "NIST requests public comments by February 8, 2027. The updated framework is intended as a voluntary and flexible resource.",
+        "MEASURE 2.1": "Record test sets, metrics, and details about the tools used in testing, evaluation, verification and validation (TEVV).",
+        "MEASURE 2.3": "Use conditions similar to deployment for measuring performance or assurance criteria.",
+        "MEASURE 2.13": "Evaluate the efficacy of the measurement approach and metrics as alternatives emerge."
+      }
+    },
+    {
+      "id": "rfc9943",
+      "version": "RFC 9943, June 2026, IETF Standards Track",
+      "status": "Published RFC, Proposed Standard.",
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.html",
+      "sha256": "204aea020731e1306e8ffe0aaae5c9559a7a8edf24bd089ae79d6a6d6c7676f1",
+      "retrieved": "2026-12-18",
+      "passages": {
+        "4": "A receipt demonstrates inclusion of a signed statement in the transparency service’s verifiable data structure.",
+        "7.1": "A relying party must trust the verification key or certificate and associated identity of at least one receipt issuer; it may also re-verify the statement issuer and apply its own validation policies.",
+        "9.2": "An issuer can produce a false statement; registration does not establish its accuracy.",
+        "9.3": "An issuer can submit only some of its statements, or none at all."
+      }
+    }
+  ]
+}

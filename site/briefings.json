@@ -1,5 +1,62 @@
 [
   {
+    "title": "What an AI evaluation receipt can prove",
+    "summary": "An initial NIST draft asks teams to document how they test. An IETF standard can help a recipient verify that a signed report was registered.",
+    "body": "NIST’s December 9 draft recommends recording test sets, metrics and tools (MEASURE 2.1) and testing under conditions similar to deployment (MEASURE 2.3). The update is voluntary guidance in draft, open for comment through February 8, 2027.\n\nTeams could register a signed evaluation report using RFC 9943. The verifier needs a trusted receipt issuer. Even a valid receipt does not show whether the vendor omitted a failed run (§9.3) or whether the report's claims are accurate (§9.2).",
+    "analysis": {
+      "judgment": "If a vendor says a model passed an evaluation, ask for the model version, test set, tools and metrics. A transparency receipt is evidence that the signed report was registered, not that the test was sound or the result true.",
+      "citations": [
+        {
+          "field": "judgment",
+          "after": "A transparency receipt is evidence that the signed report was registered, not that the test was sound or the result true.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "NIST’s December 9 draft recommends recording test sets, metrics and tools (MEASURE 2.1) and testing under conditions similar to deployment (MEASURE 2.3). The update is voluntary guidance in draft, open for comment through February 8, 2027.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "Teams could register a signed evaluation report using RFC 9943. The verifier needs a trusted receipt issuer. Even a valid receipt does not show whether the vendor omitted a failed run (§9.3) or whether the report's claims are accurate (§9.2).",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    "asOf": "2026-12-18",
+    "urlMonth": "2026-12",
+    "slug": "ai-evaluation-receipts",
+    "format": "briefing",
+    "generationModel": "Ollama GLM 5.4 (initial draft), revised with OpenAI Dot",
+    "generatedAt": "2026-12-19T01:07:06Z",
+    "publishedAt": null,
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 2400-101: SI Risk Management Framework 2.0, initial public draft",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+        "referenceDetails": "Notes for Reviewers; MEASURE 2.1 and 2.3"
+      },
+      {
+        "title": "RFC 9943: An Architecture for Trustworthy and Transparent Digital Supply Chains",
+        "url": "https://www.rfc-editor.org/rfc/rfc9943.html",
+        "referenceDetails": "§§2.1, 4, 7.1, 9.2–9.3"
+      }
+    ],
+    "generationRunId": "2026-12-18-rmf-evaluation-receipts",
+    "generationModelId": "glm-5.4",
+    "generationModelPrecision": "variant",
+    "generationReasoningEffort": null,
+    "generationModelSnapshot": null,
+    "readerHandoff": "Evidence baseline: December 18, 2026.\nBriefing URL: https://ietf.si/2026-12/ai-evaluation-receipts/\n\nStart with these primary sources:\n- NIST SP 2400-101 initial public draft: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf\n- RFC 9943: https://www.rfc-editor.org/rfc/rfc9943.html\n\nWhat would let two labs establish that they tested the same model under comparable conditions? Look for dated primary evidence published since this baseline and explain which parts an inclusion receipt can and cannot establish. Link to each dated primary source and say if you find no verified change."
+  },
+  {
     "title": "What a federal inventory can tell agencies about cyber risk",
     "summary": "The White House sets separate deadlines for finding internet-facing systems and assessing them. Four IETF records show where the evidence can fall short.",
     "body": "RFC 8348 describes one server’s hardware. It cannot establish agency-wide internet exposure. RFC 9472 points to software bills of materials (component lists) and vulnerability information without itself granting access.\n\nUnder RFC 9334, a verifier evaluates evidence about the measured system and its freshness under local policy. Fresh evidence alone cannot establish deployment-wide risk.\n\nRFC 9116’s security.txt lists reporting contacts. Its presence grants no testing permission. The memorandum directs the Attorney General and relevant agency heads to use enforcement discretion consistent with law to facilitate lawful security research and good-faith vulnerability disclosure. Immunity is not guaranteed. Mandatory reporting duties remain.",

@@ -1,0 +1,50 @@
+{
+  "headline": "What an AI evaluation receipt can prove",
+  "deck": "An initial NIST draft asks teams to document how they test. An IETF standard can help a recipient verify that a signed report was registered.",
+  "judgment": "If a vendor says a model passed an evaluation, ask for the model version, test set, tools and metrics. A transparency receipt is evidence that the signed report was registered, not that the test was sound or the result true.",
+  "paragraph1": "NIST’s December 9 draft recommends recording test sets, metrics and tools (MEASURE 2.1) and testing under conditions similar to deployment (MEASURE 2.3). The update is voluntary guidance in draft, open for comment through February 8, 2027.",
+  "paragraph2": "Teams could register a signed evaluation report using RFC 9943. The verifier needs a trusted receipt issuer. Even a valid receipt does not show whether the vendor omitted a failed run (§9.3) or whether the report's claims are accurate (§9.2).",
+  "claims": [
+    {
+      "type": "advice",
+      "claim": "Ask for model version, test set, tools and metrics",
+      "sources": [
+        "nist-rmf:MEASURE 2.1",
+        "nist-rmf:MEASURE 2.3"
+      ]
+    },
+    {
+      "type": "fact",
+      "claim": "Initial December 9 draft is intended to be voluntary; comments through February 8, 2027",
+      "sources": [
+        "nist-rmf:Notes for Reviewers"
+      ]
+    },
+    {
+      "type": "fact",
+      "claim": "Record test sets, metrics and tools and evaluate under deployment-like conditions",
+      "sources": [
+        "nist-rmf:MEASURE 2.1",
+        "nist-rmf:MEASURE 2.3"
+      ]
+    },
+    {
+      "type": "inference",
+      "claim": "Teams could register a signed AI evaluation report using RFC 9943",
+      "sources": [
+        "rfc9943:2.1",
+        "rfc9943:4"
+      ]
+    },
+    {
+      "type": "fact",
+      "claim": "A relying party trusts a receipt issuer; registration does not establish accuracy or completeness",
+      "sources": [
+        "rfc9943:7.1",
+        "rfc9943:9.2",
+        "rfc9943:9.3"
+      ]
+    }
+  ],
+  "provenance": "Normalized from the frozen OpenAI Dot revision; original GLM 5.4 output retained separately."
+}

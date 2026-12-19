@@ -1,0 +1,16 @@
+{
+  "role": "policy-critic",
+  "agent": "independent-policy-critic",
+  "disposition": "accept",
+  "findings": [],
+  "summary": "Independently verified NIST initial draft pp. 1 and 32 and the release and webinar for date, intended voluntary nature, comment window, and MEASURE 2.1 and 2.3. Independently checked RFC 9943 §§1, 7.1. Accepts exact preview and handoff; scope and baseline accurate, no edits. Confirmed the mechanical dated-primary-source handoff wording at the updated digest.",
+  "inputs": {
+    "candidateSha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6",
+    "evidenceSha256": "5dd4d70aadb46a83bd63ee7a69f4dc80aacff3762e15cac8414323e81e311cb5",
+    "claimMapSha256": "ed2523c9233164d0df4a5a02d23290a3bc0bdcb4bdaec0b1340a4cc88169e1cc",
+    "handoffSha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb",
+    "authoredOutputSha256": "c40435a23184f56e0d4b61b225c09d0ccae69e77a6bcb419e5a156d622f5b343"
+  },
+  "rawResultSha256": "9b7594721c10ecad7e43c1ebc3f31a0b05b174fa89fb4d1f4beac61b2a83ac1c",
+  "reviewedCopySha256": "51e22a3c87f789f30b87385168b295a433baed4a2888734d81e883cdf76e0d50"
+}

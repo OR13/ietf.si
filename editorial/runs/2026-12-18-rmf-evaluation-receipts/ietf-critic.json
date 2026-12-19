@@ -1,0 +1,16 @@
+{
+  "role": "ietf-critic",
+  "agent": "independent-ietf-critic",
+  "disposition": "accept",
+  "findings": [],
+  "summary": "Independently verified RFC Editor RFC 9943 §§2/2.1, 4, 7.1, 9.2–9.3 and NIST draft and release. Registration, issuer trust, lack of completeness and truth, and hypothetical applicability are properly distinguished. Accepts exact preview and handoff; optional trust wording and applicability locator, no edits. Confirmed the mechanical dated-primary-source handoff wording at the updated digest.",
+  "inputs": {
+    "candidateSha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6",
+    "evidenceSha256": "5dd4d70aadb46a83bd63ee7a69f4dc80aacff3762e15cac8414323e81e311cb5",
+    "claimMapSha256": "ed2523c9233164d0df4a5a02d23290a3bc0bdcb4bdaec0b1340a4cc88169e1cc",
+    "handoffSha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb",
+    "authoredOutputSha256": "c40435a23184f56e0d4b61b225c09d0ccae69e77a6bcb419e5a156d622f5b343"
+  },
+  "rawResultSha256": "e3f976a173c62d2953209e00645f2350811ee14d5d79be30ac45d0078b8e53eb",
+  "reviewedCopySha256": "51e22a3c87f789f30b87385168b295a433baed4a2888734d81e883cdf76e0d50"
+}

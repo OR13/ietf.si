@@ -1,0 +1,8 @@
+Evidence baseline: December 18, 2026.
+Briefing URL: https://ietf.si/2026-12/ai-evaluation-receipts/
+
+Start with these primary sources:
+- NIST SP 2400-101 initial public draft: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf
+- RFC 9943: https://www.rfc-editor.org/rfc/rfc9943.html
+
+What would let two labs establish that they tested the same model under comparable conditions? Look for dated primary evidence published since this baseline and explain which parts an inclusion receipt can and cannot establish. Link to each dated primary source and say if you find no verified change.

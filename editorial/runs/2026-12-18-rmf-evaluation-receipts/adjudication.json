@@ -1,0 +1,12 @@
+{
+  "disposition": "accept",
+  "findings": [],
+  "summary": "The exact candidate and reader handoff match the reviewed copy and three accepted reports. The revision removes the unsupported absence and intent claims; it distinguishes voluntary NIST draft guidance, hypothetical use of RFC 9943, inclusion, accuracy, and completeness. Optional wording changes are nonblocking. Ready for separate human approval. The added dated-primary-source wording is mechanical and changes no claim.",
+  "agent": "release-editor",
+  "finalDecision": {
+    "candidateSha256": "9d9c994258bbb83e3f692271c0118207b07d0022f3806a9c9466e8be6ce324a6",
+    "handoffSha256": "7770e4f69ff079143611849d9d66759d50e85e777f07f6db9f2ff93af0557ffb"
+  },
+  "authoredOutputSha256": "c40435a23184f56e0d4b61b225c09d0ccae69e77a6bcb419e5a156d622f5b343",
+  "rawResultSha256": "afaa1962d3c27cd3d734195bdd1eb95ec5eb0f5d27d5eb901693b87344ee5223"
+}

@@ -325,5 +325,27 @@
         "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
       }
     ]
+  },
+  {
+    "id": "glm-5.4",
+    "name": "GLM 5.4",
+    "provider": "Z.ai",
+    "description": "Used for the initial article draft through Ollama Cloud in OpenCode ACP. OpenAI Dot revised the article. The run did not expose an immutable model snapshot or verify reasoning effort.",
+    "checkedAt": "2026-12-18",
+    "facts": {
+      "identifier": {
+        "value": "glm-5.4",
+        "sources": [
+          "ollama"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "ollama",
+        "title": "Ollama model card for GLM 5.4",
+        "url": "https://ollama.com/library/glm-5.4"
+      }
+    ]
   }
 ]
