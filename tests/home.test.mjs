@@ -44,6 +44,14 @@ test('public browser modules resolve and raw research stays outside deployment',
     for (const item of await readdir(dir, { withFileTypes: true })) {
       const path = `${dir}/${item.name}`;
       if (item.isDirectory()) { await walk(path); continue; }
+      if (path === 'dist/release.json') {
+        assert.match(process.env.SITE_SOURCE_COMMIT || '', /^[a-f0-9]{40}$/);
+        const { version } = JSON.parse(await readFile('package.json', 'utf8'));
+        assert.deepEqual(JSON.parse(await readFile(path, 'utf8')), {
+          version, sourceCommit: process.env.SITE_SOURCE_COMMIT
+        });
+        continue;
+      }
       assert(!/\.(md|json|geojson|yaml)$/.test(path), `Repository data leaked: ${path}`);
       assert(!/prepare-|globe-sources\.html/.test(path), `Internal file leaked: ${path}`);
       if (!path.endsWith('.mjs')) continue;

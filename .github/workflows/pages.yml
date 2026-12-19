@@ -26,6 +26,7 @@ jobs:
       - run: npm test
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
+          SITE_SOURCE_COMMIT: ${{ github.sha }}
       - name: Upload site only
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4

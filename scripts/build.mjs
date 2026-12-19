@@ -9,6 +9,10 @@ import { faviconLinks, imageObject, pageMetadata } from './lib/page-metadata.mjs
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
 const config = JSON.parse(await readFile('site/config.json', 'utf8'));
+const sourceCommit = process.env.SITE_SOURCE_COMMIT;
+if (sourceCommit !== undefined && !/^[0-9a-f]{40}$/.test(sourceCommit)) {
+  throw new Error('SITE_SOURCE_COMMIT must be a full lowercase Git commit SHA.');
+}
 const url = new URL(process.env.SITE_URL || config.url);
 if (url.protocol !== 'https:' || url.search || url.hash || url.username || url.password) {
   throw new Error('SITE_URL must be an absolute HTTPS URL without credentials, query, or fragment.');
@@ -179,6 +183,10 @@ for (const model of models) {
   await writeFile(`dist/models/${model.id}/index.html`, page);
 }
 await writeFile('dist/.nojekyll', '');
+if (sourceCommit) {
+  const { version } = JSON.parse(await readFile('package.json', 'utf8'));
+  await writeFile('dist/release.json', JSON.stringify({ version, sourceCommit }) + '\n');
+}
 await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}sitemap.xml\n`);
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[base, ...articleURLs, ...modelURLs].map(page => `<url><loc>${escape(page)}</loc></url>`).join('')}</urlset>\n`);
 // Pages serves this document with a 404 status. Do not canonicalize missing URLs to home.

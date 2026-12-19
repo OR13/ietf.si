@@ -19,6 +19,15 @@ The remote is `OR13/ietf.si` and the default branch is `main`. The custom domain
 
 PRs validate without deploying. Pushes to `main` build and deploy. Pages permissions are scoped to the deployment job; only `dist/` is uploaded. No personal access token is required for this workflow. See [GitHub's custom workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
+## Verify a website release
+
+After Pages succeeds, fetch [the live release record](https://ietf.si/release.json)
+and match its version and full source commit to the deployed workflow. Also
+check the public sitemap and the intended briefing pages. The release record
+identifies the site build; it does not approve or publish a draft. Reader
+skills and research archives prepared by `npm run release:prepare` remain
+local previews, outside the Pages upload.
+
 ## Optional custom domain: ietf.si
 
 Configure the domain only if you control it. Follow [GitHub's current custom-domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), including domain verification and the apex DNS records specified there. Do not point an apex CNAME at a repository path.
