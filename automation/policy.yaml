@@ -39,3 +39,26 @@ editorial:
   currentWindowDays: 14
   olderSources: only-if-operative-and-needed
   sourceBudgetScope: per-brief-context-and-citations
+
+# Agent-driven briefing routine. Separate from the collector settings above,
+# which stay collect-only with automatic promotion disabled.
+briefingRoutine:
+  enabled: true
+  authorizedBy: repository owner
+  authorizedOn: 2026-12-20
+  runner: local Claude desktop scheduled task `ietf-si-daily-briefing`
+  schedule: daily, about 08:14 local time, only while the app is open
+  procedure: skills/ops/ietf-si-ops-briefing
+  modelSelection: least recently used of the pool, one model for all five roles
+  modelPool:
+    - claude-fable-5-2
+    - gpt-6.3-astra
+    - ollama-glm-5.3-cloud
+    - ollama-local-qwen4-35b-a3b
+  publication: unattended push to main
+  publishGate:
+    - five separate role agents ran and their outputs are retained
+    - final editor decision is accept
+    - npm test passes
+  humanApprovalBeforePublish: false
+  completedRuns: none as of 2026-12-20
