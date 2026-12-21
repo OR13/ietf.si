@@ -42,5 +42,9 @@
   "ai-assessment-receipt-privacy": {
     "publishedAt": "2026-12-19T02:32:45Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/50432099445"
+  },
+  "oauth-identity-chaining-across-organizations": {
+    "publishedAt": "2026-12-21T14:38:35Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/50824205638"
   }
 }
