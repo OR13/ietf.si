@@ -1,0 +1,135 @@
+{
+  "checkedAt": "2026-12-21",
+  "fetches": [
+    {
+      "httpStatus": 200,
+      "file": "rfc10092.html",
+      "bytes": 134017,
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10092.html",
+      "sha256": "38c260e6f13f680e4dbf2bf4e148b14dc11c90623f58d40e4d356cfd85b6444d"
+    },
+    {
+      "httpStatus": 200,
+      "file": "rfc10092.txt",
+      "bytes": 54786,
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10092.txt",
+      "sha256": "045a7219c65b33f3548241ff670d5cd8f9d161e175a0973085402b944ed894a5"
+    },
+    {
+      "httpStatus": 200,
+      "file": "rfc10092-dt.json",
+      "bytes": 1520,
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc10092/?format=json",
+      "sha256": "7863bd8fe5039c4c95166f77e80871bb4837d7947a51964085de4dae817853da"
+    },
+    {
+      "httpStatus": 200,
+      "file": "rfc10092-info.json",
+      "bytes": 1554,
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10092.json",
+      "sha256": "f9dce9a371d830dc8ee2ec0dcea62601a28a81e1ab13a29163935d4e9f1f1de8"
+    },
+    {
+      "httpStatus": 200,
+      "file": "idchain-history.html",
+      "bytes": 179127,
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-chaining/history/",
+      "sha256": "4d1e3d4966c15714103492528b46687df8e7e430704dbb1eb22845fa380d5f8c"
+    },
+    {
+      "httpStatus": 200,
+      "file": "actor-00.txt",
+      "bytes": 176603,
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.txt",
+      "sha256": "47a51abbeea6835980299866fd0fbd43f74f6b32e395025031595c5f361ecf04"
+    },
+    {
+      "httpStatus": 200,
+      "file": "actor-history.html",
+      "bytes": 30478,
+      "retrievedAt": "2026-12-21T14:16:13Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/history/",
+      "sha256": "e09bd2843c19bc3b17c8f69e5dcbf882ed8d277e2a67ba8ce44e9056755d0920"
+    },
+    {
+      "httpStatus": 200,
+      "file": "rfc8693.txt",
+      "bytes": 63031,
+      "retrievedAt": "2026-12-21T14:16:13Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "sha256": "358d658014738bf4dc56c8aae2094ce716ede23b6d5a80488a7dc8e8d72da609"
+    },
+    {
+      "httpStatus": 200,
+      "file": "nccoe-summary.html",
+      "bytes": 101833,
+      "retrievedAt": "2026-12-21T14:16:13Z",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "sha256": "7746df476d0f6fbc46fe74e48082c5600f26255c30fbc8b33270873cab01b301"
+    },
+    {
+      "httpStatus": 200,
+      "file": "nccoe-home.html",
+      "bytes": 32878,
+      "retrievedAt": "2026-12-21T14:16:13Z",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/",
+      "sha256": "fcb3d8fc306354c11fb630861a8721b434d171a60227925afe56e94a67fabce0"
+    },
+    {
+      "httpStatus": 200,
+      "file": "actor-dt.html",
+      "bytes": 220301,
+      "retrievedAt": "2026-12-21T14:16:47Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
+      "sha256": "c95ec2bf0ba4a69d1962a6df1007182c374772c109aeb88f1297920c8cc4a043"
+    },
+    {
+      "httpStatus": 200,
+      "file": "oauth-group.json",
+      "bytes": 1282,
+      "retrievedAt": "2026-12-21T14:16:48Z",
+      "url": "https://datatracker.ietf.org/api/v1/group/group/1748/?format=json",
+      "sha256": "be58108e7a16e1e821bd98d8b012b0ff0e7f76d7cd08954642f9abcfe19f933d"
+    },
+    {
+      "httpStatus": 200,
+      "file": "actor-00.html",
+      "bytes": 368283,
+      "retrievedAt": "2026-12-21T14:17:56Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.html",
+      "sha256": "56c0ee5b50688d530e54be719f36dfb915ce3ae4131ba8d18f5c26e1ea76adbb"
+    }
+  ],
+  "documentStatus": [
+    {
+      "id": "rfc10092",
+      "stream": "ietf",
+      "status": "Proposed Standard (published RFC)",
+      "group": "oauth",
+      "area": "ietf-area:sec",
+      "basis": "RFC Editor JSON metadata (pub_status PROPOSED STANDARD, December 2026, no updates/obsoletions); Datatracker rfc10092 std_level ps, stream ietf, group 1748 (oauth, parent group 1260 = sec); Datatracker history 2026-12-16 'RFC Published'"
+    },
+    {
+      "id": "draft-ietf-oauth-actor-profile-00",
+      "stream": "ietf",
+      "status": "adopted WG draft (WG state 'WG Document'), work in progress",
+      "group": "oauth",
+      "area": "ietf-area:sec",
+      "basis": "Datatracker document page WG state 'WG Document'; history 2026-12-18 'WG -00 approved' (OAuth chair), replaces draft-mcguinness-oauth-actor-profile"
+    },
+    {
+      "id": "nccoe-summary",
+      "status": "nonbinding NIST NCCoE summary of public comments; no displayed date; site metadata 2026-09-29; last-modified 2026-10-21; no draft project description on hub as of 2026-12-21",
+      "basis": "retained page and hub bytes; HTTP last-modified header"
+    }
+  ],
+  "failures": [
+    "Policy critic: www.nccoe.nist.gov project page returned HTTP 403 (bot challenge); a newer notice there cannot be excluded."
+  ]
+}

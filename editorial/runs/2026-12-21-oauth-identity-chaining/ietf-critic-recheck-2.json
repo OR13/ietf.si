@@ -1,0 +1,16 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "disposition": "accept",
+  "candidateSha256Checked": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8",
+  "summary": "Computed sha256 of final-candidate-2.json: 34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8, matching the value in editor-return-2.json. evidence-final.json (2186797c...), claims-final.json (4d7a7913...) and reader-handoff.txt (f20a9821...) are unchanged from the first recheck. I read editor-return-2.json and no other critic's report. Checks used the primary-source copies fetched earlier in this session on 2026-12-21; nothing was re-fetched. Citations: all eleven 'after' anchors are verbatim substrings of the judgment or body, and every index resolves within the three remaining sources (RFC 10092; NCCoE summary; draft-ietf-oauth-actor-profile-00). 'Adopted': supported by the cited draft itself. Its name is draft-ietf-oauth-..., its header names the Web Authorization Protocol working group, and its Document History entry for -00 reads 'Initial working group version, adopted from draft-mcguinness-oauth-actor-profile-02 with no technical changes'; that text is present in the HTML rendering at the cited URL. This is the author's statement inside the draft, not the decision record, but it is accurate: I verified separately that the chairs declared adoption on the OAuth list on 2026-12-18 and that Datatracker shows WG state 'WG Document'. 'Dated 18 December': the cited HTML shows 'Published: 18 December 2026' and the text rendering carries '18 December 2026' in its header; the wording claims the document's date and nothing about a decision date. 'Would standardize' rests on the header's 'Intended Status: Standards Track' and stays conditional; 'unfinished' on the Internet-Draft work-in-progress boilerplate and the 21 June 2027 expiry. The section 3.6.1 sentence is unchanged and still matches the draft. RFC 10092 status now rests on source 1 alone: the RFC header gives IETF stream, Standards Track and December 2026, and RFC Editor metadata gives Proposed Standard, which the referenceDetails state. 'The nonbinding summary predates the RFC' now cites the NCCoE page and the RFC; the RFC's own December 2026 date supplies the later bound, so the Datatracker entry is not needed. Title, deck and judgment are unchanged. Body is 150 words. No material standards error and no implication of endorsement, implementation or deployment.",
+  "findings": [],
+  "agent": "fable-ietf-critic-2026-12-21",
+  "inputs": {
+    "candidateSha256": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8",
+    "evidenceSha256": "2186797c7adeb024fd7c4de67f6f92d844ccb429e0f5478d5cff5ad58d3e1d3e",
+    "claimMapSha256": "4d7a7913662d2051dff1e58f1aaca6280ab21bb16ebf4f9d960773774a38bd00",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  },
+  "rawResultSha256": "5fabdd65a20b506553057185c7f8945a0e3621c4943cfd09753ab53562178fed"
+}

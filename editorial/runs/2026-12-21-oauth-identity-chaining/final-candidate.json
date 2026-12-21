@@ -1,0 +1,123 @@
+{
+  "title": "A new OAuth standard hands identity between organizations and leaves the audit trail to them",
+  "summary": "RFC 10092 defines how one organization's systems vouch for a person to another's. Comments a NIST center gathered earlier describe the traceable chain some wanted.",
+  "body": "RFC 10092, an IETF Proposed Standard published December 2026, lets an application in one organization ask its own authorization server for a signed statement (a JWT authorization grant) and present it to a second organization's server for an access token. The second server validates it against a prearranged trust relationship. Either server may add, change or remove claims; the RFC leaves the format of transcribed claims undefined.\n\nCommenters summarized by NIST's National Cybersecurity Center of Excellence feared accountability gaps if agents' actions could not be traced across organizations to whoever is responsible. The nonbinding summary predates the RFC; it says commenters cited OAuth identity chaining and calls preserving delegation and audit evidence an open challenge. An unfinished, adopted OAuth working group draft posted 18 December would standardize how tokens name an agent acting for a person. It keeps a chain's earlier actors for audit, not access decisions, without independent verification.",
+  "analysis": {
+    "judgment": "RFC 10092 standardizes the handoff of a person's identity and authorization between organizations, not the audit trail. What the receiving organization learns still rests on a trust relationship and claim meanings the two sides arrange themselves, so the standard alone does not supply the traceability that commenters to a NIST center asked for.",
+    "citations": [
+      {
+        "after": "What the receiving organization learns still rests on a trust relationship and claim meanings the two sides arrange themselves",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "the traceability that commenters to a NIST center asked for",
+        "sources": [
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "RFC 10092, an IETF Proposed Standard published December 2026",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "after": "present it to a second organization's server for an access token",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "a prearranged trust relationship",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "the RFC leaves the format of transcribed claims undefined",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "could not be traced across organizations to whoever is responsible",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "The nonbinding summary predates the RFC",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "after": "calls preserving delegation and audit evidence an open challenge",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "An unfinished, adopted OAuth working group draft posted 18 December would standardize how tokens name an agent acting for a person",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "after": "for audit, not access decisions, without independent verification",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-21",
+  "urlMonth": "2026-12",
+  "slug": "oauth-identity-chaining-across-organizations",
+  "format": "briefing",
+  "generationModel": "Claude Fable 5.2",
+  "generatedAt": "2026-12-21T14:20:22Z",
+  "publishedAt": null,
+  "tags": [
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "RFC 10092: OAuth Identity and Authorization Chaining Across Domains",
+      "url": "https://www.rfc-editor.org/rfc/rfc10092.html",
+      "referenceDetails": "Abstract; sections 1, 2.1 (steps 3 and 5; original token out of scope), 2.4.2, 2.5 (claims transcription), 5.4, 6; RFC Editor metadata for stream and status (IETF stream, Proposed Standard, December 2026)"
+    },
+    {
+      "title": "Summary of Comments on the Concept Paper — NCCoE Agentic SI Identity and Authorization Project",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "referenceDetails": "Introductory statement of purpose and next step; Technical Considerations for Identity and Authorization, 'Delegation and Accountability' (delegation across hops and organizational boundaries; accountability gaps); Relevant Standards note on non-endorsement and entries 'Delegation and Chaining' and 'Cross-domain trust'; the page displays no date (site metadata gives 2026-09-29 for the project hub; server last-modified 2026-10-21)"
+    },
+    {
+      "title": "Datatracker history: draft-ietf-oauth-identity-chaining",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-chaining/history/",
+      "referenceDetails": "Entry dated 2026-12-16 recording publication of revision 17 as RFC 10092"
+    },
+    {
+      "title": "OAuth Actor Profile for Delegation, draft-ietf-oauth-actor-profile-00",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.html",
+      "referenceDetails": "Abstract; sections 1, 1.1, 3.6, 3.6.1; Document History entry for -00 (initial working group version); Internet-Draft boilerplate (work in progress, dated 18 December 2026, expires 21 June 2027)"
+    },
+    {
+      "title": "Datatracker history: draft-ietf-oauth-actor-profile",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/history/",
+      "referenceDetails": "Entries dated 2026-12-18 (new version available; 'WG -00 approved'; replaces draft-mcguinness-oauth-actor-profile); document page WG state 'WG Document'"
+    }
+  ],
+  "generationRunId": "2026-12-21-oauth-identity-chaining",
+  "generationModelId": "claude-fable-5-2",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null
+}

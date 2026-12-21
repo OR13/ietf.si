@@ -1,0 +1,169 @@
+{
+  "assignment": {
+    "question": "What do the December 2026 IETF OAuth records and NIST's National Cybersecurity Center of Excellence (NCCoE) comment summary on agent identity and authorization establish, together, about carrying a person's identity and authorization from one organization's systems to another's?",
+    "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+    "evidenceCutoff": "2026-12-21",
+    "window": "Current window 2026-12-07 to 2026-12-21; an older source is included only where it is operative and needed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RFC 10092: OAuth Identity and Authorization Chaining Across Domains",
+      "issuer": "IETF (Web Authorization Protocol (OAuth) Working Group)",
+      "version": "RFC 10092, December 2026 (from draft-ietf-oauth-identity-chaining-17)",
+      "url": "https://www.rfc-editor.org/rfc/rfc10092.html",
+      "publication": "2026-12",
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "status": "IETF stream; Proposed Standard (Standards Track); no updates or obsoletions per RFC Editor metadata; checked 2026-12-21",
+      "locator": "Abstract; §§1, 2, 2.1, 2.5, 5.3, 5.4, 5.5, 6",
+      "excerpts": [
+        "Abstract: 'A JSON Web Token (JWT) authorization grant, obtained through an intra-domain OAuth 2.0 Token Exchange, facilitates the cross-domain acquisition of an access token.' Chaining across multiple domains repeats the same protocol at each trust-domain boundary.",
+        "§1: protected resources 'need to know on whose behalf the request was originally initiated (i.e., the user), what authorization was granted, and, optionally, which other resource servers were called prior to making an authorization decision.'",
+        "§2.1 steps 3 and 5: issuing the grant 'requires a trust relationship between the authorization servers in trust domain A and trust domain B', typically an exchange of keys; domain B validates the grant by trusting domain A's keys 'and its authority to issue authorization grants'. §2.1: how the client obtained its original token is out of scope. §2.4.2: domain B MUST deny the request if it cannot identify the subject, and MAY deny it by policy (e.g., no established trust relationship).",
+        "§2.5 Claims transcription: either authorization server 'can add, change, or remove claims' — e.g., mapping 'johndoe@a.example' to 'doe.john@b.example', removing claims for data minimization, or downscoping. 'The representation of transcribed claims and their format is not defined in this specification.' Both sides must 'agree on the semantics' and access controls must be consistent.",
+        "§5.3: domain A's server 'can' verify the client is authorized to present the subject token, reducing the risk that a stolen token is used to move into domain B; 'Such authorization policy might not be present in all deployments' but is recommended where supported.",
+        "§5.4: domain B 'SHOULD NOT issue refresh tokens' to the client from domain A, because that would let the client keep obtaining access 'even if the initial session in trust domain A has finished (e.g., the user has logged out or access has been revoked).'",
+        "§5.5: the grant 'is a bearer token'; mitigations include short lifetimes, single use and client authentication; 'Implementations must evaluate this risk and deploy appropriate mitigations based on their threat model.'",
+        "§6: excessive user data in tokens may cause 'unintended privacy consequences'; 'Inconsistent user privacy practices can result from varying interpretations and implementations of the protocol across authorization servers in different trust domains.'"
+      ],
+      "representation": "html",
+      "sha256": "38c260e6f13f680e4dbf2bf4e148b14dc11c90623f58d40e4d356cfd85b6444d",
+      "bytesPath": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/rfc10092.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "045a7219c65b33f3548241ff670d5cd8f9d161e175a0973085402b944ed894a5",
+          "path": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/rfc10092.txt"
+        },
+        {
+          "representation": "RFC Editor JSON metadata",
+          "sha256": "f9dce9a371d830dc8ee2ec0dcea62601a28a81e1ab13a29163935d4e9f1f1de8",
+          "path": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/rfc10092-info.json"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Datatracker history: draft-ietf-oauth-identity-chaining",
+      "issuer": "IETF Datatracker",
+      "version": "History page as retrieved 2026-12-21",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-chaining/history/",
+      "publication": "rolling record",
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "status": "Records the draft becoming RFC 10092; checked 2026-12-21",
+      "locator": "Entry dated 2026-12-16",
+      "excerpts": [
+        "2026-12-16, rev 17, (System): 'Updated while publishing rfc10092 (changed state to RFC ... changed IESG state to RFC Published)'."
+      ],
+      "representation": "html",
+      "sha256": "4d1e3d4966c15714103492528b46687df8e7e430704dbb1eb22845fa380d5f8c",
+      "bytesPath": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/idchain-history.html"
+    },
+    {
+      "id": "S3",
+      "title": "OAuth Actor Profile for Delegation, draft-ietf-oauth-actor-profile-00",
+      "issuer": "IETF OAuth Working Group (Internet-Draft; author K. McGuinness)",
+      "version": "draft-ietf-oauth-actor-profile-00, 18 December 2026",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.html",
+      "publication": "2026-12-18",
+      "retrievedAt": "2026-12-21T14:16:12Z",
+      "status": "IETF stream; WG state 'WG Document' (adopted OAuth WG draft); Internet-Draft, work in progress, not an RFC; intended status Standards Track; expires 21 June 2027; checked 2026-12-21",
+      "locator": "Abstract; §§1, 1.1, 3.6, 3.6.1",
+      "excerpts": [
+        "Abstract: defines 'a common representation of delegated actors' in OAuth JWT assertion grants, JWT access tokens and Transaction Tokens, profiling the act claim from OAuth 2.0 Token Exchange, 'so that issuers and resource servers in different trust domains interpret delegated actors consistently.'",
+        "§1: recipients need to distinguish 'the subject whose authorization is exercised, the actor exercising it, and the OAuth client'; example of Alice authorizing an AI travel assistant, where 'Each trust domain issues a new token under its own policy'.",
+        "§1.1: Identity Chaining 'propagates subject identity across domains and can be combined with this profile's actor representation.'",
+        "§3.6: a recipient 'MUST NOT infer delegation from client_id, azp, or other client identity alone.'",
+        "§3.6.1: inner actors are 'prior-actor context: kept for audit and downstream use, and, as Section 4.1 of [RFC8693] specifies, informational only'; 'No AS, TTS, or RS uses them in an access-control decision'; an inner act object 'is endorsed only by the carrier token's signature, not by independent verification at each prior hop'; the server 'MUST NOT treat preserved prior-actor context as independently authenticated.'"
+      ],
+      "representation": "text",
+      "sha256": "47a51abbeea6835980299866fd0fbd43f74f6b32e395025031595c5f361ecf04",
+      "bytesPath": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/actor-00.txt",
+      "limits": "Primary retained bytes are the .txt rendering of revision -00; the HTML rendering at the cited URL is also retained.",
+      "additionalBytes": [
+        {
+          "representation": "html",
+          "sha256": "56c0ee5b50688d530e54be719f36dfb915ce3ae4131ba8d18f5c26e1ea76adbb",
+          "path": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/actor-00.html"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Datatracker history: draft-ietf-oauth-actor-profile",
+      "issuer": "IETF Datatracker",
+      "version": "History page as retrieved 2026-12-21",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/history/",
+      "publication": "rolling record",
+      "retrievedAt": "2026-12-21T14:16:13Z",
+      "status": "Adoption record; checked 2026-12-21",
+      "locator": "Entries dated 2026-12-18",
+      "excerpts": [
+        "2026-12-18: 'WG -00 approved' by Rifaat Shekh-Yusef (OAuth WG chair); 'This document now replaces draft-mcguinness-oauth-actor-profile'. Datatracker document page shows WG state 'WG Document' and stream IETF."
+      ],
+      "representation": "html",
+      "sha256": "e09bd2843c19bc3b17c8f69e5dcbf882ed8d277e2a67ba8ce44e9056755d0920",
+      "bytesPath": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/actor-history.html",
+      "additionalBytes": [
+        {
+          "representation": "Datatracker document page html",
+          "sha256": "c95ec2bf0ba4a69d1962a6df1007182c374772c109aeb88f1297920c8cc4a043",
+          "path": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/actor-dt.html"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Summary of Comments on the Concept Paper — NCCoE Agentic SI Identity and Authorization Project",
+      "issuer": "NIST National Cybersecurity Center of Excellence (NCCoE)",
+      "version": "Web page; the page displays no date. Site-level JSON-LD metadata (url: project hub) gives datePublished 2026-09-29; server last-modified 2026-10-21 (HTTP header observed at retrieval and by the policy critic; not part of the retained bytes)",
+      "url": "https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html",
+      "publication": "no displayed date; site metadata 2026-09-29; last-modified 2026-10-21",
+      "retrievedAt": "2026-12-21T14:16:13Z",
+      "status": "Nonbinding summary of public comments on a February 2026 concept paper; informs a future NCCoE project; NCCoE states it intends to release a draft project description; no draft project description located on the project hub as of 2026-12-21",
+      "locator": "Introduction; Technical Considerations for Identity and Authorization > 'Delegation and Accountability'; Relevant Standards > 'Delegation and Chaining', 'Cross-domain trust', OAuth Working Group entry",
+      "excerpts": [
+        "Over 600 responses were received; the summary 'is intended to aid in building consensus' and will 'inform the development of a future NCCoE project'.",
+        "Commenters said agents 'require mechanisms that preserve authorization context across service boundaries and through delegation chains'; 'Several submissions noted that authorization decisions become increasingly difficult to evaluate as rights are delegated across multiple hops ... and across organizational boundaries'; concern about 'accountability gaps if downstream actions cannot be reliably connected back through the call chain to the responsible human or institution.'",
+        "Cross-domain trust: 'Cross-domain agent workflows will likely need to combine multiple protocols ... These may include OAuth identity chaining, WIMSE workload identity, W3C Verifiable Credentials, transaction tokens, and OpenID trust/event mechanisms.'",
+        "Delegation and Chaining: OAuth identity chaining, actor-chain drafts and related work 'point toward explicit, scoped delegation rather than inherited user entitlements. The open challenge is how to preserve who delegated authority, to which agent or workload, for what purpose, under what constraints, across which downstream agents or tools, and with what revocation and audit evidence.'",
+        "Page carries an AI-use disclaimer: edited with assistance of Gemini; authors state they reviewed and verified content."
+      ],
+      "representation": "html",
+      "sha256": "7746df476d0f6fbc46fe74e48082c5600f26255c30fbc8b33270873cab01b301",
+      "bytesPath": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/nccoe-summary.html",
+      "additionalBytes": [
+        {
+          "representation": "project hub html",
+          "sha256": "fcb3d8fc306354c11fb630861a8721b434d171a60227925afe56e94a67fabce0",
+          "path": ".state/candidates/2026-12-21-oauth-identity-chaining/sources/nccoe-home.html"
+        }
+      ]
+    }
+  ],
+  "evidenceLimits": [
+    "S5 predates the current window (no displayed date; site metadata 2026-09-29; last-modified 2026-10-21); it is included because it is the operative NIST record naming OAuth identity chaining for cross-domain agent workflows. It summarizes commenters' views; it is not a NIST requirement, recommendation to agencies, or adoption of any protocol.",
+    "S5 refers to OAuth identity chaining before RFC publication; it does not reference RFC 10092 by number.",
+    "No record located showing any federal agency requiring, procuring or deploying RFC 10092 or the actor profile.",
+    "S3 is revision -00 of an adopted working group draft; its text can change and it is not an IETF consensus standard.",
+    "RFC 10092 leaves out of scope how the client obtained its original token and leaves the format of transcribed claims undefined (§§2.1, 2.5)."
+  ],
+  "articleFields": {
+    "headline": "",
+    "deck": "",
+    "judgment": "",
+    "paragraph1": "",
+    "paragraph2": "",
+    "citations": [],
+    "claims": []
+  },
+  "limits": {
+    "bodyMaxWords": 150,
+    "maxSources": 5,
+    "bodyParagraphs": "one or two body paragraphs",
+    "manualTagsAllowed": [
+      "us:nist"
+    ]
+  },
+  "revisionNote": "Final evidence: corrections from the critic round (POL-1, COPY-5, IETF-1) to S5 date/locator and the S3 §3.6.1 excerpt; sources and URLs unchanged."
+}

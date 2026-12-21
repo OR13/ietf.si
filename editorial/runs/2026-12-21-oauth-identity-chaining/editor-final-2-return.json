@@ -1,0 +1,27 @@
+{
+  "role": "editor",
+  "version": "2.2",
+  "disposition": "accept",
+  "summary": "Final, binding editorial decision: accept, for the exact pair final-candidate-2.json (sha256 34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8) and reader-handoff.txt (sha256 f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d). I recomputed both hashes on disk before deciding. Correction of record: my one-line reply after writing editor-return-2.json stated a different candidate hash (f7cddf06...), which was wrong; it was written before the computed value was read. The value inside editor-return-2.json was computed from the file and is correct, and it is the value all three critics independently confirmed. This decision supersedes the earlier binding decision on final-candidate.json, which the build refused. All three critics rechecked this revision and returned accept with no findings. The revision cites three packet sources (RFC 10092, the NCCoE summary, draft-ietf-oauth-actor-profile-00); the coordinator reports the repository build passes with it, which I did not run myself. Read together once more: the headline and judgment say the RFC standardizes the handoff and not the audit trail; the deck places the NIST-gathered comments before the RFC; the body states the summary's own link to OAuth identity chaining, marks the adopted draft as unfinished and dates it from its own header; the handoff carries the briefing URL and asks for dated, primary-sourced developments since the evidence date. Nothing implies IETF or U.S. government endorsement, deployment or a compliance route. Recorded limitations, neither a condition of acceptance: (1) POL-R1 persists, claims-final.json mainLimit still says 'from September 2026' although the page is undated; it is in the review record only and should be corrected at the next claim-map edit; (2) 'predates the RFC' rests on hub metadata (2026-09-29) and a server last-modified header (2026-10-21) not in the retained page bytes, disclosed in the source note; both precede December 2026. The claim map's C1, C6 and C9 still cite the Datatracker histories, which remain packet record but are no longer article sources. Publication is a separate action.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "findings": 0
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "findings": 0
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "findings": 0
+    }
+  ],
+  "finalDecision": {
+    "candidateSha256": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  }
+}

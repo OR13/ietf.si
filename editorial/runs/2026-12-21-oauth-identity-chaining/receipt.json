@@ -1,0 +1,231 @@
+{
+  "runId": "2026-12-21-oauth-identity-chaining",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/oauth-identity-chaining-across-organizations",
+  "generatedAt": "2026-12-21T14:20:22Z",
+  "coordinator": {
+    "model": "claude-opus-5-5",
+    "note": "Scheduled task ietf-si-daily-briefing; assembled evidence, moved artifacts between roles, applied the editor's claim-map and packet corrections mechanically, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "fable-author-2026-12-21",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork) launched by the coordinator with the Agent tool model parameter 'fable'; a separate availability-check agent on the same setting self-reported model ID claude-fable-5-2. Reasoning effort was not set or exposed; no immutable snapshot exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "fable-ietf-critic-2026-12-21",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork) launched by the coordinator with the Agent tool model parameter 'fable'; a separate availability-check agent on the same setting self-reported model ID claude-fable-5-2. Reasoning effort was not set or exposed; no immutable snapshot exposed."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "fable-policy-critic-2026-12-21",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork) launched by the coordinator with the Agent tool model parameter 'fable'; a separate availability-check agent on the same setting self-reported model ID claude-fable-5-2. Reasoning effort was not set or exposed; no immutable snapshot exposed."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.2",
+      "agent": "fable-copy-critic-2026-12-21",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork) launched by the coordinator with the Agent tool model parameter 'fable'; a separate availability-check agent on the same setting self-reported model ID claude-fable-5-2. Reasoning effort was not set or exposed; no immutable snapshot exposed."
+    },
+    {
+      "role": "editor",
+      "version": "2.2",
+      "agent": "fable-editor-2026-12-21",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork) launched by the coordinator with the Agent tool model parameter 'fable'; a separate availability-check agent on the same setting self-reported model ID claude-fable-5-2. Reasoning effort was not set or exposed; no immutable snapshot exposed."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "7114f38d1551447073ef812915430e2860a60100dc4191a00bf94c20265731a0"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "51b3ca1e74f943a96f75862c1acd3bb2588e1be489185a71ec8b2cac702eff2e"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "af498b3bdc9c88e4a86c0b9cb7ab6c57e43658170bc33c4ca3b13e1a9605643f"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "4d80d21e8fefcaef230ad883428bf2cc797289acee4ff623a7d292c354151385"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "e48bfe7d571eb3f955b2fe9b694fd4e3a9923fcc91b1b92107e6cc9cf1c48c7c"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "9d504279507e569e8a65c8534ca5bcbe725568fe84adbad009c057df989d90c4"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "784a3f803510f14320104eb4563e09b1f8fbc2778a41733e16054e6a8fcf7664"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "59e8ca2f225cf22a09b80894c2d2dbf78f86b8b6a52e07784b08e38329546e76"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "07f52ada413f6a06b06e04a5690b742aece0d7dafcaf27a4223f9a5968dafca1"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "6d6528132a8a0c7dbf5c37ac90bbb9d39deca98dd8500fe93ec1e77ae5195863"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "446fc684877baaf266e2d0738e135b945308502f200b57189bc22eb7ff5e992e"
+    },
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "2c8cd7ac3cc6bfd716b54296066cba49eb955ac4ffb24c6744d969b67dee4ba4"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "43585f76c2f59b93b0e9fd1123fc8548413e04da067707cb331bd96f919b98ed"
+    },
+    "finalEvidence": {
+      "path": "evidence-final.json",
+      "sha256": "2186797c7adeb024fd7c4de67f6f92d844ccb429e0f5478d5cff5ad58d3e1d3e"
+    },
+    "finalClaimMap": {
+      "path": "claims-final.json",
+      "sha256": "4d7a7913662d2051dff1e58f1aaca6280ab21bb16ebf4f9d960773774a38bd00"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck-2.json",
+        "sha256": "5b3ce42e61259752addcfff9b4d04790cde5533068c4787851f5b299fc3f5e7b"
+      },
+      {
+        "path": "policy-critic-recheck-2.json",
+        "sha256": "6ad5c2bcfdaea77ba54f43f00877064f0a72e5029a7e6f06bb55d06b582ce2c0"
+      },
+      {
+        "path": "copy-critic-recheck-2.json",
+        "sha256": "93467aed005f6bb1aca6103a18afff83674d98156c73e756119a1643f9d4e817"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-2-return.json",
+        "sha256": "5fabdd65a20b506553057185c7f8945a0e3621c4943cfd09753ab53562178fed"
+      },
+      {
+        "path": "policy-critic-recheck-2-return.json",
+        "sha256": "cdb578104bb16d2cd430ec23dd28b03052752100c34b989e7680c2571b6fa97c"
+      },
+      {
+        "path": "copy-critic-recheck-2-return.json",
+        "sha256": "4851b8be4c9b3f170af2fefdcde2f896473619ffee387764048fb9109338534f"
+      }
+    ],
+    "finalCandidate": {
+      "path": "final-candidate-2.json",
+      "sha256": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "7db3dc027ca349479ff9f8628dbe1de549a52a88468a254c505dbc65ab5ddbda"
+    },
+    "supersededCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32"
+    },
+    "supersededRechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "54decfac5f7b8d27f26bfd10207a0583484254e8479fd52781d615ad782859cf"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "052660763a88930c54995167e609c3a8f210b87adb454cbb586c22a3e1ae3c61"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "dc72e0cc0c2d62d500942d18ca60bb4c1078ecd4953b89485844f383da6f21ca"
+      }
+    ],
+    "supersededRawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "caad433b3cab6b8cb6d8f92a67ca6346e7f43f6e7f186fdbe783cd815d7e6d3c"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "a63cd6c218b36214470eddc58358169422f6090247ad10ca52fbac0a5a410a11"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "c083d381e8b93c31862e542b1eb1d961b7ac6de82ff8b337e7010b15e1e757bc"
+      }
+    ],
+    "editorRevisionOutput": {
+      "path": "editor-return-2.json",
+      "sha256": "b26b23d44e605d4613392a75f5fa1fa4d2517904de39b0f973a3e2206055cf86"
+    },
+    "editorFinalRevisionOutput": {
+      "path": "editor-final-2-return.json",
+      "sha256": "b65468ac50affaccaf12e46310809d8cd7bb8c3bda7653ddba72b914348fc8bd"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-21-oauth-identity-chaining/packet.json",
+    "sha256": "39c42af98242baa59ffaeb08cbaf43cf55f669b8352d20902c9fe236d5d74bc8",
+    "note": "Packet sent to the author; evidence.json is the same packet with local absolute byte paths made repository-relative."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "POL-R1 (minor, held by editor): claims-final.json mainLimit says the NIST summary is 'from September 2026'; the page displays no date (hub metadata 2026-09-29, last-modified 2026-10-21).",
+    "Reasoning effort for all roles not observed.",
+    "After the first binding decision, the build rejected Datatracker history URLs; the editor dropped those two sources (now three cited of five in the packet), all three critics rechecked the exact revision and the editor re-accepted it. First-round recheck and candidate files are retained as superseded.",
+    "Adopted status of draft-ietf-oauth-actor-profile is cited from the draft's own Document History; the Datatracker WG state is in the packet record, and the chairs' adoption message is outside the packet."
+  ]
+}

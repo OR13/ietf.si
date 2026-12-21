@@ -1,0 +1,84 @@
+{
+  "role": "editor",
+  "version": "2.2",
+  "disposition": "accept",
+  "summary": "Accept, conditional on all three critics rechecking the exact final revision (final-candidate.json sha256 e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32) together with the unchanged reader handoff; this is not a publication acceptance until those rechecks pass. All three critic reports carry identical input hashes, which match the frozen candidate, evidence, claim map and handoff on disk. I read the retained bytes of RFC 10092 (header, abstract, sections 2.1, 2.5; no occurrence of 'audit' or 'trace'), draft-ietf-oauth-actor-profile-00 (header, sections 1.1, 3.6.1, 3.6.3, Document History), both Datatracker histories and the NCCoE summary page. Headline and opening judgment are unchanged and supported. Substantive body changes: (1) the 29 September date is removed because it is hub-level JSON-LD metadata, not a date of the summary page; (2) the body now states the explicit source link between the NIST record and the protocol (the summary lists OAuth identity chaining among work commenters cited and calls preserving delegation and audit evidence an open challenge); (3) the actor-draft sentence now says prior actors are kept for audit, not access decisions, without independent verification; (4) 'adopted on 18 December' becomes 'adopted ... draft posted 18 December'; (5) 'AI agents' becomes 'agents', matching the source without substituting a label; (6) the claims-format sentence is narrowed to transcribed claims. Deck and two source locators repaired. Body is 150 words in two paragraphs; five packet sources retained; tags unchanged. Reader handoff uses the briefing URL built from urlMonth and slug and asks for dated, primary-sourced developments since the evidence date; no change needed. Not fixable here because the packet is frozen: evidence.json S5 'publication' and locator and the S3 section 3.6.1 excerpt carry the same errors and should be corrected in the retained record. 'Predates the RFC' now rests on the server last-modified value of 2026-10-21 recorded in evidence.json and re-observed by the policy critic; that header is not in the retained page bytes. Outside-packet records noted by critics (a 27 October 2026 NIST blog; an OAuth list message about an editor's copy for -01) were not used and do not contradict the article.",
+  "inputsConsistent": true,
+  "readerCanNowExplain": "Organizations that link their systems so one can vouch for a person to another now have an IETF Proposed Standard for the handoff itself, but they must still arrange whom to trust and what the passed claims mean, and the RFC gives them no audit record. So a reader can explain why this standard alone does not answer the concern, reported by commenters to a NIST center, that agents' actions be traceable across organizations to a responsible person or institution, and why the follow-on draft is only a partial, unfinished step. Carried by the title ('leaves the audit trail to them') and the judgment ('standardizes the handoff ... not the audit trail'; 'the standard alone does not supply the traceability'). Depends on RFC 10092 section 2.1 steps 3 and 5 and section 2.5 ('The representation of transcribed claims and their format is not defined in this specification'), and on the NCCoE summary's 'Delegation and Accountability' passage ('accountability gaps if downstream actions cannot be reliably connected back through the call chain to the responsible human or institution') and 'Delegation and Chaining' entry ('The open challenge is how to preserve who delegated authority ... and with what revocation and audit evidence').",
+  "findings": [
+    {
+      "id": "IETF-1",
+      "action": "accepted-modified",
+      "resultingWords": "It keeps a chain's earlier actors for audit, not access decisions, without independent verification.",
+      "reason": "Section 3.6.1 of the -00 text reads 'kept for audit and downstream use, and ... informational only. No AS, TTS, or RS uses them in an access-control decision' and 'MUST NOT treat preserved prior-actor context as independently authenticated'. The old wording dropped the audit purpose in an article about audit trails. 'Unfinished' moved to the preceding sentence. Sections 3.6.3 and 13.1 are not relied on and were not added to the locator. Compressed from the critic's wording to fit 150 words; 'without independent verification' carries 'not by independent verification at each prior hop'."
+    },
+    {
+      "id": "IETF-2",
+      "action": "accepted",
+      "resultingWords": "Either server may add, change or remove claims; the RFC leaves the format of transcribed claims undefined.",
+      "reason": "Section 2.5's statement is limited to 'transcribed claims'; the grant itself is a defined JWT. 'about the person' removed because section 2.5 also covers client identifiers and authorization context."
+    },
+    {
+      "id": "IETF-3",
+      "action": "rejected",
+      "resultingWords": "No change to title, deck or judgment ('organizations', 'a person').",
+      "reason": "The critic marks this optional and finds nothing false. The cross-organization, human-user case is within the RFC (Appendix A.3 to A.5) and is the case the NIST comments concern. The body is at the 150-word limit and the term 'trust domain' would add a label without changing what the reader can explain."
+    },
+    {
+      "id": "POL-1",
+      "action": "accepted-modified",
+      "resultingWords": "Body: \"Commenters summarized by NIST's National Cybersecurity Center of Excellence feared accountability gaps ...\" (no date). sources[1].referenceDetails ends: \"the page displays no date (site metadata gives 2026-09-29 for the project hub; server last-modified 2026-10-21)\".",
+      "reason": "Verified in the retained page: the only 2026-09-29 values are JSON-LD datePublished/dateCreated whose url is the project hub; no date appears in the page text. I removed the date instead of substituting 'this autumn', which would assert a posting period the record also does not state. 'Predates the RFC' holds on either value against the 2026-12-16 Datatracker entry."
+    },
+    {
+      "id": "POL-2",
+      "action": "accepted",
+      "resultingWords": "if agents' actions could not be traced across organizations to whoever is responsible",
+      "reason": "The page writes 'SI agents' and 'agentic ecosystems'; 'agents' matches the source without adopting or replacing its label."
+    },
+    {
+      "id": "COPY-1",
+      "action": "accepted-modified",
+      "resultingWords": "The nonbinding summary predates the RFC; it says commenters cited OAuth identity chaining and calls preserving delegation and audit evidence an open challenge.",
+      "reason": "The 'Relevant Standards' section ('Standards and specifications identified by commenters') names OAuth identity chaining under 'Delegation and Chaining' and states the open challenge of preserving who delegated authority 'and with what revocation and audit evidence'. This is the only explicit link between the policy record and the protocol and the reader needs it to see the pairing is source-stated, not a shared keyword. Modified from the critic's wording: 'delegation and audit evidence' keeps the challenge tied to delegation as the source states it. Paragraph 1 trimmed as the critic proposed (with IETF-2's wording for the claims sentence). The date and 'AI agents' in the critic's replacement body are superseded by POL-1 and POL-2."
+    },
+    {
+      "id": "COPY-2",
+      "action": "accepted",
+      "resultingWords": "Deck: \"RFC 10092 defines how one organization's systems vouch for a person to another's. Comments a NIST center gathered earlier describe the traceable chain some wanted.\"",
+      "reason": "'as well' implied the comments responded to RFC 10092. They concern agent delegation generally and precede the RFC."
+    },
+    {
+      "id": "COPY-3",
+      "action": "accepted-modified",
+      "resultingWords": "It keeps a chain's earlier actors for audit, not access decisions, without independent verification.",
+      "reason": "Same passage and same repair as IETF-1. The ietf-critic's fuller version is used because the access-decision limit is what 'informational only' means in section 3.6.1."
+    },
+    {
+      "id": "COPY-4",
+      "action": "accepted-modified",
+      "resultingWords": "An unfinished, adopted OAuth working group draft posted 18 December would standardize how tokens name an agent acting for a person.",
+      "reason": "Disputed proposition: that the working group adopted the draft on 18 December. The packet's Datatracker entries for that day record the -00 upload and 'WG -00 approved'; no packet record dates an adoption decision. The ietf-critic's confirmation rests on a list message outside the packet. Adopted status is established inside the packet by WG state 'WG Document' and the draft's Document History ('Initial working group version, adopted from draft-mcguinness-oauth-actor-profile-02'), and it matters to the reader, so 'adopted' stays and the date attaches to posting."
+    },
+    {
+      "id": "COPY-5",
+      "action": "accepted-modified",
+      "resultingWords": "sources[1].referenceDetails: \"Introductory statement of purpose and next step; Technical Considerations for Identity and Authorization, 'Delegation and Accountability' (delegation across hops and organizational boundaries; accountability gaps); Relevant Standards note on non-endorsement and entries 'Delegation and Chaining' and 'Cross-domain trust'; the page displays no date (site metadata gives 2026-09-29 for the project hub; server last-modified 2026-10-21)\"",
+      "reason": "Section order verified in the retained page: 'Delegation and Accountability' falls under 'Technical Considerations for Identity and Authorization', not 'General Feedback'. The critic's 'page dated 2026-09-29' is replaced per POL-1."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "claimMapChanges": [
+    "C5: change locator to \"Introduction; Technical Considerations for Identity and Authorization > 'Delegation and Accountability'; Relevant Standards > 'Delegation and Chaining', 'Cross-domain trust'\" and add to the text that the summary calls preserving who delegated authority, with revocation and audit evidence, an open challenge (now stated in the body).",
+    "C6: reword to say revision -00 was posted and approved as a working group document on 2026-12-18 and that the draft's Document History and WG state 'WG Document' show adoption; do not date the adoption decision.",
+    "C7: reword to \"In the draft, prior actors in a chain are kept for audit and downstream use, are informational only and not used in access-control decisions, and must not be treated as independently authenticated.\"",
+    "C8: mark the mapping as partly explicit: the NCCoE summary itself lists OAuth identity chaining and states the open challenge of preserving delegation and audit evidence; the conclusion that the RFC alone does not supply it remains an inference.",
+    "C9: change locator from \"S5 page date 2026-09-29\" to \"S5 displays no date; hub-level metadata 2026-09-29; server last-modified 2026-10-21\"; dependency unchanged (either value precedes the 2026-12-16 entry).",
+    "C5 and other claims: where the affected field or text says 'AI agents' in describing the NCCoE record, use 'agents' to match the article."
+  ]
+}

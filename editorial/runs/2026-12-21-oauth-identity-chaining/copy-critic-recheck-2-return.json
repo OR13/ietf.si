@@ -1,0 +1,8 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "disposition": "accept",
+  "summary": "Rechecked final-candidate-2.json; computed sha256 34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8, matching the value in editor-return-2.json. Title, deck and judgment are unchanged from the revision I accepted; the only body change is 'posted 18 December' to 'dated 18 December'. Body is 150 words in two paragraphs. All eleven citation anchors are exact substrings of the judgment or body, and every index (1-3) resolves within the new three-source list. The reattached citations hold on the remaining sources: 'an IETF Proposed Standard published December 2026' is supported by the RFC's own header and RFC Editor metadata (source 1); 'The nonbinding summary predates the RFC' [2,1] holds by comparing the NCCoE page's metadata dates (2026-09-29 site metadata; 2026-10-21 last-modified, disclosed in the locator) with the RFC's December 2026 date; 'An unfinished, adopted OAuth working group draft dated 18 December' [3] is supported by the draft's header (Workgroup: Web Authorization Protocol; 18 December 2026; expires 21 June 2027; work-in-progress boilerplate) and its Document History line 'Initial working group version, adopted from draft-mcguinness-oauth-actor-profile-02'. 'Dated' is the accurate verb for a date taken from the draft header. Reading in order with the unchanged handoff, nothing is lost for the reader by dropping the two Datatracker history sources, and no new error is introduced. The reader prompt remains correct for this article.",
+  "candidateSha256Checked": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8",
+  "findings": []
+}

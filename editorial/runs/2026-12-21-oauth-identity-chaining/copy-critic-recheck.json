@@ -1,0 +1,15 @@
+{
+  "role": "copy-critic",
+  "version": "2.2",
+  "disposition": "accept",
+  "summary": "Rechecked final-candidate.json (sha256 e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32) with evidence-final.json, claims-final.json and the unchanged reader-handoff.txt, reading headline, deck, judgment and body in order. Body is 150 words in two paragraphs with five sources; all eleven citation anchors match the final text exactly and point to sources that support them. All five of my findings are resolved: the body now states the source's own link between the NIST summary and OAuth identity chaining and its 'open challenge' on delegation and audit evidence (COPY-1); the deck no longer implies the comments responded to the RFC (COPY-2); the actor-draft sentence carries 'for audit, not access decisions, without independent verification', which matches section 3.6.1 (COPY-3); 'adopted ... draft posted 18 December' no longer dates an adoption decision, and adoption is supported by the WG Document state and the draft's own Document History line 'Initial working group version, adopted from draft-mcguinness-oauth-actor-profile-02' (COPY-4); the NIST locator now names 'Delegation and Accountability' (COPY-5). The editor's other changes read cleanly: dropping the 29 September date and 'AI' before 'agents' removes two things the page does not itself state, and 'the format of transcribed claims' matches section 2.5. No new material error found. One residual, not a finding: 'predates the RFC' and the deck's 'earlier' now rest on site metadata (2026-09-29) and a server last-modified header (2026-10-21) that is not in the retained bytes; both values precede the 2026-12-16 publication entry, and the page refers to identity chaining as ongoing work without an RFC number, so the claim holds, and the source's referenceDetails discloses the basis. The reader prompt has the correct article URL, asks for changes since the evidence date, roles of people, products and organizations, and dated primary sources; no change needed.",
+  "findings": [],
+  "agent": "fable-copy-critic-2026-12-21",
+  "inputs": {
+    "candidateSha256": "e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32",
+    "evidenceSha256": "2186797c7adeb024fd7c4de67f6f92d844ccb429e0f5478d5cff5ad58d3e1d3e",
+    "claimMapSha256": "4d7a7913662d2051dff1e58f1aaca6280ab21bb16ebf4f9d960773774a38bd00",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  },
+  "rawResultSha256": "c083d381e8b93c31862e542b1eb1d961b7ac6de82ff8b337e7010b15e1e757bc"
+}

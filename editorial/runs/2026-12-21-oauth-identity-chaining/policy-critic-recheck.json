@@ -1,0 +1,25 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "disposition": "accept",
+  "summary": "Rechecked final-candidate.json (sha256 e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32), evidence-final.json, claims-final.json and the unchanged reader handoff against the retained and live-fetched NCCoE page. POL-1 and POL-2 are resolved: the body no longer gives a day, the source note states that the page displays no date and separates hub metadata (2026-09-29) from server last-modified (2026-10-21), and 'AI agents' is now 'agents'. Attribution and scope hold: the accountability-gap concern is attributed to commenters, the record is called nonbinding, and no federal requirement, endorsement or adoption is implied. 'Predates the RFC' holds on every available date (hub metadata 29 September, last-modified 21 October, versus RFC state on 16 December), and the page links OAuth identity chaining to the Datatracker draft, not to an RFC. The new sentence is supported: the Relevant Standards section is headed 'Standards and specifications identified by commenters', its 'Authorization', 'Delegation and Chaining' and 'Cross-domain trust' entries name OAuth identity chaining, and 'Delegation and Chaining' states 'The open challenge is how to preserve who delegated authority ... and with what revocation and audit evidence'. 'Calls' correctly assigns that sentence to the summary's own voice; the section's note that inclusion is not endorsement is recorded in the source locator. The corrected locator ('Technical Considerations for Identity and Authorization' > 'Delegation and Accountability') matches the page structure. One minor residue sits in the claim map only and does not affect the article.",
+  "findings": [
+    {
+      "id": "POL-R1",
+      "passage": "claims-final.json mainLimit: \"a nonbinding summary of commenters' views from September 2026\"",
+      "finding": "The claim map's mainLimit still dates the summary to September 2026, although the article, evidence-final.json S5 and claim C9 now state that the page displays no date and that 2026-09-29 is hub-level metadata.",
+      "impact": "Internal inconsistency in the review record only; the published article fields carry no such date. It does not change any reader-facing statement.",
+      "evidence": "S5 JSON-LD (url: project hub, datePublished 2026-09-29); no date in page text; evidence-final.json S5 'publication'; claims-final.json C9 locator.",
+      "resolution": "Change mainLimit to \"an undated nonbinding summary of commenters' views (hub metadata 2026-09-29; last-modified 2026-10-21) that predates the RFC\". Not a condition of acceptance.",
+      "severity": "minor"
+    }
+  ],
+  "agent": "fable-policy-critic-2026-12-21",
+  "inputs": {
+    "candidateSha256": "e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32",
+    "evidenceSha256": "2186797c7adeb024fd7c4de67f6f92d844ccb429e0f5478d5cff5ad58d3e1d3e",
+    "claimMapSha256": "4d7a7913662d2051dff1e58f1aaca6280ab21bb16ebf4f9d960773774a38bd00",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  },
+  "rawResultSha256": "a63cd6c218b36214470eddc58358169422f6090247ad10ca52fbac0a5a410a11"
+}

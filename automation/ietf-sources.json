@@ -93,5 +93,18 @@
     "group": "scitt",
     "stream": "ietf",
     "checkedAt": "2026-12-18"
+  },
+  "rfc10092": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-21"
+  },
+  "draft-ietf-oauth-actor-profile-00": {
+    "area": "ietf-area:sec",
+    "status": "adopted-wg-draft",
+    "group": "oauth",
+    "stream": "ietf",
+    "checkedAt": "2026-12-21"
   }
 }

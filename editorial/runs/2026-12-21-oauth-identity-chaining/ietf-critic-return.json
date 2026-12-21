@@ -1,0 +1,69 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "disposition": "revise",
+  "summary": "Status, date, actor and mechanism claims about RFC 10092 hold against the live RFC Editor and Datatracker records, and the 18 December working group adoption is confirmed by the chairs' own list message. One repair is needed: the sentence on the adopted actor-profile draft detaches 'informational' from its subject. Section 3.6.1 says prior actors are 'kept for audit and downstream use' and are informational only for access-control decisions; in an article whose thesis is the missing audit trail, the current wording reads as if the draft disclaims audit use. Two minor precision points follow. No institutional overreach found: the article does not imply the IETF chose a policy, that NIST endorsed the RFC, or that anything is deployed. Note for the editor (not a finding): the draft author's list message of 2026-12-21 06:33 UTC describes an editor's copy for -01 that would cut Transaction Token processing and other material; 'Still unfinished' covers this, and the article correctly attributes the mechanism to -00.",
+  "centralClaimTested": "judgment: 'RFC 10092 standardizes the handoff of a person's identity and authorization between organizations, not the audit trail. What the receiving organization learns still rests on a trust relationship and claim meanings the two sides arrange themselves, so the standard alone does not supply the traceability that commenters to a NIST center asked for.'",
+  "centralClaimResult": "Supported as an inference from the RFC text. RFC 10092 (IETF stream, Standards Track, Proposed Standard, December 2026, IETF consensus and IESG approval per Status of This Memo; no updates/obsoletes) defines token exchange in domain A for a JWT authorization grant and its presentation to domain B's authorization server (Abstract, section 2, 2.1 steps 2-5). Section 2.1 steps 3 and 5 require a trust relationship and trust in domain A's keys and authority; 2.4.2 has domain B MUST deny if it cannot identify the subject and MAY deny by policy; 2.5 lets both servers add, change or remove claims, leaves the representation and format of transcribed claims undefined, and requires the parties to agree on semantics. The RFC text contains no audit, logging or actor (act) mechanism; a search of the text for 'audit', 'actor' and 'agent' returns nothing. Counterexample tested: section 1 and 2.5 state the goal that resources learn on whose behalf a request is made and 'optionally' which resource servers were called earlier, but the RFC defines no claim for that history, so the 'standard alone' qualifier holds. The wording 'the standard alone' and 'still rests on' is appropriately narrow.",
+  "sourceChecks": [
+    {
+      "sourceId": "S1",
+      "method": "both",
+      "locatorsInspected": "Fetched https://www.rfc-editor.org/rfc/rfc10092.txt, .html and .json and https://www.rfc-editor.org/info/rfc10092 on 2026-12-21; fetched .txt, .html and .json are byte-identical to the retained copies (sha256 045a7219..., 38c260e6..., f9dce9a3... match evidence.json). Read header, Status of This Memo, sections 1, 2, 2.1, 2.3.1-2.3.2, 2.4-2.4.3, 2.5, 5.1-5.5, 6, Appendix A. Also fetched Datatracker doc.json for rfc10092.",
+      "result": "Confirmed: IETF stream, Category Standards Track, Proposed Standard, dated December 2026, product of the OAuth WG, IETF consensus/IESG approved; obsoletes/updates/updated_by/obsoleted_by all empty; no errata URL. Mechanism excerpts in the packet are accurate. Packet lists sections 5.3 and 5.5, which the article does not rely on."
+    },
+    {
+      "sourceId": "S2",
+      "method": "both",
+      "locatorsInspected": "Fetched https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-chaining/history/ and doc.json; read entries from the 2026-05-23 ballot through 2026-12-16. Retained HTML hash differs from the live page (dynamic page); the 2026-12-16 entry text is the same.",
+      "result": "Confirmed: 2026-12-16, rev 17, (System) 'Updated while publishing rfc10092 (changed state to RFC ... changed IESG state to RFC Published)'. IESG approval announcement sent 2026-06-22; consensus true; stream IETF. Supports 'published by the IETF in December 2026' and 'predates the RFC' for a 29 September page."
+    },
+    {
+      "sourceId": "S3",
+      "method": "both",
+      "locatorsInspected": "Fetched https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.txt (byte-identical to retained copy, sha256 47a51abb...) and the .html (200; hash differs from the retained HTML, not diffed further; the txt was used). Read header, Abstract, sections 1, 1.1, 3.6, 3.6.1, 3.6.3, 13.1.",
+      "result": "Confirmed: Internet-Draft dated 18 December 2026, header 'Intended status: Standards Track', expires 21 June 2027, single author (K. McGuinness, Independent). Section 1.1 says identity chaining 'can be combined with this profile's actor representation'. Section 3.6.1: inner actors are 'prior-actor context: kept for audit and downstream use, and, as Section 4.1 of [RFC8693] specifies, informational only. No AS, TTS, or RS uses them in an access-control decision'; 'endorsed only by the carrier token's signature, not by independent verification at each prior hop'; 'MUST NOT treat preserved prior-actor context as independently authenticated'. The packet excerpt omits the words 'kept for audit and downstream use' (see IETF-1)."
+    },
+    {
+      "sourceId": "S4",
+      "method": "both",
+      "locatorsInspected": "Fetched https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/history/ (extracted text identical to retained copy), the document page and doc.json. Additionally fetched the OAuth list archive (mailarchive.ietf.org, not in the packet): chairs' message 'Re: Call for adoption - OAuth Actor Profile for Delegation', Rifaat Shekh-Yusef, 2026-12-18 13:49 UTC (/arch/msg/oauth/mQcT_3WZVB-mGvdque6o_34fM_Q/), quoting the call opened 2026-12-03 with a 17 December deadline; and the author's follow-up of 2026-12-21 06:33 UTC (/arch/msg/oauth/sGIDceObNZblDj-VNCYPoxRYo38/).",
+      "result": "Confirmed: history entries dated 2026-12-18 ('WG -00 approved' by Rifaat Shekh-Yusef; replaces draft-mcguinness-oauth-actor-profile); document page shows RFC stream IETF, WG state 'WG Document', IESG state 'I-D Exists', Intended RFC status '(None)' on Datatracker (the Standards Track intent comes from the draft header only). The Datatracker entries record approval of the -00 posting, not the adoption decision itself; the decision record is the chairs' 18 December list message: 'This concludes our call for adoption ... the chairs declare this document as adopted by the WG.' Actor (OAuth WG, via chairs' declaration), verb ('adopted') and date (18 December) in the article are therefore correct."
+    },
+    {
+      "sourceId": "S5",
+      "method": "both",
+      "locatorsInspected": "Fetched https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html (200; hash differs from retained copy, not diffed further). Checked only the points bearing on IETF work: page metadata date, the 'accountability gaps' sentence, and the three mentions of OAuth identity chaining.",
+      "result": "datePublished 2026-09-29; the accountability-gap sentence and the references to 'OAuth identity chaining' (no RFC number) are present as excerpted. Consistent with 'predates the RFC'. Policy-status characterisation left to the policy critic."
+    }
+  ],
+  "findings": [
+    {
+      "id": "IETF-1",
+      "passage": "body, paragraph 2: 'Still unfinished, it treats earlier actors in a chain as informational, not independently verified.'",
+      "finding": "'Informational' is detached from its subject. In section 3.6.1 the limitation is on access control: inner actors are 'kept for audit and downstream use' and are 'informational only' in that 'No AS, TTS, or RS uses them in an access-control decision'. The article (and the packet excerpt it was written from) drops 'kept for audit'.",
+      "impact": "The article's thesis is that RFC 10092 leaves the audit trail to the parties. Read after that, 'informational' tells a non-specialist that the adopted draft also declines to provide an audit record. The draft says the opposite about purpose: prior actors are retained for audit, and by default an issuer includes the whole chain or rejects the request (section 3.6.3). What the draft withholds is (a) use of prior actors in access decisions and (b) per-hop verification; chain integrity rests on the latest carrier token's signature and trust in its issuer (3.6.1, 13.1). The 'not independently verified' half is accurate and should stay.",
+      "evidence": "S3 draft-ietf-oauth-actor-profile-00 section 3.6.1 (paragraphs beginning 'Interoperable processing under this profile' and 'An inner act object is endorsed only'), section 3.6.3, section 13.1",
+      "resolution": "Replace the sentence with, for example: 'Still unfinished, it keeps earlier actors in a chain for audit, not access decisions, and does not verify them independently.' (about 6 words longer; the body is at exactly 150 words, so trim elsewhere). Update the matching citation 'after' string, add section 3.6.3 or 13.1 to the source's referenceDetails only if relied on, and correct the S3 excerpt and claim C7 so they carry the words 'kept for audit and downstream use'.",
+      "severity": "major"
+    },
+    {
+      "id": "IETF-2",
+      "passage": "body, paragraph 1: 'Either server may add, change or remove claims about the person, and the RFC does not define their format.'",
+      "finding": "Slight overgeneralisation. Section 2.5 says 'The representation of transcribed claims and their format is not defined in this specification.' That is about transcribed claims. The grant itself is an RFC 7523 JWT with defined claims, and section 2.4.2 requires domain B to deny the request if it cannot identify the subject. Transcribed claims also cover client identifiers and authorization context, not only claims about the person.",
+      "impact": "A reader could take it that nothing about how the person is identified is specified. The effect on the judgment is small, because the judgment speaks of 'claim meanings', which section 2.5 does leave to the parties.",
+      "evidence": "S1 RFC 10092 section 2.5 (last two paragraphs), section 2.4.2; RFC 7523 section 3 by reference",
+      "resolution": "Tighten to: 'Either server may add, change or remove claims, and the RFC does not define how those transcribed claims are represented.' Same length within a word or two.",
+      "severity": "minor"
+    },
+    {
+      "id": "IETF-3",
+      "passage": "title and judgment: 'hands identity between organizations'; 'a person's identity and authorization between organizations'; summary: 'how one organization's systems vouch for a person to another's'",
+      "finding": "The RFC's unit is the 'trust domain' (each with its own authorization server), not the organization, and its subject is not always a person. Appendix A.1 covers on-premises and cloud workloads split by trust boundaries, which can sit inside one enterprise; Appendix A.2 chains the identity of a continuous-integration build.",
+      "impact": "The article's statements are true of the cross-organization, human-user case (Appendix A.3-A.5) and the simplification suits the audience, so nothing stated is false. A reader may still conclude the RFC is scoped to people and to inter-company use.",
+      "evidence": "S1 RFC 10092 section 1, Appendix A.1 and A.2",
+      "resolution": "Optional. If words allow, name the RFC's term once, e.g. in paragraph 1: 'lets an application in one organization (a \"trust domain\" in the RFC's terms) ask ...'. Otherwise leave as is; no correction is required for accuracy.",
+      "severity": "minor"
+    }
+  ]
+}

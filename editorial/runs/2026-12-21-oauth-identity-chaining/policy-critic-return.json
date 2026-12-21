@@ -1,0 +1,66 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "disposition": "revise",
+  "summary": "The policy framing holds: the NCCoE page is correctly presented as a nonbinding NIST summary of commenters' views that predates RFC 10092, the concern about accountability gaps is attributed to commenters and not to NIST, and nothing implies federal adoption, endorsement or a compliance route. One dated attribution needs repair: the body says the summary was made 'on 29 September', but that date is hub-wide JSON-LD metadata (identical on the hub index and blog index, with url set to the hub), the summary page shows no date of its own, and its server last-modified is 21 October 2026. A minor fidelity point: the page speaks of 'SI agents'/'agentic ecosystems', and the article writes 'AI agents'. Live re-fetch on 2026-12-21 found the summary and hub pages byte-identical to the retained copies apart from a per-request CDN script token; the hub still shows no draft project description. The hub's Blog Series page links a NIST blog post dated 27 October 2026 ('Design Tenets for Agent Identity Management Systems') that is newer than the summary and outside the packet; it is a nonbinding blog drawing on the same comments, states NIST-authored tenets on linking, delegation and auditability, and does not contradict the article.",
+  "centralClaimTested": "analysis.judgment: 'the standard alone does not supply the traceability that commenters to a NIST center asked for' (policy-to-protocol link between RFC 10092 and the NCCoE comment summary), together with body: 'That summary is nonbinding and predates the RFC.'",
+  "centralClaimResult": "Supported as an inferred, not explicit, link, and the article words it that way. S5 'Delegation and Accountability' attributes to commenters the concern about 'accountability gaps if downstream actions cannot be reliably connected back through the call chain to the responsible human or institution' and says delegated authority 'should remain cryptographically traceable'. S5's standards section lists OAuth identity chaining among relevant work and then states 'The open challenge is how to preserve who delegated authority ... and with what revocation and audit evidence', with an explicit note that inclusion is not endorsement. The page never cites RFC 10092 by number and predates it on either candidate date (29 September metadata or 21 October last-modified, versus RFC state on 16 December). RFC 10092 text contains no audit, logging or traceability provision and leaves trust establishment and claim format to the parties. The source reaches no requirement, recommendation to agencies, procurement clause or adoption; the article claims none. If the reading were wrong, the people affected would be organizations deciding whether deploying RFC 10092 answers the accountability concern; the article's caution is the safer and supported reading.",
+  "sourceChecks": [
+    {
+      "sourceId": "S5",
+      "method": "both",
+      "locatorsInspected": "Live fetch of https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html (HTTP 200, last-modified Wed 21 Oct 2026 21:07:14 GMT) diffed against retained nccoe-summary.html (retained sha256 matches evidence.json; only difference is a per-request CDN script token on the last line). Inspected: SI Use Disclaimer; introductory paragraphs (purpose, 'intended to aid in building consensus', 'inform the development of a future NCCoE project', next step = draft project description); General Feedback > 'Delegation and Accountability'; Relevant Standards intro and NOTE (non-endorsement); 'Authorization', 'Delegation and Chaining', 'Cross-domain trust'; JSON-LD block (datePublished/dateCreated 2026-09-29, url https://pages.nist.gov/nccoe-ai-identity, publisher NIST, author 'NIST | NCCoE').",
+      "result": "Issuer (NIST NCCoE), nature (summary of public comments plus stakeholder discussion; no obligation or recommendation to agencies) and the commenter attribution are accurate. Quoted concern and the cross-organizational scope are in the text. The 29 September date is not a date of this page: it is hub-level metadata and no date is displayed on the page. See POL-1. Page terminology is 'SI agents', see POL-2."
+    },
+    {
+      "sourceId": "S5 (project hub)",
+      "method": "both",
+      "locatorsInspected": "Live fetch of https://pages.nist.gov/nccoe-ai-identity/ (HTTP 200, last-modified 21 Oct 2026) diffed against retained nccoe-home.html (same except CDN token); hub navigation; live fetch of blogs.html (last-modified Thu 29 Oct 2026) and comments.html; live fetch of the two linked nist.gov blog posts for their published dates (27 Aug 2026 and 27 Oct 2026). https://www.nccoe.nist.gov/projects/software-and-si-agent-identity-and-authorization returned HTTP 403 (bot challenge) and was not read.",
+      "result": "No draft project description on the hub as of 2026-12-21; the evidence status statement holds. Hub carries the same JSON-LD datePublished 2026-09-29 as the summary page and the blog index. Newer hub-linked record than the summary: NIST blog 'Design Tenets for Agent Identity Management Systems', published 27 Oct 2026, nonbinding, not in the packet, not contradicting the article. NCCoE project page on nccoe.nist.gov could not be retrieved, so a newer notice there cannot be excluded."
+    },
+    {
+      "sourceId": "S1",
+      "method": "both",
+      "locatorsInspected": "Retained rfc10092.txt searched for audit/logging/trace/accountability terms; retained rfc10092-info.json; live fetch of https://www.rfc-editor.org/rfc/rfc10092.json (HTTP 200).",
+      "result": "Proposed Standard, December 2026, source Web Authorization Protocol, no updates or obsoletions, identical live and retained. No audit or traceability provision in the RFC text, consistent with the headline. Section-level protocol claims left to the technical critic."
+    },
+    {
+      "sourceId": "S2",
+      "method": "retained-bytes",
+      "locatorsInspected": "Evidence excerpt for the 2026-12-16 entry; hash of retained idchain-history.html matches evidence.json.",
+      "result": "Not independently re-read beyond the hash check; the RFC date ordering relative to S5 holds on RFC Editor metadata alone."
+    },
+    {
+      "sourceId": "S3",
+      "method": "retained-bytes",
+      "locatorsInspected": "actor-00.txt section 3.6.1 lines on 'informational only' and 'MUST NOT treat preserved prior-actor context as independently authenticated'.",
+      "result": "Supports 'informational, not independently verified'. Work in progress; article says 'Still unfinished'."
+    },
+    {
+      "sourceId": "S4",
+      "method": "both",
+      "locatorsInspected": "Retained actor-history.html entries ('WG -00 approved', replaces draft-mcguinness-oauth-actor-profile); live fetch of https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/doc.json (HTTP 200): rev 00, 2026-12-18, group oauth (WG), stream IETF, state Active.",
+      "result": "Adoption on 18 December and working-group status confirmed; no newer revision."
+    }
+  ],
+  "findings": [
+    {
+      "id": "POL-1",
+      "passage": "body: \"Commenters summarized by NIST's National Cybersecurity Center of Excellence on 29 September\"; sources[1].referenceDetails: \"page dated 2026-09-29\"",
+      "finding": "The summary page displays no date. The only 2026-09-29 value is JSON-LD datePublished/dateCreated whose url and name are the project hub, and the identical value appears on the hub index and on the blog index (which itself was modified 29 October). It is site-level metadata, not evidence of when this summary was written or posted. The server last-modified for the summary page is 21 October 2026.",
+      "impact": "The article states a specific day for a government record that the record does not establish, and the source note calls the page 'dated'. A reader checking the page will find no such date. The substantive point survives: on either date the summary precedes the RFC (Datatracker RFC state 16 December 2026).",
+      "evidence": "S5 JSON-LD block (datePublished 2026-09-29, url https://pages.nist.gov/nccoe-ai-identity); same block in retained nccoe-home.html; HTTP last-modified 21 Oct 2026 on live fetch; no visible date in page body.",
+      "resolution": "Remove the day from the body, for example: \"Commenters summarized by NIST's National Cybersecurity Center of Excellence this autumn feared ...\" or \"... in a summary posted by October feared ...\". Change referenceDetails to \"site metadata gives 2026-09-29 for the project hub; the page itself is undated; server last-modified 2026-10-21\". Keep \"That summary is nonbinding and predates the RFC\" unchanged. Correct the evidence record's 'publication' for S5 to say the date is hub metadata.",
+      "severity": "major"
+    },
+    {
+      "id": "POL-2",
+      "passage": "body: \"if AI agents' actions could not be traced across organizations to whoever is responsible\"",
+      "finding": "The cited passage speaks of 'SI agents' and 'agentic ecosystems'; the page uses 'SI' throughout (the related 27 October NIST blog expands the project name with 'Super Intelligence'), while the article's own source title keeps 'Agentic SI'. The article substitutes 'AI agents' without marking it as its own term.",
+      "impact": "Small attribution mismatch between the paraphrase and the source's wording, visible next to the source title in the same article. It does not change the policy meaning.",
+      "evidence": "S5 General Feedback > 'Delegation and Accountability' ('SI agents derive authority ...'; 'agentic ecosystems could create accountability gaps ...'); S5 page title.",
+      "resolution": "Write \"if software agents' actions could not be traced ...\" or \"if agents' actions could not be traced ...\", which matches the source without adopting or replacing its label.",
+      "severity": "minor"
+    }
+  ]
+}

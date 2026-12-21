@@ -1,0 +1,154 @@
+{
+  "role": "editor",
+  "version": "2.2",
+  "agent": "fable-editor-2026-12-21",
+  "disposition": "accept",
+  "summary": "Final, binding editorial decision: accept, for the exact pair final-candidate-2.json (sha256 34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8) and reader-handoff.txt (sha256 f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d). I recomputed both hashes on disk before deciding. Correction of record: my one-line reply after writing editor-return-2.json stated a different candidate hash (f7cddf06...), which was wrong; it was written before the computed value was read. The value inside editor-return-2.json was computed from the file and is correct, and it is the value all three critics independently confirmed. This decision supersedes the earlier binding decision on final-candidate.json, which the build refused. All three critics rechecked this revision and returned accept with no findings. The revision cites three packet sources (RFC 10092, the NCCoE summary, draft-ietf-oauth-actor-profile-00); the coordinator reports the repository build passes with it, which I did not run myself. Read together once more: the headline and judgment say the RFC standardizes the handoff and not the audit trail; the deck places the NIST-gathered comments before the RFC; the body states the summary's own link to OAuth identity chaining, marks the adopted draft as unfinished and dates it from its own header; the handoff carries the briefing URL and asks for dated, primary-sourced developments since the evidence date. Nothing implies IETF or U.S. government endorsement, deployment or a compliance route. Recorded limitations, neither a condition of acceptance: (1) POL-R1 persists, claims-final.json mainLimit still says 'from September 2026' although the page is undated; it is in the review record only and should be corrected at the next claim-map edit; (2) 'predates the RFC' rests on hub metadata (2026-09-29) and a server last-modified header (2026-10-21) not in the retained page bytes, disclosed in the source note; both precede December 2026. The claim map's C1, C6 and C9 still cite the Datatracker histories, which remain packet record but are no longer article sources. Publication is a separate action.",
+  "initialAdjudication": {
+    "disposition": "accept",
+    "revisionType": "substantive",
+    "requiredRecheckRoles": [
+      "ietf-critic",
+      "policy-critic",
+      "copy-critic"
+    ],
+    "findings": [
+      {
+        "id": "IETF-1",
+        "action": "accepted-modified",
+        "resultingWords": "It keeps a chain's earlier actors for audit, not access decisions, without independent verification.",
+        "reason": "Section 3.6.1 of the -00 text reads 'kept for audit and downstream use, and ... informational only. No AS, TTS, or RS uses them in an access-control decision' and 'MUST NOT treat preserved prior-actor context as independently authenticated'. The old wording dropped the audit purpose in an article about audit trails. 'Unfinished' moved to the preceding sentence. Sections 3.6.3 and 13.1 are not relied on and were not added to the locator. Compressed from the critic's wording to fit 150 words; 'without independent verification' carries 'not by independent verification at each prior hop'."
+      },
+      {
+        "id": "IETF-2",
+        "action": "accepted",
+        "resultingWords": "Either server may add, change or remove claims; the RFC leaves the format of transcribed claims undefined.",
+        "reason": "Section 2.5's statement is limited to 'transcribed claims'; the grant itself is a defined JWT. 'about the person' removed because section 2.5 also covers client identifiers and authorization context."
+      },
+      {
+        "id": "IETF-3",
+        "action": "rejected",
+        "resultingWords": "No change to title, deck or judgment ('organizations', 'a person').",
+        "reason": "The critic marks this optional and finds nothing false. The cross-organization, human-user case is within the RFC (Appendix A.3 to A.5) and is the case the NIST comments concern. The body is at the 150-word limit and the term 'trust domain' would add a label without changing what the reader can explain."
+      },
+      {
+        "id": "POL-1",
+        "action": "accepted-modified",
+        "resultingWords": "Body: \"Commenters summarized by NIST's National Cybersecurity Center of Excellence feared accountability gaps ...\" (no date). sources[1].referenceDetails ends: \"the page displays no date (site metadata gives 2026-09-29 for the project hub; server last-modified 2026-10-21)\".",
+        "reason": "Verified in the retained page: the only 2026-09-29 values are JSON-LD datePublished/dateCreated whose url is the project hub; no date appears in the page text. I removed the date instead of substituting 'this autumn', which would assert a posting period the record also does not state. 'Predates the RFC' holds on either value against the 2026-12-16 Datatracker entry."
+      },
+      {
+        "id": "POL-2",
+        "action": "accepted",
+        "resultingWords": "if agents' actions could not be traced across organizations to whoever is responsible",
+        "reason": "The page writes 'SI agents' and 'agentic ecosystems'; 'agents' matches the source without adopting or replacing its label."
+      },
+      {
+        "id": "COPY-1",
+        "action": "accepted-modified",
+        "resultingWords": "The nonbinding summary predates the RFC; it says commenters cited OAuth identity chaining and calls preserving delegation and audit evidence an open challenge.",
+        "reason": "The 'Relevant Standards' section ('Standards and specifications identified by commenters') names OAuth identity chaining under 'Delegation and Chaining' and states the open challenge of preserving who delegated authority 'and with what revocation and audit evidence'. This is the only explicit link between the policy record and the protocol and the reader needs it to see the pairing is source-stated, not a shared keyword. Modified from the critic's wording: 'delegation and audit evidence' keeps the challenge tied to delegation as the source states it. Paragraph 1 trimmed as the critic proposed (with IETF-2's wording for the claims sentence). The date and 'AI agents' in the critic's replacement body are superseded by POL-1 and POL-2."
+      },
+      {
+        "id": "COPY-2",
+        "action": "accepted",
+        "resultingWords": "Deck: \"RFC 10092 defines how one organization's systems vouch for a person to another's. Comments a NIST center gathered earlier describe the traceable chain some wanted.\"",
+        "reason": "'as well' implied the comments responded to RFC 10092. They concern agent delegation generally and precede the RFC."
+      },
+      {
+        "id": "COPY-3",
+        "action": "accepted-modified",
+        "resultingWords": "It keeps a chain's earlier actors for audit, not access decisions, without independent verification.",
+        "reason": "Same passage and same repair as IETF-1. The ietf-critic's fuller version is used because the access-decision limit is what 'informational only' means in section 3.6.1."
+      },
+      {
+        "id": "COPY-4",
+        "action": "accepted-modified",
+        "resultingWords": "An unfinished, adopted OAuth working group draft posted 18 December would standardize how tokens name an agent acting for a person.",
+        "reason": "Disputed proposition: that the working group adopted the draft on 18 December. The packet's Datatracker entries for that day record the -00 upload and 'WG -00 approved'; no packet record dates an adoption decision. The ietf-critic's confirmation rests on a list message outside the packet. Adopted status is established inside the packet by WG state 'WG Document' and the draft's Document History ('Initial working group version, adopted from draft-mcguinness-oauth-actor-profile-02'), and it matters to the reader, so 'adopted' stays and the date attaches to posting."
+      },
+      {
+        "id": "COPY-5",
+        "action": "accepted-modified",
+        "resultingWords": "sources[1].referenceDetails: \"Introductory statement of purpose and next step; Technical Considerations for Identity and Authorization, 'Delegation and Accountability' (delegation across hops and organizational boundaries; accountability gaps); Relevant Standards note on non-endorsement and entries 'Delegation and Chaining' and 'Cross-domain trust'; the page displays no date (site metadata gives 2026-09-29 for the project hub; server last-modified 2026-10-21)\"",
+        "reason": "Section order verified in the retained page: 'Delegation and Accountability' falls under 'Technical Considerations for Identity and Authorization', not 'General Feedback'. The critic's 'page dated 2026-09-29' is replaced per POL-1."
+      }
+    ],
+    "rawResultSha256": "446fc684877baaf266e2d0738e135b945308502f200b57189bc22eb7ff5e992e"
+  },
+  "finalAdjudication": {
+    "rechecksReviewed": [
+      {
+        "role": "ietf-critic",
+        "disposition": "accept",
+        "findings": 0
+      },
+      {
+        "role": "policy-critic",
+        "disposition": "accept",
+        "findings": 1
+      },
+      {
+        "role": "copy-critic",
+        "disposition": "accept",
+        "findings": 0
+      }
+    ],
+    "findings": [
+      {
+        "id": "POL-R1",
+        "action": "held",
+        "resultingWords": "No file changed. claims-final.json mainLimit keeps \"a nonbinding summary of commenters' views from September 2026\". Correction of record, to apply at the next edit of the claim map: \"an undated nonbinding summary of commenters' views (hub metadata 2026-09-29; last-modified 2026-10-21) that predates the RFC\".",
+        "reason": "The finding is correct: the NCCoE page displays no date and 2026-09-29 is hub-level JSON-LD metadata. It is accepted as a recorded limitation and not required before acceptance. The phrase sits only in the review record; no reader-facing field of the article or the handoff carries it, the same claim map's C9 and evidence-final.json S5 already state the date basis correctly, and the limitation it qualifies (nonbinding, predates the RFC) holds on either date. The policy critic states it is not a condition of acceptance. Changing claims-final.json now would alter a rechecked hash and force another round for no change to what the reader sees."
+      }
+    ],
+    "rawResultSha256": "2c8cd7ac3cc6bfd716b54296066cba49eb955ac4ffb24c6744d969b67dee4ba4"
+  },
+  "inputs": {
+    "reviewedCandidateSha256": "af498b3bdc9c88e4a86c0b9cb7ab6c57e43658170bc33c4ca3b13e1a9605643f",
+    "evidenceSha256": "7114f38d1551447073ef812915430e2860a60100dc4191a00bf94c20265731a0",
+    "claimMapSha256": "51b3ca1e74f943a96f75862c1acd3bb2588e1be489185a71ec8b2cac702eff2e",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d",
+    "reviews": [
+      "e48bfe7d571eb3f955b2fe9b694fd4e3a9923fcc91b1b92107e6cc9cf1c48c7c",
+      "9d504279507e569e8a65c8534ca5bcbe725568fe84adbad009c057df989d90c4",
+      "784a3f803510f14320104eb4563e09b1f8fbc2778a41733e16054e6a8fcf7664"
+    ]
+  },
+  "finalDecision": {
+    "candidateSha256": "34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  },
+  "buildRevision": {
+    "reason": "Repository build rejected Datatracker history URLs as cited sources after the first binding decision; editor dropped both and reattached citations.",
+    "editorReturn": {
+      "path": "editor-return-2.json",
+      "sha256": "b26b23d44e605d4613392a75f5fa1fa4d2517904de39b0f973a3e2206055cf86"
+    },
+    "finalReturn": {
+      "path": "editor-final-2-return.json",
+      "sha256": "b65468ac50affaccaf12e46310809d8cd7bb8c3bda7653ddba72b914348fc8bd"
+    },
+    "rechecksReviewed": [
+      {
+        "role": "ietf-critic",
+        "disposition": "accept",
+        "findings": 0
+      },
+      {
+        "role": "policy-critic",
+        "disposition": "accept",
+        "findings": 0
+      },
+      {
+        "role": "copy-critic",
+        "disposition": "accept",
+        "findings": 0
+      }
+    ]
+  },
+  "supersededDecision": {
+    "candidateSha256": "e8edf70084a3cc40c64b002b67c5f92be078827a523670881ced3f088959bf32",
+    "handoffSha256": "f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d"
+  }
+}

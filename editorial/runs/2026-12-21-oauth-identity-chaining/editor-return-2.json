@@ -1,0 +1,44 @@
+{
+  "role": "editor",
+  "version": "2.2",
+  "disposition": "accept",
+  "summary": "Accept, conditional on rechecks of the exact revised candidate (final-candidate-2.json sha256 34a34cca0ab7ec5a5716d90ba34260036a7c5cd7b511ccb2adfb6440c38b53c8) with the unchanged reader handoff (f20a98213718e27b5f79f959dffde511631a54121d3ec381ea9a29ad2dec372d). The earlier binding decision covered final-candidate.json and does not extend to this revision. The build's tag check refuses the two Datatracker history URLs, so both are dropped; the article now cites three packet sources (RFC 10092, the NCCoE summary, draft-ietf-oauth-actor-profile-00), all in evidence.json and all in forms the check allows. Every statement the dropped sources supported is supported by a remaining source, with one word narrowed: 'posted 18 December' becomes 'dated 18 December', because the posting date came from the Datatracker history, while the draft's own header gives its date. Title, deck, judgment, tags and locked fields are unchanged; body is 150 words in two paragraphs; all eleven citation anchors are verbatim substrings. evidence-final.json and claims-final.json remain the record and still list the Datatracker histories as packet sources; the claim map's C1, C6 and C9 cite them for the 2026-12-16 and 2026-12-18 entries, which stay true as record but are no longer cited in the article.",
+  "changes": [
+    {
+      "field": "sources",
+      "change": "Removed the two Datatracker history entries (draft-ietf-oauth-identity-chaining/history/ and draft-ietf-oauth-actor-profile/history/). Remaining order: 1 RFC 10092, 2 NCCoE summary, 3 draft-ietf-oauth-actor-profile-00.",
+      "reason": "The build refuses draft-named URLs that are not official versioned document URLs. Neither history page is essential: the remaining sources carry the facts."
+    },
+    {
+      "field": "analysis.citations",
+      "change": "'RFC 10092, an IETF Proposed Standard published December 2026' now cites [1] only.",
+      "reason": "The RFC header reads 'Internet Engineering Task Force (IETF)', 'Category: Standards Track', 'December 2026'; RFC Editor metadata gives Proposed Standard, December 2026."
+    },
+    {
+      "field": "analysis.citations",
+      "change": "'The nonbinding summary predates the RFC' now cites [2, 1].",
+      "reason": "The comparison is between the NCCoE page (hub metadata 2026-09-29; last-modified 2026-10-21; names identity chaining as work in progress without an RFC number) and the RFC's own December 2026 date. Both stated dates for the page precede December 2026."
+    },
+    {
+      "field": "body",
+      "change": "'An unfinished, adopted OAuth working group draft posted 18 December would standardize ...' becomes 'An unfinished, adopted OAuth working group draft dated 18 December would standardize ...'; the citation anchor is updated and cites [3] only.",
+      "reason": "The draft header gives '18 December 2026'; the posting event was recorded only in the dropped history page. Adopted status rests on the draft's Document History ('Initial working group version, adopted from draft-mcguinness-oauth-actor-profile-02 with no technical changes'), its draft-ietf-oauth name and its 'Web Authorization Protocol' header; 'unfinished' on the Internet-Draft boilerplate and expiry."
+    },
+    {
+      "field": "analysis.citations",
+      "change": "'for audit, not access decisions, without independent verification' reindexed from [4] to [3].",
+      "reason": "Same source, new position."
+    },
+    {
+      "field": "sources[0].referenceDetails and sources[2].referenceDetails",
+      "change": "RFC locator now names the header and RFC Editor metadata as the basis for stream, status and date, and drops the unused 'original token out of scope' note; draft locator now names the header date, working group and the Document History line.",
+      "reason": "The locators must point to the passages that now carry the status, date and adoption statements."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ]
+}

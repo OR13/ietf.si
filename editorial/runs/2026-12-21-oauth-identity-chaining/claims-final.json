@@ -1,0 +1,123 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "type": "fact",
+      "text": "RFC 10092 is an IETF-stream Proposed Standard dated December 2026; the Datatracker recorded the draft's change to RFC state on 2026-12-16.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "locator": "S1 header and RFC Editor metadata; S2 entry dated 2026-12-16",
+      "dependency": null,
+      "affected": null
+    },
+    {
+      "id": "C2",
+      "type": "fact",
+      "text": "A client in trust domain A obtains a JWT authorization grant from its own authorization server by token exchange and presents it to domain B's authorization server to get an access token.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Abstract; section 2.1",
+      "dependency": null,
+      "affected": "Operators of authorization servers and client applications in both organizations"
+    },
+    {
+      "id": "C3",
+      "type": "fact",
+      "text": "Issuing and validating the grant requires a trust relationship between the two authorization servers, typically an exchange of keys; domain B must deny a request if it cannot identify the subject and may deny it by policy.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Section 2.1 steps 3 and 5; section 2.4.2",
+      "dependency": null,
+      "affected": "Organizations deciding which partners' grants to accept"
+    },
+    {
+      "id": "C4",
+      "type": "fact",
+      "text": "Either authorization server can add, change or remove claims, and the RFC does not define the representation or format of transcribed claims; the two sides must agree on semantics. How the client obtained its original token is out of scope.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Sections 2.1, 2.5",
+      "dependency": null,
+      "affected": "The person whose identifier and attributes are mapped or removed; resource servers relying on those claims"
+    },
+    {
+      "id": "C5",
+      "type": "fact",
+      "text": "The NCCoE page is a summary of public comments on a concept paper, intended to aid consensus and inform a future project; it reports concern about accountability gaps when downstream actions cannot be connected back to the responsible human or institution, and lists OAuth identity chaining among protocols cross-domain agent workflows will likely need to combine. It also says the open challenge is how to preserve who delegated authority, under what constraints, and with what revocation and audit evidence.",
+      "sourceIds": [
+        "S5"
+      ],
+      "locator": "Introduction; Technical Considerations for Identity and Authorization > 'Delegation and Accountability'; Relevant Standards > 'Delegation and Chaining', 'Cross-domain trust'",
+      "dependency": null,
+      "affected": "Organizations deploying agents across organizational boundaries; people on whose behalf agents act"
+    },
+    {
+      "id": "C6",
+      "type": "fact",
+      "text": "Revision -00 of draft-ietf-oauth-actor-profile was posted and approved as an OAuth working group document on 2026-12-18; Datatracker WG state 'WG Document' and the draft's Document History show adoption (the adoption decision itself is not dated in the packet). It is a work-in-progress Internet-Draft that profiles the act claim so that different trust domains interpret delegated actors consistently, and it says identity chaining can be combined with its actor representation.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ],
+      "locator": "S3 Abstract, sections 1, 1.1; S4 entries dated 2026-12-18",
+      "dependency": null,
+      "affected": "Implementers of delegation for agents and other software actors"
+    },
+    {
+      "id": "C7",
+      "type": "fact",
+      "text": "In the draft, prior actors in a chain are kept for audit and downstream use, are informational only and not used in access-control decisions, and must not be treated as independently authenticated.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "Section 3.6.1",
+      "dependency": "Revision -00 text, which can change",
+      "affected": "Auditors and resource servers reading a delegation chain"
+    },
+    {
+      "id": "C8",
+      "type": "inference",
+      "text": "RFC 10092 standardizes the cross-organization handoff but does not by itself deliver the end-to-end traceability commenters described, because trust establishment, claim meaning and format, and the origin of the first token are left to the deploying organizations.",
+      "sourceIds": [
+        "S1",
+        "S5"
+      ],
+      "locator": "S1 sections 2.1, 2.5, 6; S5 'Delegation and Chaining' open challenge",
+      "dependency": "Depends on reading the commenters' concern as requiring consistent, verifiable records across hops, which the RFC leaves to bilateral agreement. The RFC does aim to convey on whose behalf a request is made, so it contributes part of the answer.",
+      "affected": "People whose identity is carried between organizations; organizations accountable for agents' downstream actions",
+      "mapping": "partly explicit: the NCCoE summary itself lists OAuth identity chaining and states the open challenge of preserving delegation and audit evidence; the conclusion that the RFC alone does not supply it remains an inference."
+    },
+    {
+      "id": "C9",
+      "type": "inference",
+      "text": "The NCCoE summary predates RFC 10092 and refers to OAuth identity chaining as ongoing work, not to the RFC by number.",
+      "sourceIds": [
+        "S5",
+        "S2"
+      ],
+      "locator": "S5 displays no date; hub-level metadata 2026-09-29; server last-modified 2026-10-21; S2 entry dated 2026-12-16",
+      "dependency": "Date comparison between the two records",
+      "affected": null
+    },
+    {
+      "id": "C10",
+      "type": "assumption",
+      "text": "No record in the packet shows a federal agency requiring, procuring or deploying RFC 10092 or the actor profile, and NCCoE had not released its draft project description as of 2026-12-21; the article treats any NIST use of these specifications as undetermined.",
+      "sourceIds": [
+        "S5"
+      ],
+      "locator": "S5 next-step statement; packet evidence limits",
+      "dependency": "Absence of a located record, not proof that none exists",
+      "affected": "Readers inferring government endorsement or a compliance route"
+    }
+  ],
+  "readerQuestion": "When NCCoE releases its draft project description, will it name RFC 10092 or the actor profile among the standards to be demonstrated, and how will it propose that organizations agree on the meaning of claims passed between them?",
+  "mainLimit": "The NIST record is a nonbinding summary of commenters' views from September 2026 that predates the RFC and does not cite it by number; the actor profile is revision -00 of an adopted draft and may change. Nothing in the packet shows deployment or any government requirement, and protocol adoption would not establish legal compliance.",
+  "strongestAlternative": "RFC 10092 exists precisely so that a protected resource can learn on whose behalf a request was made and what was authorized, and the NCCoE summary itself lists identity chaining as one of several protocols to be combined. On that reading the RFC is a delivered building block for traceability, and the undefined claim format is an ordinary deployment detail, not a gap in accountability.",
+  "revisionNote": "Final claim map: editor claimMapChanges applied by the coordinator (C5-C9, 'agents' wording)."
+}
