@@ -59,6 +59,12 @@ briefingRoutine:
   publishGate:
     - five separate role agents ran and their outputs are retained
     - final editor decision is accept
+    - slopcheck reports for the reviewed and final candidates are retained and the editor disposed of every finding (enforced for runs from 2026-12-23)
     - npm test passes
   humanApprovalBeforePublish: false
+  slopcheck:
+    tool: scripts/slopcheck.mjs
+    upstream: apchat-agent/claudisms-skill@5187b68dffe5e4ece1c7be1107c79ad7dd12df86
+    role: flags Claude-isms candidates for the copy critic and editor; never rewrites copy or blocks on a hit by itself
+    requiredFrom: 2026-12-23
   completedRuns: none as of 2026-12-20

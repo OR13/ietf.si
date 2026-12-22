@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve, relative, isAbsolute } from 'node:path';
 import { archivedResearchPrompt, briefingResearchPrompt, researchPrompt } from './briefings.mjs';
+import { slopcheckRequired, verifySlopcheckReport, verifySlopcheckDispositions } from './slopcheck.mjs';
 
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 
@@ -124,6 +125,25 @@ export async function verifyEditorialRun(article, baseURL, root = 'editorial/run
     }
   }
   const editor = JSON.parse((await checked(receipt.artifacts.adjudication)).toString('utf8'));
+  if (slopcheckRequired(receipt) || receipt.artifacts.slopcheckReviewed) {
+    // Mechanical Claude-isms check on the reviewed and the accepted prose. Its
+    // findings are candidates; the editor must dispose of each one.
+    const { slopcheckReviewed, slopcheckFinal } = receipt.artifacts;
+    assert(slopcheckReviewed && slopcheckFinal, 'Missing slopcheck reports for the reviewed and final candidates');
+    const reviewedCandidate = JSON.parse(await checked(receipt.artifacts.reviewedCandidate));
+    const reviewedIds = verifySlopcheckReport(JSON.parse(await checked(slopcheckReviewed)), reviewedCandidate, receipt.artifacts.reviewedCandidate.sha256, 'reviewed');
+    const finalIds = verifySlopcheckReport(JSON.parse(await checked(slopcheckFinal)), final, receipt.artifacts.finalCandidate.sha256, 'final');
+    for (const artifact of receipt.artifacts.reviews) {
+      const report = JSON.parse(await checked(artifact));
+      assert.equal(report.inputs.slopcheckSha256, slopcheckReviewed.sha256, `${report.role} did not receive the slopcheck report`);
+    }
+    for (const artifact of receipt.artifacts.rechecks ?? []) {
+      const report = JSON.parse(await checked(artifact));
+      assert.equal(report.inputs.slopcheckSha256, slopcheckFinal.sha256, `${report.role} recheck did not receive the final slopcheck report`);
+    }
+    verifySlopcheckDispositions(editor.slopcheck, reviewedIds, 'reviewed');
+    verifySlopcheckDispositions(editor.slopcheckFinal, finalIds, 'final');
+  }
   assert.equal(editor.disposition, 'accept', 'Editor has not accepted the run');
   assert.equal(editor.agent, receipt.roles.find(role => role.role === 'editor').agent);
   assert.equal(editor.finalDecision.candidateSha256, receipt.artifacts.finalCandidate.sha256);

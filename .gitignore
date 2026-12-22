@@ -13,3 +13,6 @@ dist/
 # Research cache and local release previews
 .state/
 release/
+
+# Internal tools built locally (slopcheck)
+.tools/

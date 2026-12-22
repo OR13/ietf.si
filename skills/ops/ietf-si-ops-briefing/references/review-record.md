@@ -30,6 +30,10 @@ Each report identifies its role and version, agent, input file hashes and dispos
 
 An editor records a resolution for every issue. If a critic finds no material error, accept that outcome with the checks performed. Never require a quota of objections. The editor may reject a suggested substitution if the cited evidence supports the original wording. A blocker needs an evidentiary resolution, a narrower supported finding, or a hold. If the final draft changes a claim, source, scope or status, record the affected critic's assessment of the exact revision. Maintain the original report throughout.
 
+## Slopcheck
+
+Runs generated from 2026-12-23 retain two reports from `scripts/slopcheck.mjs`, pinned to the upstream commit of the [Claude-isms lists](claudisms/README.md): `slopcheck-reviewed.json` for the frozen candidate and `slopcheck-final.json` for the accepted candidate (the same bytes may serve both when the editor changes nothing). Each report binds the candidate hash, the rendered prose (headline, deck, judgment, body) and the pinned rules hash, and numbers its findings `SC-1`, `SC-2`, …. Bind them in `artifacts.slopcheckReviewed` and `artifacts.slopcheckFinal`. Each original critic report records `inputs.slopcheckSha256` for the reviewed report; each focused recheck records the final report's hash. The adjudication carries `slopcheck` and `slopcheckFinal` arrays with one `{id, action: revised|kept, reason}` entry per finding. A finding is a candidate for the copy critic and editor, never an automatic edit, and `kept` needs the item exception or evidentiary reason. `npm run check` verifies the binding and coverage without the binary.
+
 ## Receipt and binding
 
 The run receipt is the index to the retained files. Capture these data in the receipt or in the linked, hashed reports.
