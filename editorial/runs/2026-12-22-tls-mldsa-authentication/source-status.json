@@ -1,0 +1,157 @@
+{
+  "checkedAt": "2026-12-22",
+  "fetches": [
+    {
+      "httpStatus": 200,
+      "file": "draft-ietf-tls-mldsa-06.html",
+      "bytes": 56877,
+      "retrievedAt": "2026-12-22T14:18:01Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-tls-mldsa-06.html",
+      "sha256": "1eb25c1f77407e2ce3b314ca1cc14b41cda2f29fc5290f09f0f7893e9c31a250"
+    },
+    {
+      "httpStatus": 200,
+      "file": "draft-ietf-tls-mldsa-06.txt",
+      "bytes": 12243,
+      "retrievedAt": "2026-12-22T14:16:20Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-tls-mldsa-06.txt",
+      "sha256": "757d524c02e6753fcb3645cfb443e0a3d2d7533ff4000d80f4349080a1c4a587"
+    },
+    {
+      "httpStatus": 200,
+      "file": "mldsa-dt.json",
+      "bytes": 1277,
+      "retrievedAt": "2026-12-22T14:16:20Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-tls-mldsa/?format=json",
+      "sha256": "5ad13829a30d5de861dcfc3c4bce8047a26cc9a4f45a3026ffbb0dce05a1b91d"
+    },
+    {
+      "httpStatus": 200,
+      "file": "mldsa-history.html",
+      "bytes": 134438,
+      "retrievedAt": "2026-12-22T14:16:36Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/history/",
+      "sha256": "588188887fd4b7ed4e63f07a0b1a314fcdde52060a10d95fb85bf7840aeb97bf"
+    },
+    {
+      "httpStatus": 200,
+      "file": "iab-response-356.html",
+      "bytes": 32602,
+      "retrievedAt": "2026-12-22T14:16:53Z",
+      "url": "https://datatracker.ietf.org/group/iab/appeals/artifact/356",
+      "sha256": "a7037ad325cf5dbe2059226e9a62cd5410584eb4b4794e4672ca55cd8240698c"
+    },
+    {
+      "httpStatus": 200,
+      "file": "iab-appeal-322.html",
+      "bytes": 74373,
+      "retrievedAt": "2026-12-22T14:16:54Z",
+      "url": "https://datatracker.ietf.org/group/iab/appeals/artifact/322",
+      "sha256": "832047f028e3b85b186d83028cf3f30cd61ab48315cab099079e80ee9f3a30bb"
+    },
+    {
+      "httpStatus": 200,
+      "file": "iab-appeals-list.html",
+      "bytes": 46550,
+      "retrievedAt": "2026-12-22T14:16:49Z",
+      "url": "https://datatracker.ietf.org/group/iab/appeals/",
+      "sha256": "00f28f305b9298c5d8c056e14f8857a4528914dc0586d661ce4bad5d973b71d9"
+    },
+    {
+      "httpStatus": 200,
+      "file": "draft-ietf-tls-composite-mldsa-01.html",
+      "bytes": 90102,
+      "retrievedAt": "2026-12-22T14:18:01Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-tls-composite-mldsa-01.html",
+      "sha256": "cc8000d8afc9e76d46687542863f996ba0d95ef20e921b8de64497c7aec78224"
+    },
+    {
+      "httpStatus": 200,
+      "file": "draft-ietf-tls-composite-mldsa-01.txt",
+      "bytes": 35840,
+      "retrievedAt": "2026-12-22T14:16:20Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-tls-composite-mldsa-01.txt",
+      "sha256": "18336557b87d5d81ef1a6e331d1cd6f90562bddf2433d48ffdd20918bb4999df"
+    },
+    {
+      "httpStatus": 200,
+      "file": "composite-dt.json",
+      "bytes": 1231,
+      "retrievedAt": "2026-12-22T14:16:21Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-tls-composite-mldsa/?format=json",
+      "sha256": "0e9dac3e7ee6c1093edbeebafa361c3538b7b5059c1a65a3fc78360d42e1f991"
+    },
+    {
+      "httpStatus": 200,
+      "file": "composite-history.html",
+      "bytes": 36594,
+      "retrievedAt": "2026-12-22T14:16:36Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-tls-composite-mldsa/history/",
+      "sha256": "a2cae6887e5f3f35594ffddbd3146d0ae8888914cf2f68450a5f8e3727c97ae9"
+    },
+    {
+      "httpStatus": 200,
+      "file": "minutes-127-tls.html",
+      "bytes": 37785,
+      "retrievedAt": "2026-12-22T14:16:21Z",
+      "url": "https://datatracker.ietf.org/doc/minutes-127-tls/",
+      "sha256": "ed9093e1a4656fd70cbb76aa681f5a9ba87561e698af517bf647d28fed10d7b6"
+    },
+    {
+      "httpStatus": 200,
+      "file": "M-26-15.pdf",
+      "bytes": 283167,
+      "retrievedAt": "2026-12-22T14:15:29Z",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "sha256": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c"
+    },
+    {
+      "httpStatus": 200,
+      "file": "cisa-pqc-product-categories.html",
+      "bytes": 71357,
+      "retrievedAt": "2026-12-22T14:15:31Z",
+      "url": "https://www.cisa.gov/resources-tools/resources/product-categories-technologies-use-post-quantum-cryptography-standards",
+      "sha256": "383ec9e6638ca5ddab70a492cde1b4f3fc6b8113dc0fd3a5be6f0debb65eb6f5"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-tls-mldsa-06": {
+      "stream": "ietf",
+      "group": "tls",
+      "area": "ietf-area:sec",
+      "wgState": "Submitted to IESG for Publication (since 2026-05-06)",
+      "iesgState": "RFC Ed Queue",
+      "rfcEditorState": "In Progress; RPC status formatting (2026-12-21)",
+      "intendedStatus": "Informational",
+      "holds": [
+        "2026-09-24 held in RFC Editor queue pending complaints/appeals (released 2026-10-05)",
+        "2026-11-24 held pending IAB appeal (RFC Editor state In Progress again 2026-12-15)"
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    "draft-ietf-tls-composite-mldsa-01": {
+      "stream": "ietf",
+      "group": "tls",
+      "area": "ietf-area:sec",
+      "wgState": "In WG Last Call (since 2026-12-04); replaces draft-reddy-tls-composite-mldsa",
+      "iesgState": "I-D Exists",
+      "intendedStatus": "Standards Track",
+      "checkedAt": "2026-12-22"
+    },
+    "tlsGroup": "Datatracker group 1326 = tls (Transport Layer Security), parent group 1260 = sec (Security Area); checked 2026-12-22"
+  },
+  "policyStatus": {
+    "M-26-15": "OMB memorandum dated 2026-06-24; PDF last-modified 2026-06-25; no rescission found on the OMB memoranda page fetched 2026-12-22 by npm run refresh (index only; no semantic review).",
+    "cisa-pqc-product-categories": "CISA page, publish date 2026-01-23; no later revision date displayed; fetched 2026-12-22."
+  },
+  "failures": [
+    {
+      "url": "https://www.iab.org/appeals/",
+      "note": "Fetched (200) but lists no individual appeals; used the Datatracker IAB appeals list instead."
+    },
+    {
+      "source": "nsa-pqc-acceleration, oncd-nsa-cisa-cryptography-statement",
+      "note": "npm run refresh reported these collector sources unconfirmed on 2026-12-22; not used."
+    }
+  ]
+}

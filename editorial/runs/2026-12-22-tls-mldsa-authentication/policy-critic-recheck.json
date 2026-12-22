@@ -1,0 +1,34 @@
+{
+  "role": "policy-critic",
+  "agent": "opencode-glm-5.3-cloud-policy-critic-ses_d61dc69f6ffeHn86TI3cbe2cV3",
+  "modelId": "ollama-glm-5.3-cloud",
+  "recheckOf": "policy-critic.json",
+  "inputs": {
+    "candidateSha256": "962ee5473342c3df4749c767deded95f56bebfc13a5c283e3f46f430332c1685",
+    "evidenceSha256": "ca0e719d725d1d8cea098dcbc432e8eff465704ad721422853125790600cded7",
+    "claimMapSha256": "b4a8ec6e0c6be6ee4747a9dc1d0ea960fdb87cd95db284f0f7777de8355a1a62",
+    "handoffSha256": "12b2b90076d2c463546af9d4fbcf08ec06556816b4134b0254d2a382d324f763"
+  },
+  "rawResultSha256": "4398f5ff3696b0a9af1bf5781da032a137b21039134d593f9c68d8bb84726d1a",
+  "startedAt": "2026-12-22T14:32:09Z",
+  "finishedAt": "2026-12-22T14:32:48Z",
+  "note": "Continuation of the same OpenCode session as the original review (same agent); received final-candidate.json, reader-handoff.txt and the editor's adjudication.",
+  "disposition": "accept",
+  "summary": "All five of my findings are resolved in the final text, and the revision introduced no new error, overstatement or unsupported claim within my remit. The judgment now says 'Both drafts mark every codepoint Recommended=N' (no registry overstatement for the composite codepoints), names D. J. Bernstein's denied appeal without 'final', scopes the choice to 'Federal civilian agencies', and both deck and judgment now say guidance names no TLS signature scheme; body and judgment carry M-26-15's operative 'TLS 1.3 or successor support by January 2030' terms. I re-verified every published-facing field, all twelve citation anchors and the unchanged reader prompt against the retained source texts; the body is exactly 150 words, and the residual evidence gaps (NIST IR 8547 unverified, NSS guidance absent, S1 not yet an RFC, S3's outcome unknown) are accurately recorded in knownLimits and contradict no published claim.",
+  "checks": [
+    "policy-1 resolution verified: judgment 'Both drafts mark every codepoint Recommended=N.' matches S1 section 5 Table 2 (0x0904-0x0906, all N) and S3 section 7 Table 2 (0x0A04-0x0A13, all N); 'mark' attributes the value to the drafts' IANA tables and no registry-status claim remains. Resolved.",
+    "policy-2 resolution verified: judgment 'The Internet Architecture Board denied D. J. Bernstein's appeal on 21 December.' matches S2 (response dated 2026-12-21; 'The appeal is denied.'); 'final' is gone and naming the appellant is record-supported. Resolved.",
+    "policy-3 resolution verified: judgment 'Federal civilian agencies and the vendors that supply them...' matches S4 section 1 ('This memorandum does not apply to national security systems') and S5's Table 2 note addressing Federal Civilian Executive Branch departments and agencies. Resolved.",
+    "policy-4 resolution verified: body 'requires TLS 1.3 or successor support by January 2030' and the judgment's matching clause carry S4 Appendix A section 4's operative terms ('TLS protocol version 1.3 or a successor version ... not later than January 2, 2030'). Resolved.",
+    "policy-5 resolution verified: deck 'names no TLS signature scheme' and judgment 'without naming a TLS signature scheme' are supported — S4's TLS section (Appendix A section 4) describes hybrid key exchange only and names no TLS signature scheme, CISA names none, and M-26-15 naming ML-DSA as a NIST algorithm (Appendix A section 1) no longer contradicts the scoped claim; the NIST IR 8547 gap is recorded in knownLimits. Resolved.",
+    "New-error scan of the restructured composite sentence: 'A composite draft revised 21 December pairs ML-DSA with RSA, ECDSA or EdDSA to protect against breaks in ML-DSA; it is in working group last call.' — every fact preserved per S3 abstract (RSA-PKCS#1 v1.5, RSA-PSS, ECDSA, Ed25519, Ed448; protection against breaks or critical bugs) and S3 history (revision -01 posted 2026-12-21; WG Last Call since 2026-12-04). No new error.",
+    "New-error scan of the shortened queue sentence: 'it is in formatting, not an RFC' remains true as of the evidence date per S1 history (RPC status 'formatting' 2026-12-21; no RFC number assigned); dropping 'now' and 'yet' introduces no inaccuracy.",
+    "Full judgment reread sentence by sentence against S1-S5: formatting status and 'not yet an RFC' (S1 history), WGLC (S3 history), codepoint marking (S1 section 5; S3 section 7), OMB deadline, 2031 signature phase and scheme silence (S4 section 3.D; Appendix A section 4), and CISA procurement advice with the signatures caveat (S5 Executive Summary; Table 2 note) — all supported.",
+    "Citation recheck: all twelve anchors appear verbatim and uniquely in their fields; each source set supports its anchor — [2] the denial, [1,3] the codepoint marking and the formatting/WGLC sentence, [4] the OMB sentence, [5] the CISA sentence; the split judgment separates the denial from the codepoint claim so S2 no longer appears to support registry content. No mis-mapping.",
+    "Body word count recount: exactly 150 words, within the cap; the 'or successor' and composite-restructure additions are offset by the named cuts.",
+    "Unchanged fields re-verified: title 'neither is recommended' (Recommended=N in both drafts), deck's hedged quantum premise, tags 'us:omb' and 'us:cisa' (both exercised issuers), and all five source referenceDetails still match the retained texts, including S4's record of the 'or successor' qualifier.",
+    "Reader prompt recheck: unchanged, URL matches urlMonth and slug, 2026-12-22 remains the correct 'since' baseline, and the demand for dated primary sources fits the citations.",
+    "Residual limits confirmed recorded and non-contradicting: NIST IR 8547 unverified, national-security-system guidance absent from the packet, S1 still an Internet-Draft in RFC Editor formatting, S3's WGLC outcome unknown, and S5 displaying a 23 January 2026 edition date — none of these contradicts a published claim, and knownLimits states each."
+  ],
+  "findings": []
+}

@@ -1,0 +1,198 @@
+{
+  "role": "editor",
+  "version": "2.3",
+  "disposition": "revise",
+  "summary": "All three critics saw identical input hashes and reviewed the same frozen candidate, evidence, claim map and handoff. Their fourteen findings reduce to five factual repairs, one citation repair and two readability fixes; I accepted or modified all fourteen and rejected none. The judgment no longer says the composite codepoints 'are registered' (S3 only requests its entries while S1's three hold early allocations), no longer calls the IAB denial 'final' (S2 records a denial, not exhaustion), and scopes the choice to federal civilian agencies (S4 section 1 excludes national security systems; CISA addresses FCEB). Deck and judgment now say guidance 'names no TLS signature scheme', since M-26-15 does name ML-DSA as an algorithm. Judgment and body carry M-26-15's exact terms ('TLS 1.3 or successor support by January 2030'), the judgment is split to the 25-word cap, and the composite body sentence is restructured so its subject meets its verb early. The body is exactly 150 words; every citation anchor was re-verified verbatim and unique in its field. The central inference — a choice without a recommendation — stands, now correctly scoped, so the revision is substantive and all three critics must recheck the exact final text.",
+  "inputCheck": "All three reports record the same four input hashes: candidateSha256 b0cc371197dbb5b37f85924849e6aad0c326f30f4b00c8c3fac87cf1ecd9ee97, evidenceSha256 ca0e719d725d1d8cea098dcbc432e8eff465704ad721422853125790600cded7, claimMapSha256 b4a8ec6e0c6be6ee4747a9dc1d0ea960fdb87cd95db284f0f7777de8355a1a62, handoffSha256 12b2b90076d2c463546af9d4fbcf08ec06556816b4134b0254d2a382d324f763. ietf-critic, policy-critic and copy-critic reviewed the same candidate, evidence packet, claim map and reader handoff.",
+  "readerTest": "A reader interested in Internet standards and U.S. AI policy can now explain who is left to decide: federal civilian agencies, and the browser, web-server, certificate-authority, HSM and PKI vendors that supply them, must pick post-quantum TLS authentication with no recommendation to follow. The words that carry it are 'must choose post-quantum TLS authentication without a recommendation', and the primary passage it depends on is S1 section 5's IANA table marking every codepoint Recommended=N, quoting RFC 9847 section 3 ('the item has not been evaluated by the IETF and ... the IETF has made no statement about the suitability of the associated mechanism'), read against S4 Appendix A section 4, whose TLS guidance describes only hybrid key exchange and names no TLS signature scheme. The reader can also place the people and dates: the IAB denied D. J. Bernstein's appeal on 21 December; the pure-ML-DSA draft (Hollebeek, Schmieg, Westerbaan) is in RPC formatting, not yet an RFC; the composite draft (Reddy et al.) is in working group last call; OMB requires TLS 1.3 or successor support by 2 January 2030 with signature migration scheduled for 2031; CISA says acquire only PQC-capable products even though most listed categories have not widely implemented PQC for signatures.",
+  "handoffCheck": "The default prompt is generated from the article URL and cannot be edited; checked, it passes. Its URL (https://ietf.si/2026-12/post-quantum-tls-authentication/) matches the candidate slug 'post-quantum-tls-authentication' and urlMonth '2026-12', so it identifies this briefing. It asks a reader's agent for developments since the briefing's evidence date, demands the people, products and organizations be named with their roles, and requires each update to be attributed to a dated primary source with a link. One indirection remains: the cutoff is relative ('its evidence date') rather than a named date, but the page displays asOf 2026-12-22, so the baseline is recoverable. The prompt would surface any further appeal or queue hold on the pure draft, the composite draft's WGLC outcome, a registry change, or agency deployment news — exactly the open items recorded in knownLimits.",
+  "adjudications": [
+    {
+      "issueId": "ietf-1",
+      "action": "accepted",
+      "resultingWords": "judgment: 'Both drafts mark every codepoint Recommended=N.'",
+      "reason": "S3 section 7 opens 'This document requests new entries to the TLS SignatureScheme registry' and its history records no IANA action; only S1's 0x0904-0x0906 hold early allocations ('three early allocations will be made permanent', S1 history, IANA review 2026-05-29). 'Is registered' overstated the composite draft's maturity; the replacement keeps the not-endorsed substance while attributing the N marking to the drafts, with a real grammatical subject."
+    },
+    {
+      "issueId": "ietf-2",
+      "action": "accepted",
+      "resultingWords": "judgment: 'The Internet Architecture Board denied D. J. Bernstein's appeal on 21 December.'",
+      "reason": "S2's Disposition records a denial ('The appeal is denied.'), not exhaustion of remedies; nothing in S1 or S2 supports 'final', and the 2026-09-24 and 2026-11-24 holds show challenges followed earlier dispositions. Naming the appellant matches the body and adds only record-supported information."
+    },
+    {
+      "issueId": "policy-1",
+      "action": "modified",
+      "resultingWords": "judgment: 'Both drafts mark every codepoint Recommended=N.'",
+      "reason": "Same defect as ietf-1, verified against S3 section 7 and S1's history. Adopted the convergent fix in the ietf-1 wording rather than 'every codepoint in both drafts is Recommended=N': 'mark' states unambiguously that the N value lives in the drafts' IANA tables, not the registry. Substance identical to the proposed repair."
+    },
+    {
+      "issueId": "policy-2",
+      "action": "modified",
+      "resultingWords": "judgment: 'The Internet Architecture Board denied D. J. Bernstein's appeal on 21 December.'",
+      "reason": "Accepted the finding: 'final' invites the reading that no further challenge can re-block the document, which the record does not establish. Chose the ietf-2 variant over 'denied the appeal' or 'the last pending appeal' because it both removes the unsupported finality and names the appellant, matching the body; S2 supports the naming, and the 2026-11-24 hold record shows this was the pending appeal."
+    },
+    {
+      "issueId": "policy-3",
+      "action": "accepted",
+      "resultingWords": "judgment: 'Federal civilian agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation.'",
+      "reason": "S4 section 1: 'This memorandum does not apply to national security systems'; S5's Table 2 note addresses 'Federal Civilian Executive Branch (FCEB) departments and agencies'. The choice framing no longer reaches systems for which the packet holds no guidance."
+    },
+    {
+      "issueId": "policy-4",
+      "action": "modified",
+      "resultingWords": "body: 'OMB's M-26-15 requires TLS 1.3 or successor support by January 2030'",
+      "reason": "Applied the precise terms (S4 Appendix A section 4: 'must support Transport Layer Security (TLS) protocol version 1.3 or a successor version ... not later than January 2, 2030') rather than leaving the compression, but in copy-5's unhyphenated wording rather than the coined '1.3-or-successor' compound (Claude-isms item 128). The two added words are offset by copy-5's named cuts, keeping the body within the 150-word cap."
+    },
+    {
+      "issueId": "policy-5",
+      "action": "modified",
+      "resultingWords": "deck: 'U.S. migration guidance sets deadlines but names no TLS signature scheme.'",
+      "reason": "Accepted the ambiguity finding: S4 names ML-DSA as a NIST algorithm (Appendix A sections 1 and 3), so 'names no scheme' read loosely would be false. Chose 'names no TLS signature scheme' over 'names no TLS authentication scheme' to avoid repeating 'TLS authentication' within the deck sentence and to match the claim map's C5 wording. Supported: S4's TLS section describes only hybrid key exchange and names no TLS signature scheme; CISA names none. NIST IR 8547 remains unverified and is recorded in knownLimits."
+    },
+    {
+      "issueId": "copy-1",
+      "action": "accepted",
+      "resultingWords": "judgment: 'Federal civilian agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation.'",
+      "reason": "Same evidence as policy-3 (S4 section 1; S5 Table 2 note); identical fix applied."
+    },
+    {
+      "issueId": "copy-2",
+      "action": "modified",
+      "resultingWords": "judgment: 'Both drafts mark every codepoint Recommended=N.'",
+      "reason": "Same defect as ietf-1; adopted the ietf-1 wording for the reason given there. The body's 'Both drafts' codepoints are Recommended=N: not IETF-endorsed.' already attributes the value to the drafts and stands unchanged."
+    },
+    {
+      "issueId": "copy-3",
+      "action": "accepted",
+      "resultingWords": "judgment citations: after 'denied D. J. Bernstein's appeal on 21 December.' sources [S2]; the codepoint clause 'Both drafts mark every codepoint Recommended=N.' carries [S1, S3]",
+      "reason": "S2 is an appeal-process document with no registry or codepoint content, so it cannot support the codepoint claim; the citation previously blurred which source carried which fact. With the judgment now split (copy-7), every fact carries its own source: [S2] the denial, [S1, S3] the codepoint marking. The anchors track the final wording."
+    },
+    {
+      "issueId": "copy-4",
+      "action": "modified",
+      "resultingWords": "deck: 'names no TLS signature scheme'",
+      "reason": "Accepted the ambiguity finding, but 'names no signature scheme' alone retains the loose reading policy-5 documents, since S4 names ML-DSA and S1's abstract itself calls ML-DSA 'the post-quantum signature scheme ML-DSA'. The TLS scoping cures both critics' concerns; the judgment's parallel clause reads 'without naming a TLS signature scheme' for consistency."
+    },
+    {
+      "issueId": "copy-5",
+      "action": "accepted",
+      "resultingWords": "judgment: 'OMB requires TLS 1.3 or successor support by January 2030'; body: 'requires TLS 1.3 or successor support by January 2030', with 'now' dropped from the queue sentence and 'not yet an RFC' shortened to 'not an RFC'",
+      "reason": "S4 Appendix A section 4 requires support for 'TLS protocol version 1.3 or a successor version' not later than January 2, 2030. The exact proposal is applied to both fields, with the two named compensating cuts keeping the body at 150 words; the body and judgment now state the requirement consistently."
+    },
+    {
+      "issueId": "copy-6",
+      "action": "accepted",
+      "resultingWords": "body: 'A composite draft revised 21 December pairs ML-DSA with RSA, ECDSA or EdDSA to protect against breaks in ML-DSA; it is in working group last call.'",
+      "reason": "Item 81 fix: the subject now reaches its verb early instead of carrying a fifteen-word participial load. Every fact, date and qualifier is preserved (item 112 check passes): S3 Abstract and history support the composites, the protection rationale, revision -01 posted 2026-12-21 and WGLC since 2026-12-04. The extra word is offset by the copy-5 cuts."
+    },
+    {
+      "issueId": "copy-7",
+      "action": "modified",
+      "resultingWords": "judgment: 'Federal civilian agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation. The Internet Architecture Board denied D. J. Bernstein's appeal on 21 December. The pure-ML-DSA draft is in formatting at the RFC Editor, not yet an RFC, and a composite ML-DSA draft remains in working group last call. Both drafts mark every codepoint Recommended=N. OMB requires TLS 1.3 or successor support by January 2030 and schedules signature migration for 2031 without naming a TLS signature scheme. CISA says agencies should acquire only PQC-capable products even though its own list notes most have not widely implemented PQC for signatures and authentication.'",
+      "reason": "Item 83 fix accepted: the 44- and 43-word sentences are split into six sentences of 17, 12, 25, 7, 22 and 24 words, all at or under the cap. Three clauses are realigned with the fact fixes that take precedence over copy-7's draft wording: the IAB sentence names Bernstein rather than 'the final appeal' (ietf-2, policy-2), the codepoint sentence reads 'Both drafts mark' (ietf-1), and the OMB sentence reads 'without naming a TLS signature scheme' (policy-5, copy-4). No fact changes beyond those already adjudicated."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": ["ietf-critic", "policy-critic", "copy-critic"],
+  "final": {
+    "headline": "Two IETF options for post-quantum TLS authentication advance; neither is recommended",
+    "deck": "A future quantum computer could forge the signatures that authenticate today's TLS connections. The IETF is advancing two ways to use ML-DSA, NIST's post-quantum signature algorithm, for TLS authentication; U.S. migration guidance sets deadlines but names no TLS signature scheme.",
+    "judgment": "Federal civilian agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation. The Internet Architecture Board denied D. J. Bernstein's appeal on 21 December. The pure-ML-DSA draft is in formatting at the RFC Editor, not yet an RFC, and a composite ML-DSA draft remains in working group last call. Both drafts mark every codepoint Recommended=N. OMB requires TLS 1.3 or successor support by January 2030 and schedules signature migration for 2031 without naming a TLS signature scheme. CISA says agencies should acquire only PQC-capable products even though its own list notes most have not widely implemented PQC for signatures and authentication.",
+    "paragraph1": "On 21 December the Internet Architecture Board denied D. J. Bernstein's appeal over the pure-ML-DSA draft, finding the TLS working group's rough-consensus process was followed while declining to judge whether non-hybrid ML-DSA is sound. Complaints and appeals twice held the IESG-approved draft in the RFC Editor's queue; it is in formatting, not an RFC. A composite draft revised 21 December pairs ML-DSA with RSA, ECDSA or EdDSA to protect against breaks in ML-DSA; it is in working group last call. Both drafts' codepoints are Recommended=N: not IETF-endorsed.",
+    "paragraph2": "OMB's M-26-15 requires TLS 1.3 or successor support by January 2030; its TLS guidance covers only hybrid key exchange, and its migration plan schedules signatures for 2031, calling hybrid a 'resource-intensive stopgap' agencies may choose. CISA advises procuring only PQC-capable products in listed categories, including web browsers and servers, yet notes most have 'not yet widely implemented PQC for digital signatures and authentication.'",
+    "tags": ["us:omb", "us:cisa"],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "Abstract; section 1; section 5 Table 2 with the quoted RFC 9847 section 3 definition of Recommended=N; Datatracker history entries 2026-09-10 (IESG approval), 2026-09-24 and 2026-11-24 (holds in the RFC Editor queue), 2026-12-15 (unblocked), 2026-12-21 (RPC status formatting)"
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "Sections 'The appeal'; 'Scope' ('Whether non-hybrid ML-DSA is a sound choice for TLS is a technical question, and the IAB does not decide it here'); 'Findings'; 'Disposition' (appeal denied, Internet Standards Process found followed)"
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "Abstract (composites of ML-DSA with RSA-PKCS#1 v1.5, RSA-PSS, ECDSA, Ed25519 and Ed448; protection against potential breaks or critical bugs in ML-DSA); section 1; section 7 Table 2 (all codepoints Recommended=N) and 7.1; Datatracker history entries 2026-12-04 (WG state changed to In WG Last Call) and 2026-12-21 (revision -01 uploaded)"
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "Section 1 (national security systems excluded); Section 3.D phases, Phase 4 'Signature Migration – 2031'; Appendix A section 3 'Hybrid Architecture' ('intricate and resource-intensive stopgap'; 'Agencies may choose to implement hybrid architectures'); Appendix A section 4 'The Role of TLS 1.3 in PQC Migration' (must support TLS 1.3 or successor not later than January 2, 2030; hybrid key exchange only)"
+      },
+      {
+        "id": "S5",
+        "referenceDetails": "Executive Summary ('organizations should acquire only PQC-capable products... in these categories'); Table 2 (Web Software: web browsers, web servers) and its asterisk note ('Most of these categories... have not yet widely implemented PQC for digital signatures and authentication'); Table 3 (ICAM software including certificate authorities and PKI management software)"
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "without a recommendation.",
+        "sources": ["S1", "S3", "S4"]
+      },
+      {
+        "field": "judgment",
+        "after": "denied D. J. Bernstein's appeal on 21 December.",
+        "sources": ["S2"]
+      },
+      {
+        "field": "judgment",
+        "after": "remains in working group last call.",
+        "sources": ["S1", "S3"]
+      },
+      {
+        "field": "judgment",
+        "after": "Both drafts mark every codepoint Recommended=N.",
+        "sources": ["S1", "S3"]
+      },
+      {
+        "field": "judgment",
+        "after": "without naming a TLS signature scheme.",
+        "sources": ["S4"]
+      },
+      {
+        "field": "judgment",
+        "after": "signatures and authentication.",
+        "sources": ["S5"]
+      },
+      {
+        "field": "body",
+        "after": "declining to judge whether non-hybrid ML-DSA is sound.",
+        "sources": ["S2"]
+      },
+      {
+        "field": "body",
+        "after": "it is in formatting, not an RFC.",
+        "sources": ["S1"]
+      },
+      {
+        "field": "body",
+        "after": "is in working group last call.",
+        "sources": ["S3"]
+      },
+      {
+        "field": "body",
+        "after": "not IETF-endorsed.",
+        "sources": ["S1", "S3"]
+      },
+      {
+        "field": "body",
+        "after": "agencies may choose.",
+        "sources": ["S4"]
+      },
+      {
+        "field": "body",
+        "after": "digital signatures and authentication.'",
+        "sources": ["S5"]
+      }
+    ]
+  },
+  "knownLimits": [
+    "S1 is an IESG-approved Internet-Draft in the RFC Editor queue (RPC status formatting as of 2026-12-21), not an RFC; no RFC number exists and its text may change during editing.",
+    "Only S1's three codepoints (0x0904-0x0906) are registered, via early allocations; S3's sixteen are requested by a Working Group Last Call draft whose outcome is unknown as of 2026-12-22.",
+    "S2 decides only whether the Internet Standards Process was followed; it expressly does not decide whether non-hybrid ML-DSA is sound, and the record does not establish that further appeal steps are exhausted.",
+    "Neither mechanism is IETF-recommended: every codepoint in both drafts is marked Recommended=N, which the IETF defines as no statement about suitability; the briefing does not state that the IETF recommends either mechanism.",
+    "S4 excludes national security systems, and guidance governing those systems (for example NSA guidance) is not in the packet; NIST IR 8547, with which agencies must align their plans, is also outside the packet and could not be checked for whether it names a TLS signature scheme.",
+    "S5 displays a 23 January 2026 publish date with no later revision date shown; the product lists may have been updated since.",
+    "No record in the packet shows any federal agency requiring, procuring or deploying ML-DSA or composite ML-DSA certificates for TLS, or which browsers, servers or certificate authorities implement the codepoints; filling that gap would most change the judgment (claim C9)."
+  ]
+}

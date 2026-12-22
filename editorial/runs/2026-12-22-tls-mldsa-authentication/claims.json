@@ -1,0 +1,108 @@
+[
+  {
+    "id": "C1",
+    "type": "fact",
+    "text": "On 21 December 2026 the IAB denied D. J. Bernstein's appeal over draft-ietf-tls-mldsa, finding the Internet Standards Process was followed in the chairs' rough-consensus determination and the IESG's review of it, while expressly declining to decide whether non-hybrid ML-DSA is a sound choice for TLS.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Scope; Findings; Disposition",
+    "dependency": null,
+    "affected": null
+  },
+  {
+    "id": "C2",
+    "type": "fact",
+    "text": "draft-ietf-tls-mldsa-06, approved by the IESG, was twice held in the RFC Editor's queue (24 September 2026 pending review of complaints and appeals, 24 November 2026 pending the IAB appeal) and is in RPC formatting as of 21 December 2026, still an Internet-Draft without an RFC number.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Datatracker history entries 2026-09-10, 2026-09-24, 2026-11-24, 2026-12-15, 2026-12-21",
+    "dependency": null,
+    "affected": "TLS implementers waiting on publication of the pure-ML-DSA codepoints"
+  },
+  {
+    "id": "C3",
+    "type": "fact",
+    "text": "draft-ietf-tls-composite-mldsa-01, which composites ML-DSA with RSA-PKCS#1 v1.5, RSA-PSS, ECDSA, Ed25519 and Ed448 to protect against potential breaks or critical bugs in ML-DSA, has been in working group last call since 4 December 2026; revision -01 was posted 21 December 2026.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Abstract; section 1; Datatracker history entries 2026-12-04, 2026-12-21",
+    "dependency": null,
+    "affected": null
+  },
+  {
+    "id": "C4",
+    "type": "fact",
+    "text": "Every codepoint requested by both drafts is registered Recommended=N, which RFC 9847 section 3 (quoted in S1 section 5) defines as not evaluated by the IETF with no statement about suitability; neither draft claims an IETF recommendation.",
+    "sourceIds": [
+      "S1",
+      "S3"
+    ],
+    "locator": "S1 section 5 Table 2; S3 section 7 Table 2",
+    "dependency": null,
+    "affected": "Implementers deciding whether to enable the codepoints by default"
+  },
+  {
+    "id": "C5",
+    "type": "fact",
+    "text": "OMB M-26-15, which excludes national security systems, requires agencies to support TLS 1.3 or a successor not later than 2 January 2030; its TLS section describes only hybrid key exchange and names no TLS signature scheme; its plan puts signature migration in a 2031 phase; and it calls hybrid architecture an 'intricate and resource-intensive stopgap' that agencies may choose, recommending they evaluate its tradeoffs.",
+    "sourceIds": [
+      "S4"
+    ],
+    "locator": "Section 1; Section 3.D Phase 4; Appendix A sections 3 and 4",
+    "dependency": null,
+    "affected": "Federal civilian agencies; agencies weighing hybrid signatures"
+  },
+  {
+    "id": "C6",
+    "type": "fact",
+    "text": "CISA says organizations should acquire only PQC-capable products in the listed categories, lists web browsers and web servers among the widely available categories, notes that most listed categories 'have not yet widely implemented PQC for digital signatures and authentication', and places certificate authorities and PKI management software only in the transitioning table.",
+    "sourceIds": [
+      "S5"
+    ],
+    "locator": "Executive Summary; Table 2 and asterisk note; Table 3",
+    "dependency": null,
+    "affected": "Agencies procuring web and PKI products; vendors in those categories"
+  },
+  {
+    "id": "C7",
+    "type": "inference",
+    "text": "Because the IETF registers every codepoint as Recommended=N and OMB names no signature scheme, the choice between pure ML-DSA and composite ML-DSA falls to each agency and its vendors, on their own risk assessments.",
+    "sourceIds": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "locator": "S1 section 5; S3 section 7; S4 Appendix A sections 3-4; S5 Executive Summary",
+    "dependency": "C4",
+    "affected": "Federal civilian agencies and the browser, server, certificate-authority, HSM and PKI vendors that supply them"
+  },
+  {
+    "id": "C8",
+    "type": "inference",
+    "text": "An agency wanting the hybrid-signature route OMB permits has no approved IETF document yet: the composite draft is still in working group last call with an unknown outcome, and the IESG-approved option is pure ML-DSA.",
+    "sourceIds": [
+      "S3",
+      "S4"
+    ],
+    "locator": "S3 Abstract and Datatracker history 2026-12-04; S4 Appendix A section 3",
+    "dependency": "C3",
+    "affected": "Agencies preferring hybrid signatures; composite-algorithm vendors"
+  },
+  {
+    "id": "C9",
+    "type": "assumption",
+    "text": "No record in the packet shows any federal agency requiring, procuring or deploying ML-DSA or composite ML-DSA certificates for TLS, or which browsers, servers or certificate authorities implement the codepoints; filling this gap would most change the judgment.",
+    "sourceIds": [
+      "S1",
+      "S3",
+      "S5"
+    ],
+    "locator": "Absence across all five sources; S5 Table 2 asterisk note and Table 3 as the closest evidence on product readiness",
+    "dependency": null,
+    "affected": "Readers estimating deployment readiness"
+  }
+]

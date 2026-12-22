@@ -1,0 +1,193 @@
+{
+  "runId": "2026-12-22-tls-mldsa-authentication",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/post-quantum-tls-authentication",
+  "generatedAt": "2026-12-22T14:23:06Z",
+  "coordinator": {
+    "model": "claude-opus-5-5",
+    "note": "Scheduled task ietf-si-daily-briefing; selected GLM-5.3 (Ollama Cloud) as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled the author's and editor's returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "opencode-glm-5.3-cloud-author-ses_d61e04679ffeWanZen6JWOnwsT",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d61e04679ffeWanZen6JWOnwsT) with an isolated working directory holding only this role's inputs as attachments; OpenCode's session store recorded model {id: glm-5.3:cloud, providerID: ollama, variant: default}. No reasoning effort was set or exposed; no immutable snapshot exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "opencode-glm-5.3-cloud-ietf-critic-ses_d61dc6a44ffeZqGIynmUSplKnP",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d61dc6a44ffeZqGIynmUSplKnP) with an isolated working directory holding only this role's inputs as attachments; OpenCode's session store recorded model {id: glm-5.3:cloud, providerID: ollama, variant: default}. No reasoning effort was set or exposed; no immutable snapshot exposed. Rechecks continued the same session."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "opencode-glm-5.3-cloud-policy-critic-ses_d61dc69f6ffeHn86TI3cbe2cV3",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d61dc69f6ffeHn86TI3cbe2cV3) with an isolated working directory holding only this role's inputs as attachments; OpenCode's session store recorded model {id: glm-5.3:cloud, providerID: ollama, variant: default}. No reasoning effort was set or exposed; no immutable snapshot exposed. Rechecks continued the same session."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.3",
+      "agent": "opencode-glm-5.3-cloud-copy-critic-ses_d61dc6944ffeFTRJXMUqyfkvGO",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d61dc6944ffeFTRJXMUqyfkvGO) with an isolated working directory holding only this role's inputs as attachments; OpenCode's session store recorded model {id: glm-5.3:cloud, providerID: ollama, variant: default}. No reasoning effort was set or exposed; no immutable snapshot exposed. Rechecks continued the same session."
+    },
+    {
+      "role": "editor",
+      "version": "2.3",
+      "agent": "opencode-glm-5.3-cloud-editor-ses_d61d9565dffeoHy0Z2OhUgUPCe",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d61d9565dffeoHy0Z2OhUgUPCe) with an isolated working directory holding only this role's inputs as attachments; OpenCode's session store recorded model {id: glm-5.3:cloud, providerID: ollama, variant: default}. No reasoning effort was set or exposed; no immutable snapshot exposed. The binding decision continued the same session."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "ca0e719d725d1d8cea098dcbc432e8eff465704ad721422853125790600cded7"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "b4a8ec6e0c6be6ee4747a9dc1d0ea960fdb87cd95db284f0f7777de8355a1a62"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "b0cc371197dbb5b37f85924849e6aad0c326f30f4b00c8c3fac87cf1ecd9ee97"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "12b2b90076d2c463546af9d4fbcf08ec06556816b4134b0254d2a382d324f763"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "c5682588641791286d2a623d7d1aebfddfe1b37e56fd2f8d19294216bd499136"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "ca9b23b019cce69e0128ceaa86375edfd33611c4eef758a45bf3c60075347e39"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "1b9d8cfff718bf68883b2bec8b20d902a7cee06d799c9ea1e43cac5c82854e57"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "9ee4d3906bfb02d33e9b2a76c38605a29925a0d4c6042711c9511dbc6db96044"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "7e5e9d6276e675190ec8f44045cfd7f3231b02ecc267fb62a4804223d76e3b0e"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "6e5db800f052db93fb1411cb0eeec01f50d92feb4a95f47278887e16363511af"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "9aabdd864ea4f2d4f345279facfa12eeb6c264be12d80f07bd1b4942e1040013"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "26217f809aa30aeedbe572ce1311be70da91b31ee31458ef02206d6d740aec13"
+    },
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "4d0af45d436018ddc463ec1ab1d01c0ccb50a36a3d1734258efd72fc4a68f4a7"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "bb6475f13269c2d2243377570531924723a7f817effa3d8717906fe401a1846a"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "ca0e719d725d1d8cea098dcbc432e8eff465704ad721422853125790600cded7"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "b4a8ec6e0c6be6ee4747a9dc1d0ea960fdb87cd95db284f0f7777de8355a1a62"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "6ea8e449d31498adef845986fae96665e844930eab8c3d88410f5ba86b0fdda8"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "74842ea6b8d0e2fc1aaad3e27405bcd0a08ab72485ad2117276e03bc092bef90"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "9188d01d499a1019e47f353971fa6d52f6515b746afecf5b82bda51c077f4149"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "c34fef9627e554425976e1070e264e6ad95664cbdd0cb442b0856a683963483b"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "4398f5ff3696b0a9af1bf5781da032a137b21039134d593f9c68d8bb84726d1a"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "b8aed470c33eb3879e1ff65d01ee7f49f5d981c282097ad48576e1104f3262b4"
+      }
+    ],
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "962ee5473342c3df4749c767deded95f56bebfc13a5c283e3f46f430332c1685"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "12b2b90076d2c463546af9d4fbcf08ec06556816b4134b0254d2a382d324f763"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "5e0b7483b1bc5afaf2a738b938b02c930cf81b1e287483d3566199fa0e61a6ac"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "962ee5473342c3df4749c767deded95f56bebfc13a5c283e3f46f430332c1685",
+    "handoffSha256": "12b2b90076d2c463546af9d4fbcf08ec06556816b4134b0254d2a382d324f763"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/packet.json",
+    "sha256": "ca0e719d725d1d8cea098dcbc432e8eff465704ad721422853125790600cded7",
+    "note": "Packet sent to the author, byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings of S1–S5."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "Reasoning effort for all roles not observed; no immutable model snapshot exposed.",
+    "Critics and editor inspected plain-text renderings of the retained source bytes (no live browsing); renderings and bytes are under .state/candidates/2026-12-22-tls-mldsa-authentication/.",
+    "Evidence and claim map were unchanged by the revision; the claim map is the author's and still says 'Federal agencies' where the final copy narrows to federal civilian agencies. The editor's knownLimits in adjudication.json carry the narrowed scope.",
+    "draft-ietf-tls-mldsa-06 is an IESG-approved Internet-Draft in the RFC Editor queue, not an RFC; draft-ietf-tls-composite-mldsa-01 is in WG Last Call with outcome unknown.",
+    "NIST IR 8547 and guidance for national security systems are outside the packet.",
+    "One raw critic return (ietf-critic-return.json) contains a self-corrected garble in its summary ('(its three-year... no)'); retained verbatim."
+  ]
+}

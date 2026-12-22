@@ -1,0 +1,175 @@
+{
+ "assignment": {
+  "question": "What do the December 2026 IETF records on using the ML-DSA post-quantum signature algorithm for authentication in TLS 1.3, read together with current federal post-quantum migration guidance from OMB and CISA, establish about post-quantum authentication of TLS connections for federal agencies and the vendors that supply them?",
+  "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+  "evidenceCutoff": "2026-12-22",
+  "window": "Current window 2026-12-08 to 2026-12-22; an older source is included only where it is operative and needed."
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Use of ML-DSA in TLS 1.3, draft-ietf-tls-mldsa-06",
+   "issuer": "IETF Transport Layer Security (TLS) Working Group (Security Area); authors T. Hollebeek (DigiCert), S. Schmieg (Google), B. E. Westerbaan (Cloudflare)",
+   "version": "draft-ietf-tls-mldsa-06, dated 11 September 2026; intended status Informational; expires 15 March 2027",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-tls-mldsa-06.html",
+   "publication": "2026-09-11",
+   "retrievedAt": "2026-12-22T14:18:01Z",
+   "status": "IETF stream working group document (WG state 'Submitted to IESG for Publication' since 2026-05-06). IESG approved it (approval announcement sent 2026-09-10; the IAB response S2 dates the IESG approval decision to 8 July 2026). Datatracker IESG state 'RFC Ed Queue'; RFC Editor state 'In Progress'. Not yet an RFC; no RFC number assigned. Datatracker history: held in the RFC Editor queue on 2026-09-24 ('The wg chairs and AD have received complaint/appeals on the processing of this document') and again on 2026-11-24 ('The IAB has received an appeal on this document ... the IESG has requested that the document will be held in the RFC Editor's queue'); RFC Editor state changed from Blocked to In Progress on 2026-12-15; RPC status changed to 'formatting' on 2026-12-21. Checked 2026-12-22.",
+   "locator": "Header; Abstract; sections 1, 3, 3.1, 3.2, 4, 5 (Table 2); Datatracker document history entries 2026-05-06, 2026-09-10, 2026-09-24, 2026-11-24, 2026-12-15, 2026-12-21",
+   "excerpts": [
+    "Abstract: 'This memo specifies how the post-quantum signature scheme ML-DSA (FIPS 204) is used for authentication in TLS 1.3.'",
+    "Section 1: ML-DSA is 'a post-quantum digital signature algorithm standardised by the US National Institute of Standards and Technology (NIST) in [FIPS204]'; the memo specifies how ML-DSA 'can be negotiated for authentication in TLS 1.3 via the signature_algorithms and signature_algorithms_cert extensions.'",
+    "Section 3: assigns three SignatureScheme values, mldsa44 (0x0904), mldsa65 (0x0905) and mldsa87 (0x0906), for the three FIPS 204 parameter sets; the pre-hashed HashML-DSA variants are not used.",
+    "Section 3.1: the values also signal support for ML-DSA signatures on certificates. Section 3.2: when used in a CertificateVerify message the signature 'MUST be computed and verified as specified in Section 4.5.2 of [RFC9846]'; 'The corresponding end-entity certificate MUST use the corresponding AlgorithmIdentifier from Table 1 in its SubjectPublicKeyInfo.'",
+    "Section 4: 'signature-based modes of TLS depend on the signature scheme being secure against chosen message attacks'; implementation failures such as side channels 'can also compromise the primitive and thus a TLS connection depending on it.'",
+    "Section 5: IANA registration with Recommended = 'N' for all three values. Quoting RFC 9847 section 3, 'N' indicates 'That the item has not been evaluated by the IETF and that the IETF has made no statement about the suitability of the associated mechanism. This does not necessarily mean that the mechanism is flawed, only that no consensus exists.'",
+    "The draft defines ML-DSA on its own (not combined with a traditional algorithm) for TLS authentication."
+   ],
+   "representation": "html",
+   "sha256": "1eb25c1f77407e2ce3b314ca1cc14b41cda2f29fc5290f09f0f7893e9c31a250",
+   "bytesPath": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/draft-ietf-tls-mldsa-06.html",
+   "additionalBytes": [
+    {
+     "representation": "text",
+     "sha256": "757d524c02e6753fcb3645cfb443e0a3d2d7533ff4000d80f4349080a1c4a587",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/draft-ietf-tls-mldsa-06.txt"
+    },
+    {
+     "representation": "Datatracker document history HTML",
+     "sha256": "588188887fd4b7ed4e63f07a0b1a314fcdde52060a10d95fb85bf7840aeb97bf",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/mldsa-history.html"
+    },
+    {
+     "representation": "Datatracker API JSON",
+     "sha256": "5ad13829a30d5de861dcfc3c4bce8047a26cc9a4f45a3026ffbb0dce05a1b91d",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/mldsa-dt.json"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "IAB response to the appeal of D. J. Bernstein dated 11 November 2026 (Complaint regarding draft-ietf-tls-mldsa)",
+   "issuer": "Internet Architecture Board (IAB)",
+   "version": "Response dated 2026-12-21, Datatracker IAB appeals artifact 356",
+   "url": "https://datatracker.ietf.org/group/iab/appeals/artifact/356",
+   "publication": "2026-12-21",
+   "retrievedAt": "2026-12-22T14:16:53Z",
+   "status": "Final IAB disposition of the appeal: denied. Listed on the Datatracker IAB appeals page with appeal dated 2026-11-11 and response dated 2026-12-21. Checked 2026-12-22.",
+   "locator": "Sections 'The appeal', 'Scope', 'Findings', 'Disposition'",
+   "excerpts": [
+    "The appeal: the appellant challenged the IESG's decision of 10 September 2026 on his appeal about draft-ietf-tls-mldsa, which escalated his complaint about 'the TLS Working Group chairs' consensus call after the Working Group Last Call (WGLC)'; he asked the IAB to reverse the declaration of consensus and 'to instruct the RFC Editor to return the document to the Working Group.'",
+    "Scope: 'Whether non-hybrid ML-DSA is a sound choice for TLS is a technical question, and the IAB does not decide it here.' The IAB 'cannot instruct the RFC Editor to return the document to the Working Group'. It does not decide the appellant's claims about vendor influence and the absence of anti-corruption procedures.",
+    "Findings: the WGLC ran from 9 to 23 April 2026; the chairs made their determination on 28 April and explained it on 6 May. The chairs 'grouped the objections, including the objection that no pure ML-DSA specification should be published. They recorded that the disagreement was substantial' but that list discussion 'had sufficiently aired the points of view'. The IAB 'finds no sign that the objections were ignored or dismissed without consideration'.",
+    "Findings: the IAB 'has not recounted and does not rely on' the chairs' cited ratio of almost 4:1 during the WGLC. It 'need not decide whether the moderation was justified' of the appellant's postings, because his objection was already before the working group.",
+    "Findings: on 10 September 2026 the IESG found 'that the chairs had called rough consensus correctly, because there was broad support to publish and the objections raised were considered and discussed.' The IAB finds no failure of process 'in the IESG's approval of the document on 8 July.'",
+    "Disposition: 'The IAB finds that the Internet Standards Process was followed in the chairs' determination of rough consensus and in the IESG's review of it. The appeal is denied.'"
+   ],
+   "representation": "html",
+   "sha256": "a7037ad325cf5dbe2059226e9a62cd5410584eb4b4794e4672ca55cd8240698c",
+   "bytesPath": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/iab-response-356.html",
+   "additionalBytes": [
+    {
+     "representation": "Datatracker IAB appeals list HTML",
+     "sha256": "00f28f305b9298c5d8c056e14f8857a4528914dc0586d661ce4bad5d973b71d9",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/iab-appeals-list.html"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Use of Composite ML-DSA in TLS 1.3, draft-ietf-tls-composite-mldsa-01",
+   "issuer": "IETF Transport Layer Security (TLS) Working Group (Security Area); authors T. Reddy (Nokia), T. Hollebeek (DigiCert), J. Gray (Entrust), S. Fluhrer (Cisco Systems), D. V. Geest (CryptoNext Security)",
+   "version": "draft-ietf-tls-composite-mldsa-01, dated 21 December 2026; intended status Standards Track; expires 24 June 2027",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-tls-composite-mldsa-01.html",
+   "publication": "2026-12-21",
+   "retrievedAt": "2026-12-22T14:18:01Z",
+   "status": "IETF stream working group document; replaces individual draft draft-reddy-tls-composite-mldsa (recorded 2026-11-06); Datatracker WG state changed to 'In WG Last Call' from 'WG Document' on 2026-12-04; revision -01 posted 2026-12-21. Not approved, not an RFC; WGLC outcome not recorded as of 2026-12-22. IETF 127 TLS minutes record that the group 'Decided to not trim the list, ask for all 16 [codepoints], and then do WGLC.' Checked 2026-12-22.",
+   "locator": "Header; Abstract; section 1; section 3; section 7 (IANA table) and 7.1; Datatracker history entries 2026-11-06, 2026-12-04, 2026-12-21",
+   "excerpts": [
+    "Abstract: 'Compositing the post-quantum ML-DSA signature with traditional signature algorithms provides protection against potential breaks or critical bugs in ML-DSA or the ML-DSA implementation.' It specifies composites of ML-DSA with RSA-PKCS#1 v1.5, RSA-PSS, ECDSA, Ed25519 and Ed448 'to provide authentication in TLS 1.3, including use in certificates.'",
+    "Section 1: 'traditional cryptography can no longer be fully trusted, post-quantum replacements also cannot immediately be fully trusted until they have undergone extensive scrutiny and real-world testing'. 'Certain jurisdictions are already recommending or mandating that PQC lattice schemes be used exclusively within a PQ/T hybrid framework', citing section 5.3.4 of Germany's BSI TR-02102-1 as an example (that document is not in this packet and has not been checked).",
+    "Section 1: the rationale is 'the limitations of fallback strategies, in which a deployment switches to a PQC signature algorithm only after its traditional signature algorithm is compromised', which 'leaves systems exposed until the transition to the PQC signature algorithm is complete'.",
+    "Section 7: requests TLS SignatureScheme codepoints (0x0A04 onward) for the composite combinations, each with Recommended = 'N'. Section 7.1: three RSA PKCS#1 v1.5 combinations are restricted to the signature_algorithms_cert extension (certificate signatures only)."
+   ],
+   "representation": "html",
+   "sha256": "cc8000d8afc9e76d46687542863f996ba0d95ef20e921b8de64497c7aec78224",
+   "bytesPath": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/draft-ietf-tls-composite-mldsa-01.html",
+   "additionalBytes": [
+    {
+     "representation": "text",
+     "sha256": "18336557b87d5d81ef1a6e331d1cd6f90562bddf2433d48ffdd20918bb4999df",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/draft-ietf-tls-composite-mldsa-01.txt"
+    },
+    {
+     "representation": "Datatracker document history HTML",
+     "sha256": "a2cae6887e5f3f35594ffddbd3146d0ae8888914cf2f68450a5f8e3727c97ae9",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/composite-history.html"
+    },
+    {
+     "representation": "Datatracker API JSON",
+     "sha256": "0e9dac3e7ee6c1093edbeebafa361c3538b7b5059c1a65a3fc78360d42e1f991",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/composite-dt.json"
+    },
+    {
+     "representation": "IETF 127 TLS session minutes HTML",
+     "sha256": "ed9093e1a4656fd70cbb76aa681f5a9ba87561e698af517bf647d28fed10d7b6",
+     "path": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/minutes-127-tls.html"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "M-26-15, Execution of the Migration to Post-Quantum Cryptography",
+   "issuer": "Office of Management and Budget (Executive Office of the President); signed by Director Russell T. Vought",
+   "version": "Memorandum M-26-15 dated June 24, 2026 (PDF, server last-modified 25 Jun 2026)",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+   "publication": "2026-06-24",
+   "retrievedAt": "2026-12-22T14:15:29Z",
+   "status": "OMB memorandum to heads of executive departments and agencies implementing the Executive Order 'Securing the Nation Against Advanced Cryptographic Attacks' (June 22, 2026) and OMB's responsibility under the Quantum Computing Cybersecurity Preparedness Act. Listed on OMB's memoranda page; no rescission found as of 2026-12-22. Predates the current window; included because it is the operative federal civilian migration direction.",
+   "locator": "Section 1 (scope; national security systems excluded, footnote 4); migration phases (Phase 3 and Phase 4, pp. 4-5, footnote 8 citing the CISA list); Appendix A section 3 'Hybrid Architecture'; Appendix A section 4 'The Role of TLS 1.3 in PQC Migration'",
+   "excerpts": [
+    "Section 1: 'This memorandum does not apply to national security systems.'",
+    "Phase 3 (Prioritized Migration, 2028-2030): migrate 'to the use of PQC for key establishment' all high value assets, high impact systems, systems with highly sensitive data and systems likely to be particularly vulnerable to attacks by a cryptographically relevant quantum computer (CRQC).",
+    "Phase 4 (Signature Migration, 2031): 'The signature migration phase should migrate to the use of PQC for digital signatures all HVAs, high impact systems, systems with highly sensitive data, and systems that an agency determines are likely to be particularly vulnerable to CRQC-based attacks.' Phase 5 (Full Migration, 2035).",
+    "'Agencies must align their plans with NIST Internal Report (IR) 8547 ... or successor document.'",
+    "Appendix A section 3: a hybrid architecture combines a traditional algorithm 'such as ECDH or ECDSA' with a PQC algorithm 'such as FIPS 203 ML-KEM or FIPS 204 ML-DSA'; it 'can be a useful tool for managing risk during the migration ... however, because it introduces its own risks and complexities, agencies considering this approach should perform a thorough evaluation of its tradeoffs, as it is an intricate and resource-intensive stopgap.' For signatures, 'A hybrid signature involves creating two distinct signatures on the same data ... The verifier must validate both signatures'. 'Agencies may choose to implement hybrid architectures based on their own risk assessments and technical requirements.'",
+    "Appendix A section 4: agencies must support TLS 1.3 or a successor 'as soon as practicable, but not later than January 2, 2030'; the section describes a hybrid key exchange in TLS 1.3 and does not describe TLS signature algorithms."
+   ],
+   "representation": "pdf",
+   "sha256": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c",
+   "bytesPath": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/M-26-15.pdf",
+   "additionalBytes": []
+  },
+  {
+   "id": "S5",
+   "title": "Product Categories for Technologies That Use Post-Quantum Cryptography Standards",
+   "issuer": "Cybersecurity and Infrastructure Security Agency (CISA), Department of Homeland Security",
+   "version": "Web page with 'Publish Date January 23, 2026'; the page says CISA will 'periodically update' its tables; no later revision date is displayed in the retrieved bytes",
+   "url": "https://www.cisa.gov/resources-tools/resources/product-categories-technologies-use-post-quantum-cryptography-standards",
+   "publication": "2026-01-23",
+   "retrievedAt": "2026-12-22T14:15:31Z",
+   "status": "Issued in response to Executive Order 14306 (June 6, 2025), which directed DHS through CISA to 'release and thereafter regularly update a list of product categories in which products that support post-quantum cryptography (PQC) are widely available.' Cited by OMB M-26-15 footnote 8. The page states guidance to acquiring organizations; it is not a regulation. Predates the current window; included because it is the operative federal list. Checked 2026-12-22.",
+   "locator": "Executive Summary; Scope and Definitions; Table 2 and its asterisk note; Table 3",
+   "excerpts": [
+    "Executive Summary: 'Because PQC-capable products are widely available in the listed categories, organizations should acquire only PQC-capable products when planning acquisitions and procuring products in these categories.'",
+    "Scope and Definitions: the categories apply PQC standards for key establishment and for digital signatures; 'Digital signatures are often essential for authenticating the parties participating in a communication'.",
+    "Table 2 (widely available categories) lists 'Web Software: Web browsers, web servers' among others. Asterisk note: 'Most of these categories have implemented PQC for key encapsulation and key agreement but have not yet widely implemented PQC for digital signatures and authentication. As a result, these categories are not considered to be fully quantum resistant; CISA includes them on this list because one of their main security services is quantum resistant and Federal Civilian Executive Branch (FCEB) departments and agencies should procure them appropriately.'",
+    "Table 3 (categories transitioning, where 'manufacturer implementation and testing of PQC capabilities are encouraged') lists Identity, Credential, and Access Management (ICAM) software including 'certificate authorities' and 'public key infrastructure (PKI) management software', and ICAM hardware including hardware security modules."
+   ],
+   "representation": "html",
+   "sha256": "383ec9e6638ca5ddab70a492cde1b4f3fc6b8113dc0fd3a5be6f0debb65eb6f5",
+   "bytesPath": ".state/candidates/2026-12-22-tls-mldsa-authentication/sources/cisa-pqc-product-categories.html",
+   "additionalBytes": []
+  }
+ ],
+ "evidenceLimits": [
+  "S1 is an IESG-approved Internet-Draft in the RFC Editor queue, not a published RFC; its text may change during RFC Editor processing and no RFC number exists as of 2026-12-22.",
+  "S2 decides only whether the Internet Standards Process was followed; it expressly does not decide whether non-hybrid ML-DSA is technically sound for TLS. The appellant's arguments are not adopted by the IAB, and the packet does not contain the appellant's full submissions or the TLS mailing-list objections.",
+  "S3 is in Working Group Last Call; its outcome, and whether it will be approved, are unknown as of 2026-12-22.",
+  "Both S1 and S3 register their codepoints with Recommended = 'N'; neither draft states that the IETF recommends its mechanism.",
+  "S4 excludes national security systems; guidance that governs those systems (for example NSA guidance) is not in this packet. S4 does not name any TLS signature specification.",
+  "S5 displays a January 23, 2026 publish date and no later revision date; the retrieved bytes are the version in force at retrieval as far as can be determined.",
+  "No record in the packet shows any federal agency requiring, procuring or deploying ML-DSA or composite ML-DSA certificates for TLS, or shows which browsers, servers or certificate authorities implement the S1 or S3 codepoints.",
+  "Contrary consideration: S3 section 1 argues that pure post-quantum signatures cannot yet be fully trusted and that a fallback strategy leaves systems exposed; S2 records that WG disagreement over publishing a pure ML-DSA specification was 'substantial'. S4 calls hybrid an 'intricate and resource-intensive stopgap' while leaving the choice to agencies."
+ ]
+}

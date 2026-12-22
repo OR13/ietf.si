@@ -1,0 +1,68 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "disposition": "revise",
+  "summary": "No blocker or major misreading. The policy core checks out against the retained texts: OMB M-26-15's deadlines, the CISA procurement advice and the Recommended=N markings all verify, verbs match each instrument's force (OMB requires, CISA advises, hybrid optional), and the central claim - agencies and vendors must choose a scheme with no recommendation from the IETF or US guidance - is supported within the memo's civilian scope. Five minor precision repairs are needed before publication: 'registered' overstates IANA status for the composite codepoints, 'final appeal' asserts an exhaustion of remedies the record does not show, the judgment drops M-26-15's national-security-system exclusion, the body drops the 'or a successor version' qualifier, and the deck's 'names no scheme' should be scoped to TLS authentication schemes with NIST IR 8547 unverified. All fixes are word-level; with them applied the briefing is publishable.",
+  "centralClaimTested": "Federal agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation.",
+  "centralClaimResult": "Supported for the federal civilian scope. S4 section 3.D and Appendix A sections 3-4: agencies must support 'TLS protocol version 1.3 or a successor version ... not later than January 2, 2030', PQC signature migration sits in the 2031 phase, the TLS section describes hybrid key exchange only and names no signature scheme, and hybrid architecture is optional ('Agencies may choose to implement hybrid architectures'). S1 section 5 and S3 section 7: every codepoint carries Recommended=N, with S1 quoting RFC 9847 section 3 ('not been evaluated by the IETF and that the IETF has made no statement about the suitability'), so 'not IETF-endorsed' is a fair gloss. S5: CISA advises acquiring only PQC-capable products while noting most listed categories 'have not yet widely implemented PQC for digital signatures and authentication'. Limits: S4 section 1 excludes national security systems; S3's codepoints are requested, not yet registered; NIST IR 8547, with which agencies must align, is not in the packet.",
+  "sourceAccess": "Inspected the attached plain-text renderings of all retained source bytes: S1 draft text and its Datatracker history, S2 IAB response, S3 draft text and its Datatracker history, S4 M-26-15 text, S5 CISA page text, plus candidate.json, claims.json, evidence.json and reader-handoff.txt. No browsing or live fetching was possible: URLs, the current IANA registry state beyond what the histories record, NIST IR 8547, the BSI document, the IETF 127 minutes and the mailing-list archives cited in evidence.json could not be verified.",
+  "checks": [
+    "Authority trace of M-26-15 (S4): OMB memorandum signed by Director Vought, 24 June 2026, to heads of executive departments and agencies, implementing the 22 June 2026 executive order and OMB's duty under the Quantum Computing Cybersecurity Preparedness Act; operative provisions (migration objective by 31 Dec 2030, plan within 120 days, Phase 4 'Signature Migration - 2031') and the section 1 national-security-system exclusion all confirmed; evidence.json records no rescission as of 2026-12-22.",
+    "Requirement-vs-recommendation verbs: 'requires' matches S4's 'must support' and the phased plan; 'advises' matches S5's 'should acquire only PQC-capable products'; 'agencies may choose' matches S4 Appendix A section 3 on hybrid architecture; no verb overstates its instrument.",
+    "Scope qualifiers: the national-security-system exclusion (S4 section 1, footnote 4) and 'or a successor version' (S4 Appendix A section 4) are both dropped from the published fields - findings policy-3 and policy-4.",
+    "CISA edition check: S5 displays publish date 23 January 2026, no later revision date, retrieved 2026-12-22 per evidence.json; both quoted phrases ('resource-intensive stopgap' is in S4, 'not yet widely implemented PQC for digital signatures and authentication' in S5) are exact substrings; the FCEB addressee in the Table 2 note supports 'agencies'.",
+    "IAB disposition check: S2 response dated 2026-12-21 denies the 11 November appeal, finds the Internet Standards Process was followed in the chairs' rough-consensus determination and the IESG's review, and expressly declines the technical question - deck, judgment and body all match; 'final appeal' flagged as unsupported (policy-2).",
+    "RFC Editor queue check (S1 history): IESG approval 2026-09-10, holds 2026-09-24 (chairs'/AD complaint/appeals) and 2026-11-24 (IAB appeal), unblocked 2026-12-15, RPC status 'formatting' 2026-12-21, no RFC number - 'twice held ... now in formatting, not yet an RFC' is accurate.",
+    "Composite draft check (S3): WG state 'In WG Last Call' since 2026-12-04, revision -01 posted 2026-12-21; the abstract confirms composites with RSA-PKCS#1 v1.5, RSA-PSS, ECDSA, Ed25519 and Ed448 - 'pairing ML-DSA with RSA, ECDSA or EdDSA' is a fair compression.",
+    "Recommended=N check: S1 section 5 Table 2 (0x0904-0x0906) and S3 section 7 Table 2 (0x0A04-0x0A13) mark all values N, and the quoted RFC 9847 section 3 gloss supports 'not IETF-endorsed'; but only S1's three values are registered (early allocations per the 2026-05-29 IANA review) - 'registered' flagged (policy-1).",
+    "Citation map: all nine anchors in analysis.citations verified against the sources; the [1,2,3] after 'registered Recommended=N.' is defensible because S2 supports the IAB denial earlier in the same sentence; no citation points at unsupported text.",
+    "referenceDetails: all five entries match the retained texts, including the S1 history dates (2026-09-10, 2026-09-24, 2026-11-24, 2026-12-15, 2026-12-21) and the S4 entry, which correctly preserves the 'or successor' qualifier the body drops.",
+    "Framing test: no motive attribution or partisan framing; the documented disagreement (substantial WG objections, the appeal, two queue holds) is preserved; the same record would support the same wording regardless of which administration issued the guidance - passes.",
+    "Impact trace: direct obligations (migrate, TLS 1.3 by 2030, signature phase 2031) are correctly separated from the downstream consequence - the undirected pure-vs-composite choice - so the addressee structure is right.",
+    "Tags: 'us:omb' and 'us:cisa' name both US issuers exercised; the packet discloses no tag vocabulary, so no missing-tag finding is made.",
+    "Reader prompt: the handoff URL matches candidate urlMonth and slug, 2026-12-22 is the correct 'since' baseline, and the demand for dated primary sources fits the citations; no misdirection found.",
+    "Body length: 149 of 150 words, so any body resolution must be word-neutral; deck and judgment are not capped."
+  ],
+  "findings": [
+    {
+      "id": "policy-1",
+      "passage": "judgment: 'every codepoint in both is registered Recommended=N'",
+      "finding": "A reader could conclude all 19 codepoints, including the 16 composite ones, already appear in the IANA TLS SignatureScheme registry. Only the three pure-ML-DSA values are registered, as early allocations to be made permanent (S1 history, IANA review 2026-05-29); the composite draft merely requests its entries and its history records no IANA action. Whose decision changes: a vendor or agency treating the composite codepoints as deployable today rather than proposals in last call. The no-recommendation conclusion itself is unaffected.",
+      "evidence": "S3 section 7 ('This document requests new entries to the TLS SignatureScheme registry') and S3 Datatracker history (WG Last Call 2026-12-04; no IANA entries); S1 Datatracker history 2026-05-29 ('three early allocations will be made permanent').",
+      "resolution": "In the judgment replace 'every codepoint in both is registered Recommended=N' with 'every codepoint in both drafts is Recommended=N'; the body's 'Both drafts' codepoints are Recommended=N' needs no change. Uncertainty: whether the composite values hold early allocations outside the packet cannot be verified, but their Recommended=N marking in the draft is certain.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-2",
+      "passage": "judgment: 'The Internet Architecture Board denied the final appeal on 21 December'",
+      "finding": "'Final' invites the reading that the appeals route is exhausted and no further challenge can re-block the document. S2 records denial of the 11 November appeal but says nothing about exhaustion of remedies, and the packet shows this document was blocked twice after earlier dispositions. A reader timing dependence on the future RFC could overestimate procedural finality.",
+      "evidence": "S2 'The appeal' and 'Disposition' (denial; no statement that no further appeal lies); S1 Datatracker history 2026-11-24 (hold pending the IAB appeal) and 2026-12-15 (hold released).",
+      "resolution": "Replace 'denied the final appeal' with 'denied the appeal', or with 'denied the last pending appeal', which the 2026-11-24 hold record supports. Uncertainty: whether the appellant pursues any further remedy is unknown from the packet.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-3",
+      "passage": "judgment: 'Federal agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation.'",
+      "finding": "No published field carries M-26-15's scope exclusion: 'This memorandum does not apply to national security systems' (section 1, footnote 4), and CISA's note addresses 'Federal Civilian Executive Branch departments and agencies'. A reader could apply the deadlines and the choice framing to national security systems, for which the packet holds no guidance; claims.json C5 records the exclusion, but it never reaches the reader.",
+      "evidence": "S4 section 1 and footnote 4; S5 Table 2 asterisk note (FCEB); evidence.json evidenceLimits (guidance governing national security systems, e.g. NSA guidance, is not in the packet).",
+      "resolution": "In the judgment replace 'Federal agencies' with 'Federal civilian agencies'. Deck and body can stand; the body is at 149 of 150 words. Uncertainty: guidance governing national security systems remains outside the packet either way.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-4",
+      "passage": "body: 'OMB's M-26-15 requires TLS 1.3 support by January 2030'",
+      "finding": "The operative provision reads 'must support ... TLS protocol version 1.3 or a successor version as soon as practicable, but not later than January 2, 2030' (S4 Appendix A section 4). Dropping 'or a successor version' narrows what satisfies the requirement. The deadline itself is exact and the source referenceDetails preserve the full provision, so the risk is small.",
+      "evidence": "S4 Appendix A section 4 ('The Role of TLS 1.3 in PQC Migration').",
+      "resolution": "Either leave the body as is (referenceDetails carry the qualifier), or use the word-neutral 'requires TLS 1.3-or-successor support by January 2030' to stay within 150 words. Uncertainty: none material; no successor version exists in the record.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-5",
+      "passage": "deck: 'U.S. migration guidance sets deadlines but names no scheme'",
+      "finding": "The claim is verified for the two guidance documents in the packet (M-26-15's TLS section covers hybrid key exchange only and names no signature scheme; CISA names none), but agencies 'must align their plans with NIST Internal Report (IR) 8547 ... or successor document' (S4 section 3.D), which is not in the packet, and both documents do name ML-DSA as a NIST standard (S4 Appendix A section 1; S5 Table 1). Read loosely, a reader could take 'names no scheme' as 'US guidance never mentions ML-DSA', which would be false.",
+      "evidence": "S4 section 3.D, Appendix A sections 1 and 4; S5 Table 1 and Executive Summary; evidence.json (NIST IR 8547 not in the packet).",
+      "resolution": "Tighten the deck to 'U.S. migration guidance sets deadlines but names no TLS authentication scheme' (the deck is not word-capped), and verify NIST IR 8547 before extending the claim beyond OMB and CISA. Uncertainty: whether NIST IR 8547 says anything about TLS signature schemes cannot be checked from the packet.",
+      "severity": "minor"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "Two IETF options for post-quantum TLS authentication advance; neither is recommended",
+  "summary": "A future quantum computer could forge the signatures that authenticate today's TLS connections. The IETF is advancing two ways to use ML-DSA, NIST's post-quantum signature algorithm, for TLS authentication; U.S. migration guidance sets deadlines but names no TLS signature scheme.",
+  "body": "On 21 December the Internet Architecture Board denied D. J. Bernstein's appeal over the pure-ML-DSA draft, finding the TLS working group's rough-consensus process was followed while declining to judge whether non-hybrid ML-DSA is sound. Complaints and appeals twice held the IESG-approved draft in the RFC Editor's queue; it is in formatting, not an RFC. A composite draft revised 21 December pairs ML-DSA with RSA, ECDSA or EdDSA to protect against breaks in ML-DSA; it is in working group last call. Both drafts' codepoints are Recommended=N: not IETF-endorsed.\n\nOMB's M-26-15 requires TLS 1.3 or successor support by January 2030; its TLS guidance covers only hybrid key exchange, and its migration plan schedules signatures for 2031, calling hybrid a 'resource-intensive stopgap' agencies may choose. CISA advises procuring only PQC-capable products in listed categories, including web browsers and servers, yet notes most have 'not yet widely implemented PQC for digital signatures and authentication.'",
+  "analysis": {
+    "judgment": "Federal civilian agencies and the vendors that supply them must choose post-quantum TLS authentication without a recommendation. The Internet Architecture Board denied D. J. Bernstein's appeal on 21 December. The pure-ML-DSA draft is in formatting at the RFC Editor, not yet an RFC, and a composite ML-DSA draft remains in working group last call. Both drafts mark every codepoint Recommended=N. OMB requires TLS 1.3 or successor support by January 2030 and schedules signature migration for 2031 without naming a TLS signature scheme. CISA says agencies should acquire only PQC-capable products even though its own list notes most have not widely implemented PQC for signatures and authentication.",
+    "citations": [
+      {
+        "after": "without a recommendation.",
+        "sources": [
+          1,
+          3,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "denied D. J. Bernstein's appeal on 21 December.",
+        "sources": [
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "remains in working group last call.",
+        "sources": [
+          1,
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "Both drafts mark every codepoint Recommended=N.",
+        "sources": [
+          1,
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "without naming a TLS signature scheme.",
+        "sources": [
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "signatures and authentication.",
+        "sources": [
+          5
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "declining to judge whether non-hybrid ML-DSA is sound.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "it is in formatting, not an RFC.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "is in working group last call.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "not IETF-endorsed.",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "after": "agencies may choose.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "digital signatures and authentication.'",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-22",
+  "urlMonth": "2026-12",
+  "slug": "post-quantum-tls-authentication",
+  "format": "briefing",
+  "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+  "generatedAt": "2026-12-22T14:23:06Z",
+  "publishedAt": null,
+  "tags": [
+    "us:omb",
+    "us:cisa"
+  ],
+  "sources": [
+    {
+      "title": "Use of ML-DSA in TLS 1.3, draft-ietf-tls-mldsa-06",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-tls-mldsa-06.html",
+      "referenceDetails": "Abstract; section 1; section 5 Table 2 with the quoted RFC 9847 section 3 definition of Recommended=N; Datatracker history entries 2026-09-10 (IESG approval), 2026-09-24 and 2026-11-24 (holds in the RFC Editor queue), 2026-12-15 (unblocked), 2026-12-21 (RPC status formatting)"
+    },
+    {
+      "title": "IAB response to the appeal of D. J. Bernstein dated 11 November 2026 (Complaint regarding draft-ietf-tls-mldsa)",
+      "url": "https://datatracker.ietf.org/group/iab/appeals/artifact/356",
+      "referenceDetails": "Sections 'The appeal'; 'Scope' ('Whether non-hybrid ML-DSA is a sound choice for TLS is a technical question, and the IAB does not decide it here'); 'Findings'; 'Disposition' (appeal denied, Internet Standards Process found followed)"
+    },
+    {
+      "title": "Use of Composite ML-DSA in TLS 1.3, draft-ietf-tls-composite-mldsa-01",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-tls-composite-mldsa-01.html",
+      "referenceDetails": "Abstract (composites of ML-DSA with RSA-PKCS#1 v1.5, RSA-PSS, ECDSA, Ed25519 and Ed448; protection against potential breaks or critical bugs in ML-DSA); section 1; section 7 Table 2 (all codepoints Recommended=N) and 7.1; Datatracker history entries 2026-12-04 (WG state changed to In WG Last Call) and 2026-12-21 (revision -01 uploaded)"
+    },
+    {
+      "title": "M-26-15, Execution of the Migration to Post-Quantum Cryptography",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+      "referenceDetails": "Section 1 (national security systems excluded); Section 3.D phases, Phase 4 'Signature Migration – 2031'; Appendix A section 3 'Hybrid Architecture' ('intricate and resource-intensive stopgap'; 'Agencies may choose to implement hybrid architectures'); Appendix A section 4 'The Role of TLS 1.3 in PQC Migration' (must support TLS 1.3 or successor not later than January 2, 2030; hybrid key exchange only)"
+    },
+    {
+      "title": "Product Categories for Technologies That Use Post-Quantum Cryptography Standards",
+      "url": "https://www.cisa.gov/resources-tools/resources/product-categories-technologies-use-post-quantum-cryptography-standards",
+      "referenceDetails": "Executive Summary ('organizations should acquire only PQC-capable products... in these categories'); Table 2 (Web Software: web browsers, web servers) and its asterisk note ('Most of these categories... have not yet widely implemented PQC for digital signatures and authentication'); Table 3 (ICAM software including certificate authorities and PKI management software)"
+    }
+  ],
+  "generationRunId": "2026-12-22-tls-mldsa-authentication",
+  "generationModelId": "ollama-glm-5.3-cloud",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null
+}
