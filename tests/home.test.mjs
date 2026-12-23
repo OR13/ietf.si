@@ -36,6 +36,7 @@ test('source and brand links live in the footer across public pages', async () =
     assert(!header.includes(`href="${brandHref}"`), `${page}: brand link remains in the header`);
     assert(footer.includes(`href="${brandHref}"`), `${page}: brand link missing from the footer`);
     assert(footer.includes('href="https://github.com/OR13/ietf.si">GitHub source</a>'), `${page}: source link missing`);
+    assert(footer.includes('href="https://or13.io/">Orie Steele</a>'), `${page}: or13.io link missing`);
   }
 });
 
