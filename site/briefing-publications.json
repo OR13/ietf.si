@@ -50,5 +50,9 @@
   "post-quantum-tls-authentication": {
     "publishedAt": "2026-12-22T14:35:34Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/51083859948"
+  },
+  "ipv6-only-federal-definition": {
+    "publishedAt": "2026-12-23T16:11:53Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/51378186898"
   }
 }
