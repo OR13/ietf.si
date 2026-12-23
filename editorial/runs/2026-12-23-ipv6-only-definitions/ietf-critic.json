@@ -1,0 +1,51 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d5ca052c6ffe9jd4O8imYR4zBc",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "inputs": {
+    "candidateSha256": "8abf9d25d41d46a7bb1e418dbba7d9403f753fb2d200fabbc76a2e3c3a2827c6",
+    "evidenceSha256": "ae79589637433c0ed925761cc4062f323631762cdf5ecc781a7177ec382a467f",
+    "claimMapSha256": "0909a795631dec12ea6d04afebe259ae6e031009f0f81eb16effaddd823aaa69",
+    "handoffSha256": "61596710c3a0a4e4566093d14fde08ed416d222bdf18bac8a8fbb1e381feefab",
+    "slopcheckSha256": "7d077dc8cbbe6120914c52bafce7fd0a45f90ce7272456ddd73b32d56da2328d"
+  },
+  "rawResultSha256": "3a04edb374721a4e7b9d9aedbceec847dea7c00e7261dc1fb24d64d5a45e66dd",
+  "startedAt": "2026-12-23T14:48:06Z",
+  "finishedAt": "2026-12-23T15:00:17Z",
+  "disposition": "revise",
+  "summary": "The central claim that five records frame 'IPv6-only' differently is supported by the source texts. The IETF process reconstruction is accurate: datatracker history confirms IESG approval on 2026-12-17, RFC Ed Queue state, and Informational intended status. The body's compression of each source's definition is fair for a briefing. One minor finding: the body's description of the IETF draft's transport allowance ('by translation') narrows the source's three listed mechanisms ('encapsulation, labeling or translation') to one, which could lead a reader to think only translation qualifies. The rest of the record — verb choices, institutional implications, tags, source referenceDetails, claims map — is accurate. Accept with one minor repair.",
+  "centralClaimTested": "\"The records do not share one meaning of 'IPv6-only.' The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.\"",
+  "centralClaimResult": "Supported. S1 (Sections 2, 5) defines IPv6-Only by what is 'native' in a stated scope, with IPv4 'neither configured nor managed' but possibly 'transported (by means of encapsulation, labeling or translation) over IPv6.' S2 (Section 1.2) defines an IPv6-only network as one that 'does not provide routing functionality for IPv4 packets.' S3 (footnote 4) defines IPv6-only as 'the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use.' S4 (Sections 3.1, 4.1) defines a product capability requiring 'full lifecycle of operation... in environments with no IPv4 capabilities.' S5 uses the term without definition. S3 step 4(a)-(c) counts 'IP-enabled assets... operating in IPv6-only environments.' S1 is Informational, in the RFC Editor queue, and the evidence packet confirms no record shows OMB adopting its definitions.",
+  "sourceAccess": "Inspected all five attached source texts (S1 draft-ietf-v6ops-ipv6-only-11.txt and 01-S1-datatracker-history.txt; S2 01-S2-rfc8925.txt; S3 01-S3-M-21-07.txt; S4 01-S4-NIST.SP.500-267Ar1-extract.txt; S5 01-S5-FERC-IPv6-policy.txt) plus evidence.json, claims.json, slopcheck-reviewed.json, and reader-handoff.txt. No browsing performed; all inspection was of the attached plain-text renderings. Limits: S4 is an extract of sections 3.1 and 4.1 only, not the full profile; S3 is a scanned PDF with OCR-normalized text; S1 datatracker history is a curated event list, not the full API response.",
+  "checks": [
+    "Reconstructed IETF event from datatracker history: rev-00 submitted 2026-07-01 replacing draft-palet-v6ops-ipv6-only; WG Last Call opened 2026-09-02; chairs recorded consensus 2026-10-06; IESG process started 2026-10-30 with AD Mohamed Boucadair and shepherd Philipp S. Tiesel; Last Call 2026-10-30 to 2026-11-13; ballot issued 2026-11-16; telechat 2026-12-17; IESG approved 2026-12-17; state changed to RFC Ed Queue; RPC status Awaiting Editor Assignment as of 2026-12-18. All dates and actors match the body and claims.",
+    "Verified S1 Section 5 definition: '\"IPv6-Only\" in a given scope means that only IPv6 is native in that scope. IPv4 is neither configured nor managed in that scope (except link-local addresses), even if it may be transported (by means of encapsulation, labeling or translation) over IPv6.' The body says 'IPv4 may still be carried over IPv6 by translation' — this names one of three mechanisms (encapsulation, labeling, translation). Minor narrowing.",
+    "Verified S1 Section 2 requirement: 'an explicit indication of scope... must be provided' and 'it becomes necessary to state the vantage point of that group.' Body's 'insists the scope and vantage point be stated' is a fair characterization.",
+    "Verified S1 Section 1 relationship to RFC 8925: 'The terms in this document describe what is native in a stated scope and do not change those existing definitions.' C3 accurately states S1 does not change RFC 8925's definition.",
+    "Verified S2 Section 1.2: 'IPv6-only network: A network that does not provide routing functionality for IPv4 packets.' Body's 'does not route IPv4' is a fair compression.",
+    "Verified S3 footnote 4: 'IPv6-only refers to the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use.' The body quotes 'not in use' but omits the parenthetical '(addressing, packet forwarding)' which narrows the functions that count. This is a compression, not a misquotation, but the narrowing is material to understanding the definition's scope.",
+    "Verified S3 step 4(a)-(c): milestones of 'At least 20%... by the end of FY 2023,' 'At least 50%... by the end of FY 2024,' 'At least 80%... by the end of FY 2025' of 'IP-enabled assets on Federal networks... operating in IPv6-only environments.' Body's '20%, 50% and 80%... by FY2023–25' drops 'at least' but is a fair compression for a briefing.",
+    "Verified S4 Section 4.1: 'requiring a product to support the full lifecycle of operation (i.e., product installation, configuration, operation, management, instrumentation, and update) in environments with no IPv4 capabilities' and 'applies to a product as a whole.' Body's 'NIST defines the capability per product' is accurate.",
+    "Verified S5 Sections 1.2 and 3.0: 'FERC shall follow OMB Memorandum M-21-07' and the policy uses 'IPv6-only' without defining it. Body's 'FERC's policy never defines the term' is accurate.",
+    "Checked claims.json dependency chain: C7 depends on C1, C3, C4, C5, C6 (all verified facts); C8 depends on C4 and C7 (valid inference); C9 depends on C2 and C7 (valid inference); C10 has no dependency (verified fact from evidence limits). No circular or unsupported dependencies.",
+    "Checked evidence.json limits against body: body does not state or imply agency achievement; body does not claim OMB adopted S1; body correctly notes S1 is Informational and sets no requirement. All consistent.",
+    "Checked source referenceDetails: source 3 says 'numbered step 4(a)-(d) (milestone percentages)' but milestone percentages are only in (a)-(c); (d) addresses identifying unconvertible systems. Very minor imprecision in the locator range.",
+    "Checked tags ['us:omb', 'us:nist']: within the allowed manual tag set. Briefing covers OMB and NIST content; IETF and FERC content is covered by derived tags.",
+    "Checked reader-handoff prompt: asks reader's AI to find changes since evidence date and attribute to dated primary sources. No claims requiring verification within remit; prompt is reasonable.",
+    "Checked body word count: approximately 138 words (two paragraphs), within the 150-word limit.",
+    "Checked slopcheck findings: SC-1 (long sentence), SC-2 ('rather than'), SC-3 ('no X and no Y'), SC-4 ('nothing shows') are prose-style observations, not factual errors. No factual issues identified from the slopcheck report.",
+    "Tested institutional implications: reader could not infer that the IETF chose a national policy (body explicitly says the draft 'sets no requirement for agencies'); reader could not infer all participants agreed (no such claim made); reader could not infer the author's employer committed to an outcome (no such claim made).",
+    "Tested the verb on each characterization: 'ties' for S1 (definition document, appropriate); 'defines' for S2 (terminology section, appropriate); 'counts' for OMB (milestones measured by counting, acceptable compression); 'defines' for NIST (capability definition, appropriate); 'never defines' for FERC (verified absence, appropriate)."
+  ],
+  "findings": [
+    {
+      "id": "ietf-1",
+      "passage": "body: 'though IPv4 may still be carried over IPv6 by translation'",
+      "finding": "The source (S1 Section 5) lists three transport mechanisms — 'encapsulation, labeling or translation' — but the body names only 'translation.' A reader could conclude that only translation (e.g., NAT64) keeps an IPv6-native scope eligible for the 'IPv6-Only' label, when the draft explicitly allows encapsulation and labeling as well. This narrowing does not affect the briefing's central conclusion that the records use different senses, but it misstates one detail of the IETF definition.",
+      "evidence": "S1, Section 5: 'even if it may be transported (by means of encapsulation, labeling or translation) over IPv6.'",
+      "resolution": "Replace 'by translation' with 'by encapsulation, labeling or translation' (adds two words, bringing the body to approximately 140 words, still within the 150-word limit). The remaining uncertainty is whether the reader needs to distinguish among the three mechanisms for the briefing's purpose.",
+      "severity": "minor"
+    }
+  ]
+}

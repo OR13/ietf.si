@@ -1,0 +1,127 @@
+{
+  "checkedAt": "2026-12-23",
+  "fetches": [
+    {
+      "file": "draft-ietf-v6ops-ipv6-only-11.html",
+      "bytes": 111236,
+      "retrievedAt": "2026-12-23T14:15:37Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-v6ops-ipv6-only-11.html",
+      "sha256": "2a762f7d54267ab42245c3b04d09dce246a14029abc5d8c7844dd49556d15c67"
+    },
+    {
+      "file": "draft-ietf-v6ops-ipv6-only-11.txt",
+      "bytes": 52020,
+      "retrievedAt": "2026-12-23T14:15:37Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-v6ops-ipv6-only-11.txt",
+      "sha256": "453eb32b54fdc9f535cfa7ce728ea81c1e4183761ebb753bcea593a40ac66a43"
+    },
+    {
+      "file": "draft-ietf-v6ops-ipv6-only.dt.json",
+      "bytes": 1761,
+      "retrievedAt": "2026-12-23T14:15:36Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-v6ops-ipv6-only/?format=json",
+      "sha256": "7c27216ab8d2932696e23cbe835b255923c5f72e0257ff137008bdb5d42e3c8c"
+    },
+    {
+      "file": "draft-ietf-v6ops-ipv6-only.history.html",
+      "bytes": 169701,
+      "retrievedAt": "2026-12-23T14:15:37Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/history/",
+      "sha256": "2cd54d807d5cb1863dcbe938ecededc6e205d5c84106cd8982df74f5427aec68"
+    },
+    {
+      "file": "ipv6-only-events.json",
+      "bytes": 103891,
+      "retrievedAt": "2026-12-23T14:16:47Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-ietf-v6ops-ipv6-only&limit=300",
+      "sha256": "7e8dc675371807279b26d87f0c0fdba655cacbde15cb621b4fcb8ce230e35ccf"
+    },
+    {
+      "file": "rfc8925.html",
+      "bytes": 85889,
+      "retrievedAt": "2026-12-23T14:16:27Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc8925.html",
+      "sha256": "4be31e258d0a4d5289f6889bba16c01e57521b05f2a972d2067298c96a911af2"
+    },
+    {
+      "file": "rfc8925.txt",
+      "bytes": 31424,
+      "retrievedAt": "2026-12-23T14:16:26Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc8925.txt",
+      "sha256": "e6cc53be6cf6226c667e186e89cd0c3f275f0e402b55674bf6b8233bad88f93c"
+    },
+    {
+      "file": "rfc8925.dt.json",
+      "bytes": 1061,
+      "retrievedAt": "2026-12-23T14:16:27Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc8925/?format=json",
+      "sha256": "698c147aa9793dccab0543c19f32f336654ccf2d09f8fd817fc3dd8a8b0200a3"
+    },
+    {
+      "file": "M-21-07.pdf",
+      "bytes": 5874880,
+      "retrievedAt": "2026-12-23T14:15:39Z",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-07.pdf",
+      "sha256": "08eb8b79a83f5719d790ea0b09f13b5838a754e67e1e6e16ee9b1fb73ace4f53"
+    },
+    {
+      "file": "NIST.SP.500-267Ar1.pdf",
+      "bytes": 1674645,
+      "retrievedAt": "2026-12-23T14:16:26Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-267Ar1.pdf",
+      "sha256": "ef9e1c69de669a4ac023b0ae7c604319a76b6cfaa366931e8a8a1f788c022221"
+    },
+    {
+      "file": "ferc-ipv6-policy.pdf",
+      "bytes": 408320,
+      "retrievedAt": "2026-12-23T14:16:18Z",
+      "url": "https://www.ferc.gov/sites/default/files/2026-02/FERC%20Internet%20Protocol%20Version%206%20%28IPv6%29%20Policy.pdf",
+      "sha256": "e28734e889517f54f1721a4796b6500f01d89f8801140e9c6122563b53f81afb"
+    },
+    {
+      "file": "gsa-ipv6.html",
+      "bytes": 169864,
+      "retrievedAt": "2026-12-23T14:16:19Z",
+      "url": "https://www.gsa.gov/directives-library/internet-protocol-version-6-ipv6-policy-1",
+      "sha256": "4388e81fd0e00a07ff13b6b6fd3c1bb25e398b9912220192a7ccdaebdeb75fd6"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-v6ops-ipv6-only-11": {
+      "stream": "ietf",
+      "group": "v6ops",
+      "area": "ietf-area:ops",
+      "wgState": "Submitted to IESG for Publication (since 2026-10-30); -00 accepted 2026-07-01, replaces draft-palet-v6ops-ipv6-only",
+      "iesgState": "RFC Ed Queue (IESG approved 2026-12-17)",
+      "rfcEditorState": "RPC status Awaiting Editor Assignment (2026-12-18)",
+      "intendedStatus": "Informational",
+      "checkedAt": "2026-12-23"
+    },
+    "rfc8925": {
+      "stream": "ietf",
+      "status": "Proposed Standard, October 2020",
+      "group": "dhc",
+      "area": "ietf-area:int",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "policyStatus": {
+    "M-21-07": "OMB memorandum dated 2020-11-19, served by whitehouse.gov 2026-12-23. No rescission found by web search or in the 2026 OMB memoranda opened (M-26-05, M-26-10, M-26-14, M-26-19 do not mention it). Corroboration that it is still applied: FERC policy dated 2026-01-29; GSA order signed 2025-12-17 (retained, not cited).",
+    "NIST SP 500-267A Rev. 1": "Linked as the current Revision 1 from NIST's USGv6 program page, 2026-12-23.",
+    "FERC IPv6 policy": "Dated 2026-01-29, signed 2026-01-30, served by ferc.gov 2026-12-23."
+  },
+  "failures": [
+    {
+      "url": "https://www.nccoe.nist.gov/projects/ipv6-only",
+      "note": "403; not used."
+    },
+    {
+      "url": "https://www.cio.gov/ipv6/",
+      "note": "No response; not used."
+    },
+    {
+      "source": "nsa-pqc-acceleration, oncd-nsa-cisa-cryptography-statement",
+      "note": "npm run refresh reported these collector sources unconfirmed on 2026-12-23; not used."
+    }
+  ]
+}

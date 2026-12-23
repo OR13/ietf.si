@@ -1,0 +1,125 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "opencode-qwen4-35b-a3b-copy-critic-ses_d5c8b37c0ffeLX0jJvGt5VkbEo",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "coordinatorNote": "The model's output was not valid JSON: 6 mechanical syntax repair(s) were made to parse it (inner double quotes escaped, or the invalid escape before an apostrophe removed). No wording changed. Verbatim output retained as copy-critic-return.txt.",
+  "inputs": {
+    "candidateSha256": "8abf9d25d41d46a7bb1e418dbba7d9403f753fb2d200fabbc76a2e3c3a2827c6",
+    "evidenceSha256": "ae79589637433c0ed925761cc4062f323631762cdf5ecc781a7177ec382a467f",
+    "claimMapSha256": "0909a795631dec12ea6d04afebe259ae6e031009f0f81eb16effaddd823aaa69",
+    "handoffSha256": "61596710c3a0a4e4566093d14fde08ed416d222bdf18bac8a8fbb1e381feefab",
+    "slopcheckSha256": "7d077dc8cbbe6120914c52bafce7fd0a45f90ce7272456ddd73b32d56da2328d"
+  },
+  "rawResultSha256": "006dd60dab9beff7ae11f5a5f28e5fcf009dfc1efd8c28161d25c2802fb6d92a",
+  "startedAt": "2026-12-23T15:11:09Z",
+  "finishedAt": "2026-12-23T15:21:45Z",
+  "disposition": "revise",
+  "summary": "The briefing's central judgment — that five records use 'IPv6-only' differently and the IETF draft imposes nothing on U.S. agencies — is well supported by S1–S5. Two defects need repair. First, the deck says 'IPv6 is the newer one, with far more addresses,' which is a vague comparison that item 100 (scope padding) and item 127 (vague quantity where a count exists) counsel replacing with the actual limits. Second, 'nothing shows OMB adopting it' and 'the records do not share one meaning' both let inanimate subjects do a person's work (items 21, 108), and the second of these understates the strongest reading of the evidence: OMB's footnote 4 defines the term for the memorandum it governs, so the milestone target does have one operative definition in the packet even if the five records do not converge on it. Slopcheck SC-1 (long sentence) and SC-4 (abstraction agency) are upheld; SC-2 and SC-3 are dismissed under their earned exceptions.",
+  "centralClaimTested": "The records do not share one meaning of 'IPv6-only.' The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.",
+  "centralClaimResult": "Partly supported, partly overstated. The first sentence is defensible as a description of the five records' spread: S1 Section 5 defines IPv6-Only by what is native in a scope ('only IPv6 is native in that scope. IPv4 is neither configured nor managed in that scope (except link-local addresses), even if it may be transported (by means of encapsulation, labeling or translation) over IPv6'); S2 Section 1.2 defines 'IPv6-only network: A network that does not provide routing functionality for IPv4 packets'; S3 footnote 4 defines it as 'the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use'; S4 Section 4.1 defines the IPv6-Only capability as 'requiring a product to support the full lifecycle of operation ... in environments with no IPv4 capabilities'; S5 uses the term without definition. The second sentence is supported: S3 step 4(a)-(d) counts 'IP-enabled assets on Federal networks ... operating in IPv6-only environments' at 20/50/80 percent by FY2023/24/25, and S1's intended status is Informational (Status of This Memo: 'This Internet-Draft is submitted in full conformance with the provisions of BCP 78 and BCP 79'), which sets no requirement. The third sentence is supported: nothing in S1–S5 shows OMB adopting S1, and S3 predates S1 by six years. The overstatement is in the first sentence: 'do not share one meaning' flattens the fact that S3 gives the milestone target a single operative definition within its own instrument, which is what the counting actually turns on.",
+  "sourceAccess": "Inspected the attached plain-text renderings only: S1 (draft-ietf-v6ops-ipv6-only-11 text plus the full Datatracker event history), S2 (RFC 8925 full text), S3 (OMB M-21-07 full text, including footnotes 3, 4 and 6), S4 (NIST SP 500-267A Rev. 1 extract covering sections 3.1, 3.1.1 and 4.1), S5 (FERC IPv6 Policy full text). No browsing was performed; I could not check whether OMB has rescinded or replaced M-21-07 since 2020, whether the FERC Detailed Implementation Plan exists or what percentages it sets, or whether any agency has reported milestone results. The candidate's own evidence limits already acknowledge the last two.",
+  "checks": [
+    "Headline against S1: 'The IETF's approved draft ties IPv6-only to a scope' — supported. S1 Section 5 defines the term 'in a given scope' and Section 2 requires 'an explicit indication of scope ... must be provided.' 'Federal IPv6 milestones use the term without one shared definition' — the milestones are S3 step 4(a)-(d), and S3 footnote 4 does define the term for its own purposes; the headline's 'without one shared definition' is about the five records collectively, which is defensible but should not be read as saying S3 has no definition.",
+    "Deck sentence 1 ('IPv4 and IPv6 are the two addressing protocols of the Internet; IPv6 is the newer one, with far more addresses') — no source in the packet states address-space sizes or protocol age. This is common knowledge but is unsourced and vague where a count exists (items 100, 127).",
+    "Deck sentence 2 — 'A draft approved by the IETF in December 2026' matches the Datatracker entry '2026-12-17 rev 11 [iesg_approved] IESG has approved the document'. 'makes IPv6-only depend on a stated network scope' matches S1 Sections 2 and 5. 'U.S. federal IPv6 records use the phrase differently' is supported by the spread across S3, S4 and S5.",
+    "Judgment sentence 1 — see centralClaimResult. The five-record spread is real; 'do not share one meaning' is a fair summary of the spread but risks being read as 'no record defines the term,' which S3 and S4 do.",
+    "Judgment sentence 2 — 'The federal IPv6 milestones are measured in that phrase' is supported by S3 step 4(a)-(d), which counts assets 'operating in IPv6-only environments'. 'The IETF's new definition imposes nothing on U.S. agencies' is supported: S1 is Informational and the packet contains no OMB or agency reference to it.",
+    "Body sentence 1 — 'IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC' matches the Datatracker history (IESG state 'RFC Ed Queue', RPC status 'Awaiting Editor Assignment', no RFC number) and the draft header. 'IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation' compresses S1 Section 5 accurately but drops 'nor managed' and the link-local exception; the compression is acceptable at this length but 'unconfigured' alone loses the 'managed' half.",
+    "Body sentence 2 — 'It insists the scope and vantage point be stated' is supported by S1 Section 2: 'it becomes necessary to state the vantage point of that group' and 'terminology such as IPv6-Only cannot be used in a generic way.'",
+    "Body sentence 3 — 'RFC 8925 defines an IPv6-only network as one that does not route IPv4' matches S2 Section 1.2 verbatim in substance.",
+    "Body sentence 4 — 'OMB counts assets whose IPv4 protocol functions are not in use' conflates two things: S3 footnote 4 defines IPv6-only by functions 'not in use', while S3 step 4 counts assets 'operating in IPv6-only environments'. The counting is of environments, not of functions. The sentence as written suggests OMB counts functions, which it does not.",
+    "Body sentence 5 — 'NIST defines the capability per product' matches S4 Section 4.1: 'The IPv6-Only capability applies to a product as a whole.'",
+    "Body sentence 6 — 'OMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25' matches S3 step 4(a)-(d) exactly. 'the packet gives no counting method and no agency results' is consistent with the evidence limits, which state 'The packet contains no government-wide or agency result against those milestones.'",
+    "Body sentence 7 — 'The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it' is supported by S1's intended status and the absence of any OMB reference in S1–S5.",
+    "Body sentence 8 — 'NIST's product-level sense and RFC 8925's network sense do not match OMB's wording' is a comparison the packet supports only loosely. S4 is about product capability, S2 about network routing, S3 about operational state; saying they 'do not match' is true but the differences are differences of subject, not of contradiction. The sentence invites a reader to expect a conflict where the records are simply aimed at different things.",
+    "Body sentence 9 — 'FERC's policy never defines the term' is supported: S5 uses 'IPv6-only' and 'IPv6-only environment' throughout without a definition, and S5 Section 1.2 says only 'FERC shall follow OMB Memorandum M-21-07.'",
+    "Tags — us:omb and us:nist are both allowed manual tags and both are load-bearing in the body. Accept.",
+    "Source referenceDetails — S1 lists 'Sections 2 and 5 ... Datatracker history entry 2026-12-17 ... Abstract and intended status', all of which the body actually uses. S2, S3, S4 and S5 locators match the passages cited. Accept.",
+    "Reader-handoff prompt — supplies the article URL, an evidence date implicit in the URL month (2026-12) but not stated as a cutoff, asks for material changes, asks for people/products/organizations and their roles, and asks for dated primary sources with links. The cutoff is the one weak point: the prompt says 'since its evidence date' without naming it, so an agent must infer 2026-12-23 from the slug. Minor."
+  ],
+  "findings": [
+    {
+      "id": "copy-1",
+      "passage": "deck: 'IPv6 is the newer one, with far more addresses.'",
+      "finding": "A reader learns nothing checkable. 'Far more' is a vague quantity where the packet and common reference both support a count, and 'the newer one' dates the protocol without saying when. The sentence occupies deck real estate that the briefing's actual news — that five records disagree — could use.",
+      "evidence": "No source in S1–S5 addresses address-space size or protocol history. Item 100 (scope padding: 'The words ... add a tone and nothing else. State the exact limit instead') and item 127 (vague quantity where the count exists).",
+      "resolution": "Cut the clause and spend the words on the finding. Replace the deck with: 'A draft approved by the IETF in December 2026 makes \"IPv6-only\" depend on a stated network scope. U.S. federal IPv6 records use the phrase differently, and the milestones that count federal progress are written in it.' If the protocol context is kept, state it as a fact with its limit: 'IPv6, standardized in 1998, offers a 128-bit address space against IPv4's 32-bit.' The uncertainty that remains is that neither figure appears in the packet, so it must be attributed to general reference rather than to S1–S5.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-2",
+      "passage": "judgment: 'The records do not share one meaning of \"IPv6-only.\"'",
+      "finding": "A reader could conclude that no record defines the term, or that the federal counting target is undefined. Both are wrong in a way that matters. S3 footnote 4 defines 'IPv6-only' for the instrument that sets the milestones, and S4 Section 4.1 defines the capability used in federal acquisition. The briefing's own evidence limits say S3 'defines IPv6-only by IPv4 protocol functions not in use.' The judgment as written erases the one definition the milestone count actually runs on.",
+      "evidence": "S3 footnote 4: 'IPv6-only refers to the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use.' S4 Section 4.1: 'This profile defines the IPv6-Only capability as requiring a product to support the full lifecycle of operation ... in environments with no IPv4 capabilities.' Item 21 (abstraction agency) and item 108 (facts left for the reader to connect).",
+      "resolution": "Name what the records do and do not agree on, and put the operative definition in the subject slot: 'The five records aim the term at different subjects — a network scope, a network's routing, an operational system, a product — and only OMB's memorandum defines the word its own milestones count by. The IETF's new definition imposes nothing on U.S. agencies.' The uncertainty that remains is whether OMB has issued counting guidance outside the packet; the evidence limits already concede this.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-3",
+      "passage": "body: 'OMB counts assets whose IPv4 protocol functions are \"not in use.\"'",
+      "finding": "A reader will conclude that OMB's milestone arithmetic counts protocol functions. It does not. S3 step 4 counts 'IP-enabled assets on Federal networks ... operating in IPv6-only environments.' The definition in footnote 4 supplies the meaning of the environment; the count is of assets. Collapsing the two makes the briefing's own next sentence — that there is no counting method — look like a different gap than it is.",
+      "evidence": "S3 step 4(a): 'At least 20% of IP-enabled assets on Federal networks are operating in IPv6-only environments by the end of FY 2023.' S3 footnote 4 defines the term. Item 107 (a name without its property) and item 108.",
+      "resolution": "Separate the definition from the count: 'OMB defines IPv6-only as the state of a system when \"IPv4 protocol functions (addressing, packet forwarding) are not in use,\" and counts IP-enabled assets operating in such environments.' The uncertainty that remains is the one the briefing already states: the packet contains no counting method beyond the memorandum.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-4",
+      "passage": "body: 'The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it.'",
+      "finding": "'Nothing shows' is an inanimate subject doing an evidentiary act, and it leaves the reader without a subject who could have acted. The briefing's evidence limits are more precise: 'No record in the packet shows OMB adopting, or being asked to adopt, the S1 definitions.' The published sentence is weaker than the evidence behind it and hides who would have to act.",
+      "evidence": "S1 Status of This Memo (Informational Internet-Draft). S1 Datatracker history through 2026-12-17. Evidence limits, second bullet. Item 21 (abstraction agency) and item 98 (the missing doer).",
+      "resolution": "Put the actor in the subject slot and keep the limit exact: 'The draft is Informational, so it sets no requirement for agencies, and no record in the packet shows OMB adopting or even citing its definitions.' The uncertainty that remains is that absence of a record in this packet is not proof of absence anywhere.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-5",
+      "passage": "body: 'NIST's product-level sense and RFC 8925's network sense do not match OMB's wording.'",
+      "finding": "A reader will expect a contradiction between the records. What the packet shows is a difference of target: S4 is about whether a product can run, S2 about whether a network routes IPv4, S3 about whether a system uses IPv4. Saying the senses 'do not match' imports a conflict the sources do not contain, and it is the one sentence in the body where the briefing grades rather than reports.",
+      "evidence": "S4 Section 4.1 (product lifecycle in 'environments with no IPv4 capabilities'). S2 Section 1.2 ('A network that does not provide routing functionality for IPv4 packets'). S3 footnote 4 ('the state of an operational system or service'). Item 104 (a distinction without a difference) and item 27 (self-grading).",
+      "resolution": "State the targets instead of the mismatch: 'NIST writes about what a product can do, RFC 8925 about what a network routes, and OMB about what a system uses; the three are aimed at different subjects.' The uncertainty that remains is whether any of the three was intended to cover the others' subject; the packet does not say.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-6",
+      "passage": "body: 'ties \"IPv6-only\" to a stated scope: IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation.'",
+      "finding": "'Unconfigured' drops half of S1 Section 5's test and the link-local exception. A reader could conclude that an IPv4 address present but unused would defeat the classification, when the draft says the test is whether IPv4 is 'neither configured nor managed.' The compression changes the boundary of the definition.",
+      "evidence": "S1 Section 5: 'IPv4 is neither configured nor managed in that scope (except link-local addresses), even if it may be transported (by means of encapsulation, labeling or translation) over IPv6.' Item 112 (a fluent rewrite that changes what happened).",
+      "resolution": "Restore the two halves and the exception in fewer words: 'ties \"IPv6-only\" to a stated scope: IPv6 native there, IPv4 neither configured nor managed, though IPv4 may still ride over IPv6 by encapsulation, labeling or translation.' The uncertainty that remains is none; this is a fidelity fix.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-7",
+      "passage": "reader-handoff: 'find what has changed since its evidence date'",
+      "finding": "The prompt asks for a cutoff it never names. An agent must infer 2026-12-23 from the URL month, and an agent that guesses wrong will report stale or premature changes. The rest of the prompt is well built: it asks for material changes, for the roles of people, products and organizations, and for dated primary sources with links.",
+      "evidence": "Candidate asOf '2026-12-23'; evidence.json assignment.evidenceCutoff '2026-12-23'. Reader-handoff.txt, first sentence.",
+      "resolution": "Name the date in the prompt: 'Read this briefing and find what has changed since 23 December 2026, its evidence cutoff: https://ietf.si/2026-12/ipv6-only-federal-definition/'. The uncertainty that remains is that the prompt cannot constrain what the agent's own tools return.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "The sentence runs 41 words with a parenthetical insertion between subject and verb, exactly the defect item 83 names ('a parenthetical payload before the verb'). The insertion 'IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC' carries two facts a reader needs, so the fix is to split rather than to cut: 'The IETF draft is still an Internet-Draft, not an RFC. The IESG approved it on 17 December 2026. It ties \"IPv6-only\" to a stated scope: ...' Every fact survives."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "Earned under the item's own exception. The contrast 'an Internet-Draft rather than an RFC' corrects a specific wrong reading a reader could plausibly hold: that IESG approval on 17 December 2026 means the text is published and citable as an RFC. The Datatracker history shows IESG state 'RFC Ed Queue' and RPC status 'Awaiting Editor Assignment' with no RFC number, so the distinction is the load-bearing status fact of the story, not rhythm. Keep."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "dismissed",
+      "item": "100",
+      "reason": "Dismissed under the earned exception for a contrast that states a limit of the evidence. 'No counting method and no agency results' names two concrete absences that the evidence limits themselves record ('The packet contains no government-wide or agency result against those milestones'). The items are not padding; each one removes a conclusion the reader might otherwise draw. The checker's hint to 'name the concrete constraint' is already satisfied. Note, though, that the sentence's real defect is the one in copy-3 — it attaches the absence to the wrong clause — not the stacked negation."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "upheld",
+      "item": "21",
+      "reason": "'Nothing shows OMB adopting it' puts an abstraction in the subject slot for an act that only a person or body could perform. Item 21 says to 'put a real subject in the subject slot.' The fix in copy-4 keeps the fact and the limit while naming who would have to act: 'no record in the packet shows OMB adopting or even citing its definitions.'"
+    }
+  ]
+}

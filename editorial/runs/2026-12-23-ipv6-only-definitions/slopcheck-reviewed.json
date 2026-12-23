@@ -1,0 +1,65 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-23T14:48:00Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "8abf9d25d41d46a7bb1e418dbba7d9403f753fb2d200fabbc76a2e3c3a2827c6",
+    "proseSha256": "be5fef767515154baae7bed594eb8e8e75b47eabd3e65e50a9b6990d77b4aba8",
+    "prose": "# The IETF's approved draft ties 'IPv6-only' to a scope; federal IPv6 milestones use the term without one shared definition\n\nIPv4 and IPv6 are the two addressing protocols of the Internet; IPv6 is the newer one, with far more addresses. A draft approved by the IETF in December 2026 makes 'IPv6-only' depend on a stated network scope, while U.S. federal IPv6 records use the phrase differently.\n\nThe records do not share one meaning of 'IPv6-only.' The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.\n\nThe IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation. It insists the scope and vantage point be stated. RFC 8925 defines an IPv6-only network as one that does not route IPv4. OMB counts assets whose IPv4 protocol functions are 'not in use.' NIST defines the capability per product.\n\nOMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results. The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it. NIST's product-level sense and RFC 8925's network sense do not match OMB's wording. FERC's policy never defines the term.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 7,
+      "col": 1,
+      "text": "The IETF draft, IESG-approved 17 December 2026 and still an …",
+      "sentence": "The IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconf…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-2",
+      "rule": "contrast-pair-rather",
+      "severity": "warn",
+      "line": 7,
+      "col": 76,
+      "text": "rather than",
+      "sentence": "…e IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconfig…",
+      "hint": "contrast pair via \"rather than\"; state the thing you mean",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-3",
+      "rule": "no-chain",
+      "severity": "warn",
+      "line": 9,
+      "col": 142,
+      "text": "no counting method and no agency results",
+      "sentence": "…gets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results.",
+      "hint": "stacked \"no X\" list; name the concrete constraint or combine the items",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-4",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 9,
+      "col": 251,
+      "text": "nothing shows",
+      "sentence": "The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

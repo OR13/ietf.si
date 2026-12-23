@@ -1,0 +1,104 @@
+{
+  "role": "editor",
+  "disposition": "accept",
+  "summary": "All three critics accepted after recheck, and final-candidate.json carries exactly the text, citations, sources and tags I returned. The IETF critic's three minor residuals are accepted as written; the policy critic's transposition observation is a misreading across two different slopcheck report versions; the copy critic's four final slopcheck findings are earned exceptions or artifacts. I would publish this exact text.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "ietf-1 resolved: the body restores S1 Section 5's full transport list and the link-local exception. Three minor residuals (ietf-r1, ietf-r2, ietf-r3) noted and accepted as written; none requires a change."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "All eight prior findings resolved; the federal chain is now stated correctly. Two observations disposed: the slopcheck transposition is a misreading across report versions, and 'the packet' is recoverable in context."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "All seven prior findings resolved or addressed; the headline, deck, judgment and body now state the federal definition chain. Four final slopcheck findings disposed as earned exceptions or artifacts."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-r1: 'product test' in headline and judgment could suggest NIST tests products against the milestones",
+      "action": "rejected",
+      "resultingWords": "",
+      "reason": "The IETF critic accepts as written: the deck and body say only 'NIST defines the product capability', which is exact against S3 footnote 4 and S4 Section 4.1. No change adopted."
+    },
+    {
+      "issue": "ietf-r2: 'counts' makes OMB the actor and drops the '(addressing, packet forwarding)' parenthetical from footnote 4",
+      "action": "rejected",
+      "resultingWords": "",
+      "reason": "The next clause ('the packet gives no counting method and no agency results') prevents any inference that OMB reported a tally, and the parenthetical is illustrative. No change adopted."
+    },
+    {
+      "issue": "ietf-r3: body drops the point that S1 expressly leaves earlier definitions intact",
+      "action": "rejected",
+      "resultingWords": "",
+      "reason": "No sentence asserts that S1 overrides or updates RFC 8925, and the judgment says only that the senses are 'different'. The body is at the 150-word cap. No change adopted."
+    },
+    {
+      "issue": "policy observation: slopcheck reasons for SC-1 and SC-2 appear transposed relative to slopcheck-final.json",
+      "action": "rejected",
+      "resultingWords": "",
+      "reason": "Misreading: the two slopcheck reports cover different texts with different numbering. The round-0 adjudication matched the original report's IDs (SC-1 long-sentence, SC-2 contrast-pair-rather); the final report has different IDs because the text changed. No transposition exists."
+    },
+    {
+      "issue": "policy observation: 'the packet' appears twice in the body and is evidence-packet jargon",
+      "action": "rejected",
+      "resultingWords": "",
+      "reason": "Recoverable in context per the copy critic; the target audience can infer the referent from the surrounding sentences. No change adopted."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "revised",
+      "reason": "The long sentence is split into two: 'The IETF draft is an Internet-Draft, not an RFC; the IESG approved it on 17 December 2026.'"
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Earned under the item 3 exception: the contrast 'Internet-Draft, not an RFC' corrects the specific wrong reading that IESG approval means published RFC status. The Datatracker history shows RFC Ed Queue and no RFC number."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Earned exception: 'no counting method and no agency results' names two concrete absences that the evidence limits themselves record."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "Replaced 'nothing shows OMB adopting it' with the bounded 'no packet record shows OMB adopting or citing it.'"
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "Earned under the item 3 exception: 'Internet-Draft, not an RFC' corrects the specific wrong reading that IESG approval on 17 December 2026 means the text is published and citable as an RFC. The Datatracker history shows IESG state 'RFC Ed Queue' and RPC status 'Awaiting Editor Assignment' with no RFC number assigned."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Checker artifact: the flagged text spans two separate sentences joined by a period (18 words and 27 words); neither exceeds 35 words."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Earned exception: 'no counting method and no agency results' names two concrete absences that the evidence limits record, not padding."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Bounded to the evidence packet: 'no packet record' names the evidentiary boundary rather than an unbounded abstraction. Naming OMB as the actor who did not adopt would overstate what the packet can show."
+    }
+  ],
+  "finalCheck": "Read the headline, deck, judgment and body once more as a reader who sees only the published page. Item 3 (contrast pair 'X, not Y'): 'The IETF draft is an Internet-Draft, not an RFC' is earned — it corrects the misreading that IESG approval means published RFC status, and the Datatracker history confirms RFC Ed Queue with no RFC number. Item 19 (negation-first reveal): not present. Item 21 (abstraction agency): 'no packet record shows OMB adopting or citing it' names the evidentiary boundary; bounded and precise. Item 94 (summary-tag closer): the last sentence states the evidentiary limit, not a label. The text is sound.",
+  "final": null,
+  "finalDecision": {
+    "candidateSha256": "e5f8ee16427e405b8de5aea46d3dceacc4b70a7ad9974b06ef131ae571286ab5",
+    "handoffSha256": "61596710c3a0a4e4566093d14fde08ed416d222bdf18bac8a8fbb1e381feefab"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "disposition": "revise",
+  "summary": "The briefing is close and its IETF-sense description holds up, but it asserts a definitional conflict inside the federal records that S3 and S4 themselves resolve. OMB footnote 4 defines IPv6-only and, in the same footnote, points to the NIST profile for the product sense, so the packet shows a federal definition chain (S3 -> S4), not five unrelated meanings. The body's sentence 'NIST's product-level sense and RFC 8925's network sense do not match OMB's wording' is the strongest consequential claim and the sources cut against it. The headline's 'without one shared definition' repeats the error at the top of the piece. Separately, S3's milestone dates are already past at the asOf date and the candidate presents them only as targets; the packet contains no evidence of any waiver or extension. Repairable by rewording, not by new evidence.",
+  "centralClaimTested": "'The records do not share one meaning of \"IPv6-only.\"'",
+  "centralClaimResult": "S3 footnote 4 supplies a definition and a cross-reference in one breath: 'IPv6-only refers to the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use. The NIST USGv6 profile defines technical requirements for a product to be capable of operating in IPv6-only environments.' So within the federal records OMB and NIST are linked, and S5 routes to S3 ('FERC shall follow OMB Memorandum M-21-07'), giving a chain of three. S1 Section 5 and S2 Section 1.2 do use the words for different things (native-in-scope versus absence of IPv4 routing), so two senses exist across the whole set, but the candidate's 'five records frame IPv6-only differently ... and no definition at all' overstates the fragmentation and misses the only operative cross-reference in the packet.",
+  "sourceAccess": "Inspected the attached plain-text renderings only: 01-S1 (draft text plus Datatracker event history), 01-S2 (RFC 8925), 01-S3 (M-21-07), 01-S4 (NIST SP 500-267A Rev. 1 extract), 01-S5 (FERC policy), plus 02-0-evidence.json, 02-1-claims.json, 02-2-candidate.json, 02-3-slopcheck-reviewed.json and 02-4-reader-handoff.txt. No browsing was possible, so I could not check OMB's or NIST's current publication pages, the RFC Editor queue for an assigned number, or whether FERC's Detailed Implementation Plan has been posted. S4 is an extract of two sections, not the full profile, so I cannot rule out further IPv6-only text elsewhere in it.",
+  "checks": [
+    "Authority trace, S3: issuer Office of Management and Budget, instrument is a memorandum to heads of executive departments and agencies dated November 19, 2020, signed by the Director. Operative provisions are the numbered steps ('agencies shall'), addressed to agency heads. Candidate's account of who is directed matches.",
+    "Authority trace, S4: issuer NIST, instrument is a Special Publication defining an acquisition capability profile, not a binding requirement on agencies. Candidate calls it a 'capability' and does not overstate it as a rule. Correct category.",
+    "Authority trace, S5: issuer FERC, dated January 29, 2026, signed by the CISO and CIO on January 30, 2026 per Appendix B. It is an agency policy binding FERC only and it incorporates S3 by reference. Candidate does not claim wider effect. Correct.",
+    "Authority trace, S1: issuer is the v6ops WG, intended status Informational, IESG approved 2026-12-17, IESG state 'RFC Ed Queue', RPC 'Awaiting Editor Assignment' per the event history. Candidate states it is an Internet-Draft with no RFC number. Correct, and the candidate does not call it a standard.",
+    "Standards relationship, S1 to S3/S4/S5: searched all attached texts for any mention of OMB, NIST, USGv6, FERC or federal policy in S1 and found none; S3, S4 and S5 predate S1 and cite nothing from it. The policy-to-protocol link between S1 and the federal records is speculative in both directions. Candidate's 'nothing shows OMB adopting it' is the right verb for this and is supported by the evidence limits.",
+    "Definition comparison: S1 Section 5 ('only IPv6 is native in that scope. IPv4 is neither configured nor managed ... even if it may be transported'); S2 Section 1.2 ('does not provide routing functionality for IPv4 packets'); S3 footnote 4 ('IPv4 protocol functions ... are not in use'); S4 Section 4.1 ('full lifecycle of operation ... in environments with no IPv4 capabilities'); S5 uses the term with no definition. Each single-sense description in the body is accurate against its own source.",
+    "Security boundary: S3 footnote 3 excludes national security systems ('does not apply to national security systems'). The candidate never mentions this carve-out. Not required by the candidate's claims, but a reader told that 'federal IPv6 milestones' are measured in this phrase would not know a whole class of federal systems is outside the memorandum.",
+    "Milestone dates versus asOf 2026-12-23: S3 step 4(a)-(c) set FY2023, FY2024 and FY2025 targets. All three fiscal years ended before the candidate's asOf date. The body presents them only as 'targets' and says the packet holds no results. That is accurate but leaves the reader without the fact that the deadlines have passed and no waiver, extension or completion is in the packet.",
+    "Reader handoff prompt: asks the reader's agent to 'find what has changed since its evidence date' and to name people, products and organizations with dated primary sources. The candidate names no individuals and no products, so the prompt will return an empty or hallucinated answer on the people axis. Worth flagging to the editor even though it is outside the published fields.",
+    "Tags: candidate uses us:omb and us:nist only, both allowed. S1, S2 and S5 carry no manual tag, which is consistent with the build deriving RFC and area tags.",
+    "Reference details: each candidate.sources entry names sections that exist in the attached renderings (S1 Sections 2 and 5, S2 Section 1.2, S3 footnote 4 and step 4, S4 Sections 3.1 and 4.1, S5 Sections 1.2 and 3.0). All verified present."
+  ],
+  "findings": [
+    {
+      "id": "policy-1",
+      "passage": "body: \"NIST's product-level sense and RFC 8925's network sense do not match OMB's wording.\"",
+      "finding": "A reader would conclude that the federal records themselves are definitionally at odds, and that the ambiguity in the milestones is partly a federal drafting problem. S3 footnote 4 does the opposite: it gives the OMB sense and then names the NIST profile as the place where the product requirements live. The packet therefore shows OMB and NIST working together, with RFC 8925 the one outside the chain. Getting this backwards matters because it shifts the implied fix from 'agencies should say which sense they mean' to 'the government's own definitions disagree,' and the second is not what the sources say.",
+      "evidence": "S3, footnote 4: 'IPv6-only refers to the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use. The NIST USGv6 profile defines technical requirements for a product to be capable of operating in IPv6-only environments.' S4, Section 4.1: 'This profile defines the IPv6-Only capability as requiring a product to support the full lifecycle of operation ... in environments with no IPv4 capabilities.'",
+      "resolution": "Replace with: 'OMB's footnote points to the NIST profile for the product test; RFC 8925's network sense is the one that differs.' What remains uncertain is whether the two federal senses (operational state versus product capability) ever produce different counts for the same asset; the packet has no counting method to settle that.",
+      "severity": "major"
+    },
+    {
+      "id": "policy-2",
+      "passage": "title: \"federal IPv6 milestones use the term without one shared definition\"",
+      "finding": "The headline asserts that the federal side lacks a shared definition. S3 supplies one in footnote 4 and routes the product question to NIST, and S5 adopts S3. A reader arriving from the headline would carry that claim into the body and would not be corrected, because the body's only counterweight is the sentence flagged in policy-1. The headline is the field most likely to be quoted on its own.",
+      "evidence": "S3, footnote 4 (definition plus reference to the NIST profile); S5, Section 1.2: 'FERC shall follow OMB Memorandum M-21-07.'",
+      "resolution": "Replace the second clause with: 'federal IPv6 milestones rest on one definition that the IETF draft does not cover.' This keeps the contrast the piece is actually making (IETF sense versus federal sense) without asserting an internal federal conflict. Residual uncertainty: whether OMB's operational-state wording is itself applied consistently across agencies cannot be checked from the packet.",
+      "severity": "major"
+    },
+    {
+      "id": "policy-3",
+      "passage": "body: \"OMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results.\"",
+      "finding": "Accurate as far as it goes, but it presents three fiscal-year deadlines as if they were still ahead of the reader. At the candidate's own asOf date of 2026-12-23 all three have passed. A reader could reasonably conclude the milestones are pending, when the operative text has already reached its end date and the packet records no waiver, extension, revision or completion. S3 does contain the mechanism for the exception case (step 4(d), 'Identify and justify Federal information systems that cannot be converted to use IPv6 and provide a schedule for replacing or retiring these systems'), which the candidate does not mention.",
+      "evidence": "S3, step 4(a)-(c) ('by the end of FY 2023', 'by the end of FY 2024', 'by the end of FY 2025') and step 4(d); S3, Rescissions section, which rescinds M-05-22 and the 2010 memorandum while keeping two of their actions 'still relevant'.",
+      "resolution": "Replace with: 'OMB set targets of 20%, 50% and 80% of IP-enabled assets in IPv6-only environments for FY2023, FY2024 and FY2025, all now past; the packet holds no counting method, no results and no waiver.' Residual uncertainty: whether any agency has published a revised schedule is outside the packet and cannot be resolved here.",
+      "severity": "major"
+    },
+    {
+      "id": "policy-4",
+      "passage": "body: \"OMB counts assets whose IPv4 protocol functions are 'not in use.'\"",
+      "finding": "This compresses two different things in S3 into one. Footnote 4 defines the state; the milestones in step 4 count assets 'operating in IPv6-only environments.' The candidate's phrasing makes OMB's definition do the counting work, which is what lets the later sentence claim the operational meaning 'depends on which definition is applied.' The distance between the definition and the counted unit is the actual soft point in the federal text, and the candidate smooths it over rather than naming it.",
+      "evidence": "S3, footnote 4 (definition of the state) versus step 4(a)-(c) ('IP-enabled assets on Federal networks are operating in IPv6-only environments'); evidence.json limit: 'S3 defines IPv6-only by IPv4 protocol functions \"not in use\" and does not say in footnote 4 whether IPv4 carried over IPv6 by translation or encapsulation counts as use.'",
+      "resolution": "Replace with: 'OMB defines IPv6-only as IPv4 protocol functions \"not in use\" and counts assets \"operating in IPv6-only environments.\"' Residual uncertainty: whether an asset whose IPv4 is carried over IPv6 by translation is 'in use' for counting purposes is not answered anywhere in the packet, and that is the one place where the IETF draft's transport allowance and OMB's wording could genuinely diverge.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-5",
+      "passage": "body, whole paragraph: 'The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it.'",
+      "finding": "Correct, and the candidate resists the tempting story. But the paragraph sits in a piece whose headline implies the IETF draft bears on the federal milestones, and no sentence tells the reader that the two bodies of text have no connection at all in either direction. S1 never mentions OMB, NIST or USGv6; S3, S4 and S5 predate S1 and cite nothing from it. A reader could finish with the impression that the IETF draft is pending before some federal decision-maker, when the packet shows no such decision-maker is involved.",
+      "evidence": "S1, entire text: no occurrence of OMB, NIST, USGv6, FERC or federal policy; S1, intended status 'Informational'. Evidence limits: 'S1 does not mention OMB, NIST or any federal policy. S3, S4 and S5 predate S1 and do not refer to it.'",
+      "resolution": "Add to the end of the paragraph: 'The two sets of text do not cite each other.' Residual uncertainty: whether OMB will take up the IETF terms in a future revision cannot be determined from the packet, and the candidate should not predict it.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-6",
+      "passage": "body: 'RFC 8925 defines an IPv6-only network as one that does not route IPv4.'",
+      "finding": "The paraphrase drops the qualifier that makes the definition useful to a comparison. RFC 8925 says the network 'does not provide routing functionality for IPv4 packets' and then adds that 'Such networks may or may not allow intra-LAN IPv4 connectivity.' The dropped clause is the part that overlaps with OMB's sense, so removing it makes RFC 8925 look maximally distant from the federal records when it is in fact the closest of the non-federal definitions.",
+      "evidence": "S2, Section 1.2: 'IPv6-only network: A network that does not provide routing functionality for IPv4 packets. Such networks may or may not allow intra-LAN IPv4 connectivity.'",
+      "resolution": "Replace with: 'RFC 8925 defines an IPv6-only network as one that provides no routing for IPv4 packets, though intra-LAN IPv4 may still work.' Residual uncertainty: none material; this is a wording fix against a quoted definition.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-7",
+      "passage": "summary: 'A draft approved by the IETF in December 2026 makes \"IPv6-only\" depend on a stated network scope, while U.S. federal IPv6 records use the phrase differently.'",
+      "finding": "'Use the phrase differently' is comparative and implies a single prior usage being varied from. The records are not variations on one another; S1 and S2 are IETF documents, S3, S4 and S5 are federal, and only the last two of those share a definition. The deck also says 'makes ... depend', which reads as though the draft imposes the requirement. It is Informational and, per the candidate's own body, sets no requirement for anyone.",
+      "evidence": "S1, Status of This Memo and intended status 'Informational'; S1, Section 2: 'an explicit indication of scope ... must be provided' (a drafting instruction to authors, not a rule on operators); S3, step 4 (the only operative milestones in the packet).",
+      "resolution": "Replace the second sentence with: 'A draft approved by the IETF in December 2026 ties \"IPv6-only\" to a stated network scope. U.S. federal IPv6 records use the phrase on their own terms.' Residual uncertainty: none material.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-8",
+      "passage": "reader-handoff.txt: 'Name the people, products, and organizations involved and explain their roles.'",
+      "finding": "The default prompt asks for people and products, and the candidate names neither. The only named individuals anywhere in the packet are the draft's author (J. Palet Martinez) and the OMB Director who signed M-21-07 (Russell T. Vought); no product is named in any source. A reader's agent following this prompt against this briefing will either return nothing or invent names. This is a handoff defect rather than a policy error, but it will generate false content in front of the reader.",
+      "evidence": "S1, title page: 'J. Palet Martinez, The IPv6 Company'; S3, signature block: 'Russell T. Vought, Director'; no product names appear in S1 through S5.",
+      "resolution": "Omit the people-and-products clause from the handoff, or narrow it to 'Name the organizations and instruments involved.' Residual uncertainty: the editor may prefer to keep the prompt and accept that it will under-return.",
+      "severity": "minor"
+    }
+  ]
+}

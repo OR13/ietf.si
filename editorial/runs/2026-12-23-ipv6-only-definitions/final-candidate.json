@@ -1,0 +1,125 @@
+{
+  "title": "The IETF's approved draft ties 'IPv6-only' to a scope; federal IPv6 milestones rest on OMB's definition and point to NIST for the product test",
+  "summary": "A draft approved by the IETF in December 2026 ties 'IPv6-only' to a stated network scope. U.S. federal IPv6 records use the term in their own instruments: OMB defines the state counted by its milestones, NIST defines the product capability, and FERC follows OMB.",
+  "body": "The IETF draft is an Internet-Draft, not an RFC; the IESG approved it on 17 December 2026. It ties 'IPv6-only' to a stated scope: IPv6 native there, IPv4 neither configured nor managed, except link-local addresses, though IPv4 may ride over IPv6 by encapsulation, labeling or translation. It also says scope and vantage point must be stated. RFC 8925 defines an IPv6-only network as one that provides no routing for IPv4 packets, though intra-LAN IPv4 may still work.\n\nOMB defines IPv6-only as IPv4 protocol functions 'not in use' and counts IP-enabled assets 'operating in IPv6-only environments.' Its milestones are at least 20%, 50% and 80% for FY2023, FY2024 and FY2025, all now past; the packet gives no counting method and no agency results. NIST's profile defines the product capability, and FERC follows OMB. The Informational draft sets no requirement for agencies, and no packet record shows OMB adopting or citing it.",
+  "analysis": {
+    "judgment": "OMB's memorandum supplies the operative definition for the federal milestones and points to NIST for the product test; FERC follows OMB. The IETF draft's scope-relative sense is different and imposes nothing on U.S. agencies.",
+    "citations": [
+      {
+        "after": "OMB's memorandum supplies the operative definition for the federal milestones and points to NIST for the product test",
+        "sources": [
+          3,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "FERC follows OMB",
+        "sources": [
+          5
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The IETF draft's scope-relative sense is different and imposes nothing on U.S. agencies.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The IETF draft is an Internet-Draft, not an RFC; the IESG approved it on 17 December 2026.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "It ties 'IPv6-only' to a stated scope: IPv6 native there, IPv4 neither configured nor managed, except link-local addresses, though IPv4 may ride over IPv6 by encapsulation, labeling or translation.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "It also says scope and vantage point must be stated.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "RFC 8925 defines an IPv6-only network as one that provides no routing for IPv4 packets, though intra-LAN IPv4 may still work.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "OMB defines IPv6-only as IPv4 protocol functions 'not in use' and counts IP-enabled assets 'operating in IPv6-only environments.'",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "Its milestones are at least 20%, 50% and 80% for FY2023, FY2024 and FY2025, all now past; the packet gives no counting method and no agency results.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "NIST's profile defines the product capability, and FERC follows OMB.",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "after": "The Informational draft sets no requirement for agencies, and no packet record shows OMB adopting or citing it.",
+        "sources": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-23",
+  "urlMonth": "2026-12",
+  "slug": "ipv6-only-federal-definition",
+  "format": "briefing",
+  "generationModel": "Qwen4-35B-A3B (Ollama, local)",
+  "generatedAt": "2026-12-23T14:47:57Z",
+  "publishedAt": null,
+  "tags": [
+    "us:omb",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "IPv6 Terminology Definitions, draft-ietf-v6ops-ipv6-only-11",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-v6ops-ipv6-only-11.html",
+      "referenceDetails": "Sections 2 and 5 (scope, vantage point, definition of IPv6-Only); Datatracker history entry 2026-12-17 (IESG approval, RFC Ed Queue); Abstract and intended status"
+    },
+    {
+      "title": "RFC 8925, IPv6-Only Preferred Option for DHCPv4",
+      "url": "https://www.rfc-editor.org/rfc/rfc8925.html",
+      "referenceDetails": "Section 1.2 (Terminology), definition of 'IPv6-only network'"
+    },
+    {
+      "title": "M-21-07, Completing the Transition to Internet Protocol Version 6 (IPv6)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-07.pdf",
+      "referenceDetails": "Footnote 4 (definition of IPv6-only; NIST profile reference); numbered step 4(a)-(c) (milestone percentages)"
+    },
+    {
+      "title": "NIST SP 500-267A Revision 1, NIST IPv6 Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-267Ar1.pdf",
+      "referenceDetails": "Sections 3.1 and 4.1 (IPv6-Only capability)"
+    },
+    {
+      "title": "Internet Protocol Version 6 (IPv6) Policy",
+      "url": "https://www.ferc.gov/sites/default/files/2026-02/FERC%20Internet%20Protocol%20Version%206%20%28IPv6%29%20Policy.pdf",
+      "referenceDetails": "Sections 1.2 and 3.0 (use of IPv6-only without a definition; FERC shall follow M-21-07)"
+    }
+  ],
+  "generationRunId": "2026-12-23-ipv6-only-definitions",
+  "generationModelId": "ollama-local-qwen4-35b-a3b",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null
+}

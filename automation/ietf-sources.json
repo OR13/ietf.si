@@ -120,5 +120,18 @@
     "group": "tls",
     "stream": "ietf",
     "checkedAt": "2026-12-22"
+  },
+  "rfc8925": {
+    "area": "ietf-area:int",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-23"
+  },
+  "draft-ietf-v6ops-ipv6-only-11": {
+    "area": "ietf-area:ops",
+    "status": "adopted-wg-draft",
+    "group": "v6ops",
+    "stream": "ietf",
+    "checkedAt": "2026-12-23"
   }
 }

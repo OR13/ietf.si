@@ -1,0 +1,158 @@
+{
+ "assignment": {
+  "question": "What do the IETF's IPv6 terminology document approved in December 2026 and existing federal IPv6 records from OMB, NIST and FERC each mean by 'IPv6-only', and what do the records together establish about the federal IPv6-only milestones?",
+  "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+  "evidenceCutoff": "2026-12-23",
+  "window": "Current window 2026-12-09 to 2026-12-23; an older source is included only where it is operative and needed."
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "IPv6 Terminology Definitions, draft-ietf-v6ops-ipv6-only-11",
+   "issuer": "IETF IPv6 Operations (v6ops) Working Group (Operations and Management Area); author J. Palet Martinez (The IPv6 Company)",
+   "version": "draft-ietf-v6ops-ipv6-only-11, dated 17 December 2026; intended status Informational; expires 20 June 2027",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-v6ops-ipv6-only-11.html",
+   "publication": "2026-12-17",
+   "retrievedAt": "2026-12-23T14:15:37Z",
+   "status": "IETF stream working group document (revision -00 accepted by the working group 2026-07-01, replacing draft-palet-v6ops-ipv6-only). Working group last call opened 2026-09-02; chairs recorded sufficient consensus 2026-10-06; IETF Last Call 2026-10-30 to 2026-11-13. The IESG approved the document on 2026-12-17. Datatracker IESG state 'RFC Ed Queue'; RPC status 'Awaiting Editor Assignment'. Still an Internet-Draft: no RFC number assigned, not published as an RFC. Checked 2026-12-23.",
+   "locator": "Abstract; sections 1, 2, 3, 5, 7, 8, 9, 12; Datatracker history entries 2026-07-01, 2026-10-06, 2026-12-12, 2026-12-15, 2026-12-17",
+   "excerpts": [
+    "Abstract: the document 'defines the terminology regarding the usage of expressions such as \"IPv6-Only\" and \"IPv6-Mostly\", in order to avoid confusions when using them in IETF and other documents.' A goal is to describe 'the actual \"IPv6-Only\" functionality being used natively in a given scope, not the installed protocol stack support.'",
+    "Section 1: earlier documents define some of these terms differently, including Section 1.2 of RFC 8925. 'The terms in this document describe what is native in a stated scope and do not change those existing definitions, which are very specific to previous documents.'",
+    "Section 2: 'terminology such as \"IPv6-Only\" cannot be used in a generic way. Instead, an explicit indication of scope (e.g., what part of the network or which layer of the network stack is being referred to), must be provided.' Also: it 'is not frequent to deploy end-site \"IPv6-Only-Strict\" networks that have no IPv4 connectivity at all', because almost every end-site network still needs to access IPv4-only sites and services.",
+    "Section 5: '\"IPv6-Only\" in a given scope means that only IPv6 is native in that scope. IPv4 is neither configured nor managed in that scope (except link-local addresses), even if it may be transported (by means of encapsulation, labeling or translation) over IPv6.' If the scope is the host and IPv4 is transported over IPv6, 'IPv4 addresses may be required.'",
+    "Section 9: '\"IPv6-Only-Strict\" in a given scope means that only IPv6 is native in that scope and IPv4 is neither configured nor managed, but also not transported (neither encapsulated, labeled nor translated) over IPv6.'",
+    "Section 12: 'In the case of an enterprise network, there may be a mix of VLANs or network segments offering Dual-Stack, IPv6-Only and IPv6-Mostly.' A data centre can be 'IPv6-Only' when speaking about the internal LANs while its upstreams are 'Dual-Stack'.",
+    "Datatracker history, 2026-12-12, ballot comment by Area Director Roman Danyliw (position No Objection), on revision -08: 'Is the inconsistent definition of \"ipv6-only\" between RFC8925 and Section 5 meaningful?'"
+   ],
+   "representation": "html",
+   "sha256": "2a762f7d54267ab42245c3b04d09dce246a14029abc5d8c7844dd49556d15c67",
+   "bytesPath": ".state/candidates/2026-12-23-ipv6-only/sources/draft-ietf-v6ops-ipv6-only-11.html",
+   "additionalBytes": [
+    {
+     "representation": "text",
+     "sha256": "453eb32b54fdc9f535cfa7ce728ea81c1e4183761ebb753bcea593a40ac66a43",
+     "path": ".state/candidates/2026-12-23-ipv6-only/sources/draft-ietf-v6ops-ipv6-only-11.txt"
+    },
+    {
+     "representation": "Datatracker document history HTML",
+     "sha256": "2cd54d807d5cb1863dcbe938ecededc6e205d5c84106cd8982df74f5427aec68",
+     "path": ".state/candidates/2026-12-23-ipv6-only/sources/draft-ietf-v6ops-ipv6-only.history.html"
+    },
+    {
+     "representation": "Datatracker API events JSON",
+     "sha256": "7e8dc675371807279b26d87f0c0fdba655cacbde15cb621b4fcb8ce230e35ccf",
+     "path": ".state/candidates/2026-12-23-ipv6-only/sources/ipv6-only-events.json"
+    },
+    {
+     "representation": "Datatracker API document JSON",
+     "sha256": "7c27216ab8d2932696e23cbe835b255923c5f72e0257ff137008bdb5d42e3c8c",
+     "path": ".state/candidates/2026-12-23-ipv6-only/sources/draft-ietf-v6ops-ipv6-only.dt.json"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "RFC 8925, IPv6-Only Preferred Option for DHCPv4",
+   "issuer": "IETF Dynamic Host Configuration (dhc) Working Group (Internet Area)",
+   "version": "RFC 8925, October 2020",
+   "url": "https://www.rfc-editor.org/rfc/rfc8925.html",
+   "publication": "2020-10",
+   "retrievedAt": "2026-12-23T14:16:27Z",
+   "status": "Published RFC, IETF stream, Proposed Standard. Updates RFC 2563. Datatracker and RFC Editor checked 2026-12-23. Predates the current window; included because S1 names its definitions and leaves them unchanged.",
+   "locator": "Section 1.2 (Terminology)",
+   "excerpts": [
+    "Section 1.2: 'IPv6-only network: A network that does not provide routing functionality for IPv4 packets. Such networks may or may not allow intra-LAN IPv4 connectivity. An IPv6-only network usually provides access to IPv4-only resources via NAT64.'",
+    "Section 1.2: NAT64 is 'Network Address and Protocol Translation from IPv6 Clients to IPv4 Servers'."
+   ],
+   "representation": "html",
+   "sha256": "4be31e258d0a4d5289f6889bba16c01e57521b05f2a972d2067298c96a911af2",
+   "bytesPath": ".state/candidates/2026-12-23-ipv6-only/sources/rfc8925.html",
+   "additionalBytes": [
+    {
+     "representation": "text",
+     "sha256": "e6cc53be6cf6226c667e186e89cd0c3f275f0e402b55674bf6b8233bad88f93c",
+     "path": ".state/candidates/2026-12-23-ipv6-only/sources/rfc8925.txt"
+    },
+    {
+     "representation": "Datatracker API document JSON",
+     "sha256": "698c147aa9793dccab0543c19f32f336654ccf2d09f8fd817fc3dd8a8b0200a3",
+     "path": ".state/candidates/2026-12-23-ipv6-only/sources/rfc8925.dt.json"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "M-21-07, Completing the Transition to Internet Protocol Version 6 (IPv6)",
+   "issuer": "Office of Management and Budget (Executive Office of the President); signed by Director Russell T. Vought",
+   "version": "Memorandum M-21-07 dated November 19, 2020",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-07.pdf",
+   "publication": "2020-11-19",
+   "retrievedAt": "2026-12-23T14:15:39Z",
+   "status": "OMB memorandum to heads of executive departments and agencies. Served by whitehouse.gov on 2026-12-23. No rescission or replacement found as of 2026-12-23; the FERC policy dated January 29, 2026 (S5) states that FERC shall follow it. OMB's current memoranda page as retrieved lists recent memoranda only and does not itself confirm the status of this 2020 document. Predates the current window; included because it sets the operative federal IPv6-only milestones.",
+   "locator": "Pages 2-3: strategic intent; footnotes 4 and 6; numbered steps 2, 3 and 4(a)-(d); footnote 3 (national security systems)",
+   "excerpts": [
+    "Page 2: 'The strategic intent is for the Federal government to deliver its information services, operate its networks, and access the services of others using only IPv6.'",
+    "Footnote 4: 'IPv6-only refers to the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use. The NIST USGv6 profile defines technical requirements for a product to be capable of operating in IPv6-only environments.'",
+    "Footnote 6: 'for public Internet services, maintaining viable IPv4 interfaces and transition mechanisms at the edge of service infrastructures may be necessary for additional time, but this does not preclude operating the backend infrastructure as IPv6-only.'",
+    "Step 4: agencies shall develop an IPv6 implementation plan that includes milestones: at least 20% of IP-enabled assets on Federal networks operating in IPv6-only environments by the end of FY 2023, at least 50% by the end of FY 2024, and at least 80% by the end of FY 2025; and 'Identify and justify Federal information systems that cannot be converted to use IPv6 and provide a schedule for replacing or retiring these systems.'",
+    "Footnote 3: the memorandum 'does not apply to national security systems, although the document may be leveraged to inform their management processes.'"
+   ],
+   "representation": "pdf",
+   "sha256": "08eb8b79a83f5719d790ea0b09f13b5838a754e67e1e6e16ee9b1fb73ace4f53",
+   "bytesPath": ".state/candidates/2026-12-23-ipv6-only/sources/M-21-07.pdf",
+   "additionalBytes": []
+  },
+  {
+   "id": "S4",
+   "title": "NIST SP 500-267A Revision 1, NIST IPv6 Profile",
+   "issuer": "National Institute of Standards and Technology (NIST)",
+   "version": "SP 500-267A Revision 1, November 2020",
+   "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-267Ar1.pdf",
+   "publication": "2020-11",
+   "retrievedAt": "2026-12-23T14:16:26Z",
+   "status": "Linked as the current Revision 1 profile from NIST's USGv6 program page, checked 2026-12-23. It is the generic base profile that NIST's USGv6 Profile (SP 500-267B Revision 1) refers to for the IPv6-Only capability. Predates the current window; included because it supplies the product definition used in federal IPv6 acquisition.",
+   "locator": "Sections 3.1, 3.1.1, 4.1, 4.1.1",
+   "excerpts": [
+    "Section 3.1: 'There is no standard definition of what it means for products to capable operating in \"IPv6-only\" networks.' (sic)",
+    "Section 4.1: 'This profile defines the IPv6-Only capability as requiring a product to support the full lifecycle of operation (i.e., product installation, configuration, operation, management, instrumentation, and update) in environments with no IPv4 capabilities (e.g., either IPv4 is not implemented in the product or is administratively disabled, or IPv4 is not provided on the network).'",
+    "Section 4.1: the capability 'applies to a product as a whole'."
+   ],
+   "representation": "pdf",
+   "sha256": "ef9e1c69de669a4ac023b0ae7c604319a76b6cfaa366931e8a8a1f788c022221",
+   "bytesPath": ".state/candidates/2026-12-23-ipv6-only/sources/NIST.SP.500-267Ar1.pdf",
+   "additionalBytes": []
+  },
+  {
+   "id": "S5",
+   "title": "Internet Protocol Version 6 (IPv6) Policy",
+   "issuer": "Federal Energy Regulatory Commission (FERC)",
+   "version": "Dated January 29, 2026; signed by FERC's chief information security officer and chief information officer on January 30, 2026",
+   "url": "https://www.ferc.gov/sites/default/files/2026-02/FERC%20Internet%20Protocol%20Version%206%20%28IPv6%29%20Policy.pdf",
+   "publication": "2026-01-29",
+   "retrievedAt": "2026-12-23T14:16:18Z",
+   "status": "FERC's agency IPv6 policy as served by ferc.gov on 2026-12-23. It binds FERC only. Predates the current window; included as a dated 2026 record of one agency applying S3.",
+   "locator": "Sections 1.2 and 3.0; Appendix B",
+   "excerpts": [
+    "Section 1.2: 'FERC shall follow OMB Memorandum M-21-07'; FERC's 'strategic intent is to phase out the use of Internet Protocol Version 4 (IPv4) for all agency systems.'",
+    "Section 3.0: the FERC IPv6 Detailed Implementation Plan 'shall provide the FERC's transition process and include the milestones and actions to ensure IP-enabled assets on FERC's network are operating in the IPv6-only environment and meet the determined percentages by the dates designated' in that plan.",
+    "Section 3.0: 'FERC shall also continue to make progress to dual stack' under a phased approach: enable dual-stack on the network infrastructure; build DNS6 and DHCP6 supporting capabilities; enable end-point dual-stack; enable native IPv6.",
+    "The policy uses the term IPv6-only without defining it."
+   ],
+   "representation": "pdf",
+   "sha256": "e28734e889517f54f1721a4796b6500f01d89f8801140e9c6122563b53f81afb",
+   "bytesPath": ".state/candidates/2026-12-23-ipv6-only/sources/ferc-ipv6-policy.pdf",
+   "additionalBytes": []
+  }
+ ],
+ "evidenceLimits": [
+  "S1 is an IESG-approved Internet-Draft in the RFC Editor queue, not a published RFC. Its intended status is Informational; it is not a standard and sets no requirement for agencies.",
+  "S1 does not mention OMB, NIST or any federal policy. S3, S4 and S5 predate S1 and do not refer to it. No record in the packet shows OMB adopting, or being asked to adopt, the S1 definitions.",
+  "S1 states that it does not change the definitions in RFC 8925 (S2).",
+  "S3 defines IPv6-only by IPv4 protocol functions 'not in use' and does not say in footnote 4 whether IPv4 carried over IPv6 by translation or encapsulation counts as use; footnote 6 allows transition mechanisms at the edge of public Internet services.",
+  "S3's milestones are counted in 'IP-enabled assets' in 'IPv6-only environments'. The packet contains no government-wide or agency result against those milestones, and no OMB counting method beyond S3 itself. Do not state or imply that agencies met or missed them.",
+  "FERC's Detailed Implementation Plan, with its dates and percentages, is not in the packet.",
+  "S3 excludes national security systems.",
+  "The text rendering of S3 comes from a scanned PDF whose recognition errors ('1Pv6' for 'IPv6', '0MB' for 'OMB') were normalized; the quoted passages follow the memorandum."
+ ]
+}

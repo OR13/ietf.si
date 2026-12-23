@@ -184,6 +184,22 @@
       "kind": "ietf-rfc",
       "url": "https://www.rfc-editor.org/info/rfc10092",
       "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "ietf-rfc:8925",
+      "label": "RFC 8925",
+      "name": "IPv6-Only Preferred Option for DHCPv4",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc8925",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "ietf-area:int",
+      "label": "Internet Area",
+      "name": "Internet Area",
+      "kind": "ietf-area",
+      "url": "https://datatracker.ietf.org/group/int/about/",
+      "checkedAt": "2026-12-23"
     }
   ]
 }

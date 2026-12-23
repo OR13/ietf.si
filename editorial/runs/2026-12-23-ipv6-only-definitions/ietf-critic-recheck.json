@@ -1,0 +1,61 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d5ca052c6ffe9jd4O8imYR4zBc",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "ietf-critic.json",
+  "inputs": {
+    "candidateSha256": "e5f8ee16427e405b8de5aea46d3dceacc4b70a7ad9974b06ef131ae571286ab5",
+    "evidenceSha256": "ae79589637433c0ed925761cc4062f323631762cdf5ecc781a7177ec382a467f",
+    "claimMapSha256": "0909a795631dec12ea6d04afebe259ae6e031009f0f81eb16effaddd823aaa69",
+    "handoffSha256": "61596710c3a0a4e4566093d14fde08ed416d222bdf18bac8a8fbb1e381feefab",
+    "slopcheckSha256": "10b6ce533abff8539d1da5522cc09a8f5bc886191ded4ae6b103edd189e9de80"
+  },
+  "rawResultSha256": "38a3ba8cc30709c7efbe2dff8179232db2a61af2362c9c7cbe89182d957d585f",
+  "startedAt": "2026-12-23T15:44:58Z",
+  "finishedAt": "2026-12-23T15:48:42Z",
+  "disposition": "accept",
+  "summary": "The substantive revision holds up within my remit. My earlier finding ietf-1 is resolved: the body now restores S1 Section 5's full transport list ('encapsulation, labeling or translation') and the 'neither configured nor managed, except link-local addresses' clause. The IETF event reconstruction is accurate and dated (IESG approval and RFC Ed Queue on 2026-12-17; no RFC number). The new federal chain (OMB footnote 4 and step 4, NIST section 4.1, FERC section 1.2) is supported by the quoted source words, and the copy no longer implies a federal definitional conflict or any milestone achievement. Three minor residual notes are listed; none requires a change before publication. The body is exactly at the 150-word cap, so no addition fits without a deletion.",
+  "checks": [
+    "Access: no browsing and no tools. I re-inspected the attached final-candidate.json, slopcheck-final.json, reader-handoff.txt and editor-adjudication.json against the source renderings I read earlier in this session (01-S1 draft text and Datatracker history, 01-S2 RFC 8925, 01-S3 M-21-07, 01-S4 NIST SP 500-267A Rev. 1 extract of sections 3.1 and 4.1, 01-S5 FERC policy) and the unchanged evidence packet and claim map.",
+    "Event reconstruction, headline and body sentence 1: Datatracker history 2026-12-17 records '[iesg_approved] IESG has approved the document' and 'IESG state changed to RFC Ed Queue from Approved-announcement sent'; 2026-12-18 records 'RPC status changed to Awaiting Editor Assignment'. The draft header reads 'Intended status: Informational' and 'draft-ietf-v6ops-ipv6-only-11 ... 17 December 2026'. 'An Internet-Draft, not an RFC' is correct as of 2026-12-23; no RFC number appears anywhere in the history.",
+    "Mechanism, body sentence 2: S1 Section 5 says '\"IPv6-Only\" in a given scope means that only IPv6 is native in that scope. IPv4 is neither configured nor managed in that scope (except link-local addresses), even if it may be transported (by means of encapsulation, labeling or translation) over IPv6.' The body's compression now carries all three transport mechanisms and the link-local exception. ietf-1 from my first review stands resolved.",
+    "Body sentence 3: S1 Section 2 requires that 'an explicit indication of scope ... must be provided' and that for a group 'it becomes necessary to state the vantage point of that group'. The section heading 'Scope and Vantage Point Are Must' supports the compressed 'scope and vantage point must be stated'. Residual nuance: Section 2 also says for smaller elements 'generally the vantage point will not make a difference', so the compression drops a condition; not misleading at briefing scale.",
+    "Body sentence 4: S2 Section 1.2 defines 'IPv6-only network: A network that does not provide routing functionality for IPv4 packets. Such networks may or may not allow intra-LAN IPv4 connectivity.' 'provides no routing for IPv4 packets, though intra-LAN IPv4 may still work' matches, with 'may still work' tracking 'may or may not allow'.",
+    "Body sentence 5: S3 footnote 4 says 'IPv6-only refers to the state of an operational system or service when IPv4 protocol functions (addressing, packet forwarding) are not in use.' Step 4 says agencies 'shall' plan so that 'At least 20% of IP-enabled assets on Federal networks are operating in IPv6-only environments'. The quoted fragments are accurate; see findings ietf-r2 for the dropped parenthetical and the actor of 'counts'.",
+    "Body sentence 6: 'at least 20%, 50% and 80% for FY2023, FY2024 and FY2025' restores the 'At least' qualifier from step 4(a)-(c). 'all now past' is correct at the as-of date: the memorandum sets 'by the end of FY 2023', 'FY 2024' and 'FY 2025', all of which ended before 2026-12-23. The copy states no achievement, consistent with the evidence limit 'Do not state or imply that agencies met or missed them.'",
+    "Body sentence 7: S4 Section 4.1 says 'This profile defines the IPv6-Only capability as requiring a product to support the full lifecycle of operation ... in environments with no IPv4 capabilities'. S5 Section 1.2 says 'FERC shall follow OMB Memorandum M-21-07'; Section 3.0 says the policy 'mandates the implementation OMB Memorandum, M-21-07'. 'NIST's profile defines the product capability, and FERC follows OMB' is supported. The body does not conflate SP 500-267A Rev. 1 with the 'USGv6 Profile (NIST Special Publication 500-267)' that M-21-07 names.",
+    "Body sentence 8: S1's intended status is Informational, and the evidence limit states it 'is not a standard and sets no requirement for agencies'. 'no packet record shows OMB adopting or citing it' is bounded to the packet and matches the limit 'No record in the packet shows OMB adopting, or being asked to adopt, the S1 definitions'; S1 does not mention OMB, and S3-S5 predate it.",
+    "Citations: each 'after' string exists verbatim in the final text and maps to the right source. Judgment citation [3,4] for the OMB/NIST chain matches S3 footnote 4 and S4 Section 4.1; [5] for 'FERC follows OMB' matches S5 Section 1.2; [1] for the IETF sentence matches S1. Source 3 referenceDetails now reads 'numbered step 4(a)-(c)', fixing the (a)-(d) imprecision I noted earlier; step 4(d) concerns systems that cannot be converted, not percentages.",
+    "Institutional implication read aloud: no sentence suggests the IETF set national policy, that an author's employer committed to an outcome, or that all participants agreed. The draft's Informational status and the RFC Ed Queue state are stated, not glossed.",
+    "Slopcheck: SC-1 (', not an RFC') is load-bearing and correct, since IESG approval plus RFC Ed Queue could be misread as a published RFC. SC-2 is split. SC-3 names two absences the evidence limits record. SC-4's 'no packet record shows' is bounded and better than the earlier 'nothing shows'.",
+    "Prompt: unchanged and not editable per the handoff file; it asks for products although the copy names none, which the editor recorded in knownLimits. Nothing in my remit can be fixed there.",
+    "Word count: the body is exactly 150 words counting hyphenated tokens ('IPv6-only', 'IP-enabled', 'intra-LAN', 'link-local') and numerals as single words. It is at the cap with no slack."
+  ],
+  "findings": [
+    {
+      "id": "ietf-r1",
+      "passage": "headline and judgment: 'point to NIST for the product test'",
+      "finding": "S3 footnote 4 points to the NIST profile for 'technical requirements for a product to be capable of operating in IPv6-only environments'; conformance testing is a separate instrument ('the corresponding declarations of conformance defined in the USGv6 Test Program'). A reader could take 'product test' to mean NIST tests products against the milestones, which the memorandum does not say.",
+      "evidence": "S3 footnote 4 and the acquisition section ('Continue to require potential vendors to document compliance ... through the USGv6 Test Program'); S4 Section 4.1.",
+      "resolution": "Accept as written, since the deck and body say only 'NIST defines the product capability', which is exact. If words free up elsewhere, prefer 'and point to NIST for the product requirement'. Residual uncertainty: the memorandum's two NIST references (profile and Test Program) are compressed into one phrase.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-r2",
+      "passage": "body: 'OMB defines IPv6-only as IPv4 protocol functions not in use and counts IP-enabled assets operating in IPv6-only environments.'",
+      "finding": "Two compressions. First, footnote 4 narrows the functions with '(addressing, packet forwarding)', which the quoted fragment drops; a reader could read 'IPv4 protocol functions' broadly, including management or monitoring uses. Second, 'counts' makes OMB the actor, while the record requires agencies to plan, milestone and report; OMB sets the basis rather than tallying assets.",
+      "evidence": "S3 footnote 4: 'when IPv4 protocol functions (addressing, packet forwarding) are not in use'; step 4: agencies 'shall develop an IPv6 implementation plan' with the percentage milestones.",
+      "resolution": "Accept. The next clause, 'the packet gives no counting method and no agency results', prevents any inference that OMB reported a tally, and the parenthetical is illustrative. If words free up, 'and its milestones count IP-enabled assets operating in IPv6-only environments' would fix the actor. Residual uncertainty: whether IPv4 carried over IPv6 counts as 'in use' is unresolved in S3 and is recorded in the evidence limits.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-r3",
+      "passage": "body: 'RFC 8925 defines an IPv6-only network as one that provides no routing for IPv4 packets, though intra-LAN IPv4 may still work.'",
+      "finding": "The final copy drops the claim-map point that S1 expressly leaves earlier definitions intact, so a reader comparing the two documents side by side could read a conflict that the draft disclaims. The copy itself makes no supersession claim, so this is a missing qualifier rather than an error.",
+      "evidence": "S1 Section 1: 'The terms in this document describe what is native in a stated scope and do not change those existing definitions, which are very specific to previous documents.'",
+      "resolution": "Accept, because no sentence asserts that S1 overrides or updates RFC 8925 and the judgment says only that the senses are 'different'. The body is at the 150-word cap, so the qualifier cannot be added without a deletion; if the editor later frees words, 'The draft says it leaves such definitions unchanged' would close the gap.",
+      "severity": "minor"
+    }
+  ]
+}

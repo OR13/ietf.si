@@ -1,0 +1,128 @@
+{
+  "title": "The IETF's approved draft ties 'IPv6-only' to a scope; federal IPv6 milestones use the term without one shared definition",
+  "summary": "IPv4 and IPv6 are the two addressing protocols of the Internet; IPv6 is the newer one, with far more addresses. A draft approved by the IETF in December 2026 makes 'IPv6-only' depend on a stated network scope, while U.S. federal IPv6 records use the phrase differently.",
+  "body": "The IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation. It insists the scope and vantage point be stated. RFC 8925 defines an IPv6-only network as one that does not route IPv4. OMB counts assets whose IPv4 protocol functions are 'not in use.' NIST defines the capability per product.\n\nOMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results. The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it. NIST's product-level sense and RFC 8925's network sense do not match OMB's wording. FERC's policy never defines the term.",
+  "analysis": {
+    "judgment": "The records do not share one meaning of 'IPv6-only.' The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.",
+    "citations": [
+      {
+        "after": "The records do not share one meaning of 'IPv6-only.'",
+        "sources": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.",
+        "sources": [
+          1,
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "It insists the scope and vantage point be stated.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "RFC 8925 defines an IPv6-only network as one that does not route IPv4.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "OMB counts assets whose IPv4 protocol functions are 'not in use.'",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "NIST defines the capability per product.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "OMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "NIST's product-level sense and RFC 8925's network sense do not match OMB's wording.",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "after": "FERC's policy never defines the term.",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-23",
+  "urlMonth": "2026-12",
+  "slug": "ipv6-only-federal-definition",
+  "format": "briefing",
+  "generationModel": "Qwen4-35B-A3B (Ollama, local)",
+  "generatedAt": "2026-12-23T14:47:57Z",
+  "publishedAt": null,
+  "tags": [
+    "us:omb",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "IPv6 Terminology Definitions, draft-ietf-v6ops-ipv6-only-11",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-v6ops-ipv6-only-11.html",
+      "referenceDetails": "Sections 2 and 5 (scope, vantage point, definition of IPv6-Only); Datatracker history entry 2026-12-17 (IESG approval, RFC Ed Queue); Abstract and intended status"
+    },
+    {
+      "title": "RFC 8925, IPv6-Only Preferred Option for DHCPv4",
+      "url": "https://www.rfc-editor.org/rfc/rfc8925.html",
+      "referenceDetails": "Section 1.2 (Terminology), definition of 'IPv6-only network'"
+    },
+    {
+      "title": "M-21-07, Completing the Transition to Internet Protocol Version 6 (IPv6)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-07.pdf",
+      "referenceDetails": "Footnote 4 (definition of IPv6-only); numbered step 4(a)-(d) (milestone percentages)"
+    },
+    {
+      "title": "NIST SP 500-267A Revision 1, NIST IPv6 Profile",
+      "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-267Ar1.pdf",
+      "referenceDetails": "Sections 3.1 and 4.1 (IPv6-Only capability)"
+    },
+    {
+      "title": "Internet Protocol Version 6 (IPv6) Policy",
+      "url": "https://www.ferc.gov/sites/default/files/2026-02/FERC%20Internet%20Protocol%20Version%206%20%28IPv6%29%20Policy.pdf",
+      "referenceDetails": "Sections 1.2 and 3.0 (use of IPv6-only without a definition)"
+    }
+  ],
+  "generationRunId": "2026-12-23-ipv6-only-definitions",
+  "generationModelId": "ollama-local-qwen4-35b-a3b",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": null
+}

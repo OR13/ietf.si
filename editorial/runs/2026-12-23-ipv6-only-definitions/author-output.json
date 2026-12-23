@@ -1,0 +1,244 @@
+{
+  "headline": "The IETF's approved draft ties 'IPv6-only' to a scope; federal IPv6 milestones use the term without one shared definition",
+  "deck": "IPv4 and IPv6 are the two addressing protocols of the Internet; IPv6 is the newer one, with far more addresses. A draft approved by the IETF in December 2026 makes 'IPv6-only' depend on a stated network scope, while U.S. federal IPv6 records use the phrase differently.",
+  "judgment": "The records do not share one meaning of 'IPv6-only.' The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.",
+  "paragraph1": "The IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation. It insists the scope and vantage point be stated. RFC 8925 defines an IPv6-only network as one that does not route IPv4. OMB counts assets whose IPv4 protocol functions are 'not in use.' NIST defines the capability per product.",
+  "paragraph2": "OMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results. The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it. NIST's product-level sense and RFC 8925's network sense do not match OMB's wording. FERC's policy never defines the term.",
+  "tags": [
+    "us:omb",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "IPv6 Terminology Definitions, draft-ietf-v6ops-ipv6-only-11",
+      "referenceDetails": "Sections 2 and 5 (scope, vantage point, definition of IPv6-Only); Datatracker history entry 2026-12-17 (IESG approval, RFC Ed Queue); Abstract and intended status"
+    },
+    {
+      "id": "S2",
+      "title": "RFC 8925, IPv6-Only Preferred Option for DHCPv4",
+      "referenceDetails": "Section 1.2 (Terminology), definition of 'IPv6-only network'"
+    },
+    {
+      "id": "S3",
+      "title": "M-21-07, Completing the Transition to Internet Protocol Version 6 (IPv6)",
+      "referenceDetails": "Footnote 4 (definition of IPv6-only); numbered step 4(a)-(d) (milestone percentages)"
+    },
+    {
+      "id": "S4",
+      "title": "NIST SP 500-267A Revision 1, NIST IPv6 Profile",
+      "referenceDetails": "Sections 3.1 and 4.1 (IPv6-Only capability)"
+    },
+    {
+      "id": "S5",
+      "title": "Internet Protocol Version 6 (IPv6) Policy",
+      "referenceDetails": "Sections 1.2 and 3.0 (use of IPv6-only without a definition)"
+    }
+  ],
+  "citations": [
+    {
+      "field": "judgment",
+      "after": "The records do not share one meaning of 'IPv6-only.'",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "field": "judgment",
+      "after": "The federal IPv6 milestones are measured in that phrase, and the IETF's new definition imposes nothing on U.S. agencies.",
+      "sources": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "The IETF draft, IESG-approved 17 December 2026 and still an Internet-Draft rather than an RFC, ties 'IPv6-only' to a stated scope: IPv6 native and IPv4 unconfigured, though IPv4 may still be carried over IPv6 by translation.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "It insists the scope and vantage point be stated.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "RFC 8925 defines an IPv6-only network as one that does not route IPv4.",
+      "sources": [
+        "S2"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "OMB counts assets whose IPv4 protocol functions are 'not in use.'",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "NIST defines the capability per product.",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "OMB's milestones set targets of 20%, 50% and 80% of IP-enabled assets operating in IPv6-only environments by FY2023–25, but the packet gives no counting method and no agency results.",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "The Informational IETF draft sets no requirement for agencies, and nothing shows OMB adopting it.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "NIST's product-level sense and RFC 8925's network sense do not match OMB's wording.",
+      "sources": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "FERC's policy never defines the term.",
+      "sources": [
+        "S5"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "type": "fact",
+      "text": "draft-ietf-v6ops-ipv6-only-11 defines IPv6-Only as IPv6 being native in a stated scope, with IPv4 neither configured nor managed but allowed to be transported over IPv6, and requires the scope and vantage point to be stated.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Sections 2 and 5",
+      "dependency": null,
+      "affected": "Authors and readers of IETF and other documents using the term"
+    },
+    {
+      "id": "C2",
+      "type": "fact",
+      "text": "The IESG approved the draft on 2026-12-17; it is in the RFC Editor queue as an Informational Internet-Draft with no RFC number assigned.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Datatracker history, 2026-12-17; document header",
+      "dependency": null,
+      "affected": "RFC Editor; IETF participants"
+    },
+    {
+      "id": "C3",
+      "type": "fact",
+      "text": "RFC 8925 defines an IPv6-only network as one that does not provide routing functionality for IPv4 packets, and S1 states it does not change that definition.",
+      "sourceIds": [
+        "S2",
+        "S1"
+      ],
+      "locator": "S2 Section 1.2; S1 Section 1",
+      "dependency": null,
+      "affected": "Network operators; DHCPv4 implementers"
+    },
+    {
+      "id": "C4",
+      "type": "fact",
+      "text": "OMB M-21-07 defines IPv6-only as the state of an operational system or service when IPv4 protocol functions are not in use, and sets milestones of 20%, 50% and 80% of IP-enabled assets in IPv6-only environments by FY2023, FY2024 and FY2025.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "Footnote 4; step 4(a)-(d)",
+      "dependency": null,
+      "affected": "Heads of executive departments and agencies"
+    },
+    {
+      "id": "C5",
+      "type": "fact",
+      "text": "NIST SP 500-267A Revision 1 defines the IPv6-Only capability as a product supporting its full lifecycle in environments with no IPv4 capabilities, applying to a product as a whole.",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "Sections 3.1 and 4.1",
+      "dependency": null,
+      "affected": "Product vendors; federal acquisition officials"
+    },
+    {
+      "id": "C6",
+      "type": "fact",
+      "text": "FERC's January 2026 policy uses IPv6-only without defining it and directs FERC to follow M-21-07.",
+      "sourceIds": [
+        "S5"
+      ],
+      "locator": "Sections 1.2 and 3.0",
+      "dependency": null,
+      "affected": "FERC staff and contractors"
+    },
+    {
+      "id": "C7",
+      "type": "inference",
+      "text": "The five records frame 'IPv6-only' differently: scope-relative native use, absence of IPv4 routing, IPv4 functions not in use, product lifecycle capability, and no definition at all.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "locator": "As cited in C1, C3, C4, C5, C6",
+      "dependency": "C1, C3, C4, C5, C6",
+      "affected": "Readers comparing standards and federal policy language"
+    },
+    {
+      "id": "C8",
+      "type": "inference",
+      "text": "Because the milestones are counted in 'IPv6-only environments' and no counting method appears beyond M-21-07 itself, the operational meaning of the target depends on which definition is applied.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "Step 4; footnote 4",
+      "dependency": "C4, C7",
+      "affected": "OMB; agency IPv6 project teams"
+    },
+    {
+      "id": "C9",
+      "type": "inference",
+      "text": "Nothing in the packet shows OMB adopting or being asked to adopt the S1 definitions, and as an Informational document S1 sets no requirement for agencies.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Datatracker history; intended status",
+      "dependency": "C2, C7",
+      "affected": "OMB; federal agencies"
+    },
+    {
+      "id": "C10",
+      "type": "fact",
+      "text": "The packet contains no agency or government-wide result against the milestones, so no statement about achievement is supportable.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "Step 4; evidence limits",
+      "dependency": null,
+      "affected": "Readers assessing the milestones"
+    }
+  ],
+  "readerQuestion": "What counting method did OMB or any agency use to decide which IP-enabled assets qualify as operating in 'IPv6-only environments' for the FY2023-25 milestones?",
+  "mainLimit": "The packet holds no agency results and no counting method beyond M-21-07 itself, so the judgment can show that the term is not shared across the records but cannot say what the milestones amount to in practice.",
+  "strongestAlternative": "A reader could argue M-21-07 footnote 4 already supplies an operational definition, making the milestones unambiguous and the IETF draft merely additive precision. The evidence cuts against this partly: footnote 4 does not say whether IPv4 carried over IPv6 by translation counts as 'in use,' footnote 6 tolerates transition mechanisms at the edge of public services, and NIST and FERC use different framings, so no single reading governs the packet."
+}

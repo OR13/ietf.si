@@ -1,0 +1,65 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "opencode-qwen4-35b-a3b-copy-critic-ses_d5c8b37c0ffeLX0jJvGt5VkbEo",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "copy-critic.json",
+  "inputs": {
+    "candidateSha256": "e5f8ee16427e405b8de5aea46d3dceacc4b70a7ad9974b06ef131ae571286ab5",
+    "evidenceSha256": "ae79589637433c0ed925761cc4062f323631762cdf5ecc781a7177ec382a467f",
+    "claimMapSha256": "0909a795631dec12ea6d04afebe259ae6e031009f0f81eb16effaddd823aaa69",
+    "handoffSha256": "61596710c3a0a4e4566093d14fde08ed416d222bdf18bac8a8fbb1e381feefab",
+    "slopcheckSha256": "10b6ce533abff8539d1da5522cc09a8f5bc886191ded4ae6b103edd189e9de80"
+  },
+  "rawResultSha256": "bb76c3a00593615ea9d4025d8b01d8fc5d617ed29df2f2c0c087ad900463a2b7",
+  "startedAt": "2026-12-23T15:52:39Z",
+  "finishedAt": "2026-12-23T16:01:03Z",
+  "disposition": "accept",
+  "summary": "All seven of my first-pass findings are resolved or addressed by the revision. The headline, deck, judgment and body now state the federal definition chain (OMB defines, NIST supplies the product test, FERC follows OMB) instead of asserting that the records share no meaning. S1 Section 5's full test (neither configured nor managed, link-local exception, encapsulation/labeling/translation) is restored. RFC 8925's intra-LAN qualifier is restored. The body is 150 words, at the limit. No new error, overstatement or tic found. Two slopcheck findings are upheld as earned exceptions; two are dismissed as checker artifacts or already-bounded claims.",
+  "checks": [
+    "Headline against S1 and S3: 'The IETF's approved draft ties IPv6-only to a scope' — supported by S1 Sections 2 and 5. 'federal IPv6 milestones rest on OMB's definition' — supported by S3 footnote 4 and step 4. 'point to NIST for the product test' — supported by S3 footnote 4: 'The NIST USGv6 profile defines technical requirements for a product to be capable of operating in IPv6-only environments.'",
+    "Deck: 'A draft approved by the IETF in December 2026' matches the Datatracker entry 2026-12-17 [iesg_approved]. 'ties IPv6-only to a stated network scope' matches S1 Sections 2 and 5. 'OMB defines the state counted by its milestones' matches S3 footnote 4 and step 4. 'NIST defines the product capability' matches S4 Section 4.1. 'FERC follows OMB' matches S5 Section 1.2: 'FERC shall follow OMB Memorandum M-21-07.'",
+    "Judgment: 'OMB's memorandum supplies the operative definition for the federal milestones and points to NIST for the product test' — supported by S3 footnote 4 and step 4. 'FERC follows OMB' — supported by S5 Section 1.2. 'The IETF draft's scope-relative sense is different and imposes nothing on U.S. agencies' — supported by S1's Informational intended status and the absence of any OMB reference to S1 in the packet.",
+    "Body sentence 1: 'The IETF draft is an Internet-Draft, not an RFC; the IESG approved it on 17 December 2026.' — matches Datatracker history (IESG state RFC Ed Queue, RPC Awaiting Editor Assignment, no RFC number) and the draft header. The contrast is earned: it corrects the misreading that IESG approval means published RFC status.",
+    "Body sentence 2: 'IPv6 native there, IPv4 neither configured nor managed, except link-local addresses, though IPv4 may ride over IPv6 by encapsulation, labeling or translation.' — matches S1 Section 5 verbatim in substance: 'only IPv6 is native in that scope. IPv4 is neither configured nor managed in that scope (except link-local addresses), even if it may be transported (by means of encapsulation, labeling or translation) over IPv6.'",
+    "Body sentence 3: 'It also says scope and vantage point must be stated.' — matches S1 Section 2: 'an explicit indication of scope ... must be provided' and 'it becomes necessary to state the vantage point of that group.'",
+    "Body sentence 4: 'RFC 8925 defines an IPv6-only network as one that provides no routing for IPv4 packets, though intra-LAN IPv4 may still work.' — matches S2 Section 1.2: 'A network that does not provide routing functionality for IPv4 packets. Such networks may or may not allow intra-LAN IPv4 connectivity.'",
+    "Body sentence 5: 'OMB defines IPv6-only as IPv4 protocol functions not in use and counts IP-enabled assets operating in IPv6-only environments.' — separates the definition (S3 footnote 4) from the count (S3 step 4), resolving the conflation in the first draft.",
+    "Body sentence 6: 'Its milestones are at least 20%, 50% and 80% for FY2023, FY2024 and FY2025, all now past; the packet gives no counting method and no agency results.' — matches S3 step 4(a)-(c). 'all now past' is correct at the as-of date 2026-12-23 (FY2025 ended 2025-09-30). The evidence limits confirm no counting method or agency results are in the packet.",
+    "Body sentence 7: 'NIST's profile defines the product capability, and FERC follows OMB.' — matches S4 Section 4.1 and S5 Section 1.2.",
+    "Body sentence 8: 'The Informational draft sets no requirement for agencies, and no packet record shows OMB adopting or citing it.' — matches S1's Informational status and the absence of any OMB reference to S1. 'no packet record shows' is bounded to the evidence packet, which is more precise than the earlier 'nothing shows.'",
+    "Body word count: 150 words (77 in paragraph 1, 73 in paragraph 2). At the limit, within bounds.",
+    "Source referenceDetails: S1 lists Sections 2 and 5, Datatracker history 2026-12-17, Abstract and intended status — all used by the body. S2 lists Section 1.2 — used. S3 lists footnote 4 and step 4(a)-(c) for milestone percentages — correct, the percentages are only in (a)-(c); step 4(d) is a different action. S4 lists Sections 3.1 and 4.1 — used. S5 lists Sections 1.2 and 3.0 — used.",
+    "Tags: us:omb and us:nist are both allowed manual tags and both are load-bearing in the body and judgment.",
+    "Reader-handoff prompt: asks for material changes, roles of people/products/organizations, and dated primary sources with links. It does not name the 2026-12-23 cutoff and asks for products although the briefing names none. The prompt is not editable; both limitations are recorded in the editor's knownLimits.",
+    "First-time reader intelligibility: 'the packet' in the body refers to the evidence packet; the target audience (readers interested in Internet standards and U.S. policy) can infer this from context. 'scope-relative sense' in the judgment is supported by the body's explanation of S1's scope-relative definition. 'IPv6 native' and 'intra-LAN' are standard terms for the audience. No unintelligible terms found.",
+    "My first-pass findings: copy-1 (deck protocol-age clause) resolved by deletion. copy-2 (judgment flattening) resolved by restating the federal chain. copy-3 (definition/count conflation) resolved by separation. copy-4 (abstraction agency) resolved by bounding to 'no packet record shows.' copy-5 (mismatch assertion) resolved by deletion. copy-6 (S1 Section 5 compression) resolved by restoring the full test. copy-7 (reader prompt cutoff) not resolved but the prompt is not editable; the limitation is recorded."
+  ],
+  "findings": [],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "Earned under the item 3 exception. 'Internet-Draft, not an RFC' corrects the specific wrong reading that IESG approval on 17 December 2026 means the text is published and citable as an RFC. The Datatracker history shows IESG state 'RFC Ed Queue' and RPC status 'Awaiting Editor Assignment' with no RFC number assigned, so the distinction is the load-bearing status fact of the story, not rhythm. Keep."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "item": "83",
+      "reason": "Dismissed as a checker artifact. The flagged text spans two separate sentences joined by a period: 'OMB defines IPv6-only as IPv4 protocol functions not in use and counts IP-enabled assets operating in IPv6-only environments.' (18 words) and 'Its milestones are at least 20%, 50% and 80% for FY2023, FY2024 and FY2025, all now past; the packet gives no counting method and no agency results.' (27 words). Neither sentence exceeds 35 words. The checker's sentence boundary detection joined them across the period. No revision needed."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "dismissed",
+      "item": "100",
+      "reason": "Dismissed under the earned exception for a contrast that states a limit of the evidence. 'no counting method and no agency results' names two concrete absences that the evidence limits themselves record: 'The packet contains no government-wide or agency result against those milestones' and 'no OMB counting method beyond S3 itself.' Each item removes a conclusion the reader might otherwise draw. The checker's hint to 'name the concrete constraint' is already satisfied by the surrounding sentence."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "dismissed",
+      "item": "21",
+      "reason": "Dismissed. The revision from 'nothing shows OMB adopting it' to 'no packet record shows OMB adopting or citing it' bounds the claim to the evidence packet, which is the precise limit the author can state. The subject 'no packet record' names the evidentiary boundary rather than an unbounded abstraction. The claim is about absence of evidence in a specific collection, and the packet is the real subject of that sentence. The alternative — naming OMB as the actor who did not adopt — would overstate what the packet can show."
+    }
+  ]
+}
