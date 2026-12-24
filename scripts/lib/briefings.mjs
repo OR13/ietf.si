@@ -118,6 +118,7 @@ export function renderArticle(b, registry, articleURL, models = new Map()) {
       <div class="article-dateline">
         <span title="Article generation model${b.generationModelPrecision === 'family' ? '; model family recorded, exact variant unavailable' : ''}">${attribution}${b.generationReasoningEffort ? ` · ${e(b.generationReasoningEffort)} reasoning` : ''}</span>
         ${publication}
+        <span class="article-disclosure">This briefing was automatically generated and has not been reviewed by humans.</span>
       </div>
       <h1 id="article-title">${e(b.title)}</h1>
       <p class="article-description">${e(b.summary)}</p>

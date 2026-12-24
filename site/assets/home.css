@@ -72,6 +72,7 @@
   font-size: .8125rem;
   line-height: 1.55;
 }
+.article-disclosure { flex-basis: 100%; font-weight: 600; }
 .article-tags { gap: .25rem .8rem; margin-top: .875rem; font-size: .8125rem; }
 .article-tags a, .article-dateline a { color: var(--ink); text-decoration-color: var(--line); }
 .article-tags a:hover, .article-dateline a:hover { color: var(--link); text-decoration-color: currentColor; }

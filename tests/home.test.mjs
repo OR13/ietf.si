@@ -86,6 +86,7 @@ test('briefing links lead to unique, shareable static articles', async () => {
   const brand = await readFile('dist/brand/index.html', 'utf8');
   const sitemap = await readFile('dist/sitemap.xml', 'utf8');
   assert(home.indexOf('class="hero"') < home.indexOf('id="editorial"'));
+  assert(home.includes('<p>Briefings are automatically generated and are not reviewed by humans.</p>'));
   const canonicals = new Set();
   for (const b of briefs) {
     assert(home.includes(`href="${b.urlMonth}/${b.slug}/"`));
@@ -139,7 +140,7 @@ test('briefing links lead to unique, shareable static articles', async () => {
     assert(home.includes(escapeHTML(b.title)));
     const heading = article.match(/<header class="article-heading">([\s\S]*?)<\/header>/)[1];
     const headline = heading.indexOf('<h1 ');
-    for (const marker of ['Generated with', 'data-publication-time']) {
+    for (const marker of ['Generated with', 'data-publication-time', 'This briefing was automatically generated and has not been reviewed by humans.']) {
       const position = heading.indexOf(marker);
       assert(position >= 0 && position < headline, `Expected ${marker} above the headline`);
     }
