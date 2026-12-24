@@ -54,5 +54,9 @@
   "ipv6-only-federal-definition": {
     "publishedAt": "2026-12-23T16:11:53Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/51378186898"
+  },
+  "http-api-credentials-and-federal-https": {
+    "publishedAt": "2026-12-24T14:37:40Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/51606199980"
   }
 }
