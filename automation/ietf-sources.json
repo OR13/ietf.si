@@ -133,5 +133,11 @@
     "group": "v6ops",
     "stream": "ietf",
     "checkedAt": "2026-12-23"
+  },
+  "rfc10095": {
+    "area": "ietf-area:wit",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-24"
   }
 }

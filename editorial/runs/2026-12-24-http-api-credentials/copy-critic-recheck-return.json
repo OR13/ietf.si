@@ -1,0 +1,44 @@
+{
+  "role": "copy-critic",
+  "disposition": "accept",
+  "summary": "All seven original findings and four first-recheck findings are resolved. The revised briefing explains the exposure of an API key, distinguishes the federal redirect requirement from the unresolved question of an exception, and identifies a practical option for agencies. The copy and reader prompt are fit to publish. The body contains exactly 150 words.",
+  "checks": [
+    "Verified all five supplied SHA-256 hashes. Inspected the revised candidate, editor dispositions, checker report, reader prompt and relevant passages in all five local source texts. The checker’s recorded candidate and prose hashes match the revised text.",
+    "Headline — S1 §1 says a redirect “does not mitigate exposure of the credential.” The conditional headline accurately describes the risk.",
+    "Deck, sentences 1 and 2 — S5 §1 describes “how two pieces of software communicate.” REC-API-11-2 identifies the use of “an API key to identify calling software.” S1 §§1 and 2.4.1 support the possibility of transmitting that key in the first request. The restored explanation resolves copy-recheck-1.",
+    "Deck, sentence 3 — S1 §1 says an observer who can see the traffic can “acquire this credential and use it.” The sentence accurately describes possible interception and reuse.",
+    "Deck, sentences 4 and 5 — S1 §1 describes redirecting the client to an encrypted connection and explains that a user “will not necessarily notice the misconfiguration.” The preview now explains the sequence and consequence without requiring specialist knowledge.",
+    "Judgment, sentence 1 — S1 §2.4 says servers “SHOULD return status code 403” for insecure requests containing credentials. The sentence identifies an access key as one example and correctly describes 403 as refusal.",
+    "Judgment, sentences 2 and 3 — S4 attributes the implementation guidance to the “White House Office of Management and Budget,” covers “federally operated HTTP-based APIs” and expressly excludes 400-level errors from satisfying its redirect requirement. The short sentence “A 403 fails that test” states a consequential fact with an immediate antecedent.",
+    "Judgment, sentence 4 — S3 suggests “403 Forbidden.” Neither S3 nor S4 establishes an API exemption. The judgment accurately identifies the remaining uncertainty. An authoritative federal reconciliation would change that assessment.",
+    "Body, sentence 1 — S2 pages 1, 4 and 5 support the scope, HTTPS-only requirement and instruction to “compliant browsers to assume HTTPS going forward.” OMB is now expanded before its abbreviated use.",
+    "Body, sentence 2 — S2 page 5, footnote 15, describes allowing HTTP for the “sole purpose of redirecting clients” as acceptable and encouraged. The wording preserves that distinction.",
+    "Body, sentence 3 — S4’s port 80 FAQ requires a redirect response “in the 300's.” Its network-services FAQ identifies non-standard ports as “ports other than 80 or 443.” The revised wording explains port 80’s function.",
+    "Body, sentence 4 — S2 page 3, footnote 9, identifies the migration guide. S3, Technical Considerations, says software “may not be configured to follow redirects.” The revised “may not” preserves uncertainty and resolves copy-recheck-3.",
+    "Body, sentences 5 and 6 — S5 §3.2.1, REC-API-9, says “All runtime communication must be encrypted.” REC-API-11-6 addresses token transmission. The full-text search located no redirect guidance or specified response to unencrypted requests. The institutional expansion and precise scope resolve copy-recheck-2.",
+    "Body, sentence 7 — S1 §2.2 permits servers to decline unencrypted connections, and §2.4 acknowledges feasibility constraints. S4’s checklist permits agencies to “disable HTTP entirely.” The date and Best Current Practice designation match S1. Agency operators can therefore avoid the conflicting response advice where disabling HTTP is feasible.",
+    "Body, sentence 8 — S1 §2.2 describes attackers who can “accept the client's insecure connection attempt.” S4’s HSTS FAQ confirms this remaining exposure. The qualification earns its place.",
+    "Body, sentence 9 — S1 §2.4.1 says servers “SHOULD revoke such credentials immediately.” The sentence preserves the recommendation and the condition that credentials were received. It does not extend the recommendation to requests containing only derived signatures.",
+    "Body, sentence 10 — S1 §2.4 requires the same client response regardless of credential validity over an insecure connection. The sentence explicitly retains that boundary.",
+    "Body, sentence 11 — S1 §4 says servers implementing revocation “MUST also guard against such attacks.” The closing sentence identifies the risk of locking legitimate users out and preserves the implementation condition.",
+    "Citations — All 15 anchors match their intended sentences exactly once. All source indexes resolve correctly and support the associated statements.",
+    "Source list — All five titles and URLs match the evidence packet. Dates, repository paths, commit prefixes, section numbers and page references are accurate. S5 §3.2.2, REC-API-23, describes avoiding distinctions between “missing and unauthorized resources.” The revised explanation of that example resolves copy-recheck-4.",
+    "Tags — us:omb, us:gsa and us:nist are the authorized manual tags. GSA repository provenance and the attribution of the Compliance Guide to OMB are consistent.",
+    "First-time reading — The headline and deck explain the API, key, redirect and encryption sequence. The judgment introduces credentials, refusal and the responsible institutions. The body explains the relevant response codes and port. Pronouns and cross-references have identifiable antecedents. Source identifiers and quoted FAQ headings function as recognizable reference locators. No essential term or reference remains unintelligible at its point of use.",
+    "Reader prompt — The URL matches the final article month and slug. The published evidence label supplies the December 24, 2026 cutoff. The prompt requests subsequent developments, participant roles and dated primary-source links. The judgment supplies a specific unresolved question worth pursuing.",
+    "Style and length — The body contains exactly 150 whitespace-separated words. The longest descriptive sentence contains 23 words. The two mechanical warnings are dismissed. The contrasts preserve genuine differences in guidance, and no additional material prose tic or unsupported claim was found."
+  ],
+  "findings": [],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "reason": "Item 21. “The federal API migration guide suggests a 403” accurately attributes the recommendation to S3, which explicitly offers 403 as an example. Naming the document preserves the distinction between implementation advice and the memorandum’s requirements."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "reason": "Item 21. “Neither guide explains” precisely limits the absence of a reconciliation to S3 and S4. Substituting institutional actors could imply knowledge of additional statements beyond the reviewed evidence. The wording preserves the evidentiary boundary under item 89."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "role": "editor",
+  "disposition": "accept",
+  "summary": "Approved for publication without further changes. The assembled candidate matches my previous revision exactly. All three critics accepted the same candidate and reader prompt. The briefing accurately explains the exposure risk, distinguishes the federal redirect requirement from the unresolved API exception and preserves the limits of the evidence.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "All previous findings are resolved or withdrawn. The technical recommendations, mandatory safeguards, optional connection blocking and remaining impersonation risk are accurately scoped. No residual findings."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "All previous policy and terminology findings are resolved. The copy distinguishes the memorandum, implementation guidance, NIST recommendations and IETF Best Current Practice. The limits on verification of current OMB status and the live guidance site remain unchanged. No residual findings."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "All seven original findings and four first-recheck findings are resolved. The deck explains the API and access key, the institutions are introduced at first use, and the technical terminology is intelligible. No residual findings."
+    }
+  ],
+  "residuals": [],
+  "slopcheck": [],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "“The federal API migration guide suggests a 403” accurately attributes the advice to the document containing it. S3’s Introduction and Technical Considerations expressly offer 403 as an example. Under item 21, the documentary attribution is justified because assigning the recommendation to a named individual or directly to OMB would exceed the established attribution."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "“Neither guide explains whether that advice creates an exception” accurately describes an omission verified in S3 and S4. Under items 21 and 89, retaining the documents as subjects confines the conclusion to the reviewed evidence and avoids implying that federal officials have never addressed the question elsewhere."
+    }
+  ],
+  "finalCheck": "Confirmed that final-candidate.json carries exactly the previously returned headline, deck, judgment, two body paragraphs, 15 citation mappings, five ordered sources with their reference details and three tags. All three rechecks record identical hashes for the candidate, evidence, claim map, handoff and final checker report. I recomputed all five hashes and verified both checker reports against their respective candidates and prose. The original report contains no findings. Both final warnings are adjudicated above. The body contains exactly 150 whitespace-separated words in two paragraphs. Each citation anchor occurs exactly once in its intended field. The fourth judgment sentence is warranted because it separates the unresolved exception from the explicit compliance consequence. Reading the published copy alone, a reader can explain why an eavesdropper can “copy the key and reuse it” before a successful retry leaves users unaware of their mistake, as RFC 10095 §1 establishes. Federal API operators can explain why “A 403 fails that test” under the Compliance Guide’s port 80 FAQ, why the migration guide nevertheless suggests that response, and when disabling HTTP offers an alternative. The closing warning identifies the risk of legitimate users losing access under RFC 10095 §4. Items 3 and 19 reveal no gratuitous contrast or staged reversal. The documentary subjects flagged under item 21 preserve precise attribution. Both paragraph endings supply substantive information under item 94. The copy implies neither federal adoption of the RFC nor an actual federal credential exposure. The unchanged prompt uses the correct briefing URL, the published evidence label supplies December 24, 2026, and the prompt requests linked, dated primary sources for subsequent developments. I accept the exact candidate and handoff identified below.",
+  "final": null,
+  "finalDecision": {
+    "candidateSha256": "5bea53aa58f3693649028782d41db33b006800e65bbde02c82f14779ecc9e14e",
+    "handoffSha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802"
+  }
+}

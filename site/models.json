@@ -290,7 +290,7 @@
     "id": "gpt-6.3-astra",
     "name": "GPT-6.3 Astra",
     "provider": "OpenAI",
-    "description": "Reasoning model used to write the expanded NSPM-19 briefing. Codex reported the model ID and reasoning effort; no immutable snapshot was exposed.",
+    "description": "Reasoning model used to write the expanded NSPM-19 briefing and the briefing on HTTP API credentials. Codex reported the model ID and reasoning effort; no immutable snapshot was exposed.",
     "checkedAt": "2026-12-12",
     "facts": {
       "identifier": {

@@ -1,0 +1,137 @@
+{
+  "title": "Why a redirect can come too late to protect an API key",
+  "summary": "An API lets software request a service, often using a secret access key. A server can redirect the software by telling it to try again over encrypted HTTPS instead of unencrypted HTTP.",
+  "body": "The Office of Management and Budget’s memo requires publicly accessible federal web services to operate exclusively over HTTPS and instruct browsers to keep using it. It encourages redirects but leaves them optional. The API migration guide it cites discourages redirects because they can break software and suggests a 403 error, meaning refusal. Yet the same site’s Compliance Guide requires redirects if HTTP stays enabled and says a 403 won’t qualify. NIST’s cloud API guidelines call for encrypting all traffic but prescribe no reply to unencrypted requests.\n\nWhen an HTTP request carries a credential such as an access key, the IETF recommends a 403 and immediate revocation of that credential. Servers must respond identically to valid and invalid keys. Those revoking keys must guard against attackers guessing keys to lock users out. Even with HTTP disabled, an impostor can accept the initial connection.",
+  "analysis": {
+    "judgment": "A successful redirect can hide from users that an eavesdropper could already have copied and reused their key. Federal agencies can disable HTTP under both federal compliance guidance and the Internet Engineering Task Force’s December 2026 Best Current Practice. If they keep HTTP open, federal guidance leaves unclear whether refusing requests as the IETF recommends satisfies its redirect requirement.",
+    "citations": [
+      {
+        "after": "A successful redirect can hide from users that an eavesdropper could already have copied and reused their key.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "Federal agencies can disable HTTP under both federal compliance guidance and the Internet Engineering Task Force’s December 2026 Best Current Practice.",
+        "sources": [
+          1,
+          2,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "If they keep HTTP open, federal guidance leaves unclear whether refusing requests as the IETF recommends satisfies its redirect requirement.",
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The Office of Management and Budget’s memo requires publicly accessible federal web services to operate exclusively over HTTPS and instruct browsers to keep using it.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "It encourages redirects but leaves them optional.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "The API migration guide it cites discourages redirects because they can break software and suggests a 403 error, meaning refusal.",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "after": "Yet the same site’s Compliance Guide requires redirects if HTTP stays enabled and says a 403 won’t qualify.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "NIST’s cloud API guidelines call for encrypting all traffic but prescribe no reply to unencrypted requests.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "When an HTTP request carries a credential such as an access key, the IETF recommends a 403 and immediate revocation of that credential.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Servers must respond identically to valid and invalid keys.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Those revoking keys must guard against attackers guessing keys to lock users out.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Even with HTTP disabled, an impostor can accept the initial connection.",
+        "sources": [
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-24",
+  "urlMonth": "2026-12",
+  "slug": "http-api-credentials-and-federal-https",
+  "format": "briefing",
+  "generationModel": "GPT-6.3 Astra",
+  "generatedAt": "2026-12-24T14:20:44Z",
+  "publishedAt": null,
+  "tags": [
+    "us:omb",
+    "us:gsa",
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "RFC 10095, Protecting Credentials with HTTP APIs",
+      "url": "https://www.rfc-editor.org/rfc/rfc10095.html",
+      "referenceDetails": "BCP 249, December 2026. Status of This Memo and sections 1, 1.1, 2.2, 2.4, 2.4.1 and 4."
+    },
+    {
+      "title": "M-15-13, Policy to Require Secure Connections across Federal Websites and Web Services",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2015/m-15-13.pdf",
+      "referenceDetails": "June 8, 2015. Page 1, opening paragraph and footnote 1. Page 3, APIs and Services and footnote 9. Page 4, Strict Transport Security. Page 5, Guidelines, Technical Assistance and footnote 15."
+    },
+    {
+      "title": "Migrating APIs to HTTPS (HTTPS-Only Standard implementation guidance)",
+      "url": "https://github.com/GSA/https/blob/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/apis.md",
+      "referenceDetails": "GSA/https repository, pages/apis.md, commit 8271c90458. Introduction, Add HTTPS Support and Technical Considerations."
+    },
+    {
+      "title": "Compliance Guide (HTTPS-Only Standard implementation guidance)",
+      "url": "https://github.com/GSA/https/blob/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/guide.md",
+      "referenceDetails": "GSA/https repository, pages/guide.md, commit 8271c90458. Compliance and best practice checklist and Compliance FAQ, especially “What protocols are covered by M-15-13?”, “Do I need to shut off port 80?” and “If plain HTTP is entirely disabled on my server, do I still need HSTS?”"
+    },
+    {
+      "title": "NIST SP 800-228-upd1, Guidelines for API Protection for Cloud-Native Systems",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228-upd1.pdf",
+      "referenceDetails": "Updated March 13, 2026. Section 3.2.1, Basic Runtime Protections, REC-API-9 and REC-API-11-6, pages 20–22. Full-document check for redirect guidance."
+    }
+  ],
+  "generationRunId": "2026-12-24-http-api-credentials",
+  "generationModelId": "gpt-6.3-astra",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "high"
+}

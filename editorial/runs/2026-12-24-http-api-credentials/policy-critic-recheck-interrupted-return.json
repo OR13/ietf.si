@@ -1,0 +1,25 @@
+{
+  "role": "policy-critic",
+  "disposition": "quarantine",
+  "summary": "The visible evidence date resolves policy-3. The revised candidate, final checker report and editor dispositions are absent from the current directory. I cannot verify whether policy-1 and policy-2 were resolved or assess the revised briefing for publication.",
+  "checks": [
+    "Verified the supplied hashes of evidence.json, claims.json and reader-handoff.txt.",
+    "Repeatedly inspected the current directory. Only the original candidate.json and slopcheck-reviewed.json are available, with their original hashes.",
+    "Rechecked S1 §§1, 2.2, 2.4, 2.4.1 and 4. The distinction between recommended refusal and revocation, mandatory identical responses, and safeguards against malicious revocation remains supported.",
+    "Rechecked S2 pages 1, 4 and 5, S3 Technical Considerations and S4’s checklist and port 80 FAQ. The Compliance Guide expressly states that 400-level errors “will not satisfy this requirement.” The migration guide recommends “403 Forbidden.” Their reconciliation remains undocumented in the supplied sources.",
+    "Rechecked S5 §3.2.1 and REC-API-23. NIST calls for encryption and specifies no response to an unencrypted request. Its 403 example concerns resource enumeration.",
+    "Policy-3 is resolved. The displayed “Evidence as of Dec 24, 2026” supplies the exact cutoff referenced by the unchanged reader prompt. No prompt edit is necessary.",
+    "The revised sentences, citation anchors, source descriptions, tags, first-use intelligibility, body word count and mechanical findings could not be assessed without the final files."
+  ],
+  "findings": [
+    {
+      "id": "policy-recheck-1",
+      "passage": "final-candidate.json, slopcheck-final.json and editor-dispositions.json",
+      "finding": "The three files needed for the substantive recheck are missing. Assessing the original draft would provide no assurance about the revised publication.",
+      "evidence": "Repeated directory listings and SHA-256 checks identified only the original candidate beginning da22f984 and checker report beginning af80a5c0. The requested final hashes begin f4210798 and f8180e2b.",
+      "resolution": "Supply the three missing files in the current directory and repeat the focused recheck. No replacement article wording can be justified without inspecting the revision.",
+      "severity": "blocker"
+    }
+  ],
+  "slopcheck": []
+}

@@ -200,6 +200,22 @@
       "kind": "ietf-area",
       "url": "https://datatracker.ietf.org/group/int/about/",
       "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "ietf-rfc:10095",
+      "label": "RFC 10095",
+      "name": "Protecting Credentials with HTTP APIs",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc10095",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "us:gsa",
+      "label": "GSA",
+      "name": "General Services Administration",
+      "kind": "us-government-entity",
+      "url": "https://www.gsa.gov/",
+      "checkedAt": "2026-12-24"
     }
   ]
 }

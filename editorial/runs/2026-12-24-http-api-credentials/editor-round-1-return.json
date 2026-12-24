@@ -1,0 +1,231 @@
+{
+  "role": "editor",
+  "disposition": "revise",
+  "summary": "The assembled candidate exactly matches my previous revision. The policy and IETF critics accepted it, but the copy critic identified a genuine gap in the explanation of API keys. The corrected copy restores that explanation, introduces the institutions at first use and clarifies the technical terminology without changing the central finding. All three critics must recheck the corrected copy and unchanged handoff.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "The technical assessment and reader handoff passed. I incorporated the optional terminology improvements in ietf-recheck-1."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "The policy assessment and reader handoff passed. I incorporated both first-use improvements in policy-recheck-2 and policy-recheck-3."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "revise",
+      "note": "The seven original findings were resolved. The recheck identified four new accessibility and precision issues. The missing explanation of what an access key identifies warrants revision before publication."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-recheck-1",
+      "action": "modified",
+      "resultingWords": "Deck — “An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software.” Judgment — “In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs.” Paragraph 1 — “In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.” “Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80.” “The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.”",
+      "reason": "S5 §1 and REC-API-11-2 support the functional explanation and the key’s identifying role. S4 identifies OMB and distinguishes standard ports from other ports. S5 identifies NIST by its full name. The combined edit also explains the key’s purpose, which the shorter proposed deck left implicit."
+    },
+    {
+      "issue": "policy-recheck-2",
+      "action": "modified",
+      "resultingWords": "Deck — “An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software.”",
+      "reason": "S5 §1 establishes communication between programs, and REC-API-11-2 identifies the use of an API key to identify calling software. Including both facts gives readers a reason the key travels with the request."
+    },
+    {
+      "issue": "policy-recheck-3",
+      "action": "accepted",
+      "resultingWords": "Judgment — “In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs.” Paragraph 1 — “In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.” “The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.”",
+      "reason": "S4 expressly attributes its implementation guidance to OMB. S2 identifies the issuing office and the requirements of the memorandum. S5 identifies NIST and specifies the scope of the encryption recommendation. The expansions make those distinct responsibilities intelligible at first use."
+    },
+    {
+      "issue": "copy-recheck-1",
+      "action": "accepted",
+      "resultingWords": "Deck — “An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software.” Judgment — “When an API receives an access key or other credential over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal.”",
+      "reason": "The disputed point is whether the exposure sequence alone explains the key’s function. It does not. S5 §1 and REC-API-11-2 establish what an API does and what the key identifies. S1 §§2.4 and 2.4.1 establish that an access key is one kind of credential. The revision supplies those connections under items 107 and 108 without narrowing the RFC’s recommendation to keys alone."
+    },
+    {
+      "issue": "copy-recheck-2",
+      "action": "accepted",
+      "resultingWords": "Judgment — “In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs. A 403 fails that test.” Paragraph 1 — “In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.” “The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.”",
+      "reason": "S4’s opening and port 80 FAQ support the attribution and explicit failure of a 403. S2 supports the shortened memorandum sentence. S5 supports the institutional expansion and the limited encryption recommendation. Items 82, 83 and 107 favor introducing the institutions before relying on their abbreviated names. A fourth judgment sentence keeps the compliance consequence clear without overloading the first mention of OMB."
+    },
+    {
+      "issue": "copy-recheck-3",
+      "action": "accepted",
+      "resultingWords": "Paragraph 1 — “Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80. The migration guide OMB cites discourages redirects because some software may not follow them.”",
+      "reason": "S4’s port 80 and non-standard-port answers establish the port’s role. S3 explains that software may lack the configuration needed to follow redirects. Replacing “can’t” with “may not” preserves that possibility without asserting an inherent inability. The revision meets items 89, 107 and 112."
+    },
+    {
+      "issue": "copy-recheck-4",
+      "action": "accepted",
+      "resultingWords": "S5 referenceDetails — “Section 3.2.2, REC-API-23, page 29, discusses using 403 to conceal whether a requested resource exists.”",
+      "reason": "S5 REC-API-23 gives the example of using 403 to avoid distinguishing missing resources from resources the caller lacks permission to access. The revision explains the purpose in ordinary language and preserves the distinction from the unencrypted-request question."
+    }
+  ],
+  "slopcheck": [],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "“The federal API migration guide suggests a 403” attributes a recommendation to the precise document that contains it. S3’s Introduction and Technical Considerations give 403 as an example. Under item 21, replacing the document with an individual or attributing the recommendation directly to OMB would introduce unsupported authorship or authority."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "“Neither guide explains whether that advice creates an exception” limits the finding to the contents of S3 and S4. Both documents were inspected, and neither supplies that reconciliation. Naming federal officials as the subject would broaden the claim beyond the available evidence. This documentary attribution preserves the evidentiary boundary under items 21 and 89."
+    }
+  ],
+  "finalCheck": "I confirmed that final-candidate.json contains exactly the headline, deck, judgment, two paragraphs, five ordered sources and reference details, three tags and 13 citation mappings I previously returned. The coordinator correctly converted the source IDs to one-based indexes and used the body-field default. All three rechecks record the same five input hashes, which match the local files. Both checker reports reproduce their respective candidates’ prose and hashes. The original has no findings, and the round-one candidate has two. Reading the published fields alone, I found that my previous deck explained the sequence but omitted why software sends a key. The corrected opening lets readers explain who could reuse the key and why users might miss the exposure, as established by RFC 10095 §1 and NIST REC-API-11-2. Agency operators can distinguish the explicit redirect requirement from the unresolved exception and understand the option and limits of disabling HTTP. Under items 3 and 19, the disagreement between the guides is material and the prose contains no staged negation-first reveal. Under item 21, the documentary attributions preserve the scope of the evidence. Under item 94, the closing sentences supply the missing response rule and the risk of users losing access. The corrected body has 150 whitespace-separated words in two paragraphs. The four-sentence judgment separates OMB’s rule from the consequence of returning a 403. All 15 corrected citation anchors occur exactly once in their fields. The unchanged handoff uses the correct URL, the page supplies the December 24 evidence date, and the prompt requests linked, dated primary sources for subsequent developments. The decision hashes identify the reviewed round-one files. The corrected copy below requires a new freeze, checker report and all three critic rechecks before acceptance.",
+  "final": {
+    "headline": "Why a redirect can come too late to protect an API key",
+    "deck": "An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software. If that request goes over unencrypted HTTP, an eavesdropper can copy the key and reuse it. The server can then redirect the software by asking it to retry over encrypted HTTPS. If the retry succeeds, users may miss the mistake.",
+    "judgment": "When an API receives an access key or other credential over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal. In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs. A 403 fails that test. The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.",
+    "paragraph1": "In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it. OMB encourages agencies to allow HTTP solely for redirects. Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80. The migration guide OMB cites discourages redirects because some software may not follow them. The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.",
+    "paragraph2": "Where feasible, agencies can disable HTTP under both OMB’s Compliance Guide and the IETF’s December 2026 Best Current Practice. Even then, impostors can accept unencrypted connection attempts. When servers receive credentials over unencrypted HTTP, the IETF recommends immediate revocation. For those unencrypted requests, servers must respond identically to valid and invalid credentials. Servers implementing revocation must guard against attackers guessing keys to lock users out.",
+    "tags": [
+      "us:omb",
+      "us:gsa",
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "BCP 249, December 2026. Abstract, Status of This Memo and sections 1, 1.1, 2.2, 2.4, 2.4.1 and 4."
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "June 8, 2015. Page 1, opening paragraph and footnote 1. Page 3, APIs and Services and footnote 9. Page 4, Strict Transport Security. Page 5, Guidelines, Technical Assistance and footnote 15."
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "GSA/https repository, pages/apis.md, commit 8271c90458. Introduction, Add HTTPS Support and Technical Considerations."
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "GSA/https repository, pages/guide.md, commit 8271c90458. Opening description, Compliance and best practice checklist and Compliance FAQ, especially “What protocols are covered by M-15-13?”, “Do I need to shut off port 80?”, “If plain HTTP is entirely disabled on my server, do I still need HSTS?” and “What about network services that don't actually serve web content?”"
+      },
+      {
+        "id": "S5",
+        "referenceDetails": "Updated March 13, 2026. Section 1, API definition. Section 3.2.1, Basic Runtime Protections, REC-API-9, REC-API-11-2 and REC-API-11-6, pages 20–22. Section 3.2.2, REC-API-23, page 29, discusses using 403 to conceal whether a requested resource exists."
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "When an API receives an access key or other credential over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs.",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "A 403 fails that test.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.",
+        "sources": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "OMB encourages agencies to allow HTTP solely for redirects.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The migration guide OMB cites discourages redirects because some software may not follow them.",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems.",
+        "sources": [
+          "S5"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Its guidelines don’t specify how to answer unencrypted requests.",
+        "sources": [
+          "S5"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Where feasible, agencies can disable HTTP under both OMB’s Compliance Guide and the IETF’s December 2026 Best Current Practice.",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Even then, impostors can accept unencrypted connection attempts.",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "When servers receive credentials over unencrypted HTTP, the IETF recommends immediate revocation.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "For those unencrypted requests, servers must respond identically to valid and invalid credentials.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Servers implementing revocation must guard against attackers guessing keys to lock users out.",
+        "sources": [
+          "S1"
+        ]
+      }
+    ]
+  },
+  "finalDecision": {
+    "candidateSha256": "f42107984256b9a9a34aee579440726022364bd4b80ecbd20049efbfe8af6e90",
+    "handoffSha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-24T14:27:08Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "f42107984256b9a9a34aee579440726022364bd4b80ecbd20049efbfe8af6e90",
+    "proseSha256": "c87ebab19241eccc0020a8d9a80832173a335dfa16a55cc81fd5aa2bd578a47a",
+    "prose": "# Why a redirect can come too late to protect an API key\n\nSoftware can send a secret key in its first request to an API. If that request goes over unencrypted HTTP, an eavesdropper can copy the key and reuse it. The server can then redirect the software to encrypted HTTPS. If the retry succeeds, users may miss the mistake.\n\nWhen an API receives credentials over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal. If federal agencies keep HTTP enabled on public APIs, a 403 fails the redirect test in OMB’s Compliance Guide. The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.\n\nIn memo M-15-13, the Office of Management and Budget (OMB) requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it. OMB encourages agencies to allow HTTP solely for redirects. Its Compliance Guide requires a redirect code in the 300s on port 80. The migration guide OMB cites discourages redirects because some API clients can’t follow them. NIST’s guidelines for cloud-native systems call for encrypting all runtime API traffic but don’t specify how to answer unencrypted requests.\n\nWhere feasible, agencies can disable HTTP under both OMB’s Compliance Guide and the IETF’s December 2026 Best Current Practice. Even then, impostors can accept unencrypted connection attempts. When servers receive credentials over unencrypted HTTP, the IETF recommends immediate revocation. For those unencrypted requests, servers must respond identically to valid and invalid credentials. Servers implementing revocation must guard against attackers guessing keys to lock users out.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 5,
+      "col": 263,
+      "text": "guide suggests",
+      "sentence": "The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-2",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 5,
+      "col": 297,
+      "text": "guide explains",
+      "sentence": "The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

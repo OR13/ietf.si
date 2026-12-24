@@ -1,0 +1,23 @@
+{
+  "role": "ietf-critic",
+  "disposition": "quarantine",
+  "summary": "The revised candidate, final checker report and editor dispositions are absent from the current directory. I cannot verify the substantive revision or approve publication. The corrected publication context resolves my previous reader-prompt finding.",
+  "checks": [
+    "Verified the supplied hashes for evidence.json, claims.json and reader-handoff.txt.",
+    "Rechecked the relevant passages in S1–S5 concerning credential exposure, refusal, revocation, federal redirect requirements and NIST encryption guidance.",
+    "Withdrew ietf-4. The published evidence date supplies the exact baseline requested by the unchanged reader prompt.",
+    "Repeated directory inspections found only the original candidate.json and slopcheck-reviewed.json. Their hashes match the original review inputs.",
+    "Resolution of ietf-1 through ietf-3 remains unverified. The revised sentences, citation anchors, source descriptions, terminology, body word count and final mechanical findings could not be assessed."
+  ],
+  "findings": [
+    {
+      "id": "ietf-recheck-1",
+      "passage": "final-candidate.json, slopcheck-final.json and editor-dispositions.json",
+      "finding": "The exact publication candidate and its review records are unavailable. Accepting the substantive revision would require assuming that the editor resolved the earlier findings without introducing new errors.",
+      "evidence": "Repeated local directory listings and direct file checks returned “No such file or directory” for all three requested files. The available candidate has SHA-256 da22f98420b3610f1d45edfe5a050507ff0f8f5041ff94afe3d3db557328f854, which identifies the original version.",
+      "resolution": "Provide final-candidate.json, slopcheck-final.json and editor-dispositions.json in the current directory for verification against the specified hashes and retained sources. No replacement article wording can be justified until the revised text is available.",
+      "severity": "blocker"
+    }
+  ],
+  "slopcheck": []
+}

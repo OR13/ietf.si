@@ -1,0 +1,64 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "disposition": "revise",
+  "summary": "RFC 10095 supports the briefing’s account of credential exposure, connection blocking, refusal and revocation. The judgment misplaces the uncertainty about federal compliance. The Compliance Guide explicitly excludes a 403 from satisfying its redirect requirement. The unresolved question is whether the separate API guidance creates an exception. Three smaller edits would clarify the scope of the server requirement, NIST’s silence and the reader’s evidence cutoff.",
+  "centralClaimTested": "If they keep HTTP open, federal guidance leaves unclear whether refusing requests as the IETF recommends satisfies its redirect requirement.",
+  "centralClaimResult": "S1 §2.4 recommends a 403 for requests received over an insecure channel containing credentials, regardless of validity. S4’s Compliance FAQ explicitly says that error codes in the 400s “will not satisfy this requirement.” S3’s Technical Considerations separately recommends an error such as 403 for ordinary APIs. The records leave the applicability of an exception unresolved. They establish no federal adoption of RFC 10095.",
+  "sourceAccess": "I inspected the complete local texts of S1 RFC 10095, S2 M-15-13, S3 Migrating APIs to HTTPS and S4 Compliance Guide. I inspected S5’s title, publication history, relevant sections and appendices, and searched its full text for encryption, redirects, HTTP responses, refusal and related terminology. All five specified frozen input hashes matched. The S1, S3 and S4 source hashes also matched the packet. S2 and S5 were supplied as text renderings of PDFs. The underlying Datatracker history, RFC Editor metadata, dated draft revisions, live guidance site and subsequent federal status records were unavailable for independent inspection. I used the packet’s account of those records where identified and did not browse or inspect files outside the directory.",
+  "checks": [
+    "RFC identity and institutional authority pass. S1’s heading identifies “BCP: 249”, “Category: Best Current Practice” and “December 2026”. Status of This Memo says it “represents the consensus of the IETF community” and was “approved for publication by the Internet Engineering Steering Group (IESG).” The Abstract says it “does not specify a protocol.” The briefing appropriately attributes deployment advice to the IETF.",
+    "Publication history is consistent with the frozen packet. It identifies draft-ietf-httpapi-privacy, IESG approval on June 5, 2026, publication on December 21 and no recorded updates, obsoletions or errata as of December 24. S1’s heading lists no updates or obsoletions. The briefing makes no narrower claim about working-group adoption, individual votes or a particular draft revision.",
+    "Headline and deck pass. S5 §1 describes how “two pieces of software communicate” and §3.2.1 REC-API-11-2 says “it is common to use an API key to identify calling software”. S1 §1 describes a “3xx status code directing the client to the equivalent resource over an encrypted connection”. The conditional headline accommodates clients that never follow a redirect.",
+    "Judgment sentence 1 passes. S1 §1 says a passive observer can “acquire this credential and use it” and a user following a successful redirect “will not necessarily notice the misconfiguration”. This is a possibility involving a reusable key, with no claim of an observed federal compromise.",
+    "Judgment sentence 2 passes. S1 §2.2 says servers “MAY induce such an early failure by not accepting unencrypted connections”. S4’s checklist allows operators to “disable HTTP entirely” while retaining HTTPS and HSTS. S1 also permits restricting port 80 to trusted sources, but the briefing does not claim every IETF option satisfies federal guidance.",
+    "Judgment sentence 3 needs revision. The uncertainty concerns an API exception to the federal checklist. S4 explicitly answers whether a 403 satisfies the redirect requirement. See ietf-1.",
+    "Body sentences 1 and 2 pass as descriptions of the memorandum. S2 pp. 1, 4 and 5 require covered services to “only provide service through a secure connection” and “must enable HTTP Strict Transport Security (HSTS)”. Footnote 15 calls redirect-only connections “acceptable and encouraged”. The available record does not independently establish the memorandum’s continuing legal status.",
+    "Body sentences 3 and 4 pass. S2 p. 3 footnote 9 points to the API guidance. S3 Technical Considerations says “Redirects may break API clients” and suggests “403 Forbidden”. S1 §2.4 explains that the server “refuses to fulfill” the request. S3 allows some browser-oriented exceptions, consistent with the briefing’s qualified verb “discourages”. S4 explicitly includes “federally operated HTTP-based APIs” and excludes 400-level responses from its redirect test.",
+    "Body sentence 5 has an ambiguity described in ietf-3. S5 §3.2.1 REC-API-9 says “All runtime communication must be encrypted” and REC-API-11-6 addresses token protection in transit. Its separate 403 example in REC-API-23 concerns resource enumeration. The full-text search found no redirect instruction or prescribed response to plaintext HTTP.",
+    "Body sentence 6 passes. S1 §§1.1, 2.4 and 2.4.1 use “SHOULD return status code 403” and “SHOULD revoke such credentials immediately”. The briefing correctly says “recommends”. Section 2.4.1 permits retention when only derived signatures or authentication codes travel, and §4 discusses notification or a grace period. Neither exception contradicts the stated recommendation for a transmitted access key.",
+    "Body sentence 7 needs a scope clarification. S1 §2.4 requires identical client responses on the insecure connection and expressly permits a later difference over a secure channel. See ietf-2.",
+    "Body sentence 8 passes. S1 §4 describes an attacker guessing credentials in hopes of “discovering and revoking a valid one”. Servers implementing the mitigation “MUST also guard against such attacks”. The briefing attaches that obligation to those implementing revocation.",
+    "Body sentence 9 passes. S1 §2.2 says active network attackers can “impersonate the HTTP API server and accept the client's insecure connection attempt”. S4’s HSTS FAQ independently describes a local attacker responding from another server. The attack depends on the client attempting plaintext HTTP.",
+    "Client-side counterexample checked. S1 §2.1 describes pre-connection protections, §3.2 says clients “MUST NOT send any header field that contains a secret token over an insecure channel”, and §3.3 requires HTTPS absent an explicit indication. The briefing describes the consequences when a credential is actually transmitted and does not claim every client exposes one.",
+    "All three judgment and nine body citation anchors exactly match their sentences in order. All source indexes resolve correctly. The citations for the disputed judgment contain the material needed to repair it. Edited citation anchors must be synchronized with the revised prose.",
+    "All five source titles and URLs match the evidence packet. The referenceDetails accurately identify S1’s BCP and sections, S2’s date, pages and footnotes, S3 and S4’s repository paths, common commit and headings, and S5’s March 13, 2026 update and §3.2.1 recommendations on pages 20–22. The repository attribution does not establish that GSA independently adopted the RFC.",
+    "The three manual tags us:omb, us:gsa and us:nist are allowed and supported. No manual RFC or area tag is present.",
+    "The reader prompt’s URL matches the candidate month and slug. Its requests for dated primary sources and attribution are appropriate. Its evidence-date instruction lacks the exact baseline available to the author. See ietf-4.",
+    "The original body contains 142 whitespace-delimited words. The two proposed body replacements together produce 147 words. The mechanical checker reported no prose findings."
+  ],
+  "findings": [
+    {
+      "id": "ietf-1",
+      "passage": "analysis.judgment: “If they keep HTTP open, federal guidance leaves unclear whether refusing requests as the IETF recommends satisfies its redirect requirement.”",
+      "finding": "A reader could conclude that a 403 might qualify as a redirect under the Compliance Guide, or that the IETF recommends refusing every plaintext request. The guide explicitly excludes 400-level responses, and the RFC’s 403 recommendation applies when the insecure request carries a credential. The unresolved issue is whether the API-specific advice creates an exception to the general rule. The distinction matters to operators deciding how to configure a public API.",
+      "evidence": "S1 §2.4 says servers “SHOULD return status code 403 to all requests received over an insecure channel if they include any kind of credential”. S3 Technical Considerations says “Do not redirect HTTP to HTTPS” and recommends a code “such as 403 Forbidden”. S4 Compliance FAQ, “What protocols are covered by M-15-13?”, includes “federally operated HTTP-based APIs”. Its “Do I need to shut off port 80?” answer requires “a response code in the 300's” and says “The use of error codes in the 400's or 500's will not satisfy this requirement.”",
+      "resolution": "Replace the sentence with “The IETF recommends a 403 refusal when an unencrypted request carries credentials. That fails the Compliance Guide’s redirect test. The federal guides leave open whether APIs get an exception.” Update the judgment citation anchors using S1, S4 and S3–S4 respectively. An authoritative federal reconciliation remains unavailable.",
+      "severity": "major"
+    },
+    {
+      "id": "ietf-2",
+      "passage": "body: “Servers must respond identically to valid and invalid keys.”",
+      "finding": "The preceding sentence supplies some context, but the standalone mandatory statement could be read to govern secure requests too. A server following the RFC may explain revocation when the credential is subsequently presented over HTTPS. That permitted behavior matters to users trying to recover access.",
+      "evidence": "S1 §2.4 requires “the same client response regardless of whether a credential presented over an insecure connection is valid or invalid”. It adds that differences “MUST only be visible on subsequent use of the credential over a secure channel”. Section 2.4.1 says the server “MAY return an error that indicates why the credential was revoked” on that later secure use.",
+      "resolution": "Replace with “For that unencrypted request, servers must respond identically to valid and invalid keys.” Update the S1 citation anchor. The response on a later secure request remains implementation-dependent.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-3",
+      "passage": "body: “NIST’s cloud API guidelines call for encrypting all traffic but prescribe no reply to unencrypted requests.”",
+      "finding": "“Prescribe no reply” can be read as an instruction to remain silent or drop the request. NIST supplies no specific response rule for this situation. A reader comparing server behaviors could mistake the sentence for a third recommended response.",
+      "evidence": "S5 §3.2.1 REC-API-9 says “All runtime communication must be encrypted, even when the API is ‘public data’ or otherwise unauthenticated.” REC-API-11-6 addresses token transmission. REC-API-23 on p. 29 gives a 403 example to prevent “resource enumeration”. The full text contains no redirect guidance or instruction to remain silent on plaintext requests.",
+      "resolution": "Replace with “NIST’s cloud API guidelines call for encrypting all traffic but leave the response to unencrypted requests unspecified.” Update the S5 citation anchor. NIST’s choice of server response remains unspecified.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-4",
+      "passage": "reader-handoff.txt: “Read this briefing and find what has changed since its evidence date:”",
+      "finding": "The supplied publication fields do not expose the exact evidence cutoff, and the URL identifies only the month. A reader’s agent could mistake the RFC publication date or the beginning of December for the baseline and report developments already covered by the frozen review.",
+      "evidence": "candidate.json asOf and evidence.json assignment.evidenceCutoff both specify “2026-12-24”. S1’s heading gives only “December 2026”. The evidence packet records publication on December 21, a distinct date.",
+      "resolution": "Replace the opening instruction with “Read this briefing and find what has changed since December 24, 2026.” Retain the URL and the remaining instructions. Later developments still require independent dated primary sources.",
+      "severity": "minor"
+    }
+  ]
+}

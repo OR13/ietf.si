@@ -1,0 +1,40 @@
+{
+  "role": "ietf-critic",
+  "disposition": "accept",
+  "summary": "All earlier findings are resolved or withdrawn. The revised briefing accurately explains credential exposure, the IETF’s recommendations and mandatory safeguards, and the unresolved relationship between the two federal guides. The terminology improvements address the previous accessibility concern. Both mechanical warnings are dismissed. The body is exactly 150 words.",
+  "checks": [
+    "Verified all five supplied SHA-256 hashes. Inspected the revised candidate, editor dispositions, checker report and reader prompt against the retained S1–S5 texts. The checker’s candidate and prose hashes match the revised briefing.",
+    "Headline and deck sentences 1–2 pass. S5 §1 describes how “two pieces of software communicate”. REC-API-11-2 identifies the common use of “an API key to identify calling software”. S1 §§1 and 2.4.1 support the possibility of transmitting a reusable key in the initial request.",
+    "Deck sentences 3–5 pass. S1 §1 says an observer can “acquire this credential and use it”, a redirect “does not mitigate exposure of the credential”, and users may “not necessarily notice the misconfiguration”. The revised sequence correctly places exposure before the server’s response.",
+    "Judgment sentence 1 passes. S1 §2.4 says servers “SHOULD return status code 403” when insecure requests include “any kind of credential”. The wording accurately identifies an access key as one example and preserves the recommendation’s conditional force.",
+    "Judgment sentences 2–3 pass. S4 attributes its implementation guidance to the White House Office of Management and Budget. Its checklist requires agencies to “Automatically redirect HTTP requests to HTTPS, or disable HTTP entirely.” Its FAQ includes federally operated HTTP-based APIs and expressly states that 400-level errors “will not satisfy this requirement”. The antecedent of “that test” is clear.",
+    "Judgment sentence 4 resolves ietf-1. S3 Technical Considerations suggests an error “such as 403 Forbidden”. Neither S3 nor S4 explains whether the API-specific advice establishes an exception. The briefing correctly identifies the outstanding question without implying federal adoption of the RFC.",
+    "Body sentences 1–2 pass. S2 pp. 1, 4 and 5 require HTTPS-only service and HSTS to “instruct compliant browsers to assume HTTPS going forward”. Footnote 15 describes redirect-only HTTP connections as “acceptable and encouraged”. The briefing distinguishes the memorandum from its implementation guidance.",
+    "Body sentence 3 passes. S4’s port 80 FAQ requires “a response code in the 300's” capable of redirecting clients to HTTPS. Its network-services FAQ identifies ports other than 80 or 443 as non-standard. The surrounding text establishes that agencies can disable HTTP.",
+    "Body sentence 4 passes. S2 p. 3 footnote 9 identifies the migration guide. S3 Technical Considerations says API clients “may not be configured to follow redirects”. The revised “may not follow them” accurately conveys that possibility and accommodates browser-specific exceptions.",
+    "Body sentences 5–6 resolve ietf-3. S5 §3.2.1 REC-API-9 says “All runtime communication must be encrypted”. REC-API-11-6 addresses token protection in transit. The full-text search found no prescribed response to plaintext HTTP requests. REC-API-23 addresses a separate reason for using 403.",
+    "Body sentence 7 passes. S1 §2.2 permits servers to refuse unencrypted connections. Section 2.4 recognizes that complete blocking may be infeasible. S4’s checklist permits agencies to “disable HTTP entirely” while retaining separate HTTPS and HSTS obligations.",
+    "Body sentence 8 passes. S1 §2.2 identifies active attackers who can “impersonate the HTTP API server and accept the client's insecure connection attempt”. S4’s HSTS FAQ corroborates the risk. The wording preserves the prerequisite of an unencrypted connection attempt.",
+    "Body sentence 9 passes. S1 §2.4.1 says servers “SHOULD revoke such credentials immediately”. The condition that credentials reach the server preserves the exception for requests containing only derived signatures or authentication codes. The recommendation leaves room for the alternatives discussed in §4.",
+    "Body sentence 10 resolves ietf-2. S1 §2.4 requires the “same client response” regardless of credential validity on the insecure connection. The revised scope permits different behavior during subsequent secure use, as §§2.4 and 2.4.1 expressly allow.",
+    "Body sentence 11 passes. S1 §4 describes attackers guessing credentials in hopes of “discovering and revoking a valid one”. Servers implementing revocation “MUST also guard against such attacks”. The mandatory safeguard is attached to the correct implementer.",
+    "IETF status and authority pass. S1 identifies RFC 10095 as BCP 249, December 2026. Status of This Memo records IETF consensus and IESG publication approval. The Abstract says it “does not specify a protocol”. The briefing makes no unsupported claim about deployment, institutional adoption or federal compliance authority.",
+    "All four judgment and eleven body citation anchors match their sentences exactly. Every cited source index supports the associated wording. All five source titles and URLs match the evidence packet. The revised S4 locator supports the port explanation, and S5 §3.2.2 REC-API-23 supports the explanation of concealing whether a resource exists.",
+    "The three manual tags are permitted and supported. The visible evidence date matches the packet cutoff. The unchanged reader prompt points to the correct article and requests dated primary sources for subsequent developments. The published date resolves ietf-4.",
+    "First-time reader assessment passes. The deck explains an API and the key’s identifying function before relying on them. The judgment introduces credentials, 403 refusal, IETF and OMB in context. The body identifies NIST and explains port 80. The two guides, redirect test, revocation and residual impersonation risk have clear referents. Bibliographic identifiers and repository references are intelligible as source locators. The previous terminology finding is resolved.",
+    "The body contains exactly 150 whitespace-delimited words. No new material error, unsupported inference, unclear passage requiring revision or recurring prose tic was found."
+  ],
+  "findings": [],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "reason": "“The federal API migration guide suggests a 403” accurately attributes a documented recommendation to its source. S3 explicitly gives 403 as an example. Personal attribution would require evidence beyond the supplied text."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "reason": "“Neither guide explains” accurately reports an omission verified in both documents. The wording identifies the limits of the evidence without attributing intent or an undocumented institutional decision."
+    }
+  ]
+}

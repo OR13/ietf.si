@@ -1,0 +1,20 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-24T14:21:02Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "da22f98420b3610f1d45edfe5a050507ff0f8f5041ff94afe3d3db557328f854",
+    "proseSha256": "0ebe165bcd87324bc35792a4ffb3e0eeae2579c95503404f54f1db27a55691b7",
+    "prose": "# Why a redirect can come too late to protect an API key\n\nAn API lets software request a service, often using a secret access key. A server can redirect the software by telling it to try again over encrypted HTTPS instead of unencrypted HTTP.\n\nA successful redirect can hide from users that an eavesdropper could already have copied and reused their key. Federal agencies can disable HTTP under both federal compliance guidance and the Internet Engineering Task Force’s December 2026 Best Current Practice. If they keep HTTP open, federal guidance leaves unclear whether refusing requests as the IETF recommends satisfies its redirect requirement.\n\nThe Office of Management and Budget’s memo requires publicly accessible federal web services to operate exclusively over HTTPS and instruct browsers to keep using it. It encourages redirects but leaves them optional. The API migration guide it cites discourages redirects because they can break software and suggests a 403 error, meaning refusal. Yet the same site’s Compliance Guide requires redirects if HTTP stays enabled and says a 403 won’t qualify. NIST’s cloud API guidelines call for encrypting all traffic but prescribe no reply to unencrypted requests.\n\nWhen an HTTP request carries a credential such as an access key, the IETF recommends a 403 and immediate revocation of that credential. Servers must respond identically to valid and invalid keys. Those revoking keys must guard against attackers guessing keys to lock users out. Even with HTTP disabled, an impostor can accept the initial connection.\n"
+  },
+  "exitCode": 0,
+  "findings": [],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

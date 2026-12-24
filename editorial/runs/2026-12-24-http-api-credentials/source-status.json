@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-12-24",
+  "fetches": [
+    {
+      "file": "rfc10095.html",
+      "bytes": 60066,
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10095.html",
+      "sha256": "e044043dce8b6c3eb69ce8fc8c60b8fe1df360fb76b8941cea94f52247df0d46"
+    },
+    {
+      "file": "rfc10095.txt",
+      "bytes": 14654,
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10095.txt",
+      "sha256": "b1c75f0cd129bd1c89733bfe537e2bd2b3064f91c745aba47c01eecbd2203e03"
+    },
+    {
+      "file": "rfc10095.json",
+      "bytes": 1029,
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10095.json",
+      "sha256": "7e70fbacb2ba4bc9cb707afbcd15abc16d74f5a71fd0c236313d38b35dbc62b0"
+    },
+    {
+      "file": "dt-rfc10095.json",
+      "bytes": 1082,
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc10095/?format=json",
+      "sha256": "7f7fd965c4ed9ff4965da7ba811510ac36d3fdd5f42765dfa3641b7065ab45fe"
+    },
+    {
+      "file": "httpapi-privacy-events.json",
+      "bytes": 108372,
+      "retrievedAt": "2026-12-24T14:17:56Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-httpapi-privacy&limit=200&format=json",
+      "sha256": "840db7235aa625e55a04ad9f7daadb6ba738e508a854b1281da042921973cf80"
+    },
+    {
+      "file": "m-15-13.pdf",
+      "bytes": 264619,
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2015/m-15-13.pdf",
+      "sha256": "99bf05ade627ab102c3f54bb7ba034d2dca15e6774093122a05a0a164ea9293f"
+    },
+    {
+      "file": "gsa-apis.md",
+      "bytes": 9068,
+      "retrievedAt": "2026-12-24T14:16:27Z",
+      "url": "https://raw.githubusercontent.com/GSA/https/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/apis.md",
+      "sha256": "aa344c6337e3a629b362040ca7e0d29578e931787f2dbc3474cb9f41749ebe82"
+    },
+    {
+      "file": "gsa-guide.md",
+      "bytes": 15559,
+      "retrievedAt": "2026-12-24T14:16:27Z",
+      "url": "https://raw.githubusercontent.com/GSA/https/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/guide.md",
+      "sha256": "33135986e85bed5d46739d59d1ea51440c7b58392b47a2a85c214bdf2fdcf3e3"
+    },
+    {
+      "file": "sp800-228-upd1.pdf",
+      "bytes": 1636733,
+      "retrievedAt": "2026-12-24T14:17:04Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228-upd1.pdf",
+      "sha256": "07e5fa58363891d21eb37af8aa2330f35710570fe946ceafe250273f6bb89943"
+    },
+    {
+      "file": "sp800-228-page.html",
+      "bytes": 44869,
+      "retrievedAt": "2026-12-24T14:15:55Z",
+      "url": "https://csrc.nist.gov/pubs/sp/800/228/upd1/final",
+      "sha256": "894f7507ab301b9e76e5e93cfc149ca0eb30e69629c0e77f5a0c4e4b2b432a91"
+    },
+    {
+      "file": "bod-18-01.html",
+      "bytes": 109211,
+      "retrievedAt": "2026-12-24T14:15:19Z",
+      "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+      "sha256": "2795c08d1a4fae8c4aaa813179772059633e0fafa3489a109b65dd3e2e4f82ed"
+    }
+  ],
+  "ietfStatus": {
+    "rfc10095": {
+      "stream": "ietf",
+      "status": "Best Current Practice (BCP 249), December 2026; published 2026-12-21",
+      "group": "httpapi",
+      "area": "ietf-area:wit",
+      "formerDraft": "draft-ietf-httpapi-privacy-06, IESG approved 2026-06-05",
+      "checkedAt": "2026-12-24"
+    }
+  },
+  "policyStatus": {
+    "M-15-13": "OMB memorandum dated 2015-06-08, served by whitehouse.gov 2026-12-24. No rescission found in the records opened. CISA's BOD 18-01 page, which carries the same HTTPS-only requirement and points to M-15-13, is still served and not marked revoked (retained, not cited). OMB publishes no status statement in the records opened.",
+    "GSA/https guidance": "Repository not archived; head commit 8271c90458204ca79220ea266fa88d6ed2c8515c. apis.md last changed 2017-10-23; guide.md last changed 2018-08-31.",
+    "NIST SP 800-228-upd1": "Final, includes updates as of 2026-03-13. The June 2025 original is marked withdrawn and superseded; it was fetched first and not used."
+  },
+  "failures": [
+    {
+      "url": "https://https.cio.gov/",
+      "note": "Did not resolve on 2026-12-24: 1.1.1.1, 8.8.8.8 and 9.9.9.9 returned a CNAME to external-domains-production.cloud.gov with status NXDOMAIN. Source repository used instead. Cause and duration unknown."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "Two collector sources were reported unconfirmed on 2026-12-24; not used."
+    }
+  ]
+}

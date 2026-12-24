@@ -1,0 +1,166 @@
+{
+  "assignment": {
+    "question": "When software sends an API request over unencrypted HTTP, what do the IETF's December 2026 Best Current Practice on API credentials and the existing federal HTTPS-only records (OMB, the implementation guidance OMB points to, and NIST) each say the server should do, and what do the records together establish for agencies that run APIs and for people whose software holds API credentials?",
+    "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+    "evidenceCutoff": "2026-12-24",
+    "window": "Current window 2026-12-10 to 2026-12-24; an older source is included only where it is operative and needed."
+  },
+  "evidenceLimits": [
+    "S1 is a Best Current Practice RFC. Its server advice on 403 and revocation is SHOULD, not MUST. No record shows OMB, GSA, CISA or NIST adopting, citing or responding to it. S2 through S5 predate it.",
+    "S1 does not mention U.S. policy, AI or AI agents; neither do S2, S3 or S4. S5 discusses generative AI APIs and AI agents (REC-API-22: payload scanning, output generated on demand by agents), but not in connection with unencrypted requests or redirects. Applying S1 to AI software is an inference from the fact that such software can hold API credentials.",
+    "S2 footnote 15 calls redirects 'acceptable and encouraged'; it does not require them, and S2 itself says API clients may not successfully follow redirects.",
+    "S3 and S4 come from the same guidance site and differ on 403 versus redirect: S3 advises APIs to return an error such as 403 and not redirect; S4 says 400-level codes on port 80 will not satisfy the requirement for HTTP redirects, while also allowing HTTP to be disabled entirely. The records do not state how the two pages are to be reconciled, or whether S4's sentence is meant to reach APIs that follow S3.",
+    "S3 and S4 are implementation guidance, not the memorandum. They were read from the public source repository because the published site did not resolve on 2026-12-24. The cause and duration of that failure are not known.",
+    "S2's operative status was checked by availability and corroboration only; OMB publishes no status statement in the records opened.",
+    "The packet contains no scan or count of federal APIs that redirect authenticated requests, and no evidence that any federal credential was exposed. Do not state or imply either.",
+    "HTTPS-only connection blocking does not protect against an active attacker who impersonates the server (S1 section 2.2)."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RFC 10095, Protecting Credentials with HTTP APIs",
+      "issuer": "IETF Building Blocks for HTTP APIs (httpapi) Working Group, Web and Internet Transport Area; authors R. Salz, M. Bishop (Akamai Technologies), M. Kleidl (Transloadit)",
+      "version": "RFC 10095, BCP 249, Best Current Practice, December 2026",
+      "url": "https://www.rfc-editor.org/rfc/rfc10095.html",
+      "publication": "2026-12-21",
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "status": "Published on 2026-12-21 (Datatracker 'published_rfc' event) in the IETF stream, category Best Current Practice. Formerly draft-ietf-httpapi-privacy; IESG approved 2026-06-05. RFC Editor metadata lists no updates, obsoletions or errata. Checked 2026-12-24.",
+      "locator": "Sections 1, 2.1, 2.2, 2.4, 2.4.1, 3.2, 3.3, 4",
+      "excerpts": [
+        "Abstract: 'Redirecting HTTP requests to HTTPS is a common pattern for human-facing web resources. When this is done for authenticated HTTP API traffic, client credentials are exposed to the network.' The document 'does not specify a protocol.'",
+        "Section 1: once a request carrying a Bearer token or other credential 'has been sent on the network, any passive attacker who can see the traffic can acquire this credential and use it. If the server performs a redirect in this situation, it does not mitigate exposure of the credential. Further, because the request will ultimately succeed if the client follows the redirect,' a developer or user 'will not necessarily notice the misconfiguration.'",
+        "Section 1: 'These recommendations are not directed at resources where no authentication is used.' It cites a check in May 2024 that 'found over two dozen websites that were vulnerable to the issue described in this document.'",
+        "Section 2.1: HTTP API servers with authenticated endpoints SHOULD employ both HSTS and HTTPS DNS records. 'Neither mechanism is foolproof.' HSTS 'requires a successful prior connection to the server and relies on the client to implement persistent storage of the HSTS directive.'",
+        "Section 2.2: HTTP API servers MAY refuse unencrypted connections, e.g. on port 80. 'However, this mitigation is limited against active network attackers, who can impersonate the HTTP API server and accept the client's insecure connection attempt.'",
+        "Section 2.4: some deployments may not be able to block unencrypted connections, for example because the hostname is shared with unauthenticated endpoints. 'HTTP API servers SHOULD return status code 403 to all requests received over an insecure channel if they include any kind of credential, regardless of their validity.' The client response MUST be the same whether the credential is valid or invalid.",
+        "Section 2.4.1: 'the presented credential is potentially compromised. HTTP API servers SHOULD revoke such credentials immediately.' Where a request carries only a signature or MAC derived from a credential, the server MAY choose not to revoke.",
+        "Section 3.2: 'Clients MUST NOT send any header field that contains a secret token over an insecure channel.' Section 3.3: absent an explicit indication from the user or caller, clients of HTTP APIs MUST use HTTPS exclusively.",
+        "Section 4: revocation 'creates the potential for a denial-of-service attack' by guessing credentials; servers implementing it MUST guard against that. Servers 'may wish to consider alternatives such as a notification or grace period before revocation.'"
+      ],
+      "representation": "html",
+      "sha256": "e044043dce8b6c3eb69ce8fc8c60b8fe1df360fb76b8941cea94f52247df0d46",
+      "bytesPath": ".state/candidates/2026-12-24-api-credentials/sources/rfc10095.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "b1c75f0cd129bd1c89733bfe537e2bd2b3064f91c745aba47c01eecbd2203e03",
+          "path": ".state/candidates/2026-12-24-api-credentials/sources/rfc10095.txt"
+        },
+        {
+          "representation": "RFC Editor metadata JSON",
+          "sha256": "7e70fbacb2ba4bc9cb707afbcd15abc16d74f5a71fd0c236313d38b35dbc62b0",
+          "path": ".state/candidates/2026-12-24-api-credentials/sources/rfc10095.json"
+        },
+        {
+          "representation": "Datatracker API document JSON",
+          "sha256": "7f7fd965c4ed9ff4965da7ba811510ac36d3fdd5f42765dfa3641b7065ab45fe",
+          "path": ".state/candidates/2026-12-24-api-credentials/sources/dt-rfc10095.json"
+        },
+        {
+          "representation": "Datatracker API events JSON for draft-ietf-httpapi-privacy",
+          "sha256": "840db7235aa625e55a04ad9f7daadb6ba738e508a854b1281da042921973cf80",
+          "path": ".state/candidates/2026-12-24-api-credentials/sources/httpapi-privacy-events.json"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "M-15-13, Policy to Require Secure Connections across Federal Websites and Web Services",
+      "issuer": "Office of Management and Budget (signed by the Federal Chief Information Officer)",
+      "version": "OMB Memorandum M-15-13, June 8, 2015",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2015/m-15-13.pdf",
+      "publication": "2015-06-08",
+      "retrievedAt": "2026-12-24T14:15:18Z",
+      "status": "Served by whitehouse.gov on 2026-12-24. No rescission found in the records opened. CISA's page for Binding Operational Directive 18-01, which requires the same HTTPS-only, HSTS outcome and points to M-15-13, is still served and is not marked revoked, while the same page marks two other directives 'Revoked'. This is corroboration, not an OMB statement of current status. Checked 2026-12-24.",
+      "locator": "First paragraph; footnote 1; 'APIs and Services'; 'Strict Transport Security'; 'Guidelines'; footnote 15",
+      "excerpts": [
+        "First paragraph: the memorandum 'requires that all publicly accessible Federal websites and web services only provide service through a secure connection.' It is addressed to heads of executive departments and agencies.",
+        "Footnote 1: covered services are available over HTTP or HTTPS over the public internet, maintained in whole or part by the Federal Government and operated by an agency, contractor or other organization on its behalf. 'This definition includes all web interactions, whether a visitor is logged-in or anonymous.'",
+        "APIs and Services: 'Web services that serve primarily non-browser clients, such as web APIs, may require a more gradual and hands-on migration strategy, as not all clients can be expected to be configured for HTTPS connections or to successfully follow redirects.'",
+        "Strict Transport Security: sites and services available over HTTPS 'must enable HTTP Strict Transport Security (HSTS)'. This 'reduces the number of insecure redirects'.",
+        "Guidelines: agencies 'must make all existing websites and services accessible through a secure connection (HTTPS-only, with HSTS) by December 31, 2016.' HTTPS on intranets 'is encouraged ... but not explicitly required.'",
+        "Footnote 15: 'Allowing HTTP connections for the sole purpose of redirecting clients to HTTPS connections is acceptable and encouraged.'",
+        "Planning for Change: 'Agencies should monitor https.cio.gov and other public resources to keep apprised of current best practices.'"
+      ],
+      "representation": "pdf",
+      "sha256": "99bf05ade627ab102c3f54bb7ba034d2dca15e6774093122a05a0a164ea9293f",
+      "bytesPath": ".state/candidates/2026-12-24-api-credentials/sources/m-15-13.pdf",
+      "additionalBytes": [
+        {
+          "representation": "CISA BOD 18-01 page HTML (status corroboration only)",
+          "sha256": "2795c08d1a4fae8c4aaa813179772059633e0fafa3489a109b65dd3e2e4f82ed",
+          "path": ".state/candidates/2026-12-24-api-credentials/sources/bod-18-01.html"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Migrating APIs to HTTPS (HTTPS-Only Standard implementation guidance)",
+      "issuer": "General Services Administration GitHub organization; source of the https.cio.gov site that M-15-13 names for technical assistance",
+      "version": "pages/apis.md in GSA/https at commit 8271c90458 (repository head 2026-12-24); page last changed 2017-10-23",
+      "url": "https://github.com/GSA/https/blob/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/apis.md",
+      "publication": "2017-10-23",
+      "retrievedAt": "2026-12-24T14:16:27Z",
+      "status": "Repository is not archived. The published site https.cio.gov did not resolve in DNS on 2026-12-24 from three public resolvers (its alias target returned NXDOMAIN), so the repository source was read instead. The repository README says pages other than the homepage are 'resources for agencies implementing the HTTPS policy' and open to contribution; the homepage is the policy. Checked 2026-12-24.",
+      "locator": "Introduction; Add HTTPS Support; Technical Considerations",
+      "excerpts": [
+        "Introduction: 'All new APIs should use and require HTTPS. Rather than issue a redirect when visited over HTTP (redirects within APIs are problematic, as outlined below), the API should likely return an error message (such as the HTTP status code 403 Forbidden).'",
+        "Technical Considerations: 'Do not redirect HTTP to HTTPS. Redirects may break API clients as, unlike browsers, they may not be configured to follow redirects. Even if they followed the redirect, many API clients will change a POST request into a GET request, breaking RESTful APIs.'",
+        "Technical Considerations: 'If your API is actually a public dataset that is downloaded usually through a web browser, a redirect would likely be appropriate.'",
+        "The page's stated reason against redirects is client breakage. It does not discuss exposure of the credential in the first request, and does not mention revoking a key or token sent over HTTP. It mentions API keys as a way to identify integrators and measure HTTP use.",
+        "The page cites NIH's migration plan for NCBI APIs, described there as '301 redirects for GET/HEAD, 403 responses for other methods', and says api.data.gov 'restricted HTTP usage of most APIs right away for new API keys'."
+      ],
+      "representation": "markdown source",
+      "sha256": "aa344c6337e3a629b362040ca7e0d29578e931787f2dbc3474cb9f41749ebe82",
+      "bytesPath": ".state/candidates/2026-12-24-api-credentials/sources/gsa-apis.md",
+      "additionalBytes": []
+    },
+    {
+      "id": "S4",
+      "title": "Compliance Guide (HTTPS-Only Standard implementation guidance)",
+      "issuer": "General Services Administration GitHub organization; source of the https.cio.gov site that M-15-13 names for technical assistance",
+      "version": "pages/guide.md in GSA/https at commit 8271c90458 (repository head 2026-12-24); page last changed 2018-08-31",
+      "url": "https://github.com/GSA/https/blob/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/guide.md",
+      "publication": "2018-08-31",
+      "retrievedAt": "2026-12-24T14:16:27Z",
+      "status": "Same repository and DNS condition as S3. Checked 2026-12-24.",
+      "locator": "Compliance and best practice checklist; Options for HSTS compliance; Compliance FAQ ('What protocols are covered', 'Do I need to shut off port 80?')",
+      "excerpts": [
+        "Checklist: each public website or web service an agency operates must 'Automatically redirect HTTP requests to HTTPS, or disable HTTP entirely.'",
+        "FAQ, protocols: M-15-13 covers 'all federal websites, as well as federally operated HTTP-based APIs.'",
+        "FAQ, port 80: 'Agencies may employ port 80 for the sole purpose of redirecting clients to a secure connection. HTTP redirects must use a response code in the 300's ... The use of error codes in the 400's or 500's will not satisfy this requirement.'",
+        "HSTS options: 'web services used by non-browser clients (e.g. APIs) must still individually enforce HTTPS, as HSTS is not supported by non-browser clients.'"
+      ],
+      "representation": "markdown source",
+      "sha256": "33135986e85bed5d46739d59d1ea51440c7b58392b47a2a85c214bdf2fdcf3e3",
+      "bytesPath": ".state/candidates/2026-12-24-api-credentials/sources/gsa-guide.md",
+      "additionalBytes": []
+    },
+    {
+      "id": "S5",
+      "title": "NIST SP 800-228-upd1, Guidelines for API Protection for Cloud-Native Systems",
+      "issuer": "National Institute of Standards and Technology",
+      "version": "SP 800-228-upd1, June 2025, includes updates as of March 13, 2026",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228-upd1.pdf",
+      "publication": "2026-03-13",
+      "retrievedAt": "2026-12-24T14:17:04Z",
+      "status": "Final. Supersedes the June 2025 original, which NIST marks withdrawn on 2026-03-13. Guidelines, not a binding directive in themselves. Checked 2026-12-24.",
+      "locator": "Section 3.2.1, REC-API-9 and REC-API-11-6",
+      "excerpts": [
+        "REC-API-9: 'All runtime communication must be encrypted, even when the API is \"public data\" or otherwise unauthenticated.'",
+        "REC-API-11-6: 'Secure the storage and transmission of tokens using robust encryption algorithms (e.g., AES-256) during transit (e.g., TLS 1.2+).'",
+        "A text search of the publication finds no occurrence of 'redirect'. It does not say how a server should answer a request that arrives over unencrypted HTTP."
+      ],
+      "representation": "pdf",
+      "sha256": "07e5fa58363891d21eb37af8aa2330f35710570fe946ceafe250273f6bb89943",
+      "bytesPath": ".state/candidates/2026-12-24-api-credentials/sources/sp800-228-upd1.pdf",
+      "additionalBytes": [
+        {
+          "representation": "CSRC publication page HTML",
+          "sha256": "894f7507ab301b9e76e5e93cfc149ca0eb30e69629c0e77f5a0c4e4b2b432a91",
+          "path": ".state/candidates/2026-12-24-api-credentials/sources/sp800-228-page.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "role": "copy-critic",
+  "disposition": "quarantine",
+  "summary": "The published evidence date resolves my earlier reader-prompt objection. The revised candidate, final checker report and editor dispositions are absent from the assigned directory. I cannot verify the substantive revision or clear it for publication.",
+  "checks": [
+    "Verified the supplied SHA-256 hashes for reader-handoff.txt, claims.json and evidence.json.",
+    "Repeatedly inspected the assigned directory. The available candidate.json and slopcheck-reviewed.json match the original review hashes. The three revision files remain missing.",
+    "Rechecked the relevant passages in S1–S5 concerning credential exposure, refusal, revocation, federal redirect guidance and NIST encryption recommendations.",
+    "Prior finding copy-7 is resolved. The published label “Evidence as of Dec 24, 2026” supplies the cutoff requested by the fixed prompt. The prompt requests developments, participant roles and linked dated primary sources. Its URL matches the original article path.",
+    "Prior findings copy-1 through copy-6 remain unverified pending access to the revised text.",
+    "The final sentence-by-sentence review, first-use terminology assessment, citation verification and 150-word body check could not be completed.",
+    "The empty slopcheck array reflects unavailable final checker findings. It does not establish that the final report contains zero findings."
+  ],
+  "findings": [
+    {
+      "id": "copy-recheck-1",
+      "passage": "final-candidate.json, slopcheck-final.json and editor-dispositions.json",
+      "finding": "The exact revision and its accompanying review records are unavailable. Accepting the briefing would require assuming that substantive edits resolved the previous findings without introducing new errors.",
+      "evidence": "Repeated directory inspections and direct file checks returned “No such file or directory” for all three files. The available candidate has the original SHA-256 beginning da22f984, whereas the requested revision begins f4210798.",
+      "resolution": "Make final-candidate.json, slopcheck-final.json and editor-dispositions.json available in the assigned directory and repeat the focused recheck. No replacement copy is proposed without the revised text.",
+      "severity": "blocker"
+    }
+  ],
+  "slopcheck": []
+}

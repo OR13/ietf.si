@@ -1,0 +1,254 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "agent": "codex-gpt-6.3-astra-editor-01a2a870-08d0-7b72-b3a7-9752aad40706",
+  "modelId": "gpt-6.3-astra",
+  "disposition": "accept",
+  "summary": "Approved for publication without further changes. The assembled candidate matches my previous revision exactly. All three critics accepted the same candidate and reader prompt. The briefing accurately explains the exposure risk, distinguishes the federal redirect requirement from the unresolved API exception and preserves the limits of the evidence.",
+  "firstRound": {
+    "disposition": "revise",
+    "summary": "The revised briefing explains how a key can be exposed before a redirect and distinguishes the Compliance Guide’s explicit rejection of a 403 from the unresolved question of an API exception. It also clarifies the scope of the IETF requirements and NIST guidance. The central finding changed, so all three critics must recheck the exact final copy and unchanged reader prompt before acceptance.",
+    "inputCheck": "All three reports record identical SHA-256 hashes for candidate.json, evidence.json, claims.json, reader-handoff.txt and slopcheck-reviewed.json. I recomputed all five hashes from the local files and confirmed that each matches every report. The reports identify three distinct critic agents.",
+    "readerTest": "Readers can explain why users whose software sends a secret key over HTTP may remain unaware that someone could reuse it. The deck connects “its first request” to “an eavesdropper can copy the key and reuse it” and “users may miss the mistake.” RFC 10095 §1 establishes that sequence. Readers can also explain why federal API operators face conflicting advice when they accept HTTP. The judgment says “a 403 fails the redirect test in OMB’s Compliance Guide” and identifies the unresolved exception. The Compliance Guide’s port 80 FAQ and the migration guide’s Technical Considerations establish the conflict. RFC 10095 §2.2 and the Compliance Guide’s checklist support disabling HTTP where feasible, while the RFC’s §4 explains why revocation can put legitimate users at risk of losing access.",
+    "handoffCheck": "Pass. The unchanged prompt uses https://ietf.si/2026-12/http-api-credentials-and-federal-https/, matching the candidate’s month and slug. It asks for developments since the briefing’s evidence date and requires a linked, dated primary source for each update. The page displays “Evidence as of Dec 24, 2026” beside the references. That supplies the cutoff the critics believed was missing. The build generates fixed wording for every briefing. An article-specific question is unnecessary for this handoff. All three critics should recheck the unchanged prompt alongside the revised copy.",
+    "revisionType": "substantive",
+    "requiredRecheckRoles": [
+      "ietf-critic",
+      "policy-critic",
+      "copy-critic"
+    ],
+    "rawResultSha256": "516805391fb606267538ef94a3a5d45b7192dc6ec40aa1fc825417ce09780d44"
+  },
+  "secondRound": {
+    "disposition": "revise",
+    "summary": "The assembled candidate exactly matches my previous revision. The policy and IETF critics accepted it, but the copy critic identified a genuine gap in the explanation of API keys. The corrected copy restores that explanation, introduces the institutions at first use and clarifies the technical terminology without changing the central finding. All three critics must recheck the corrected copy and unchanged handoff.",
+    "rechecksReviewed": [
+      {
+        "role": "ietf-critic",
+        "disposition": "accept",
+        "note": "The technical assessment and reader handoff passed. I incorporated the optional terminology improvements in ietf-recheck-1."
+      },
+      {
+        "role": "policy-critic",
+        "disposition": "accept",
+        "note": "The policy assessment and reader handoff passed. I incorporated both first-use improvements in policy-recheck-2 and policy-recheck-3."
+      },
+      {
+        "role": "copy-critic",
+        "disposition": "revise",
+        "note": "The seven original findings were resolved. The recheck identified four new accessibility and precision issues. The missing explanation of what an access key identifies warrants revision before publication."
+      }
+    ],
+    "residuals": [
+      {
+        "issue": "ietf-recheck-1",
+        "action": "modified",
+        "resultingWords": "Deck — “An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software.” Judgment — “In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs.” Paragraph 1 — “In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.” “Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80.” “The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.”",
+        "reason": "S5 §1 and REC-API-11-2 support the functional explanation and the key’s identifying role. S4 identifies OMB and distinguishes standard ports from other ports. S5 identifies NIST by its full name. The combined edit also explains the key’s purpose, which the shorter proposed deck left implicit."
+      },
+      {
+        "issue": "policy-recheck-2",
+        "action": "modified",
+        "resultingWords": "Deck — “An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software.”",
+        "reason": "S5 §1 establishes communication between programs, and REC-API-11-2 identifies the use of an API key to identify calling software. Including both facts gives readers a reason the key travels with the request."
+      },
+      {
+        "issue": "policy-recheck-3",
+        "action": "accepted",
+        "resultingWords": "Judgment — “In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs.” Paragraph 1 — “In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.” “The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.”",
+        "reason": "S4 expressly attributes its implementation guidance to OMB. S2 identifies the issuing office and the requirements of the memorandum. S5 identifies NIST and specifies the scope of the encryption recommendation. The expansions make those distinct responsibilities intelligible at first use."
+      },
+      {
+        "issue": "copy-recheck-1",
+        "action": "accepted",
+        "resultingWords": "Deck — “An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software.” Judgment — “When an API receives an access key or other credential over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal.”",
+        "reason": "The disputed point is whether the exposure sequence alone explains the key’s function. It does not. S5 §1 and REC-API-11-2 establish what an API does and what the key identifies. S1 §§2.4 and 2.4.1 establish that an access key is one kind of credential. The revision supplies those connections under items 107 and 108 without narrowing the RFC’s recommendation to keys alone."
+      },
+      {
+        "issue": "copy-recheck-2",
+        "action": "accepted",
+        "resultingWords": "Judgment — “In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs. A 403 fails that test.” Paragraph 1 — “In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.” “The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.”",
+        "reason": "S4’s opening and port 80 FAQ support the attribution and explicit failure of a 403. S2 supports the shortened memorandum sentence. S5 supports the institutional expansion and the limited encryption recommendation. Items 82, 83 and 107 favor introducing the institutions before relying on their abbreviated names. A fourth judgment sentence keeps the compliance consequence clear without overloading the first mention of OMB."
+      },
+      {
+        "issue": "copy-recheck-3",
+        "action": "accepted",
+        "resultingWords": "Paragraph 1 — “Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80. The migration guide OMB cites discourages redirects because some software may not follow them.”",
+        "reason": "S4’s port 80 and non-standard-port answers establish the port’s role. S3 explains that software may lack the configuration needed to follow redirects. Replacing “can’t” with “may not” preserves that possibility without asserting an inherent inability. The revision meets items 89, 107 and 112."
+      },
+      {
+        "issue": "copy-recheck-4",
+        "action": "accepted",
+        "resultingWords": "S5 referenceDetails — “Section 3.2.2, REC-API-23, page 29, discusses using 403 to conceal whether a requested resource exists.”",
+        "reason": "S5 REC-API-23 gives the example of using 403 to avoid distinguishing missing resources from resources the caller lacks permission to access. The revision explains the purpose in ordinary language and preserves the distinction from the unencrypted-request question."
+      }
+    ],
+    "slopcheckFinal": [
+      {
+        "id": "SC-1",
+        "action": "kept",
+        "reason": "“The federal API migration guide suggests a 403” attributes a recommendation to the precise document that contains it. S3’s Introduction and Technical Considerations give 403 as an example. Under item 21, replacing the document with an individual or attributing the recommendation directly to OMB would introduce unsupported authorship or authority."
+      },
+      {
+        "id": "SC-2",
+        "action": "kept",
+        "reason": "“Neither guide explains whether that advice creates an exception” limits the finding to the contents of S3 and S4. Both documents were inspected, and neither supplies that reconciliation. Naming federal officials as the subject would broaden the claim beyond the available evidence. This documentary attribution preserves the evidentiary boundary under items 21 and 89."
+      }
+    ],
+    "finalCheck": "I confirmed that final-candidate.json contains exactly the headline, deck, judgment, two paragraphs, five ordered sources and reference details, three tags and 13 citation mappings I previously returned. The coordinator correctly converted the source IDs to one-based indexes and used the body-field default. All three rechecks record the same five input hashes, which match the local files. Both checker reports reproduce their respective candidates’ prose and hashes. The original has no findings, and the round-one candidate has two. Reading the published fields alone, I found that my previous deck explained the sequence but omitted why software sends a key. The corrected opening lets readers explain who could reuse the key and why users might miss the exposure, as established by RFC 10095 §1 and NIST REC-API-11-2. Agency operators can distinguish the explicit redirect requirement from the unresolved exception and understand the option and limits of disabling HTTP. Under items 3 and 19, the disagreement between the guides is material and the prose contains no staged negation-first reveal. Under item 21, the documentary attributions preserve the scope of the evidence. Under item 94, the closing sentences supply the missing response rule and the risk of users losing access. The corrected body has 150 whitespace-separated words in two paragraphs. The four-sentence judgment separates OMB’s rule from the consequence of returning a 403. All 15 corrected citation anchors occur exactly once in their fields. The unchanged handoff uses the correct URL, the page supplies the December 24 evidence date, and the prompt requests linked, dated primary sources for subsequent developments. The decision hashes identify the reviewed round-one files. The corrected copy below requires a new freeze, checker report and all three critic rechecks before acceptance.",
+    "rawResultSha256": "88a29f3fa9394a8daf1207685cff8065ec6b5d105e6968213f584c82dc6d0c30",
+    "rechecks": {
+      "ietf-critic": "a77f7ff85a557b46548a5a8a77e762113cfb89cecc257840255ea9bc2c628399",
+      "policy-critic": "23c35b89c6523d3057db0e4f57901cc68b54d3bced47a2e5bd24e96c377eb93c",
+      "copy-critic": "2b16e537326e275e366e0e4eb28920cacd7ea534bab3b65909f2f219d360ccd0"
+    }
+  },
+  "reviewedInputs": {
+    "candidateSha256": "da22f98420b3610f1d45edfe5a050507ff0f8f5041ff94afe3d3db557328f854",
+    "evidenceSha256": "5e32e2f990fa2d92afd2d53e986fb56cdbc5dcafae385a1b9a6ad4eabb861efd",
+    "claimMapSha256": "a89d229ceeac728af959f9ca4c4a10954db65536b147e3b4d72d67341880db8f",
+    "handoffSha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802",
+    "slopcheckSha256": "af80a5c0a9e2d8147944304e2fef42950640bc747ac12bf998d1bea44f830bc5",
+    "reports": {
+      "ietf-critic": "177c865fb6b8d29efbbfdd532b8463350fa15da5fbad17e29c7bc5dc0bf12a8f",
+      "policy-critic": "78d12ddd336440e483ea2a6304d7d6585691d36db1fb78fa2c7b9317fbae82af",
+      "copy-critic": "14ff70bf41150584944cb6a8d0140b78f8b38f3d8151d42c3f3e999458ad1831"
+    }
+  },
+  "adjudications": [
+    {
+      "issueId": "ietf-1",
+      "action": "accepted",
+      "resultingWords": "Judgment — “When an API receives credentials over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal. If federal agencies keep HTTP enabled on public APIs, a 403 fails the redirect test in OMB’s Compliance Guide. The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.”",
+      "reason": "S1 §2.4 limits the 403 recommendation to insecure requests carrying credentials. S4 expressly includes federal HTTP-based APIs and excludes 400-level responses from its redirect requirement. S3 advises an error such as 403 without establishing an exemption. The revised judgment locates the uncertainty in the applicability of an exception."
+    },
+    {
+      "issueId": "ietf-2",
+      "action": "accepted",
+      "resultingWords": "Paragraph 2 — “For those unencrypted requests, servers must respond identically to valid and invalid credentials.”",
+      "reason": "S1 §2.4 makes identical client responses mandatory for credentials presented over insecure connections. Section 2.4.1 permits a later explanation of revocation over a secure channel. The explicit condition preserves that distinction."
+    },
+    {
+      "issueId": "ietf-3",
+      "action": "modified",
+      "resultingWords": "Paragraph 1 — “NIST’s guidelines for cloud-native systems call for encrypting all runtime API traffic but don’t specify how to answer unencrypted requests.”",
+      "reason": "S5 §3.2.1, REC-API-9, covers runtime communication. The publication gives no specific response instruction for plaintext requests. Its 403 example in REC-API-23 concerns resource enumeration. The revised wording removes the possible instruction to remain silent and narrows the encryption claim to the documented scope."
+    },
+    {
+      "issueId": "ietf-4",
+      "action": "rejected",
+      "resultingWords": "Reader prompt unchanged — “Read this briefing and find what has changed since its evidence date:”",
+      "reason": "The finding depended on an incomplete description of the published page. The build displays the exact December 24, 2026 evidence date beside the references. The prompt directs the reader’s agent to that page, and its wording is fixed."
+    },
+    {
+      "issueId": "policy-1",
+      "action": "accepted",
+      "resultingWords": "Judgment — “If federal agencies keep HTTP enabled on public APIs, a 403 fails the redirect test in OMB’s Compliance Guide. The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.”",
+      "reason": "S4 attributes its implementation guidance to OMB, includes federal HTTP-based APIs and explicitly rejects 400-level errors under its port 80 rule. S2 footnote 15 encourages redirect-only HTTP connections. S3 supplies separate migration advice. None establishes an API exemption or federal adoption of the RFC."
+    },
+    {
+      "issueId": "policy-2",
+      "action": "accepted",
+      "resultingWords": "Paragraph 1 — “NIST’s guidelines for cloud-native systems call for encrypting all runtime API traffic but don’t specify how to answer unencrypted requests.”",
+      "reason": "S5 REC-API-9 and REC-API-11-6 support encryption and token protection in transit. The publication does not prescribe a response to a request received over unencrypted HTTP. The wording makes that absence explicit."
+    },
+    {
+      "issueId": "policy-3",
+      "action": "rejected",
+      "resultingWords": "Reader prompt unchanged — “Read this briefing and find what has changed since its evidence date:”",
+      "reason": "The published evidence label supplies the exact cutoff from asOf. The month in the URL need not establish the date independently. The fixed prompt already requests dated primary sources for subsequent developments."
+    },
+    {
+      "issueId": "copy-1",
+      "action": "modified",
+      "resultingWords": "Judgment — “When an API receives credentials over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal. If federal agencies keep HTTP enabled on public APIs, a 403 fails the redirect test in OMB’s Compliance Guide. The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.”",
+      "reason": "Items 78, 88 and 108 support connecting the two recommendations and stating the uncertainty precisely. The proposed replacement left readers to infer that a 403 fails the Compliance Guide’s test. S4 answers that question explicitly. The final wording retains the credential condition in S1 §2.4 and the unresolved relationship between S3 and S4."
+    },
+    {
+      "issueId": "copy-2",
+      "action": "modified",
+      "resultingWords": "Deck — “Software can send a secret key in its first request to an API. If that request goes over unencrypted HTTP, an eavesdropper can copy the key and reuse it. The server can then redirect the software to encrypted HTTPS. If the retry succeeds, users may miss the mistake.”",
+      "reason": "S1 §1 establishes the initial transmission, possible interception and reuse, subsequent redirect and potentially unnoticed configuration error. Items 21, 80 and 108 favor naming the software, eavesdropper, server and users in that sequence. Moving the entire sequence into the deck gives readers the answer promised by the headline and leaves three judgment sentences for the policy finding."
+    },
+    {
+      "issueId": "copy-3",
+      "action": "accepted",
+      "resultingWords": "Paragraph 1 — “NIST’s guidelines for cloud-native systems call for encrypting all runtime API traffic but don’t specify how to answer unencrypted requests.”",
+      "reason": "Items 88 and 112 require preserving the scope and meaning of S5 REC-API-9. The revision attributes the recommendation to the relevant guidelines and removes the unsupported reading that servers should remain silent. REC-API-23 addresses a different reason for returning 403."
+    },
+    {
+      "issueId": "copy-4",
+      "action": "accepted",
+      "resultingWords": "Paragraph 2 — “For those unencrypted requests, servers must respond identically to valid and invalid credentials.”",
+      "reason": "Items 88 and 112 support retaining the mandatory force and limiting condition of S1 §2.4. The source covers credentials generally and permits different behavior on subsequent secure use. The revision preserves both boundaries."
+    },
+    {
+      "issueId": "copy-5",
+      "action": "accepted",
+      "resultingWords": "Paragraph 2 — “Even then, impostors can accept unencrypted connection attempts.”",
+      "reason": "The preceding sentence identifies disabling HTTP. S1 §2.2 and S4’s FAQ on HSTS after disabling HTTP both condition the residual risk on an insecure connection attempt. The qualification resolves the ambiguity identified under items 107 and 112."
+    },
+    {
+      "issueId": "copy-6",
+      "action": "accepted",
+      "resultingWords": "S5 referenceDetails — “Section 3.2.2, REC-API-23, page 29, discusses 403 responses to prevent resource enumeration.”",
+      "reason": "Item 114 applies to the original editorial process note. S5 page 29 gives a concrete 403 example for resource enumeration. The replacement directs readers to that passage and distinguishes its purpose from the response question in the briefing."
+    },
+    {
+      "issueId": "copy-7",
+      "action": "rejected",
+      "resultingWords": "Reader prompt unchanged — “Read this briefing and find what has changed since its evidence date:” and “Summarize the latest developments.”",
+      "reason": "The published page displays the December 24 evidence date, resolving the cutoff concern. The proposed question about an exception is relevant to S3 and S4, but the build supplies a fixed prompt for every article. The revised judgment already identifies that unresolved question, and the existing prompt requests subsequent developments with linked, dated primary sources."
+    }
+  ],
+  "rechecks": {
+    "ietf-critic": "57e3fa57aec75c806956dfd44a1ac516838c4f19793d2ff6febf5568ff8cc5cc",
+    "policy-critic": "f1d21dcbce7f307db8d6b5c2bec0637df202c8b57d3977f0e4ac5bf74e614a35",
+    "copy-critic": "0d3199750e1bc2a4c8993e63e1edbd9e8734af8518a4d3a7bdaa0473624779bd"
+  },
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "All previous findings are resolved or withdrawn. The technical recommendations, mandatory safeguards, optional connection blocking and remaining impersonation risk are accurately scoped. No residual findings."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "All previous policy and terminology findings are resolved. The copy distinguishes the memorandum, implementation guidance, NIST recommendations and IETF Best Current Practice. The limits on verification of current OMB status and the live guidance site remain unchanged. No residual findings."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "All seven original findings and four first-recheck findings are resolved. The deck explains the API and access key, the institutions are introduced at first use, and the technical terminology is intelligible. No residual findings."
+    }
+  ],
+  "residuals": [],
+  "slopcheck": [],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "“The federal API migration guide suggests a 403” accurately attributes the advice to the document containing it. S3’s Introduction and Technical Considerations expressly offer 403 as an example. Under item 21, the documentary attribution is justified because assigning the recommendation to a named individual or directly to OMB would exceed the established attribution."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "“Neither guide explains whether that advice creates an exception” accurately describes an omission verified in S3 and S4. Under items 21 and 89, retaining the documents as subjects confines the conclusion to the reviewed evidence and avoids implying that federal officials have never addressed the question elsewhere."
+    }
+  ],
+  "finalCheck": "Confirmed that final-candidate.json carries exactly the previously returned headline, deck, judgment, two body paragraphs, 15 citation mappings, five ordered sources with their reference details and three tags. All three rechecks record identical hashes for the candidate, evidence, claim map, handoff and final checker report. I recomputed all five hashes and verified both checker reports against their respective candidates and prose. The original report contains no findings. Both final warnings are adjudicated above. The body contains exactly 150 whitespace-separated words in two paragraphs. Each citation anchor occurs exactly once in its intended field. The fourth judgment sentence is warranted because it separates the unresolved exception from the explicit compliance consequence. Reading the published copy alone, a reader can explain why an eavesdropper can “copy the key and reuse it” before a successful retry leaves users unaware of their mistake, as RFC 10095 §1 establishes. Federal API operators can explain why “A 403 fails that test” under the Compliance Guide’s port 80 FAQ, why the migration guide nevertheless suggests that response, and when disabling HTTP offers an alternative. The closing warning identifies the risk of legitimate users losing access under RFC 10095 §4. Items 3 and 19 reveal no gratuitous contrast or staged reversal. The documentary subjects flagged under item 21 preserve precise attribution. Both paragraph endings supply substantive information under item 94. The copy implies neither federal adoption of the RFC nor an actual federal credential exposure. The unchanged prompt uses the correct briefing URL, the published evidence label supplies December 24, 2026, and the prompt requests linked, dated primary sources for subsequent developments. I accept the exact candidate and handoff identified below.",
+  "finalDecision": {
+    "candidateSha256": "5bea53aa58f3693649028782d41db33b006800e65bbde02c82f14779ecc9e14e",
+    "handoffSha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802"
+  },
+  "finalRawResultSha256": "213505e147e5a1b03a5df6866a99b36f022aecb85bd22d447159787e16ad7e30",
+  "knownLimits": [
+    "The evidence cutoff is December 24, 2026. The available records do not establish a subsequent authoritative federal interpretation of the conflicting implementation guidance or an API exemption.",
+    "The two implementation guides were preserved from the GSA repository. The published guidance site was unavailable during evidence collection. The continuing legal status of M-15-13 lacks an independent OMB status statement in the reviewed records.",
+    "The records establish no federal adoption of RFC 10095, measured prevalence of authenticated HTTP redirects across agencies, exposure of a federal credential or separate AI-specific redirect requirement.",
+    "The exposure scenario depends on software sending a reusable credential over an observable unencrypted connection. Disabling HTTP may be infeasible on shared infrastructure and cannot prevent an active impostor from accepting an insecure connection attempt.",
+    "The IETF recommends 403 responses and immediate revocation. It permits retaining an underlying credential when only a derived signature or authentication code was sent and discusses notification or a grace period as possible alternatives. The identical-response and anti-abuse requirements have narrower mandatory scopes.",
+    "The reviewed slopcheck report contains zero findings and covers the frozen candidate. The revised copy has 148 body words, three judgment sentences and 13 unique citation anchors. A fresh checker report and all three critic rechecks of the revised copy and unchanged prompt remain necessary before acceptance."
+  ]
+}

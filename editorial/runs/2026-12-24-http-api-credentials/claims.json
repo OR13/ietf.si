@@ -1,0 +1,131 @@
+[
+  {
+    "id": "C1",
+    "type": "fact",
+    "text": "RFC 10095 is a December 2026 IETF Best Current Practice for authenticated HTTP APIs.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Document heading, Abstract, Status of This Memo and section 1.",
+    "dependency": null,
+    "affected": "Developers and operators of software and services that exchange API credentials."
+  },
+  {
+    "id": "C2",
+    "type": "fact",
+    "text": "An observer who can see an unencrypted request can acquire and use a reusable credential. A subsequent successful redirect can conceal the configuration error from developers and users.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Section 1, paragraphs on client authentication and successful redirects.",
+    "dependency": "The initial request contains a reusable credential and travels over a network visible to the observer.",
+    "affected": "People whose software sends access keys or reusable authentication tokens."
+  },
+  {
+    "id": "C3",
+    "type": "fact",
+    "text": "OMB M-15-13 requires HTTPS-only service and HTTP Strict Transport Security for covered public federal websites and web services. It encourages allowing HTTP solely for redirects and acknowledges that some API software may fail to follow them.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Opening paragraph, footnote 1, APIs and Services, Strict Transport Security, Guidelines and footnote 15.",
+    "dependency": null,
+    "affected": "Federal agencies and organizations operating covered public web services on their behalf."
+  },
+  {
+    "id": "C4",
+    "type": "fact",
+    "text": "The API migration guidance cited by OMB recommends avoiding redirects for ordinary software-facing APIs because software may fail to follow them or change the request. It suggests an error such as 403 and allows exceptions for some browser uses.",
+    "sourceIds": [
+      "S2",
+      "S3"
+    ],
+    "locator": "M-15-13, footnote 9 and Technical Assistance. Migrating APIs to HTTPS, Introduction and Technical Considerations.",
+    "dependency": null,
+    "affected": "Agency API operators and developers integrating their software with those APIs."
+  },
+  {
+    "id": "C5",
+    "type": "fact",
+    "text": "The Compliance Guide includes federal HTTP-based APIs, calls for redirecting HTTP or disabling it entirely, and says errors in the 400 range do not meet its port 80 redirect requirement.",
+    "sourceIds": [
+      "S4"
+    ],
+    "locator": "Compliance and best practice checklist and FAQ on covered protocols and shutting off port 80.",
+    "dependency": null,
+    "affected": "Agency staff implementing and assessing HTTPS compliance."
+  },
+  {
+    "id": "C6",
+    "type": "fact",
+    "text": "NIST recommends encryption for all runtime API communications, including unauthenticated traffic, and protection of tokens in transit. Its guidelines specify no server response to an unencrypted HTTP request.",
+    "sourceIds": [
+      "S5"
+    ],
+    "locator": "Section 3.2.1, REC-API-9 and REC-API-11-6. Full publication contains no occurrence of redirect.",
+    "dependency": null,
+    "affected": "Designers and operators of cloud-native APIs, including services offering public data."
+  },
+  {
+    "id": "C7",
+    "type": "fact",
+    "text": "The IETF recommends a 403 response whenever an insecure request contains a credential and recommends immediate revocation of the exposed credential. It requires the same response regardless of validity. A server may retain a credential when only a derived signature or authentication code was transmitted.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Sections 1.1, 2.4 and 2.4.1.",
+    "dependency": "The server accepts the unencrypted connection and receives authentication material.",
+    "affected": "API operators and users whose software depends on credentials that could be revoked."
+  },
+  {
+    "id": "C8",
+    "type": "fact",
+    "text": "Servers implementing revocation must guard against attackers triggering revocations by guessing credentials. The IETF also discusses notification or a grace period as possible alternatives.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Section 4.",
+    "dependency": "The server implements revocation in response to insecure requests.",
+    "affected": "Legitimate users who could lose access and operators responsible for maintaining service."
+  },
+  {
+    "id": "C9",
+    "type": "fact",
+    "text": "The IETF permits servers to refuse unencrypted connections, but an active attacker can impersonate the server and accept an insecure connection attempt.",
+    "sourceIds": [
+      "S1",
+      "S4"
+    ],
+    "locator": "RFC 10095 section 2.2 and Compliance Guide FAQ on whether disabling HTTP removes the need for HSTS.",
+    "dependency": null,
+    "affected": "People using software that attempts unencrypted connections."
+  },
+  {
+    "id": "C10",
+    "type": "inference",
+    "text": "Disabling HTTP offers agencies a way to avoid choosing between a redirect and a refusal while retaining the separate federal requirements for HTTPS and browser security instructions.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S4"
+    ],
+    "locator": "RFC 10095 section 2.2, M-15-13 Guidelines and footnote 15, and Compliance Guide checklist.",
+    "dependency": "C3, C5 and C9. The agency must be able to disable HTTP on the relevant server.",
+    "affected": "Agencies operating public APIs and developers whose software still attempts HTTP."
+  },
+  {
+    "id": "C11",
+    "type": "inference",
+    "text": "For agencies accepting HTTP connections, the records leave unresolved whether the API-specific refusal advice qualifies as an exception to the general compliance checklist. The IETF publication establishes no new federal obligation.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "locator": "RFC 10095 sections 2.4 and 2.4.1, M-15-13 footnote 15, API migration guide Technical Considerations, Compliance Guide checklist and port 80 FAQ, and NIST section 3.2.1.",
+    "dependency": "C1 and C3–C7. An authoritative federal interpretation reconciling the two implementation pages or adopting the RFC would materially change this conclusion.",
+    "affected": "Agency API operators, compliance reviewers and users whose credentials those services receive."
+  }
+]

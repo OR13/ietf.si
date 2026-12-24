@@ -1,0 +1,265 @@
+{
+  "runId": "2026-12-24-http-api-credentials",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/http-api-credentials-and-federal-https",
+  "generatedAt": "2026-12-24T14:20:44Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected GPT-6.3 Astra as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "codex-gpt-6.3-astra-author-01a2a86b-3943-73d1-9fd5-a814758d607e",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2a86b-3943-73d1-9fd5-a814758d607e), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "codex-gpt-6.3-astra-ietf-critic-01a2a86d-4290-74e0-a302-4d33e91fa18d",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2a86d-4290-74e0-a302-4d33e91fa18d), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. Rechecks resumed the same thread."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "codex-gpt-6.3-astra-policy-critic-01a2a86d-4290-7711-b23b-c9356e00bcc2",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2a86d-4290-7711-b23b-c9356e00bcc2), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. Rechecks resumed the same thread."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "codex-gpt-6.3-astra-copy-critic-01a2a86d-4290-7d93-a3ef-155f197f3fbc",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2a86d-4290-7d93-a3ef-155f197f3fbc), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. Rechecks resumed the same thread."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "codex-gpt-6.3-astra-editor-01a2a870-08d0-7b72-b3a7-9752aad40706",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2a870-08d0-7b72-b3a7-9752aad40706), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. The later decisions resumed the same thread."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "interruptedAttempts": [
+    {
+      "stage": "first recheck, all three critics",
+      "artifacts": [
+        "ietf-critic-recheck-interrupted-return.json",
+        "policy-critic-recheck-interrupted-return.json",
+        "copy-critic-recheck-interrupted-return.json"
+      ],
+      "reason": "The coordinator placed the revised files outside the resumed threads' working directory. Each critic returned quarantine because the files were missing. The recheck was repeated with the files in place; the interrupted returns earn no review credit."
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "5e32e2f990fa2d92afd2d53e986fb56cdbc5dcafae385a1b9a6ad4eabb861efd"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "a89d229ceeac728af959f9ca4c4a10954db65536b147e3b4d72d67341880db8f"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "20f1c441c59952cf2b31a48caa65364a4d707c3967c67d419ffdbe524a1851e5"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "da22f98420b3610f1d45edfe5a050507ff0f8f5041ff94afe3d3db557328f854"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "af80a5c0a9e2d8147944304e2fef42950640bc747ac12bf998d1bea44f830bc5"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "177c865fb6b8d29efbbfdd532b8463350fa15da5fbad17e29c7bc5dc0bf12a8f"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "78d12ddd336440e483ea2a6304d7d6585691d36db1fb78fa2c7b9317fbae82af"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "14ff70bf41150584944cb6a8d0140b78f8b38f3d8151d42c3f3e999458ad1831"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "59cc3b6246a4f3d7e3e1554d15a69cad010c1698768fbcd9c2fdf4cdf64868e0"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "88648661b595729d3d89cf6264bfb6b11c352d771dc4687d06d9cc13e4830af7"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "73aa688543caa15b872fb0a8c6822eef0988321d561ba4cc8d53eea360babaa0"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "516805391fb606267538ef94a3a5d45b7192dc6ec40aa1fc825417ce09780d44"
+    },
+    "intermediateCandidate": {
+      "path": "intermediate-candidate.json",
+      "sha256": "f42107984256b9a9a34aee579440726022364bd4b80ecbd20049efbfe8af6e90"
+    },
+    "slopcheckIntermediate": {
+      "path": "slopcheck-intermediate.json",
+      "sha256": "f8180e2bd668a4b68180c62a4b36a8374c6d0ed0f44bb68a1143a6e01d9efb45"
+    },
+    "firstRechecks": [
+      {
+        "path": "ietf-critic-recheck-1.json",
+        "sha256": "a77f7ff85a557b46548a5a8a77e762113cfb89cecc257840255ea9bc2c628399"
+      },
+      {
+        "path": "policy-critic-recheck-1.json",
+        "sha256": "23c35b89c6523d3057db0e4f57901cc68b54d3bced47a2e5bd24e96c377eb93c"
+      },
+      {
+        "path": "copy-critic-recheck-1.json",
+        "sha256": "2b16e537326e275e366e0e4eb28920cacd7ea534bab3b65909f2f219d360ccd0"
+      }
+    ],
+    "rawFirstRechecks": [
+      {
+        "path": "ietf-critic-recheck-1-return.json",
+        "sha256": "01f7db148e3f4e876118f0d0fd1bf08d701522436e9f200202afa57c7e352826"
+      },
+      {
+        "path": "policy-critic-recheck-1-return.json",
+        "sha256": "3021f78ece5becdd2a0005e71f8502755e29b38965c40ea3ab3d7ad5856dc83d"
+      },
+      {
+        "path": "copy-critic-recheck-1-return.json",
+        "sha256": "db40881e56a8d24a218a6ef9696d5815d63c2e21a0d387996c12bc79845a1bd7"
+      }
+    ],
+    "interruptedRechecks": [
+      {
+        "path": "ietf-critic-recheck-interrupted-return.json",
+        "sha256": "98f8238cd1ff6c2df7aeef763b18b1b7de3886fc3c6c0b87abed3b54d4a1a1ea"
+      },
+      {
+        "path": "policy-critic-recheck-interrupted-return.json",
+        "sha256": "d953af44f0141cb0d8a262a8ec7e2617ef6ad7c1403f077c23482bbb7d7b397a"
+      },
+      {
+        "path": "copy-critic-recheck-interrupted-return.json",
+        "sha256": "3d58cb2361edbaab8edc87c0baeff6e9a478555dfe6325fc0588965ca525ceeb"
+      }
+    ],
+    "editorSecondOutput": {
+      "path": "editor-round-1-return.json",
+      "sha256": "88a29f3fa9394a8daf1207685cff8065ec6b5d105e6968213f584c82dc6d0c30"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "57e3fa57aec75c806956dfd44a1ac516838c4f19793d2ff6febf5568ff8cc5cc"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "f1d21dcbce7f307db8d6b5c2bec0637df202c8b57d3977f0e4ac5bf74e614a35"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "0d3199750e1bc2a4c8993e63e1edbd9e8734af8518a4d3a7bdaa0473624779bd"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "082220499322fb71c151bf0e678e4fe08a49ba27dce2675ff16f8004230a4ea1"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "484f39d5ea6abbce621c15084981a3b92c081972bfd41620e3de232f41998db2"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "4e5a9e48d6497242a7d09d1b0b078cdb8108aea2f7e5fdcc297fbcf226c4cb27"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "213505e147e5a1b03a5df6866a99b36f022aecb85bd22d447159787e16ad7e30"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "5b94fb23782ed5cca49e4e17ff1b160de227dac963123be4b022cc2f80196104"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "5bea53aa58f3693649028782d41db33b006800e65bbde02c82f14779ecc9e14e"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "9294ce3bc1e262c1e0bfb60a31dc860b6106dc583ee6083a526faf368bd177dd"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "5e32e2f990fa2d92afd2d53e986fb56cdbc5dcafae385a1b9a6ad4eabb861efd"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "a89d229ceeac728af959f9ca4c4a10954db65536b147e3b4d72d67341880db8f"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "5b11edddd2ddde7e4253886d3a1bb32d2fcf7f973551f7c11f7c0fa379727700"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "5bea53aa58f3693649028782d41db33b006800e65bbde02c82f14779ecc9e14e",
+    "handoffSha256": "3a7cefe9895fc29438c06bc3a2e278ed369446c43e34b899876d44c1a3508802"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-24-api-credentials/packet.json",
+    "sha256": "5e32e2f990fa2d92afd2d53e986fb56cdbc5dcafae385a1b9a6ad4eabb861efd",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings of S1-S5."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "No provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing.",
+    "The claim map is the author's original. Its C11 inference matches the final judgment; the final copy states more directly that a 403 fails the Compliance Guide's redirect test.",
+    "The two implementation guides were read from the GSA/https source repository because https.cio.gov did not resolve on 2026-12-24.",
+    "The first critic brief omitted that the page prints the evidence date; the coordinator corrected this for the editor and the rechecks."
+  ]
+}

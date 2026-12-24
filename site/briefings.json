@@ -1,5 +1,159 @@
 [
   {
+    "title": "Why a redirect can come too late to protect an API key",
+    "summary": "An API lets one program request a service from another. The first request can include a secret access key that identifies the calling software. If that request goes over unencrypted HTTP, an eavesdropper can copy the key and reuse it. The server can then redirect the software by asking it to retry over encrypted HTTPS. If the retry succeeds, users may miss the mistake.",
+    "body": "In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it. OMB encourages agencies to allow HTTP solely for redirects. Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80. The migration guide OMB cites discourages redirects because some software may not follow them. The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems. Its guidelines don’t specify how to answer unencrypted requests.\n\nWhere feasible, agencies can disable HTTP under both OMB’s Compliance Guide and the IETF’s December 2026 Best Current Practice. Even then, impostors can accept unencrypted connection attempts. When servers receive credentials over unencrypted HTTP, the IETF recommends immediate revocation. For those unencrypted requests, servers must respond identically to valid and invalid credentials. Servers implementing revocation must guard against attackers guessing keys to lock users out.",
+    "analysis": {
+      "judgment": "When an API receives an access key or other credential over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal. In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs. A 403 fails that test. The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.",
+      "citations": [
+        {
+          "after": "When an API receives an access key or other credential over unencrypted HTTP, the Internet Engineering Task Force (IETF) recommends a 403 refusal.",
+          "sources": [
+            1
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "In its Compliance Guide, the Office of Management and Budget (OMB) requires redirects if federal agencies keep HTTP enabled on public APIs.",
+          "sources": [
+            2,
+            4
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "A 403 fails that test.",
+          "sources": [
+            4
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "The federal API migration guide suggests a 403, but neither guide explains whether that advice creates an exception.",
+          "sources": [
+            3,
+            4
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "In memo M-15-13, OMB requires publicly accessible federal web services to use HTTPS exclusively and instruct browsers to keep using it.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "OMB encourages agencies to allow HTTP solely for redirects.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "Its Compliance Guide requires a redirect code in the 300s on HTTP’s standard port, 80.",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "after": "The migration guide OMB cites discourages redirects because some software may not follow them.",
+          "sources": [
+            2,
+            3
+          ]
+        },
+        {
+          "after": "The National Institute of Standards and Technology (NIST) recommends encrypting all runtime API traffic in cloud-native systems.",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "after": "Its guidelines don’t specify how to answer unencrypted requests.",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "after": "Where feasible, agencies can disable HTTP under both OMB’s Compliance Guide and the IETF’s December 2026 Best Current Practice.",
+          "sources": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "after": "Even then, impostors can accept unencrypted connection attempts.",
+          "sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "after": "When servers receive credentials over unencrypted HTTP, the IETF recommends immediate revocation.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "For those unencrypted requests, servers must respond identically to valid and invalid credentials.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "Servers implementing revocation must guard against attackers guessing keys to lock users out.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    "asOf": "2026-12-24",
+    "urlMonth": "2026-12",
+    "slug": "http-api-credentials-and-federal-https",
+    "format": "briefing",
+    "generationModel": "GPT-6.3 Astra",
+    "generatedAt": "2026-12-24T14:20:44Z",
+    "publishedAt": null,
+    "tags": [
+      "us:omb",
+      "us:gsa",
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "title": "RFC 10095, Protecting Credentials with HTTP APIs",
+        "url": "https://www.rfc-editor.org/rfc/rfc10095.html",
+        "referenceDetails": "BCP 249, December 2026. Abstract, Status of This Memo and sections 1, 1.1, 2.2, 2.4, 2.4.1 and 4."
+      },
+      {
+        "title": "M-15-13, Policy to Require Secure Connections across Federal Websites and Web Services",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2015/m-15-13.pdf",
+        "referenceDetails": "June 8, 2015. Page 1, opening paragraph and footnote 1. Page 3, APIs and Services and footnote 9. Page 4, Strict Transport Security. Page 5, Guidelines, Technical Assistance and footnote 15."
+      },
+      {
+        "title": "Migrating APIs to HTTPS (HTTPS-Only Standard implementation guidance)",
+        "url": "https://github.com/GSA/https/blob/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/apis.md",
+        "referenceDetails": "GSA/https repository, pages/apis.md, commit 8271c90458. Introduction, Add HTTPS Support and Technical Considerations."
+      },
+      {
+        "title": "Compliance Guide (HTTPS-Only Standard implementation guidance)",
+        "url": "https://github.com/GSA/https/blob/8271c90458204ca79220ea266fa88d6ed2c8515c/pages/guide.md",
+        "referenceDetails": "GSA/https repository, pages/guide.md, commit 8271c90458. Opening description, Compliance and best practice checklist and Compliance FAQ, especially “What protocols are covered by M-15-13?”, “Do I need to shut off port 80?”, “If plain HTTP is entirely disabled on my server, do I still need HSTS?” and “What about network services that don't actually serve web content?”"
+      },
+      {
+        "title": "NIST SP 800-228-upd1, Guidelines for API Protection for Cloud-Native Systems",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-228-upd1.pdf",
+        "referenceDetails": "Updated March 13, 2026. Section 1, API definition. Section 3.2.1, Basic Runtime Protections, REC-API-9, REC-API-11-2 and REC-API-11-6, pages 20–22. Section 3.2.2, REC-API-23, page 29, discusses using 403 to conceal whether a requested resource exists."
+      }
+    ],
+    "generationRunId": "2026-12-24-http-api-credentials",
+    "generationModelId": "gpt-6.3-astra",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": "high"
+  },
+  {
     "title": "The IETF's approved draft ties 'IPv6-only' to a scope; federal IPv6 milestones rest on OMB's definition and point to NIST for the product test",
     "summary": "A draft approved by the IETF in December 2026 ties 'IPv6-only' to a stated network scope. U.S. federal IPv6 records use the term in their own instruments: OMB defines the state counted by its milestones, NIST defines the product capability, and FERC follows OMB.",
     "body": "The IETF draft is an Internet-Draft, not an RFC; the IESG approved it on 17 December 2026. It ties 'IPv6-only' to a stated scope: IPv6 native there, IPv4 neither configured nor managed, except link-local addresses, though IPv4 may ride over IPv6 by encapsulation, labeling or translation. It also says scope and vantage point must be stated. RFC 8925 defines an IPv6-only network as one that provides no routing for IPv4 packets, though intra-LAN IPv4 may still work.\n\nOMB defines IPv6-only as IPv4 protocol functions 'not in use' and counts IP-enabled assets 'operating in IPv6-only environments.' Its milestones are at least 20%, 50% and 80% for FY2023, FY2024 and FY2025, all now past; the packet gives no counting method and no agency results. NIST's profile defines the product capability, and FERC follows OMB. The Informational draft sets no requirement for agencies, and no packet record shows OMB adopting or citing it.",
