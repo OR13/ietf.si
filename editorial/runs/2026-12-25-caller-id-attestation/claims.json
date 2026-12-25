@@ -1,0 +1,128 @@
+[
+  {
+    "id": "C1",
+    "type": "fact",
+    "text": "The IESG approved draft-ietf-stir-8588bis-04 as a Proposed Standard on December 24, 2026, and its working group summary calls it a very minor change from RFC 8588. It is not yet published as an RFC.",
+    "sourceIds": [
+      "S2",
+      "S1"
+    ],
+    "locator": "S2 approval statement and Working Group Summary; S1 header and section 12",
+    "dependency": null,
+    "affected": null
+  },
+  {
+    "id": "C2",
+    "type": "fact",
+    "text": "The token carries an 'attest' claim with value A, B or C and an 'origid' identifier that supports traceback of a call's source.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Sections 3, 4, 5, 6",
+    "dependency": null,
+    "affected": "Phone companies that sign and receive calls"
+  },
+  {
+    "id": "C3",
+    "type": "fact",
+    "text": "The attest and origid values are not compared with fields in the SIP message during validation; they carry information from the signer to the consumer of the token, with the same integrity protection as the base claims.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Section 9",
+    "dependency": null,
+    "affected": "Receiving phone companies and the call analytics that rely on the value"
+  },
+  {
+    "id": "C4",
+    "type": "fact",
+    "text": "The IETF text refers to ATIS-1000074.v003 for the definitions of the three levels. ATIS-1000074 was not read; its content is known only through the IETF draft and the FCC's description.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Section 4; section 12",
+    "dependency": null,
+    "affected": null
+  },
+  {
+    "id": "C5",
+    "type": "fact",
+    "text": "The FCC rule in force requires voice service providers to implement the STIR/SHAKEN framework in their Internet Protocol networks, subject to exceptions in other sections, and to make all attestation-level decisions even when a third party signs. Sections 64.6300 and 64.6301 do not define A, B or C.",
+    "sourceIds": [
+      "S5"
+    ],
+    "locator": "64.6301(a), (b)(2); 64.6300(m)",
+    "dependency": null,
+    "affected": "Voice service providers"
+  },
+  {
+    "id": "C6",
+    "type": "fact",
+    "text": "The FCC proposed on July 9, 2026 to codify the three levels and their criteria and to prohibit willfully applying a level inconsistent with them. A-level requires a verified association between the customer and the number. No final rule was found in the Federal Register on December 25, 2026; FCC releases not yet in the Federal Register could not be checked.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "91 FR 42602 (ACTION, DATES); 42612-42613; proposed 64.6301(b) at 42637",
+    "dependency": null,
+    "affected": "Originating voice service providers and their customers"
+  },
+  {
+    "id": "C7",
+    "type": "fact",
+    "text": "None of the proposed A, B or C criteria refers to the content of a call or to whether a voice is artificial. This is an observation from reading proposed 64.6301(b), not a statement the FCC makes.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Proposed 64.6301(b)(1)-(3), 91 FR 42637",
+    "dependency": null,
+    "affected": null
+  },
+  {
+    "id": "C8",
+    "type": "fact",
+    "text": "The FCC says it found that Lingo Telecom applied A-level attestations to 3,978 spoofed robocalls carrying a deepfake generative AI voice message purporting to be from then-President Joe Biden. The Lingo order itself was not read.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "91 FR 42612",
+    "dependency": null,
+    "affected": "People who received the calls"
+  },
+  {
+    "id": "C9",
+    "type": "fact",
+    "text": "The FCC's 2024 declaratory ruling reads the Telephone Consumer Protection Act's limits on artificial or prerecorded voices to cover AI-generated voices, requiring the called party's prior express consent absent an emergency purpose or exemption, plus identification and disclosure. It does not mention STIR/SHAKEN or attestation.",
+    "sourceIds": [
+      "S4"
+    ],
+    "locator": "Paragraphs 2, 5, 9",
+    "dependency": null,
+    "affected": "Callers using AI-generated voices and the people they call"
+  },
+  {
+    "id": "C10",
+    "type": "inference",
+    "text": "The token and the FCC's current and proposed attestation rules say nothing about whether a voice is AI-generated, and an A-level attestation does not indicate that an AI-voice call is lawful. Neither record makes this statement; it comes from comparing them.",
+    "sourceIds": [
+      "S1",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "locator": "S1 sections 3, 4, 9; S3 proposed 64.6301(b); S4 paragraphs 2, 9; S5 64.6301",
+    "dependency": "C2, C3, C5, C7, C8, C9. It also depends on ATIS-1000074, which was not read, defining the levels as the FCC describes them.",
+    "affected": "People receiving calls, and terminating providers that use attestation in blocking and labeling decisions"
+  },
+  {
+    "id": "C11",
+    "type": "assumption",
+    "text": "The gap that would most change the judgment: an FCC final rule or other release after July 9, 2026 that is not yet in the Federal Register, or text in ATIS-1000074 that ties attestation to call content. Neither could be checked. A district court could also read the statute differently from the 2024 ruling, which would change the caller duties described.",
+    "sourceIds": [
+      "S3",
+      "S4"
+    ],
+    "locator": "S3 status; S4 status",
+    "dependency": "C6, C9",
+    "affected": null
+  }
+]

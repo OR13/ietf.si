@@ -1,0 +1,75 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "fable-ietf-critic-2026-12-25-a851ed62c33f15aee",
+  "modelId": "claude-fable-5-2",
+  "inputs": {
+    "candidateSha256": "ede9777101e931dbaecde68ad6d041b07f9054c2307f97bdb275c1938f62b37f",
+    "evidenceSha256": "65bf704ed3e1a58e320b0e31846d789a273920d90c280d9e36750cb920fe0449",
+    "claimMapSha256": "ac4ff6294a9c25886242540783d1af0c156eac2b165db05d2d3ae6d5e741ec59",
+    "handoffSha256": "b823792517849af262109f686a7a3b647ab6115af78cf658bc4d96ee7c300e90",
+    "slopcheckSha256": "d5d4112534aafda1ee58c0114c9689541e0fa8109b91a867c41023891544ccef"
+  },
+  "rawResultSha256": "4eb8319a3705c5c40297d26f87c2198a2de4bf74e88d46129a29cf6ffee2d240",
+  "startedAt": "2026-12-25T14:23:11Z",
+  "finishedAt": "2026-12-25T14:25:07Z",
+  "disposition": "accept",
+  "summary": "No material error in the IETF process or protocol claims. The actor (IESG), the action (approval as Proposed Standard, announced December 24, 2026), the document (draft-ietf-stir-8588bis-04, a STIR working group product that would obsolete RFC 8588) and the mechanism (the 'attest' value is carried, not checked against SIP fields; level definitions are deferred to ATIS-1000074) all match S1 and S2. The body makes no claim that the IETF chose a policy, that the revision changes FCC obligations, or that anything was deployed. Four minor precision points are offered; none blocks publication. The body is exactly 150 words, so the body replacement offered is 23 words for the 24 it replaces.",
+  "centralClaimTested": "\"Verification does not compare that value with the call's signaling; it carries the signer's claim.\" together with \"ATIS, an industry standards group, defines the levels outside the IETF text.\"",
+  "centralClaimResult": "Supported. S1 section 9: \"The values of the new \"attest\" and \"origid\" claims added by this extension are not used in such a validation step. They are not compared to fields in the SIP message. Instead, they simply carry additional information from the signer to the consumer of the PASSporT.\" S1 section 4: \"See [ATIS-1000074.v003] for the definitions of these three levels of attestation.\" Section 3 gives only a one-sentence overview of full, partial and gateway attestation, and section 7 says SIP use \"is formally defined in [ATIS-1000074.v003]\". The specification therefore governs the claim's name, values and ordering; what a signer must know before choosing A, B or C rests on ATIS-1000074 and, in the U.S., on FCC rules, as the briefing says.",
+  "sourceAccess": "Read in full: S1 (text rendering of draft-ietf-stir-8588bis-04), S2 (IESG Protocol Action message), S5 (47 CFR 64.6300 and 64.6301), candidate.json, claims.json, evidence.json, slopcheck-reviewed.json, reader-handoff.txt. S3: read the opening through DATES, all of section B (91 FR 42612-42615) and proposed 64.6300 and 64.6301(a)-(b); searched the rest for 8588, PASSporT, IETF, Lingo, 3,978. S4: searched for attest, STIR, SHAKEN, PASSporT (no hits); its content is otherwise the policy critic's remit. The five frozen-input sha256 values matched the brief. Limits: the Datatracker document and event records named in evidence.json are not in this directory, so the 'RFC Ed Queue' state, the WG adoption date and the date of the IESG ballot decision were not independently inspected; ATIS-1000074 and RFC 8588 itself were not available; nothing outside this directory was read.",
+  "checks": [
+    "Actor and action: S2 says \"The IESG has approved the following document ... (draft-ietf-stir-8588bis-04.txt) as Proposed Standard\" and \"This document is the product of the Secure Telephone Identity Revisited Working Group.\" Body's \"the IETF's steering group approved a revision\" names the right body and verb. Pass.",
+    "Date: S2 message is dated \"Thu, 24 December 2026 14:05 UTC\". This is the date of the announcement; the ballot decision date is not in S2. See ietf-3 (minor).",
+    "Briefing eligibility: source 1 is a working group draft (draft-ietf-stir- name; S2 confirms WG product) approved by the IESG, in the IETF stream; not an individual submission. Pass.",
+    "Relation to RFC 8588: S1 header \"Obsoletes: 8588 (if approved)\", section 12 \"This RFC obsoletes [RFC8588]\", reference \"RFC 8588 ... May 2019\". Body's \"a revision of the 2019 specification RFC 8588\" is accurate. Pass.",
+    "Status wording: body does not call the draft an RFC or say RFC 8588 has been replaced; source 1 referenceDetails says \"Approved Internet-Draft in the RFC Editor queue, not yet an RFC.\" S1 still carries \"Internet-Draft\" and \"RFC XXXX\" placeholders, consistent with not yet published. The queue state rests on the Datatracker record cited in evidence.json, which I could not inspect. Pass with that limit.",
+    "\"its announcement calls the change very minor\": S2 Working Group Summary: \"This is a very minor change from RFC 8588. There was general agreement at a working group meeting, but not much list discussion.\" The words sit in the Working Group Summary inside the IESG message, so 'its announcement' is accurate. S1 section 12 confirms the scope: an error in the example \"iat\", the ATIS reference version, the UUID reference. The body makes no consensus claim beyond this. Pass.",
+    "\"carries an \"attest\" value of A, B or C\": S1 section 4: \"The \"attest\" claim can be one of the following three values: 'A', 'B', or 'C'.\" Pass.",
+    "\"Verification does not compare that value with the call's signaling\": S1 section 9, quoted above. Pass. The pronoun 'it' in 'it carries the signer's claim' can be read as 'Verification'; that is a copy matter, not an error of fact.",
+    "\"ATIS ... defines the levels outside the IETF text\": S1 section 4, quoted above. The S1 reference credits the \"ATIS/SIP Forum IP-NNI Task Group\"; S3 calls them \"the ATIS standards\". Naming ATIS alone is acceptable shorthand. Pass.",
+    "Judgment, first clause: S3 at 42612: \"An attestation is a voice service provider's assertion about the knowledge it has of its customer and the customer's right to use a telephone number.\" Supported, except for the actor 'originating company'. See ietf-2 (minor).",
+    "\"the token ... silent on whether the voice is AI-generated\": S1 section 6 payload holds attest, dest, iat, orig, origid only; a search of S1 and S2 finds no mention of AI, voice content or the FCC. The statement is limited to the 'shaken' token as specified in S1; other PASSporT extensions are outside the packet and the briefing does not speak to them. Pass.",
+    "Institutional implication: no sentence says the IETF acted on AI voices, endorsed FCC policy, or that the revision alters legal duties. S3 searched: no reference to RFC 8588, PASSporT by RFC number, or the IETF. S3 at 42613 says providers were required to comply with the ATIS versions \"in effect at the time of their respective compliance deadlines\", so the IETF revision does not by itself change what the FCC rule binds; the briefing claims no such link. Deck's \"sit in separate records\" is consistent. Pass.",
+    "Implementation or deployment claims: none made about the revision. Pass.",
+    "Headline: see ietf-1 (minor). Deck: see ietf-4 (minor).",
+    "Source list: source 1 title matches S1 exactly; date December 17, 2026 matches S1 header; cited sections 3, 4, 9, 12 support the body (5 and 6 are cited but only section 6 bears on the judgment; harmless). Source 2 title shortens the real subject line by replacing the expanded SHAKEN name with 'SHAKEN'; date and list are right. Citation indexes for the IETF sentences (1, 2, 1, 1, 1) point to the right sources. Pass.",
+    "Tags: only us:fcc is set manually; RFC and area tags are build-derived. The bibliography contains an Internet-Draft, not an RFC, so the build should not present an RFC 8588 or RFC-number tag as if the revision were published; I cannot see the build output.",
+    "Reader prompt: fixed wording, makes no IETF status or mechanism claim. Nothing to raise.",
+    "Slopcheck SC-1 to SC-4: prose-style flags; none changes an IETF fact."
+  ],
+  "findings": [
+    {
+      "id": "ietf-1",
+      "passage": "title: \"Signed caller ID vouches for the number and is silent on AI voices\"",
+      "finding": "A reader could conclude that any signed call has its number vouched for. Only the A level asserts that; B and C are signed tokens whose signer expressly does not vouch for the number. The judgment sentence that follows corrects this, so the risk is limited to the headline read alone.",
+      "evidence": "S1 section 3: \"a partial attestation when the service provider originated a telephone call but cannot fully attest to the calling identity, and a gateway attestation, which is the lowest level\". S3 at 42612: B and C attestations \"indicate that the voice service provider lacks sufficient knowledge to conclusively determine that fact.\"",
+      "resolution": "Optional replacement: \"Signed caller ID carries a claim about the number and is silent on AI voices\". No uncertainty remains about the mechanism; the choice is editorial.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-2",
+      "passage": "analysis.judgment: \"how much the originating company claims to know about the caller\"",
+      "finding": "The signer is not always the company that originated the call. A C-level token is signed by a provider that received the call from elsewhere, such as a gateway. The specification's own word is 'signer', and the body already uses 'the signer's claim'.",
+      "evidence": "S1 section 3: gateway attestation \"represents the service provider receiving a call from a telephone gateway that does not support PASSporT or STI\"; section 9: \"from the signer to the consumer of the PASSporT\". S3 at 42612: C-level applies \"when a provider is acting as an international gateway\".",
+      "resolution": "Replace \"the originating company\" with \"the signing company\" in the judgment and in the matching citation 'after' string. Same word count. No uncertainty remains.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-3",
+      "passage": "body: \"On December 24, 2026, the IETF's steering group approved a revision of the 2019 specification RFC 8588; its announcement calls the change very minor.\"",
+      "finding": "S2 fixes the date the approval was announced, not the date the IESG decided. A reader would take December 24 as the decision date. The difference is small and does not change the story.",
+      "evidence": "S2 headers: \"Thu, 24 December 2026 14:05 UTC\", \"Auto-Submitted: auto-generated\"; body: \"The IESG has approved the following document\". evidence.json S1 status: \"IESG approval announced 2026-12-24\".",
+      "resolution": "Either verify the approval event date in the retained Datatracker events record (dt-8588bis-events.json) and keep the sentence if it is December 24, or replace with (23 words for 24): \"The IETF's steering group announced on December 24, 2026, its approval of a revision to RFC 8588 (2019), calling the change very minor.\" Update the matching citation 'after' string. Without the Datatracker check the decision date stays unverified.",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-4",
+      "passage": "summary: \"The IETF has approved a small revision to the signed token that phone companies attach to calls.\"",
+      "finding": "Two small imprecisions. The approving body is the IESG, as the body says. And the revision is to the specification, not to the token on the wire: it corrects an example and updates two references, and it is not yet published as an RFC. A reader could expect tokens on calls to change.",
+      "evidence": "S2: \"The IESG has approved the following document\". S1 section 12: \"The update addresses an error in the example for the \"iat\" ... The [ATIS-1000074] reference is updated ... The UUID reference is updated to [RFC9562].\"",
+      "resolution": "Optional replacement: \"The IETF's steering group has approved a small revision to the specification for the signed token that phone companies attach to calls.\" Keep the second deck sentence. No uncertainty remains.",
+      "severity": "minor"
+    }
+  ]
+}

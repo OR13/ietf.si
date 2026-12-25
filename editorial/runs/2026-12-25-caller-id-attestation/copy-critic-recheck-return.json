@@ -1,0 +1,71 @@
+{
+  "role": "copy-critic",
+  "disposition": "accept",
+  "summary": "The final text is fit to publish within my remit. All seven of my findings are resolved: the headline now says the token 'carries a phone company's claim about the number'; the proposal is dated May 2026 with adoption, release and Federal Register dates in the source entry; the current rule carries its 'with exceptions' and 'in IP networks' qualifiers; the deck states what the rules omit and calls FCC 24-17 a ruling; the judgment says 'signing company' and 'confirms', and its first sentence is split; the ambiguous pronoun is gone; the source entries carry the missing identifiers. The one substantive addition, 'A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria', is supported by S3 at 42615 and keeps the source's own hedge. I found no new factual error, overstatement or unsupported claim. The body is exactly 150 words and every citation anchor matches its sentence. All four slopcheck hits are dismissed. Three minor residual notes are listed; none must change before publication. The reader prompt is unchanged and still fits the article.",
+  "checks": [
+    "Inputs: read final-candidate.json, editor-dispositions.json, slopcheck-final.json and reader-handoff.txt in this directory. The S1 to S5 texts, evidence.json and claims.json are byte-identical to the copies I read in full or in the stated parts during the first review; I reread S3 at 42615 for the new sentence. Hashes were not recomputed. Nothing outside this directory was read.",
+    "Headline against S1 sections 3 and 9 and S3 42612 ('An attestation is a voice service provider's assertion about the knowledge it has of its customer and the customer's right to use a telephone number'): accurate. copy-1 resolved.",
+    "Deck sentence 1 against S2 ('The IESG has approved the following document') and S1 section 12: accurate; the revision is now to the specification. Deck sentence 2 against S5 (64.6300, 64.6301: no mention of voice content), S3 proposed 64.6301(b) at 42637 and S4 para. 2: accurate; 'ruling' matches the S4 caption 'DECLARATORY RULING'. copy-4 resolved.",
+    "Judgment sentence 1 against S3 42612 and S1 section 9 ('from the signer to the consumer of the PASSporT'): accurate at all three levels with 'signing company'. Sentence 2 against S1, S3 42637, S5: accurate. Sentence 3 against S4 para. 2 ('we confirm that the TCPA's restrictions ... encompass current AI technologies') and para. 9 ('callers that use such technologies must obtain the prior express consent', 'must provide certain identification and disclosure information'): accurate; the conclusion remains the publication's inference and is worded as one ('so'). copy-5 resolved.",
+    "Body sentence 1 against S2: message dated 'Thu, 24 December 2026'; 'The IESG has approved'; Working Group Summary inside the IESG message: 'This is a very minor change from RFC 8588'. 'Announced approval' dates the announcement, which is what S2 fixes. RFC 8588 is dated May 2019 in S1 section 13.1. Accurate.",
+    "Body sentence 2 against S1 section 4; sentence 3 against S1 section 9 ('They are not compared to fields in the SIP message'); sentence 4 against S1 section 4 ('See [ATIS-1000074.v003] for the definitions'): accurate. copy-6 resolved.",
+    "Body sentence 5 against S5 64.6301(a): 'Except as provided in §§ 64.6304 and 64.6306 ... a voice service provider shall fully implement the STIR/SHAKEN authentication framework in its internet Protocol networks'; no A, B or C definition in 64.6300 or 64.6301. Accurate. copy-3 resolved.",
+    "Body sentence 6 (new) against S3 section B.3, 91 FR 42615: 'Although we believe the existing requirement that providers implement STIR/SHAKEN using the STIR/SHAKEN standards necessarily requires that they apply attestations based on the criteria described above'. Supported, attributed to the proposal, and 'believes' keeps the source's degree of certainty. Not an overstatement.",
+    "Body sentence 7 against S3: 'adopted on May 20, 2026 and released on May 21, 2026' (42602); '(1) codify the attestation levels established in the ATIS standards and the criteria that apply to them' (42613); proposed 64.6301(b)(1)(iii) 'establish a verified association between the customer and the telephone number used for a call' (42637). Accurate. copy-2 resolved. The no-final-rule statement rests on the packet's search record.",
+    "Body sentence 8 against proposed 64.6301(b)(1)-(3): accurate. Sentence 9 against S3 42612: 3,978, A-level, spoofed, 'deepfake generative AI voice message purporting to be from then-President Joe Biden': accurate. Sentence 10 against the full S4 text: accurate.",
+    "Citations: all 13 `after` strings occur verbatim in their field; source indexes fit (judgment: 1,3 / 1,3,5 / 3,4; body: S2, S1, S1, S1, S5, S3, S3, S3, S3, S4).",
+    "Source list: S2 full subject line now in the details; S3 entry carries FCC 26-32, 'Further Notice of Proposed Rulemaking' (S3 42602: 'Further Notice of Proposed Rulemaking (FNPRM)'), both dates, section B.3 at 42615 and 'A proposal, not in force'; S4 entry carries FCC 24-17 and 'adopted February 2, 2024' (S4 header). copy-7 resolved. Tag us:fcc unchanged and correct.",
+    "Word counts: body 150, deck 42, judgment 76, headline 17. Longest body sentence 23 words.",
+    "First-time reader pass, in page order. Headline and deck: 'signed token that phone companies attach to calls' explains the token before the body uses 'The token' without a gloss. Judgment: 'attestation rules' and 'top attestation level' are understandable after sentence 1 explains the claim. Body: 'RFC 8588 (2019)' is not labelled as the specification, but the deck's 'minor revision to the specification' and the matching 'revision ... very minor' make the link; 'attest' and 'A, B or C' introduce the levels before 'the levels'; ATIS is glossed; 'the signing framework' follows from the signed token; 'IP networks' is unexpanded but ordinary for this readership; 'that duty' points to the rule in the sentence before; 'The 2024 ruling' is introduced in the deck and judgment; Lingo Telecom is identifiable from context as a phone company. Three spots are slightly less smooth and are listed as minor notes.",
+    "Claude-isms items 1-128 over the changed sentences: deck contrast and its 'does' tail (items 3, 60, 104) are earned, see SC-2; 'it defines no levels' is a plain fact; no new intensifier, triad, em-dash or labelling closer. 'falsified-number' is a compound modifier in the shape of item 128 but states what the thing is and is noted only.",
+    "Reader prompt: unchanged; URL matches urlMonth and slug; asks for changes since the evidence date, roles of people, products and organizations, and dated linked primary sources. Still fits; the most useful follow-up remains whether the FCC has adopted final rules on FCC 26-32 and whether the IETF revision has been published as an RFC."
+  ],
+  "findings": [
+    {
+      "id": "recheck-1",
+      "passage": "body: \"With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number.\"",
+      "finding": "Residual clarity note; does not block. A bare capital 'A' after the colon can be read for a moment as the article, and the frozen text had 'an A'. The opening 'With no ... final rule' phrase reads slightly as a reason for 'would codify' but the meaning (still pending on December 25) is recoverable.",
+      "evidence": "S3 proposed 64.6301(b)(1), 91 FR 42637: 'A-level attestations'; the body's own later 'A-level attestations'.",
+      "resolution": "Optional, same word count: \"With no Federal Register final rule by December 25, it would codify them: A-level requires a verified link between customer and number.\"",
+      "severity": "minor"
+    },
+    {
+      "id": "recheck-2",
+      "passage": "body: \"A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria.\"",
+      "finding": "Residual clarity note; does not block. The sentence does not say whose proposal it is, and 'says the FCC believes' could suggest another party describing the FCC. The deck ('rules, current and proposed'), the preceding 'current FCC rule' and the source entry make the FCC the evident author.",
+      "evidence": "S3 header: 'AGENCY: Federal Communications Commission. ACTION: Proposed rule.'",
+      "resolution": "Optional: \"The FCC's May 2026 proposal says the agency believes that duty already requires applying the levels' criteria.\" This is 17 words against 16, so it needs one word found elsewhere in the body to stay at 150; if none is available, keep the sentence as it is.",
+      "severity": "minor"
+    },
+    {
+      "id": "recheck-3",
+      "passage": "body: \"3,978 falsified-number robocalls\"",
+      "finding": "Residual style note; does not block. 'falsified-number' is a made-up compound modifier (item 128 shape). It is plain and accurate, so it can stand.",
+      "evidence": "S3 42612: '3,978 spoofed robocalls'. Claude-isms item 128.",
+      "resolution": "Optional, same word count: \"3,978 spoofed robocalls\" (the source's term), if the editor judges 'spoofed' clear to this readership; otherwise keep.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "reason": "False hit. 'rules, current and proposed,' is a two-item qualifier set off by commas, not a list of three; both items are needed because the rule in force and the proposal are different instruments (item 5 does not apply)."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "reason": "The contrast is earned under items 3 and 104: it corrects the reading that the FCC's caller ID authentication rules govern AI voices and tells the reader which FCC instrument does. The 'does' tail is the second half of that fact, supported by S4 para. 2, and not a repeated claim."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "dismissed",
+      "reason": "Same sentence opening as in the first review. The token is the actual carrier of the information (S1 abstract: 'conveys cryptographically signed information') and the human doer, 'the signing company claims', is named in the clause; item 21 has no better subject to offer."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "dismissed",
+      "reason": "'the signer's claim' is a possessive appositive that attributes the claim to a party; no inanimate subject acts. The sentence follows S1 section 9 and its negation corrects the reading that verification checks the level."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "Signed caller ID vouches for the number and is silent on AI voices",
+  "summary": "The IETF has approved a small revision to the signed token that phone companies attach to calls. FCC rules on that token and on AI-generated voices sit in separate records.",
+  "body": "On December 24, 2026, the IETF's steering group approved a revision of the 2019 specification RFC 8588; its announcement calls the change very minor. The token, signed data sent with a call, carries an \"attest\" value of A, B or C. Verification does not compare that value with the call's signaling; it carries the signer's claim. ATIS, an industry standards group, defines the levels outside the IETF text.\n\nThe FCC rule in force requires providers to implement the signing framework without defining the levels. A July 2026 proposal, with no final rule in the Federal Register by December 25, would codify them: an A requires a verified link between customer and number. No proposed criterion concerns a call's content. The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 robocalls with falsified numbers carrying an AI-generated message purporting to come from then-President Biden. The 2024 ruling never mentions attestation.",
+  "analysis": {
+    "judgment": "The signed token tells the phone company receiving a call how much the originating company claims to know about the caller and the caller's right to the number; the token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated. The FCC's 2024 ruling on AI voices puts consent and disclosure duties on callers instead, so the top attestation level is no sign that an AI-voice call is lawful.",
+    "citations": [
+      {
+        "after": "The signed token tells the phone company receiving a call how much the originating company claims to know about the caller and the caller's right to the number; the token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated.",
+        "sources": [
+          1,
+          3,
+          5
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The FCC's 2024 ruling on AI voices puts consent and disclosure duties on callers instead, so the top attestation level is no sign that an AI-voice call is lawful.",
+        "sources": [
+          3,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "On December 24, 2026, the IETF's steering group approved a revision of the 2019 specification RFC 8588; its announcement calls the change very minor.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "The token, signed data sent with a call, carries an \"attest\" value of A, B or C.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Verification does not compare that value with the call's signaling; it carries the signer's claim.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "ATIS, an industry standards group, defines the levels outside the IETF text.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "The FCC rule in force requires providers to implement the signing framework without defining the levels.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "A July 2026 proposal, with no final rule in the Federal Register by December 25, would codify them: an A requires a verified link between customer and number.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "No proposed criterion concerns a call's content.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 robocalls with falsified numbers carrying an AI-generated message purporting to come from then-President Biden.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "The 2024 ruling never mentions attestation.",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-25",
+  "urlMonth": "2026-12",
+  "slug": "caller-id-attestation-and-ai-voices",
+  "format": "briefing",
+  "generationModel": "Claude Fable 5.2",
+  "generatedAt": "2026-12-25T14:23:03Z",
+  "publishedAt": null,
+  "tags": [
+    "us:fcc"
+  ],
+  "sources": [
+    {
+      "title": "Personal Assertion Token (PASSporT) Extension for Signature-based Handling of Asserted information using toKENs (SHAKEN)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-stir-8588bis-04.html",
+      "referenceDetails": "draft-ietf-stir-8588bis-04, December 17, 2026; sections 3, 4, 5, 6, 9 and 12. Approved Internet-Draft in the RFC Editor queue, not yet an RFC."
+    },
+    {
+      "title": "Protocol Action: Personal Assertion Token (PASSporT) Extension for SHAKEN to Proposed Standard",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/g19dgIP67fGoVh261GFn_g3wwSs/",
+      "referenceDetails": "IESG message to IETF-Announce, December 24, 2026; approval statement and Working Group Summary."
+    },
+    {
+      "title": "Enhancing Know-Your-Upstream-Provider Requirements and Strengthening STIR/SHAKEN",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-09/pdf/2026-13874.pdf",
+      "referenceDetails": "91 FR 42602, July 9, 2026: ACTION and DATES at 42602; section B, 'Raising STIR/SHAKEN Attestation Standards', 42612-42613; proposed 47 CFR 64.6301(b), 42637."
+    },
+    {
+      "title": "Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted Robocalls and Robotexts, Declaratory Ruling",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+      "referenceDetails": "CG Docket No. 23-362, released February 8, 2024; paragraphs 2, 5 and 9; the numbered paragraphs were searched for STIR/SHAKEN, PASSporT and attestation."
+    },
+    {
+      "title": "47 CFR 64.6301, Caller ID authentication",
+      "url": "https://www.ecfr.gov/current/title-47/section-64.6301",
+      "referenceDetails": "eCFR text as of December 22, 2026: 64.6301(a), (a)(2)-(3), (b)(2); 64.6300(a), (m), (n)."
+    }
+  ],
+  "generationRunId": "2026-12-25-caller-id-attestation",
+  "generationModelId": "claude-fable-5-2",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "medium"
+}

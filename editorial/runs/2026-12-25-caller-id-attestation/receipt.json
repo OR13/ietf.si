@@ -1,0 +1,202 @@
+{
+  "runId": "2026-12-25-caller-id-attestation",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/caller-id-attestation-and-ai-voices",
+  "generatedAt": "2026-12-25T14:23:03Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected Claude Fable 5.2 as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "fable-author-2026-12-25-a84d4dedca2b2f394",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a84d4dedca2b2f394) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "fable-ietf-critic-2026-12-25-a851ed62c33f15aee",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a851ed62c33f15aee) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. Rechecks resumed the same agent."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "fable-policy-critic-2026-12-25-a14b2760ab8c56f56",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a14b2760ab8c56f56) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. Rechecks resumed the same agent."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "fable-copy-critic-2026-12-25-af86a21b41b570e9e",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID af86a21b41b570e9e) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. Rechecks resumed the same agent."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "fable-editor-2026-12-25-a39393993e577d06b",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a39393993e577d06b) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. The decision after rechecks resumed the same agent."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "interruptedAttempts": [],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "65bf704ed3e1a58e320b0e31846d789a273920d90c280d9e36750cb920fe0449"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "ac4ff6294a9c25886242540783d1af0c156eac2b165db05d2d3ae6d5e741ec59"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "45a2c32fd1e683ae1e6d49b9ad2a8b50b11290b220587190a3ae1a5949a6751f"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "ede9777101e931dbaecde68ad6d041b07f9054c2307f97bdb275c1938f62b37f"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "b823792517849af262109f686a7a3b647ab6115af78cf658bc4d96ee7c300e90"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "d5d4112534aafda1ee58c0114c9689541e0fa8109b91a867c41023891544ccef"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "be9d84624e46a9ae82f0607a825ba8b3fffea689bad97ca3fe141c8d6fad4f9b"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "6e2e23112b06b5bba903d10a4121af9755472f5d7381f02668882bb249c2436b"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "e60ba4e8f0d43cf02863c6f229d4ce98e25111db4498f769c1e58da0d0621228"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "4eb8319a3705c5c40297d26f87c2198a2de4bf74e88d46129a29cf6ffee2d240"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "778c4839709272df732a4bf85ba884503376130d9f749e6e309bf031e7d3a20b"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "dc39b3bfb5d76d0a962561c88e3e8a35d24ee59c39060a2b7b130d64360a03a2"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "efb09d0daec5c9619b81425997559738400f3e3bc6bd8c25d8f750ca4bdf2474"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "9ddca3cb9e94e2d609dd44e4c77e8f9198b3891fcba7136244a92080b2bb642f"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "401a991f001d7e9e866728be5456ac1f5c50736e96e92ed800519f59c9d4d65f"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "d5c421c41f9dce20b96184d3d9bbaffc06eed3e172779929a926ae15c227f867"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "727ffde5de4e5efbfdbffeb497f11361c3bdad0444a7133259cadd22742df0f4"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "82bde62da135024e6e8e027dee5d3808d6069facd20a6a4e79415f571b297ca8"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "69ce7b67a81884956ae5d023154d89109ebcd53d6b2b6ecb3fa66c908d54850c"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "5dde00de5fba5917df43b26685e473595113609e887d07ede51bd22abe41bd95"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "6ac55d0f75681a1960a6f6a97e3b591657ec96dde803eaa9f6f7a92a75884b8d"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "e07c8623a6c71f11d479e368e6f5c9c0d58631460f41263deae4122b1dbad9b5"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "3dd8bf38db8d149f43afcf08330eb4a54114ecc839c096072494b2554c0064ce"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "65bf704ed3e1a58e320b0e31846d789a273920d90c280d9e36750cb920fe0449"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "ac4ff6294a9c25886242540783d1af0c156eac2b165db05d2d3ae6d5e741ec59"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "b823792517849af262109f686a7a3b647ab6115af78cf658bc4d96ee7c300e90"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "aaf7ee3f9b4ba7eec32db1eafa7eb4dbc34072620f35126e110b39c2e513fc30"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "e07c8623a6c71f11d479e368e6f5c9c0d58631460f41263deae4122b1dbad9b5",
+    "handoffSha256": "b823792517849af262109f686a7a3b647ab6115af78cf658bc4d96ee7c300e90"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-25-caller-id-attestation/packet.json",
+    "sha256": "65bf704ed3e1a58e320b0e31846d789a273920d90c280d9e36750cb920fe0449",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits, plain-text renderings of S1-S5 and a court syllabus supporting the S4 status note."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "No provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing.",
+    "The policy critic compared its recheck source files with the copies in its own first-round directory, which its brief had not asked for.",
+    "The claim map is the author's original; C6 dates the FCC proposal to its July 9, 2026 Federal Register publication, while the final copy uses its May 2026 adoption.",
+    "ATIS-1000074 and the Lingo Telecom order were not read.",
+    "FCC releases not yet in the Federal Register could not be checked because the FCC website refused automated access."
+  ]
+}

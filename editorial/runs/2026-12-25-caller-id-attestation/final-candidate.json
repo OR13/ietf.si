@@ -1,0 +1,137 @@
+{
+  "title": "Signed caller ID carries a phone company's claim about the number and is silent on AI voices",
+  "summary": "The IETF's steering group has approved a minor revision to the specification for the signed token that phone companies attach to calls. The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.",
+  "body": "On December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor. The token carries an \"attest\" value of A, B or C. Verification does not compare that value, the signer's claim, with the call's signaling. ATIS, an industry standards group, defines the levels outside the IETF text.\n\nThe current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels. A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria. With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number. No proposed criterion concerns call content. The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 falsified-number robocalls carrying an AI-generated message purporting to be from then-President Biden. The 2024 ruling never mentions attestation.",
+  "analysis": {
+    "judgment": "The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number. The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated. The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.",
+    "citations": [
+      {
+        "after": "The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number.",
+        "sources": [
+          1,
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated.",
+        "sources": [
+          1,
+          3,
+          5
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.",
+        "sources": [
+          3,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "On December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "The token carries an \"attest\" value of A, B or C.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "Verification does not compare that value, the signer's claim, with the call's signaling.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "ATIS, an industry standards group, defines the levels outside the IETF text.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "The current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "No proposed criterion concerns call content.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 falsified-number robocalls carrying an AI-generated message purporting to be from then-President Biden.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "The 2024 ruling never mentions attestation.",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-25",
+  "urlMonth": "2026-12",
+  "slug": "caller-id-attestation-and-ai-voices",
+  "format": "briefing",
+  "generationModel": "Claude Fable 5.2",
+  "generatedAt": "2026-12-25T14:23:03Z",
+  "publishedAt": null,
+  "tags": [
+    "us:fcc"
+  ],
+  "sources": [
+    {
+      "title": "Personal Assertion Token (PASSporT) Extension for Signature-based Handling of Asserted information using toKENs (SHAKEN)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-stir-8588bis-04.html",
+      "referenceDetails": "draft-ietf-stir-8588bis-04, December 17, 2026; sections 3, 4, 6, 9 and 12. Approved Internet-Draft in the RFC Editor queue, not yet an RFC; RFC 8588 remains the published specification until it is."
+    },
+    {
+      "title": "Protocol Action: Personal Assertion Token (PASSporT) Extension for SHAKEN to Proposed Standard",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/g19dgIP67fGoVh261GFn_g3wwSs/",
+      "referenceDetails": "IESG message to IETF-Announce, December 24, 2026, subject \"Protocol Action: 'Personal Assertion Token (PASSporT) Extension for Signature-based Handling of Asserted information using toKENs (SHAKEN)' to Proposed Standard (draft-ietf-stir-8588bis-04.txt)\"; approval statement and Working Group Summary."
+    },
+    {
+      "title": "Enhancing Know-Your-Upstream-Provider Requirements and Strengthening STIR/SHAKEN",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-09/pdf/2026-13874.pdf",
+      "referenceDetails": "FCC 26-32, Further Notice of Proposed Rulemaking, WC Docket No. 17-97 and CG Docket No. 17-59, adopted May 20 and released May 21, 2026; summary published as a proposed rule at 91 FR 42602, July 9, 2026: ACTION, DATES and adoption date at 42602; section B, 'Raising STIR/SHAKEN Attestation Standards', 42612-42613; section B.3, 'Attestation Prohibitions', 42615; proposed 47 CFR 64.6301(b), 42637. A proposal, not in force."
+    },
+    {
+      "title": "Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted Robocalls and Robotexts, Declaratory Ruling",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+      "referenceDetails": "FCC 24-17, CG Docket No. 23-362, adopted February 2, 2024, released February 8, 2024; paragraphs 2, 5 and 9; the full text was searched for STIR/SHAKEN, PASSporT and attestation."
+    },
+    {
+      "title": "47 CFR 64.6301, Caller ID authentication",
+      "url": "https://www.ecfr.gov/current/title-47/section-64.6301",
+      "referenceDetails": "eCFR text as of December 22, 2026: 64.6301(a), (a)(2)-(3), (b)(2); definitions in 47 CFR 64.6300(a), (m), (n). The exceptions in 64.6304 and 64.6306 were not read."
+    }
+  ],
+  "generationRunId": "2026-12-25-caller-id-attestation",
+  "generationModelId": "claude-fable-5-2",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "medium"
+}

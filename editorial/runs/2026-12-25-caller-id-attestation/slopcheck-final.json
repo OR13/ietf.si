@@ -1,0 +1,65 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-25T14:31:31Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "e07c8623a6c71f11d479e368e6f5c9c0d58631460f41263deae4122b1dbad9b5",
+    "proseSha256": "b4afd01bf7a848143117d7479308140d9aad3ad6d367707d3997491b02269af2",
+    "prose": "# Signed caller ID carries a phone company's claim about the number and is silent on AI voices\n\nThe IETF's steering group has approved a minor revision to the specification for the signed token that phone companies attach to calls. The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.\n\nThe signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number. The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated. The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.\n\nOn December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor. The token carries an \"attest\" value of A, B or C. Verification does not compare that value, the signer's claim, with the call's signaling. ATIS, an industry standards group, defines the levels outside the IETF text.\n\nThe current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels. A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria. With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number. No proposed criterion concerns call content. The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 falsified-number robocalls carrying an AI-generated message purporting to be from then-President Biden. The 2024 ruling never mentions attestation.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "triad",
+      "severity": "info",
+      "line": 3,
+      "col": 137,
+      "text": "The FCC's caller ID authentication rules, current and propos…",
+      "sentence": "The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.",
+      "hint": "rule of three (\"A, B, and C\" with tiny items); cut to two or name why three",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-2",
+      "rule": "antithesis-pro-verb",
+      "severity": "info",
+      "line": 3,
+      "col": 229,
+      "text": "voices; a separate 2024 FCC ruling does.",
+      "sentence": "The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.",
+      "hint": "antithesis with a pro-verb tail (\"X barely does A — Y does\"); make the claim once",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-3",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 5,
+      "col": 12,
+      "text": "token tells",
+      "sentence": "The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-4",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 7,
+      "col": 221,
+      "text": "signer's claim",
+      "sentence": "The token carries an \"attest\" value of A, B or C. Verification does not compare that value, the signer's claim, with the call's signaling.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

@@ -1,0 +1,63 @@
+{
+ "role": "ietf-critic",
+ "disposition": "accept",
+ "summary": "The final text is fit to publish within the IETF process and protocol remit. All four of my earlier findings are resolved, and the revision introduced no new error or overstatement about the IETF action, the draft's status or the token's mechanism. Body is 150 words. The four slopcheck flags are dismissed. Two minor residual notes on first-reader clarity are listed; neither requires a change.",
+ "checks": [
+  "Hashes: final-candidate.json, slopcheck-final.json, reader-handoff.txt, evidence.json and claims.json match the brief; S1 to S5 are byte-identical to the files reviewed earlier.",
+  "ietf-1 resolved. Headline \"Signed caller ID carries a phone company's claim about the number and is silent on AI voices\" is true at every level: S1 section 9, the values \"simply carry additional information from the signer to the consumer of the PASSporT\"; S3 at 42612, \"An attestation is a voice service provider's assertion\".",
+  "ietf-2 resolved. Judgment now says \"the signing company\", matching S1 section 9 (\"from the signer\") and covering gateway signers (S1 section 3). The citation 'after' string was updated to match.",
+  "ietf-3 resolved. \"On December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor.\" S2 is dated \"Thu, 24 December 2026 14:05 UTC\" and says \"The IESG has approved the following document ... as Proposed Standard\"; Working Group Summary: \"This is a very minor change from RFC 8588.\" S1 lists RFC 8588 as May 2019. The sentence now dates the announcement, which S2 supports alone. The editor's note about Datatracker states on December 23 and 24 rests on a record not in this directory; the published sentence does not depend on it.",
+  "ietf-4 resolved. Deck sentence 1 names \"The IETF's steering group\" and \"the specification for the signed token\"; S2 and S1 section 12 support both. 'Minor' is weaker than the source's \"very minor\" and is safe.",
+  "Body, \"The token carries an \"attest\" value of A, B or C.\": S1 section 4, \"can be one of the following three values: 'A', 'B', or 'C'\". Pass.",
+  "Body, \"Verification does not compare that value, the signer's claim, with the call's signaling.\": S1 section 9, \"not used in such a validation step. They are not compared to fields in the SIP message.\" The rewrite removes the earlier pronoun ambiguity. Pass.",
+  "Body, \"ATIS, an industry standards group, defines the levels outside the IETF text.\": unchanged; S1 section 4, \"See [ATIS-1000074.v003] for the definitions of these three levels of attestation.\" Pass.",
+  "New sentence, \"A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria.\": S3 at 42615, \"we believe the existing requirement that providers implement STIR/SHAKEN using the STIR/SHAKEN standards necessarily requires that they apply attestations based on the criteria described above\"; S3 line 145, \"FCC 26-32, adopted on May 20, 2026 and released on May 21, 2026\". Supported and correctly attributed as a belief stated in a proposal. From the protocol side it is consistent: the criteria live in the ATIS standard that S1 defers to, not in the IETF text, and the sentence does not suggest otherwise.",
+  "Judgment sentence 2, \"The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated.\": S1 section 6 payload is attest, dest, iat, orig, origid; no AI or content term in S1 or S2. Pass for the token.",
+  "Institutional implication: nothing in the final text says the IETF acted on AI voices, that the revision changes FCC duties, or that the revision is published or deployed. Deck sentence 2 no longer says FCC rules are 'on that token', which fits S5 64.6300(m) naming only the framework.",
+  "Source list: source 1 details now add \"RFC 8588 remains the published specification until it is\", consistent with S1's \"Obsoletes: 8588 (if approved)\" and its RFC XXXX placeholders; sections cited (3, 4, 6, 9, 12) are the ones relied on. Source 2 details quote the full subject line, which matches S2 line 28 exactly. The 'RFC Editor queue' state still rests on the Datatracker record in evidence.json, not inspectable here.",
+  "Citations: indexes for the IETF sentences (2; 1; 1; 1) and for judgment sentence 1 (1, 3) point to the right sources, and each 'after' string matches the final text.",
+  "Tags: us:fcc only; unchanged. Reader prompt: unchanged, fixed wording, no IETF claim.",
+  "First-time reader pass: 'signed token' is introduced in the deck and judgment before the body uses 'The token'; 'the IETF's steering group' is intelligible without the IESG acronym; 'attestation level' appears in the judgment before 'the levels' in the body; 'the signing framework' follows from the signed token; 'the 2024 ruling' is introduced in deck and judgment. See the two residual notes.",
+  "Tics: no new tic found in the IETF sentences. \"With no Federal Register final rule by December 25, it would codify them\" reads a little awkwardly (the opening phrase does not cause the main clause) but is intelligible and is a copy matter."
+ ],
+ "findings": [
+  {
+   "id": "ietf-r1",
+   "passage": "body: \"a revision to RFC 8588 (2019)\"",
+   "finding": "Residual clarity note, no change required. The body no longer glosses RFC 8588 as a specification. A reader new to the IETF must connect it to the deck's \"the specification for the signed token\". The deck comes first on the page and the connection is easy, so I still accept.",
+   "evidence": "S1 reference: \"RFC 8588 ... May 2019\"; deck sentence 1.",
+   "resolution": "None needed. If the editor wants it and finds two words elsewhere: \"a revision to the 2019 specification RFC 8588\".",
+   "severity": "minor"
+  },
+  {
+   "id": "ietf-r2",
+   "passage": "body: \"the call's signaling\"",
+   "finding": "Residual clarity note, no change required. 'Signaling' is a telephony term the page does not explain; it was in the frozen text and no reviewer objected. The sentence still conveys that the value is not checked against the call.",
+   "evidence": "S1 section 9: \"They are not compared to fields in the SIP message.\"",
+   "resolution": "None needed. Same-length option: \"with the call's setup message\" would add one word, so leave as is at 150 words.",
+   "severity": "minor"
+  }
+ ],
+ "slopcheck": [
+  {
+   "id": "SC-1",
+   "verdict": "dismissed",
+   "reason": "False match. \"current and proposed\" is a pair, not a list of three, and both members carry a fact (the rule in S5 and the proposal in S3)."
+  },
+  {
+   "id": "SC-2",
+   "verdict": "dismissed",
+   "reason": "The two clauses state two separate facts about two different records (the authentication rules; the 2024 declaratory ruling). The contrast is the content the reader needs, not a rhetorical turn, and nothing in it touches an IETF fact."
+  },
+  {
+   "id": "SC-3",
+   "verdict": "dismissed",
+   "reason": "The sentence names the human actor: the signing company makes the claim and the token conveys it. That is the mechanism in S1 section 9, where the values \"carry additional information from the signer to the consumer of the PASSporT\"."
+  },
+  {
+   "id": "SC-4",
+   "verdict": "dismissed",
+   "reason": "False match. \"the signer's claim\" is an appositive naming what the value is; the acting party, the signer, is stated."
+  }
+ ]
+}

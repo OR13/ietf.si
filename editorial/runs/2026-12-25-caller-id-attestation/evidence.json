@@ -1,0 +1,189 @@
+{
+  "assignment": {
+    "question": "What does the signed caller ID token that the IETF revised in December 2026 tell the phone company receiving a call, what do current and proposed FCC rules require phone companies to assert with it, and what do these records together establish about calls that use AI-generated voices?",
+    "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+    "evidenceCutoff": "2026-12-25",
+    "window": "Current window 2026-12-11 to 2026-12-25; an older source is included only where it is operative or pending and needed."
+  },
+  "evidenceLimits": [
+    "S1 is an approved Internet-Draft in the RFC Editor queue, not yet an RFC. Until it is published, RFC 8588 (May 2019) remains the published specification. No RFC number has been assigned in the records opened.",
+    "S1 describes itself as a small update. S2 calls it 'a very minor change from RFC 8588'. The 'attest' and 'origid' claims and the A, B and C values already existed in RFC 8588.",
+    "The definitions of the three attestation levels are in ATIS-1000074, an industry standard published by ATIS, not in S1. ATIS-1000074 itself was not retrieved. Its content is known here only through S1 and the FCC's description in S3.",
+    "S1 and S2 do not mention AI, synthetic voices, the FCC or U.S. law. S3 does not cite S1 or RFC 8588 by number in the passages opened.",
+    "S3 is a proposal. Its comment periods closed on August 10 and September 8, 2026. A Federal Register search on 2026-12-25 found no final rule adopting it. The FCC website refused automated access, so FCC releases not yet in the Federal Register could not be checked.",
+    "The figures in S3 about improper attestations come from commenters and other parties whom the FCC quotes. The FCC did not say it had verified them, and in an earlier notice (90 FR 56101, para. 27) it asked whether two of them, 93.4% and 48 percent, are accurate.",
+    "The Lingo Telecom order was not retrieved. It is described only as S3 describes it.",
+    "S4 is a 2024 declaratory ruling interpreting a statute. It concerns consent and disclosure duties on callers, not caller ID authentication. A Federal Register search on 2026-12-25 for its docket number found no document rescinding it. In McLaughlin Chiropractic Associates v. McKesson (U.S. Supreme Court, June 20, 2025) the Court held that the Hobbs Act does not bind district courts in civil enforcement proceedings to an agency's interpretation of a statute, so a court could read the statute differently.",
+    "S5 names the 'STIR/SHAKEN authentication framework' and does not name RFC 8588 or S1. S3 says the FCC required providers to comply with the versions of the three ATIS standards in effect at their respective compliance deadlines, and asks whether to require the most current version. S1 refers to ATIS-1000074.v003. The packet does not establish which edition the FCC rule currently binds each provider to.",
+    "S5 applies to providers' Internet Protocol networks and has exceptions and extensions in other sections that are not in the packet."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Personal Assertion Token (PASSporT) Extension for Signature-based Handling of Asserted information using toKENs (SHAKEN)",
+      "issuer": "IETF Secure Telephone Identity Revisited (stir) Working Group, Applications and Real-Time Area; authors C. Wendt (Somos Inc.) and M. Barnes (TransUnion)",
+      "version": "draft-ietf-stir-8588bis-04, December 17, 2026",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-stir-8588bis-04.html",
+      "publication": "2026-12-17",
+      "retrievedAt": "2026-12-25T14:17:15Z",
+      "status": "Adopted working group draft in the IETF stream (Datatracker: WG -00 approved 2026-03-02). IESG approval announced 2026-12-24 for Proposed Standard; state 'RFC Ed Queue' on 2026-12-24. Would obsolete RFC 8588 when published. Checked 2026-12-25.",
+      "locator": "Abstract; sections 1, 3, 4, 5, 6, 9, 10, 12",
+      "excerpts": [
+        "Section 1: PASSporT signatures 'may represent either direct or indirect call origination scenarios'. The SHAKEN specification 'defines levels of attestation of the origination of the call as well as an origination identifier'.",
+        "Section 3: 'This provides three levels of attestation: a full attestation when the service provider can fully attest to the calling identity, a partial attestation when the service provider originated a telephone call but cannot fully attest to the calling identity, and a gateway attestation, which is the lowest level of attestation and represents the service provider receiving a call from a telephone gateway that does not support PASSporT or STI.'",
+        "Section 3: the origination identifier can be used 'to support a traceback mechanism that can be used for enforcement and identification of a source of illegitimate calls'.",
+        "Section 4: the 'attest' claim 'can be one of the following three values: 'A', 'B', or 'C''. 'See [ATIS-1000074.v003] for the definitions of these three levels of attestation.'",
+        "Section 6: the example payload holds five claims: attest, dest, iat, orig and origid.",
+        "Section 9: 'The values of the new \"attest\" and \"origid\" claims added by this extension are not used in such a validation step. They are not compared to fields in the SIP message. Instead, they simply carry additional information from the signer to the consumer of the PASSporT.' The information 'shares the same integrity protection and non-repudiation properties as the base claims'.",
+        "Section 10: STIR 'cryptographically attests that the signing party vouches for the information given about the caller'. It is RECOMMENDED that implementations generate a unique origid per call so that only its generator can tell whether two values represent the same element.",
+        "Section 12: the update corrects an error in the example's 'iat' value, updates the ATIS-1000074 reference 'to reference the version that was in effect at the time this document was published, as the ATIS standards process only retains the most recent version of published specifications', and updates the UUID reference."
+      ],
+      "representation": "html",
+      "sha256": "63b055d20026abd9c73ea00cd81ab762440a6af6cb263243ad5a75fd1ba76e0b",
+      "bytesPath": ".state/candidates/2026-12-25-caller-id-attestation/sources/8588bis-04.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "e5860a07a7bb93b205e346676d6e00ac264aa7e140c877e58891afe84410c50b",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/8588bis-04.txt"
+        },
+        {
+          "representation": "Datatracker API document JSON",
+          "sha256": "f243274fd95a511ddede6537f34db252000a3c01f62f9328d7358ad265443ffb",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/dt-8588bis.json"
+        },
+        {
+          "representation": "Datatracker API events JSON",
+          "sha256": "50f66a3a5eb2d7f7cfd25d66cdeae601fb2cfc32d5163e3189f441dc1c6b376e",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/dt-8588bis-events.json"
+        },
+        {
+          "representation": "Datatracker working group page HTML",
+          "sha256": "4e067eb3a52e76e59d21102aa2affcf4473ee9d51d9c3203a4bb0747e2a233b1",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/dt-stir-about.html"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Protocol Action: Personal Assertion Token (PASSporT) Extension for SHAKEN to Proposed Standard",
+      "issuer": "Internet Engineering Steering Group (IESG), IETF-Announce list",
+      "version": "Message of December 24, 2026",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/g19dgIP67fGoVh261GFn_g3wwSs/",
+      "publication": "2026-12-24",
+      "retrievedAt": "2026-12-25T14:17:16Z",
+      "status": "Archived announcement of an IESG decision. Checked 2026-12-25.",
+      "locator": "Message body; Working Group Summary",
+      "excerpts": [
+        "'The IESG has approved the following document' (draft-ietf-stir-8588bis-04.txt) 'as Proposed Standard'. It is 'the product of the Secure Telephone Identity Revisited Working Group'.",
+        "Working Group Summary: 'This is a very minor change from RFC 8588. There was general agreement at a working group meeting, but not much list discussion.'"
+      ],
+      "representation": "html",
+      "sha256": "e43703b43bedf7dc61ac57a51b6dc291d2d273a6968ee858937fe67517d3edac",
+      "bytesPath": ".state/candidates/2026-12-25-caller-id-attestation/sources/iesg-approval.html",
+      "additionalBytes": []
+    },
+    {
+      "id": "S3",
+      "title": "Enhancing Know-Your-Upstream-Provider Requirements and Strengthening STIR/SHAKEN",
+      "issuer": "Federal Communications Commission",
+      "version": "Proposed rule, FCC 26-32, WC Docket No. 17-97 and CG Docket No. 17-59, 91 FR 42602, July 9, 2026",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-09/pdf/2026-13874.pdf",
+      "publication": "2026-07-09",
+      "retrievedAt": "2026-12-25T14:17:16Z",
+      "status": "Proposed rule, not in force. Comments were due August 10 and replies September 8, 2026. No final rule found in the Federal Register on 2026-12-25.",
+      "locator": "Section B, 'Raising STIR/SHAKEN Attestation Standards', 91 FR 42612-42615; proposed 47 CFR 64.6300 and 64.6301(b), 91 FR 42636-42637",
+      "excerpts": [
+        "42612: 'An attestation is a voice service provider's assertion about the knowledge it has of its customer and the customer's right to use a telephone number.' A-level requires that the provider (1) is responsible for originating the call onto the IP network, (2) has a direct authenticated relationship with its customer and can identify the customer, and (3) has established a verified association between the customer and the number. B-level: (1) and (2) but not (3). C-level: no relationship with the originator, such as an international gateway.",
+        "42612: 'By asserting full (A-level) attestation, the provider is claiming that is has knowledge that the number has not been spoofed.' (sic) Calls with B or C 'are not necessarily spoofed'.",
+        "42612: 'The Lingo Order represents the most high-profile example, in which the Commission found that Lingo Telecom applied A-level attestations to 3,978 spoofed robocalls carrying a deepfake generative AI voice message purporting to be from then-President Joe Biden.'",
+        "42612: 'Many calls are being authenticated by originating providers with improper attestations, according to a 2024 report from the STIR/SHAKEN Governance Authority.' Quoted figures from other parties: '93.4% of robocall traffic from the most prolific robocall signers now carry A-level attestations' and '48 percent of illegal calls are A-attested.'",
+        "42613: 'We believe the primary cause for improper attestations is a lack of specificity on what practices are permissible for satisfying each of the attestation-level criteria.' The FCC proposes to '(1) codify the attestation levels established in the ATIS standards and the criteria that apply to them', (2) set requirements to satisfy them, and (3) codify a definition of and prohibitions on improper attestations.",
+        "42613: the Commission 'required providers to comply with the versions of those standards that were in effect at the time of their respective compliance deadlines', and seeks comment on requiring 'the most current version'.",
+        "42613, contrary view recorded: ATIS said, about non-IP caller ID standards, that '[s]tandards are not a proxy for regulations'. The FCC answers that 'the attestation portion of the standard is viable and appropriate for codification' and asks about codifying when 'ATIS standards may change over time'.",
+        "42614: ATIS-1000074 states that '[u]ltimately it is up to service provider policy to decide what constitutes [a] `legitimate right to assert a [telephone number]''. 'We believe that some originating providers are interpreting this direction too broadly.'",
+        "42615: a business agreement with only a general statement that the customer will use numbers it is associated with could not establish the association. 'This is essentially the mechanism that Lingo Telecom used when it misassigned A-level attestations for spoofed calls.'",
+        "42637, proposed 64.6301(b): 'A voice service provider shall not willfully apply attestation levels inconsistent with the following criteria for each level'. None of the proposed A, B or C criteria refers to the content of a call or to whether a voice is artificial."
+      ],
+      "representation": "pdf",
+      "sha256": "c757c407f59c3398644f299f23ca2025c6c441b618c03a073a73cb01eabd720c",
+      "bytesPath": ".state/candidates/2026-12-25-caller-id-attestation/sources/fcc-26-32-fr.pdf",
+      "additionalBytes": [
+        {
+          "representation": "Federal Register text",
+          "sha256": "833a9e3189c2d80b8e71f4f10b6f7e32505f22bd142847a3c8a0346d5bd06236",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/fcc-26-32-fr.txt"
+        },
+        {
+          "representation": "Federal Register metadata JSON",
+          "sha256": "85301ecb19d0b55fbde3637bd19c7e66844660fab3cf34974f8eeb6d862cd354",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/fcc-26-32-fr.json"
+        },
+        {
+          "representation": "Federal Register search JSON, status check",
+          "sha256": "e75b733550f03d1b6c7ebe6f82dfd8ff31e05af98500665517097e712f3dd633",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/fr-search-ctat.json"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted Robocalls and Robotexts, Declaratory Ruling",
+      "issuer": "Federal Communications Commission",
+      "version": "FCC 24-17, CG Docket No. 23-362, adopted February 2, 2024, released February 8, 2024",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+      "publication": "2024-02-08",
+      "retrievedAt": "2026-12-25T14:17:18Z",
+      "status": "Effective upon release. No rescission found in a Federal Register docket search on 2026-12-25. See the evidence limit on district courts.",
+      "locator": "Paragraphs 2, 5, 6, 9, 11",
+      "excerpts": [
+        "Paragraph 2: the Telephone Consumer Protection Act's 'restrictions on the use of \"artificial or prerecorded voice\" encompass current AI technologies that generate human voices'. Such calls 'require the prior express consent of the called party to initiate such calls absent an emergency purpose or exemption'.",
+        "Paragraph 5: voice cloning falls within the existing prohibition 'because this technology artificially simulates a human voice'.",
+        "Paragraph 9: rules also 'require that all artificial or prerecorded voice messages must provide certain identification and disclosure information for the entity responsible for initiating the call'.",
+        "The ruling does not mention STIR/SHAKEN, PASSporT or attestation in its numbered paragraphs."
+      ],
+      "representation": "pdf",
+      "sha256": "a0dd0f10dca4871816bca86f7c79dc56e5f6214c27b60e06371406830b495597",
+      "bytesPath": ".state/candidates/2026-12-25-caller-id-attestation/sources/FCC-24-17A1.pdf",
+      "additionalBytes": [
+        {
+          "representation": "Federal Register search JSON, status check",
+          "sha256": "2d487db8e6cd3ef95554f2d8a834c6a430434687be003566ed5357e313896ca7",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/fr-search-23-362.json"
+        },
+        {
+          "representation": "Supreme Court opinion, No. 23-1226, June 20, 2025 (status context only)",
+          "sha256": "647d68056aa372fac38246b5cb51bf8b1d01da704c86425c89605158c2626b4e",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/mclaughlin.pdf"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "47 CFR 64.6301, Caller ID authentication",
+      "issuer": "Federal Communications Commission; Electronic Code of Federal Regulations",
+      "version": "eCFR text as of December 22, 2026; last amended at 90 FR 40255, August 19, 2025",
+      "url": "https://www.ecfr.gov/current/title-47/section-64.6301",
+      "publication": "2025-08-19",
+      "retrievedAt": "2026-12-25T14:17:18Z",
+      "status": "In force. Text read through the eCFR versioner API for 2026-12-22.",
+      "locator": "64.6301(a) and (b); definitions in 64.6300(a), (m), (n)",
+      "excerpts": [
+        "64.6301(a): except as provided in 64.6304 and 64.6306, 'a voice service provider shall fully implement the STIR/SHAKEN authentication framework in its internet Protocol networks' not later than June 30, 2021.",
+        "64.6301(a)(2)-(3): the provider authenticates caller identification information for SIP calls it originates and verifies it for authenticated SIP calls it receives and will terminate.",
+        "64.6301(b)(2): a provider that uses a third party to sign calls must itself make 'all attestation-level decisions'.",
+        "64.6300(m) defines the framework as 'the secure telephone identity revisited and signature-based handling of asserted information using tokens standards'. Neither section defines A, B or C levels."
+      ],
+      "representation": "xml",
+      "sha256": "048bc2d91d8fc147600f8992071e95c2902f407acd414a894bceae4c4b50573f",
+      "bytesPath": ".state/candidates/2026-12-25-caller-id-attestation/sources/ecfr-64.6301.xml",
+      "additionalBytes": [
+        {
+          "representation": "eCFR XML, 64.6300",
+          "sha256": "78ce1d38c86b6ce0735051b60dc26ac330175a32577a97a57ba15b8525819787",
+          "path": ".state/candidates/2026-12-25-caller-id-attestation/sources/ecfr-64.6300.xml"
+        }
+      ]
+    }
+  ]
+}

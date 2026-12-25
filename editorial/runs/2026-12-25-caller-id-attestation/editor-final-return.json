@@ -1,0 +1,122 @@
+{
+  "role": "editor",
+  "disposition": "accept",
+  "summary": "final-candidate.json carries exactly what I last returned: headline, deck, judgment, both body paragraphs, 13 citations, five source reference details and the tag us:fcc all compare equal, and its sha256 is e07c8623…1dbad9b5. All three critics rechecked that exact text and the unchanged reader prompt and accepted, recording the same five input hashes. They left eight minor residual notes, each marked as needing no change; I reject all eight optional edits, because none corrects an error and each costs a word the body does not have or trades one small roughness for another. All four findings in each slopcheck report are disposed of. I would publish this exact text. Publication itself is a separate action.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "Rechecked candidate e07c8623…1dbad9b5 and handoff b8237925…7c300e90. Findings ietf-1 to ietf-4 resolved. Two minor notes, ietf-r1 and ietf-r2, neither requiring a change. Dismissed all four final slopcheck hits."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Rechecked the same candidate and handoff hashes. Findings policy-1 to policy-5 resolved; the new present-duty sentence is confirmed against 91 FR 42615 as a stated belief. Three minor notes, policy-r1 to policy-r3, none requiring a change. Dismissed all four final slopcheck hits."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "Rechecked the same candidate and handoff hashes as recorded in its inputs; it says it did not recompute hashes. Findings copy-1 to copy-7 resolved; body 150 words, all 13 anchors verbatim. Three minor notes, recheck-1 to recheck-3, none requiring a change. Dismissed all four final slopcheck hits."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-r1",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"a revision to RFC 8588 (2019)\"",
+      "reason": "The critic asks for no change. The deck, which precedes the body on the page, says \"a minor revision to the specification for the signed token\", so the reader already knows what is being revised. The optional gloss costs two words and the body is at its 150-word limit."
+    },
+    {
+      "issue": "ietf-r2",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"with the call's signaling\"",
+      "reason": "The critic asks for no change. 'Signaling' was in the frozen text and stands for the source's \"fields in the SIP message\" (the IETF draft, section 9). The offered alternative adds a word the body cannot hold, and the sentence still tells the reader the value is not checked against the call."
+    },
+    {
+      "issue": "policy-r1",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: deck \"The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices\"; rule entry reference details \"The exceptions in 64.6304 and 64.6306 were not read.\"",
+      "reason": "The critic found no error and asks for no change. The limit is real: the cited rule text covers 64.6300 and 64.6301 only. The reference entry already tells the reader which sections were read and that the exception sections were not. The coordinator's search of 64.6300 to 64.6308 found no AI-voice term, which is consistent with the sentence, but it is not a citable source and was not reviewed by the critics, so I do not rely on it and do not rewrite the entry to claim more or less than the critics checked. The limit stays in the record's known limits from my earlier return."
+    },
+    {
+      "issue": "policy-r2",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number.\"",
+      "reason": "The status statement is accurate and limited to the Federal Register. The momentary causal reading does not survive the sentence, since 'would codify' marks the proposal as pending. The offered reordering puts the status clause between 'codify them' and the colon, which separates the criteria from the example that follows; that is not clearer."
+    },
+    {
+      "issue": "policy-r3",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"the top attestation level\"",
+      "reason": "Present since the frozen version and not raised then. Judgment sentence 1 says what the signing company 'claims to know' and the headline says 'claim', so 'attestation' is recoverable; the body's next paragraph gives the A, B and C values. The offered \"the token's top level, A,\" names a letter before the reader has seen the scale."
+    },
+    {
+      "issue": "recheck-1",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"it would codify them: A requires a verified link between customer and number.\"",
+      "reason": "The capital A follows \"an \\\"attest\\\" value of A, B or C\" by three sentences and the verb 'requires' is singular with no noun after 'A', so the article reading fails at once. 'A-level requires' is no worse, but it is not an error being fixed, and one changed word would send the text to three more rechecks for no gain in accuracy."
+    },
+    {
+      "issue": "recheck-2",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria.\"",
+      "reason": "The preceding sentence is about 'The current FCC rule', the deck says the FCC's rules are 'current and proposed', and the reference entry names the FCC as issuer, so the author of the proposal is evident. The offered wording needs a 151st word and the critic says to keep the sentence if none is available."
+    },
+    {
+      "issue": "recheck-3",
+      "action": "rejected",
+      "resultingWords": "No change; the published words stay as in final-candidate.json: \"3,978 falsified-number robocalls\"",
+      "reason": "The compound is plain and accurate. The source's word is 'spoofed' (91 FR 42612), which this publication's audience rule would require glossing for a reader outside telephony; 'falsified-number' says what was falsified. Item 128 marks a candidate, and this one states what the thing is."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "revised",
+      "reason": "Original report, rule abstraction-agency-pos on 'voices sit' (item 21). The deck sentence was replaced; it now reads \"The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.\""
+    },
+    {
+      "id": "SC-2",
+      "action": "revised",
+      "reason": "Original report, rule long-sentence (item 83). The 48-word judgment sentence was split at the semicolon into \"The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number.\" and \"The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated.\""
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Original report, rule abstraction-agency-pos on 'token tells' (item 21). The token is the real carrier: the draft's section 9 says the values \"carry additional information from the signer to the consumer of the PASSporT\", and the acting party is named in the same clause."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "Original report, rule abstraction-agency-pos on 'signer's claim'. The sentence was reworded for an ambiguous pronoun to \"Verification does not compare that value, the signer's claim, with the call's signaling.\" The flagged words remain; they are a possessive naming whose claim it is, so item 21 does not apply to them."
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "Rule triad on \"rules, current and proposed,\". False match: it is a pair, and each member is a different instrument, the rule in force and the pending proposal. Cutting either would drop a fact. All three critics dismissed it."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Rule antithesis-pro-verb on \"voices; a separate 2024 FCC ruling does.\" Items 3 and 19 allow a contrast that corrects a reading the reader could hold: that the FCC's caller ID authentication rules govern AI voices. The second clause is a separate fact, supported by paragraph 2 of the 2024 ruling, and tells the reader which instrument does."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Rule abstraction-agency-pos on 'token tells'. Same sentence opening as in the first report: the token conveys the information (the draft's section 9) and 'the signing company claims' names the actor. Item 21 offers no better subject."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Rule abstraction-agency-pos on 'signer's claim'. The words are an appositive that attributes the value to the signer; no inanimate subject acts. The negation follows the draft's section 9 (\"They are not compared to fields in the SIP message\") and corrects the reading that verification checks the level."
+    }
+  ],
+  "finalCheck": "Read as a reader who sees only the page. The headline says what the signed token is, a phone company's claim about the number, and what it does not cover. The deck introduces the signed token and the two FCC instruments before the body uses 'The token' and 'The 2024 ruling'. The judgment gives the consequence in its last clause: the top level is no sign that an AI-voice call is lawful. The body then gives the chain: approval announced and not yet an RFC (stated in the reference entry), the value carried unchecked, the levels defined by ATIS, the rule in force with its exceptions and IP-network limit, the FCC's stated belief about present duty, the pending proposal, the content-blind criteria and the Lingo calls. Nothing says the FCC adopted the IETF draft, that the proposal is in force or that the draft is an RFC, and the copy mentions no packet or source ID. Item 3: no 'X, not Y' pair in the copy. Item 19: two negation-led statements, \"Verification does not compare that value …\" and the deck's \"do not address … ; a separate 2024 FCC ruling does\"; each corrects a reading a reader would plausibly hold and each half is a sourced fact. Item 21: 'token tells', 'token carries', 'proposal says', 'proposal recounts', 'ruling confirms' and 'ruling never mentions' all have the document or data object that actually holds the words as subject, with the human actor named where one exists. Item 94: the last body sentence, \"The 2024 ruling never mentions attestation.\", states a checkable fact about the ruling and does not label the paragraph. Body 150 words in two paragraphs; judgment three sentences; all 13 anchors verbatim and unique. The reader prompt is unchanged, uses the briefing URL and asks for sourced developments since the evidence date. The known limits in my earlier return still apply and should be carried in the published record.",
+  "final": null,
+  "finalDecision": {
+    "candidateSha256": "e07c8623a6c71f11d479e368e6f5c9c0d58631460f41263deae4122b1dbad9b5",
+    "handoffSha256": "b823792517849af262109f686a7a3b647ab6115af78cf658bc4d96ee7c300e90"
+  }
+}

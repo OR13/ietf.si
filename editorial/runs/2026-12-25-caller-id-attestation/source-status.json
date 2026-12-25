@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-12-25",
+  "fetches": [
+    {
+      "file": "8588bis-04.html",
+      "bytes": 64954,
+      "retrievedAt": "2026-12-25T14:17:15Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-stir-8588bis-04.html",
+      "sha256": "63b055d20026abd9c73ea00cd81ab762440a6af6cb263243ad5a75fd1ba76e0b"
+    },
+    {
+      "file": "8588bis-04.txt",
+      "bytes": 17679,
+      "retrievedAt": "2026-12-25T14:17:15Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-stir-8588bis-04.txt",
+      "sha256": "e5860a07a7bb93b205e346676d6e00ac264aa7e140c877e58891afe84410c50b"
+    },
+    {
+      "file": "dt-8588bis.json",
+      "bytes": 1912,
+      "retrievedAt": "2026-12-25T14:17:15Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-stir-8588bis/?format=json",
+      "sha256": "f243274fd95a511ddede6537f34db252000a3c01f62f9328d7358ad265443ffb"
+    },
+    {
+      "file": "dt-8588bis-events.json",
+      "bytes": 88560,
+      "retrievedAt": "2026-12-25T14:17:16Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-stir-8588bis&limit=300&format=json",
+      "sha256": "50f66a3a5eb2d7f7cfd25d66cdeae601fb2cfc32d5163e3189f441dc1c6b376e"
+    },
+    {
+      "file": "dt-stir-about.html",
+      "bytes": 42281,
+      "retrievedAt": "2026-12-25T14:17:16Z",
+      "url": "https://datatracker.ietf.org/group/stir/about/",
+      "sha256": "4e067eb3a52e76e59d21102aa2affcf4473ee9d51d9c3203a4bb0747e2a233b1"
+    },
+    {
+      "file": "iesg-approval.html",
+      "bytes": 19624,
+      "retrievedAt": "2026-12-25T14:17:16Z",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/g19dgIP67fGoVh261GFn_g3wwSs/",
+      "sha256": "e43703b43bedf7dc61ac57a51b6dc291d2d273a6968ee858937fe67517d3edac"
+    },
+    {
+      "file": "fcc-26-32-fr.pdf",
+      "bytes": 406054,
+      "retrievedAt": "2026-12-25T14:17:16Z",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-09/pdf/2026-13874.pdf",
+      "sha256": "c757c407f59c3398644f299f23ca2025c6c441b618c03a073a73cb01eabd720c"
+    },
+    {
+      "file": "fcc-26-32-fr.txt",
+      "bytes": 292689,
+      "retrievedAt": "2026-12-25T14:17:17Z",
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/07/09/2026-13874.txt",
+      "sha256": "833a9e3189c2d80b8e71f4f10b6f7e32505f22bd142847a3c8a0346d5bd06236"
+    },
+    {
+      "file": "fcc-26-32-fr.json",
+      "bytes": 4563,
+      "retrievedAt": "2026-12-25T14:17:17Z",
+      "url": "https://www.federalregister.gov/api/v1/documents/2026-13874.json",
+      "sha256": "85301ecb19d0b55fbde3637bd19c7e66844660fab3cf34974f8eeb6d862cd354"
+    },
+    {
+      "file": "FCC-24-17A1.pdf",
+      "bytes": 116686,
+      "retrievedAt": "2026-12-25T14:17:18Z",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+      "sha256": "a0dd0f10dca4871816bca86f7c79dc56e5f6214c27b60e06371406830b495597"
+    },
+    {
+      "file": "ecfr-64.6300.xml",
+      "bytes": 5661,
+      "retrievedAt": "2026-12-25T14:17:18Z",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-47.xml?part=64&section=64.6300",
+      "sha256": "78ce1d38c86b6ce0735051b60dc26ac330175a32577a97a57ba15b8525819787"
+    },
+    {
+      "file": "ecfr-64.6301.xml",
+      "bytes": 3163,
+      "retrievedAt": "2026-12-25T14:17:18Z",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-47.xml?part=64&section=64.6301",
+      "sha256": "048bc2d91d8fc147600f8992071e95c2902f407acd414a894bceae4c4b50573f"
+    },
+    {
+      "file": "fr-search-ctat.json",
+      "bytes": 18725,
+      "retrievedAt": "2026-12-25T14:17:18Z",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions%5Bterm%5D=%22Call+Authentication+Trust+Anchor%22&conditions%5Bpublication_date%5D%5Bgte%5D=2026-06-01",
+      "sha256": "e75b733550f03d1b6c7ebe6f82dfd8ff31e05af98500665517097e712f3dd633"
+    },
+    {
+      "file": "fr-search-23-362.json",
+      "bytes": 27116,
+      "retrievedAt": "2026-12-25T14:17:19Z",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=40&order=newest&conditions%5Bterm%5D=%2223-362%22",
+      "sha256": "2d487db8e6cd3ef95554f2d8a834c6a430434687be003566ed5357e313896ca7"
+    },
+    {
+      "file": "mclaughlin.pdf",
+      "bytes": 226462,
+      "retrievedAt": "2026-12-25T14:17:19Z",
+      "url": "https://www.supremecourt.gov/opinions/24pdf/23-1226_1a72.pdf",
+      "sha256": "647d68056aa372fac38246b5cb51bf8b1d01da704c86425c89605158c2626b4e"
+    },
+    {
+      "file": "ecfr-subpart-HH.xml",
+      "bytes": 54843,
+      "retrievedAt": "2026-12-25T14:33:01Z",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-47.xml?part=64&subpart=HH",
+      "sha256": "28846d0f1e0a73ee2f4b241b1928f7337409c1cd234e782d7852aac96bd9ceee"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-stir-8588bis-04": {
+      "stream": "ietf",
+      "status": "Adopted WG draft; IESG approved 2026-12-24 as Proposed Standard; RFC Ed Queue",
+      "group": "stir",
+      "area": "ietf-area:art",
+      "adoption": "WG -00 approved 2026-03-02; WG Consensus: Waiting for Write-Up 2026-04-13; submitted to IESG 2026-05-13",
+      "checkedAt": "2026-12-25"
+    }
+  },
+  "policyStatus": {
+    "FCC 26-32": "Proposed rule; reply comments closed 2026-09-08; no final rule found in Federal Register search 2026-12-25.",
+    "FCC 24-17": "Declaratory ruling effective on release 2024-02-08; no rescission found in Federal Register docket search 2026-12-25. McLaughlin v. McKesson (2025) limits its binding effect on district courts.",
+    "47 CFR 64.6301": "In force; eCFR as of 2026-12-22.",
+    "47 CFR part 64 subpart HH": "Coordinator text search for artificial, synthetic, generative and AI- in 64.6300-64.6308 and in the printed proposed rule text found no match. Not a cited source."
+  },
+  "failures": [
+    {
+      "url": "https://www.fcc.gov/",
+      "note": "HTTP 403 to automated access for the call authentication, EDOCS search and December meeting pages; unpublished FCC releases could not be checked."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-47/section-64.6301",
+      "note": "Redirected automated requests to an unblock page; the versioner API was read instead."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "Two collector sources were unconfirmed on 2026-12-25; not used."
+    }
+  ]
+}

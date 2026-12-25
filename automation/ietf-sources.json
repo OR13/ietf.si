@@ -139,5 +139,12 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2026-12-24"
+  },
+  "draft-ietf-stir-8588bis-04": {
+    "area": "ietf-area:art",
+    "status": "adopted-wg-draft",
+    "group": "stir",
+    "stream": "ietf",
+    "checkedAt": "2026-12-25"
   }
 }

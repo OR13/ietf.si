@@ -216,6 +216,14 @@
       "kind": "us-government-entity",
       "url": "https://www.gsa.gov/",
       "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "us:fcc",
+      "label": "FCC",
+      "name": "Federal Communications Commission",
+      "kind": "us-government-entity",
+      "url": "https://www.fcc.gov/",
+      "checkedAt": "2026-12-25"
     }
   ]
 }

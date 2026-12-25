@@ -1,0 +1,278 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "The central inference holds against S1 to S5: the token carries the signer's attestation level unchecked (S1 sections 4 and 9), the rule in force and the proposed criteria concern origination, the customer and the customer's link to the number and never call content (S5; S3 42612 and proposed 64.6301(b)), and the 2024 ruling concerns callers' consent and disclosure duties and never mentions attestation (S4). The frozen copy needed repair in six places: a headline that said signed caller ID 'vouches for the number'; a deck that called a declaratory ruling a rule and tied FCC rules to the token by name; a judgment that said 'originating company' and 'puts'; an approval sentence that gave the announcement date as the decision date; a rule sentence without its exceptions and IP-network limits and without the FCC's stated belief that the existing duty already carries the level criteria; and a proposal dated to its Federal Register printing. All 16 critic findings and all 4 slopcheck findings are disposed of. The revision is substantive, so the disposition is revise and all three critics must recheck the exact final text and the unchanged reader prompt. Body is 150 words in two paragraphs; the judgment is three sentences.",
+  "inputCheck": "The three reports record identical input hashes: candidate ede97771...62b37f, evidence 65bf704e...fe0449, claim map ac4ff629...41ec59, handoff b8237925...300e90, slopcheck d5d41125...544ccef. The candidate hash also matches the one recorded inside slopcheck-reviewed.json. I compared the recorded values and did not recompute hashes from file bytes.",
+  "readerTest": "Read without the reports, the headline, deck and judgment let a reader explain this: a phone company receiving a call gets a signed statement of how much the signing company claims to know about the caller and the caller's right to the number; people answering calls and companies that label or block calls cannot take the top level as a sign that an AI-voice call is lawful, because the duties for AI voices fall on callers under a different FCC ruling. The words that carry it are 'carries a phone company's claim about the number and is silent on AI voices' and 'the top attestation level is no sign that an AI-voice call is lawful'. It depends on S3 section B at 91 FR 42612 (\"An attestation is a voice service provider's assertion about the knowledge it has of its customer and the customer's right to use a telephone number\"), the content-blind criteria in proposed 64.6301(b) at 42637, S1 section 9, and S4 paragraphs 2 and 9. The body supplies the chain: the specification carries the value unchecked, the FCC rule requires the framework, the proposal would write the criteria into the rule, and the Lingo calls show A-level attestations on AI-voice robocalls. The conclusion about lawfulness is this publication's inference from comparing the records; no source states it.",
+  "handoffCheck": "The prompt uses the briefing URL https://ietf.si/2026-12/caller-id-attestation-and-ai-voices/, which matches the candidate's urlMonth and slug, and asks the reader's agent for what has changed since the evidence date, with roles and dated, linked primary sources. The date itself is on the page ('Evidence as of Dec 25, 2026'), not in the prompt; the wording is fixed by the build and no critic raised a finding on it. It suits the two open status items: FCC final action on FCC 26-32 and RFC publication of the revision. No change requested. The prompt text is unchanged by this revision; the critics should recheck it beside the final copy.",
+  "adjudications": [
+    {
+      "issueId": "ietf-1",
+      "action": "modified",
+      "resultingWords": "headline: \"Signed caller ID carries a phone company's claim about the number and is silent on AI voices\"",
+      "reason": "S1 section 3 defines partial and gateway attestation as levels where the provider \"cannot fully attest to the calling identity\"; S3 at 42612 says B and C \"indicate that the voice service provider lacks sufficient knowledge\". 'Vouches for the number' is false for B and C. 'Carries a claim' follows S1 section 9 (\"simply carry additional information from the signer\"). The copy critic's wording is used because it names whose claim it is (S3 42612: \"a voice service provider's assertion\")."
+    },
+    {
+      "issueId": "ietf-2",
+      "action": "accepted",
+      "resultingWords": "judgment: \"The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number.\"",
+      "reason": "S3 42612: C-level applies \"when the provider has no relationship with the originator of a call, such as when a provider is acting as an international gateway\"; S1 section 9 says \"from the signer\". 'Signing company' is true at every level; 'originating company' is not."
+    },
+    {
+      "issueId": "ietf-3",
+      "action": "modified",
+      "resultingWords": "body: \"On December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor.\"",
+      "reason": "S2 is dated 24 December 2026 and says \"The IESG has approved\"; it fixes the announcement date, not the decision date. The Datatracker context shows the state 'Approved-announcement to be sent' on December 23 and the iesg_approved event on December 24, so the decision date is not cleanly December 24 and the context file is not citable. The sentence now dates the announcement, which S2 supports by itself. 'Very minor' is attributed to the steering group's announcement, as in the critic's wording (S2 Working Group Summary, inside the IESG message: \"This is a very minor change from RFC 8588\")."
+    },
+    {
+      "issueId": "ietf-4",
+      "action": "accepted",
+      "resultingWords": "deck sentence 1: \"The IETF's steering group has approved a minor revision to the specification for the signed token that phone companies attach to calls.\"",
+      "reason": "S2: \"The IESG has approved the following document\". S1 section 12 limits the change to an example value and two references, so the revision is to the specification and the token on calls is unchanged."
+    },
+    {
+      "issueId": "policy-1",
+      "action": "modified",
+      "resultingWords": "body: \"The current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels. A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria. With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number.\"",
+      "reason": "Disputed proposition: whether the frozen contrast (rule in force without level definitions; proposal would codify) misleads about present duties. The copy critic saw it and made no finding; the policy critic rated it major. Decided on the text: S3 at 42615 says \"we believe the existing requirement that providers implement STIR/SHAKEN using the STIR/SHAKEN standards necessarily requires that they apply attestations based on the criteria described above\", and at 42613 calls the prohibitions \"implicit in providers' obligation\". The reader needs that to know misattestation is not unregulated today. The critic's wording 'the FCC says that includes' is narrowed to 'says the FCC believes', because the source says \"we believe\" in a proposal and seeks comment on it. The statement is attributed to the proposal and cited to it; the rule sentence stays cited to the rule."
+    },
+    {
+      "issueId": "policy-2",
+      "action": "accepted",
+      "resultingWords": "body: \"A May 2026 proposal\"; source reference details for the proposal now begin \"FCC 26-32, Further Notice of Proposed Rulemaking, adopted May 20 and released May 21, 2026; summary published at 91 FR 42602, July 9, 2026\"",
+      "reason": "S3 SUPPLEMENTARY INFORMATION, 42602: \"FCC 26-32, adopted on May 20, 2026 and released on May 21, 2026\". July 9 is the Federal Register issue date."
+    },
+    {
+      "issueId": "policy-3",
+      "action": "modified",
+      "resultingWords": "judgment: \"The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.\"",
+      "reason": "S4 paragraph 2: \"we confirm that the TCPA's restrictions on the use of 'artificial or prerecorded voice' encompass current AI technologies\"; paragraph 9: \"our rules require\". The ruling confirms coverage; it does not create the duties. 'Confirms' is the ruling's own verb and is used in place of both critics' wordings ('reads existing robocall law to put', 'applies existing ... duties'). 'Instead' is dropped with 'puts'; the 'so' clause keeps the contrast with attestation."
+    },
+    {
+      "issueId": "policy-4",
+      "action": "modified",
+      "resultingWords": "deck sentence 2: \"The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.\"",
+      "reason": "S4 is captioned a declaratory ruling, so it is now called a ruling. S5 64.6300(m) names the framework and never the IETF token, so 'rules on that token' becomes 'caller ID authentication rules', the heading of 64.6301. The critic's 'sit in separate records' wording is not used because it keeps the tic in SC-1 and states a location where the point belongs. The new sentence states the point; it matches the judgment and rests on the same reading of S5 and proposed 64.6301(b) in S3."
+    },
+    {
+      "issueId": "policy-5",
+      "action": "modified",
+      "resultingWords": "headline: \"Signed caller ID carries a phone company's claim about the number and is silent on AI voices\"",
+      "reason": "Same defect as ietf-1 and copy-1, same evidence (S3 42612). 'Speaks to the number' is vaguer than 'carries a phone company's claim about the number', which says what the reader should learn."
+    },
+    {
+      "issueId": "copy-1",
+      "action": "modified",
+      "resultingWords": "headline: \"Signed caller ID carries a phone company's claim about the number and is silent on AI voices\"",
+      "reason": "Accepted on the evidence in S1 sections 3 and 9 and S3 42612. The critic's first clause is kept; 'says nothing about' is left as the frozen 'is silent on', which is shorter and matches the judgment."
+    },
+    {
+      "issueId": "copy-2",
+      "action": "modified",
+      "resultingWords": "body: \"A May 2026 proposal\"; the full body is the final paragraph1 and paragraph2 of this return",
+      "reason": "The date correction is accepted (S3 42602). The critic's replacement body is not adopted whole: its first sentence keeps December 24 as the approval date (see ietf-3) and its second paragraph omits the FCC's stated belief about present duties (see policy-1). Its wordings 'current', 'call content' and 'purporting to be from' are used; the last is the source's own phrase at 42612. To hold 150 words with the added sentence, the gloss 'signed data sent with a call' is cut from the body (the deck already says the token is signed and attached to calls) and 'robocalls with falsified numbers' becomes 'falsified-number robocalls', the policy critic's wording."
+    },
+    {
+      "issueId": "copy-3",
+      "action": "accepted",
+      "resultingWords": "body: \"The current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels.\"",
+      "reason": "S5 64.6301(a): \"Except as provided in §§ 64.6304 and 64.6306 ... a voice service provider shall fully implement the STIR/SHAKEN authentication framework in its internet Protocol networks.\" Both qualifiers are in the rule text. 'Without defining the levels' becomes 'it defines no levels', a separate clause, so the two facts about the rule are stated separately. 'In force' becomes 'current', the critic's word."
+    },
+    {
+      "issueId": "copy-4",
+      "action": "modified",
+      "resultingWords": "deck: \"The IETF's steering group has approved a minor revision to the specification for the signed token that phone companies attach to calls. The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.\"",
+      "reason": "Sentence 1 accepted with the IESG named as in ietf-4. Sentence 2: the critic's 'rules for that token' is rejected because S5 does not name the token (policy-4), and 'set no test' is replaced by the plainer 'do not address'. 'Separate' is kept only for the 2024 ruling, which is a different docket (S4: CG Docket No. 23-362; S3: WC Docket No. 17-97 and CG Docket No. 17-59)."
+    },
+    {
+      "issueId": "copy-5",
+      "action": "modified",
+      "resultingWords": "judgment: \"The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number. The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated. The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.\"",
+      "reason": "(a) 'signing company' accepted, as ietf-2. (b) 'puts' replaced, with 'confirms' from S4 paragraph 2 in place of the critic's 'applies', as policy-3. (c) split at the semicolon accepted; no fact or qualifier is lost. The citations are re-anchored to the three sentences: the first to the draft and the proposal, the second to the draft, the proposal and the rule, the third to the proposal and the ruling."
+    },
+    {
+      "issueId": "copy-6",
+      "action": "accepted",
+      "resultingWords": "body: \"Verification does not compare that value, the signer's claim, with the call's signaling.\"",
+      "reason": "S1 section 9 makes the values the subject: \"They are not compared to fields in the SIP message. Instead, they simply carry additional information from the signer\". The rewrite removes the reading that verification carries the claim."
+    },
+    {
+      "issueId": "copy-7",
+      "action": "modified",
+      "resultingWords": "source reference details for the IESG message, the FCC proposal and the 2024 ruling, as given in final.sources",
+      "reason": "All added identifiers are read from the source texts: the full S2 subject line, 'FCC 26-32' with adoption and release dates and 'ACTION: Proposed rule' in S3, 'FCC 24-17' with the adoption date in S4. Titles are set by the coordinator from the evidence record, so the full S2 subject goes in the reference details and the title is not changed here. The S3 entry also gains section B.3 at 42615, now relied on."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "revised",
+      "reason": "Item 21. Deck sentence 2 now reads: \"The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.\""
+    },
+    {
+      "id": "SC-2",
+      "action": "revised",
+      "reason": "Item 83. The 48-word sentence is split at the semicolon into \"The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number.\" and \"The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated.\""
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Item 21 does not apply: the token is the real carrier of the information (S1 section 9, the values \"carry additional information from the signer to the consumer\"), and the acting party, the signing company, is named in the same clause."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "The sentence now reads \"Verification does not compare that value, the signer's claim, with the call's signaling.\" for an ambiguous pronoun (copy-6). The flagged words 'signer's claim' remain; they are a possessive naming whose claim it is, not an inanimate subject acting, so item 21 does not apply to them."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "final": {
+    "headline": "Signed caller ID carries a phone company's claim about the number and is silent on AI voices",
+    "deck": "The IETF's steering group has approved a minor revision to the specification for the signed token that phone companies attach to calls. The FCC's caller ID authentication rules, current and proposed, do not address AI-generated voices; a separate 2024 FCC ruling does.",
+    "judgment": "The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number. The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated. The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.",
+    "paragraph1": "On December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor. The token carries an \"attest\" value of A, B or C. Verification does not compare that value, the signer's claim, with the call's signaling. ATIS, an industry standards group, defines the levels outside the IETF text.",
+    "paragraph2": "The current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels. A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria. With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number. No proposed criterion concerns call content. The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 falsified-number robocalls carrying an AI-generated message purporting to be from then-President Biden. The 2024 ruling never mentions attestation.",
+    "tags": [
+      "us:fcc"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "draft-ietf-stir-8588bis-04, December 17, 2026; sections 3, 4, 6, 9 and 12. Approved Internet-Draft in the RFC Editor queue, not yet an RFC; RFC 8588 remains the published specification until it is."
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "IESG message to IETF-Announce, December 24, 2026, subject \"Protocol Action: 'Personal Assertion Token (PASSporT) Extension for Signature-based Handling of Asserted information using toKENs (SHAKEN)' to Proposed Standard (draft-ietf-stir-8588bis-04.txt)\"; approval statement and Working Group Summary."
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "FCC 26-32, Further Notice of Proposed Rulemaking, WC Docket No. 17-97 and CG Docket No. 17-59, adopted May 20 and released May 21, 2026; summary published as a proposed rule at 91 FR 42602, July 9, 2026: ACTION, DATES and adoption date at 42602; section B, 'Raising STIR/SHAKEN Attestation Standards', 42612-42613; section B.3, 'Attestation Prohibitions', 42615; proposed 47 CFR 64.6301(b), 42637. A proposal, not in force."
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "FCC 24-17, CG Docket No. 23-362, adopted February 2, 2024, released February 8, 2024; paragraphs 2, 5 and 9; the full text was searched for STIR/SHAKEN, PASSporT and attestation."
+      },
+      {
+        "id": "S5",
+        "referenceDetails": "eCFR text as of December 22, 2026: 64.6301(a), (a)(2)-(3), (b)(2); definitions in 47 CFR 64.6300(a), (m), (n). The exceptions in 64.6304 and 64.6306 were not read."
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "The signed token tells the phone company receiving a call how much the signing company claims to know about the caller and the caller's right to the number.",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "The token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated.",
+        "sources": [
+          "S1",
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "The FCC's 2024 ruling confirms that existing consent and disclosure duties on callers cover AI-generated voices, so the top attestation level is no sign that an AI-voice call is lawful.",
+        "sources": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "On December 24, 2026, the IETF's steering group announced approval of a revision to RFC 8588 (2019), calling it very minor.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The token carries an \"attest\" value of A, B or C.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Verification does not compare that value, the signer's claim, with the call's signaling.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "ATIS, an industry standards group, defines the levels outside the IETF text.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The current FCC rule requires providers, with exceptions, to implement the signing framework in IP networks; it defines no levels.",
+        "sources": [
+          "S5"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "A May 2026 proposal says the FCC believes that duty already requires applying the levels' criteria.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "With no Federal Register final rule by December 25, it would codify them: A requires a verified link between customer and number.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "No proposed criterion concerns call content.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 falsified-number robocalls carrying an AI-generated message purporting to be from then-President Biden.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The 2024 ruling never mentions attestation.",
+        "sources": [
+          "S4"
+        ]
+      }
+    ]
+  },
+  "knownLimits": [
+    "The revision is an approved Internet-Draft in the RFC Editor queue, not an RFC; no RFC number is assigned in the records read, and RFC 8588 remains the published specification.",
+    "December 24, 2026 is the date of the IESG announcement. The date of the IESG decision is not established by the cited sources.",
+    "ATIS-1000074 was not read. What the levels mean is known only through the IETF draft and the FCC's description, and the conclusion depends on that description being right.",
+    "The FCC document is a proposal. No final rule was found in the Federal Register on December 25, 2026; FCC releases not yet in the Federal Register could not be checked. The Federal Register text is a summary; the full FCC 26-32 was not read.",
+    "The statement that the existing duty already requires applying the level criteria is the FCC's stated belief in a proposal on which it seeks comment, not a holding. Which edition of the ATIS standards binds each provider is not established.",
+    "Silence of the current rules on AI voices is verified for 47 CFR 64.6300 and 64.6301 only; 64.6302 to 64.6308, including the exceptions in 64.6304 and 64.6306, were not read.",
+    "The Lingo Telecom order was not read; the briefing reports it as the proposal describes it.",
+    "The 2024 ruling is an agency interpretation of a statute. Its consent duty has emergency and exemption carve-outs the briefing does not list, and a district court could read the statute differently (McLaughlin Chiropractic Associates v. McKesson, June 20, 2025). No rescission was found in the Federal Register on December 25, 2026.",
+    "The statement that the top attestation level is no sign that an AI-voice call is lawful is an inference from comparing the records; no source states it.",
+    "Neither the FCC rule nor the proposal names RFC 8588 or the draft; the link from the FCC framework to the IETF token runs through the ATIS standard and is inferred. Nothing read makes the December 2026 revision binding under FCC rules.",
+    "The claim map entry C6 dates the proposal to July 9, 2026; the FCC adopted it on May 20, 2026. The claim map was not edited in this review.",
+    "This revision is substantive and has not been rechecked. It is not accepted for publication until the three critics recheck the exact final text and the reader prompt."
+  ]
+}

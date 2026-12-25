@@ -1,0 +1,65 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-25T14:23:11Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "ede9777101e931dbaecde68ad6d041b07f9054c2307f97bdb275c1938f62b37f",
+    "proseSha256": "df9e5f79ffeb6e32fcbf56f4c4c7e37835b70d1178c77b6c89c9632183f54b4e",
+    "prose": "# Signed caller ID vouches for the number and is silent on AI voices\n\nThe IETF has approved a small revision to the signed token that phone companies attach to calls. FCC rules on that token and on AI-generated voices sit in separate records.\n\nThe signed token tells the phone company receiving a call how much the originating company claims to know about the caller and the caller's right to the number; the token and the FCC's current and proposed attestation rules are silent on whether the voice is AI-generated. The FCC's 2024 ruling on AI voices puts consent and disclosure duties on callers instead, so the top attestation level is no sign that an AI-voice call is lawful.\n\nOn December 24, 2026, the IETF's steering group approved a revision of the 2019 specification RFC 8588; its announcement calls the change very minor. The token, signed data sent with a call, carries an \"attest\" value of A, B or C. Verification does not compare that value with the call's signaling; it carries the signer's claim. ATIS, an industry standards group, defines the levels outside the IETF text.\n\nThe FCC rule in force requires providers to implement the signing framework without defining the levels. A July 2026 proposal, with no final rule in the Federal Register by December 25, would codify them: an A requires a verified link between customer and number. No proposed criterion concerns a call's content. The proposal recounts that Lingo Telecom gave A-level attestations to 3,978 robocalls with falsified numbers carrying an AI-generated message purporting to come from then-President Biden. The 2024 ruling never mentions attestation.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 3,
+      "col": 142,
+      "text": "voices sit",
+      "sentence": "FCC rules on that token and on AI-generated voices sit in separate records.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-2",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 1,
+      "text": "The signed token tells the phone company receiving a call ho…",
+      "sentence": "The signed token tells the phone company receiving a call how much the originating company claims to know about the caller and the caller's right to the numbe…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-3",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 5,
+      "col": 12,
+      "text": "token tells",
+      "sentence": "The signed token tells the phone company receiving a call how much the originating company claims to know about the caller and the caller's right to the numbe…",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-4",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 7,
+      "col": 315,
+      "text": "signer's claim",
+      "sentence": "…a sent with a call, carries an \"attest\" value of A, B or C. Verification does not compare that value with the call's signaling; it carries the signer's claim.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}
