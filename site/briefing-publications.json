@@ -58,5 +58,9 @@
   "http-api-credentials-and-federal-https": {
     "publishedAt": "2026-12-24T14:37:40Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/51606199980"
+  },
+  "caller-id-attestation-and-ai-voices": {
+    "publishedAt": "2026-12-25T14:35:24Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/51800521534"
   }
 }
