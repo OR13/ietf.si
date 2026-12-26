@@ -1,4 +1,4 @@
-sandbox_mode = "read-only"
+sandbox_mode = "workspace-write"
 web_search = "disabled"
 
 [features]
