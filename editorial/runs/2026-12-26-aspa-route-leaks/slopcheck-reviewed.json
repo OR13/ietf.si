@@ -1,0 +1,87 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-26T14:21:19Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "42c8c3e22bd7a9f3557571648b378b67a782d68e185f2c5dd1351a8db2985a7c",
+    "proseSha256": "ede8a310fb2d671fdc68031a588b898f1331d0cb06fe0b13da490f37d3b30d85",
+    "prose": "# Federal routing rules stop at hijacked origins; the ASPA route-leak fix is not yet a standard\n\nA route leak spreads routing announcements beyond their intended scope; the IETF's Autonomous System Provider Authorization (ASPA) mechanism is built to catch them. Its object format was approved on 17 December 2026, but the validation procedures remain in review, and the U.S. rules still in force require only origin checks.\n\nU.S. routing-security direction stops at hijacked origins: civilian agencies holding IP address blocks were directed to publish Route Origin Authorizations and the National Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation, and a June 2025 amendment struck, without explanation, the NIST task to write guidance on route-leak mitigation. Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the validation procedures, still under IESG evaluation — and on draft guidance from the National Institute of Standards and Technology (NIST) that defers ASPA deployment until router vendors ship support.\n\nRoute leaks, routing announcements propagated beyond their intended scope, can cause denial of service and eavesdropping. Executive Order 14144 (January 2025) directed civilian agencies holding IP address blocks to publish Route Origin Authorizations, and the National Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation; these measures stop hijacked origins, not leaks. Executive Order 14306 (June 2025) struck only the NIST task to publish route-leak guidance, without explanation.\n\nASPA counters leaks: an operator signs an object listing its transit providers; routers check paths against it. The IESG approved the profile on 17 December 2026; it is not yet an RFC, and the validation procedures remain under evaluation with two unresolved \"discuss\" positions; filtering a failed path is recommended, not required. NIST's January 2025 draft defers ASPA to \"future planning\" until router vendors ship support, recommending route tagging to stop an operator's own leaks.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 1,
+      "text": "U.S. routing-security direction stops at hijacked origins: c…",
+      "sentence": "U.S. routing-security direction stops at hijacked origins: civilian agencies holding IP address blocks were directed to publish Route Origin Authorizations an…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-2",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 391,
+      "text": "Protection against route leaks instead rests on the ASPA doc…",
+      "sentence": "Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the …",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-3",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 7,
+      "col": 123,
+      "text": "Executive Order 14144 (January 2025) directed civilian agenc…",
+      "sentence": "Executive Order 14144 (January 2025) directed civilian agencies holding IP address blocks to publish Route Origin Authorizations, and the National Cyber Direc…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-4",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 7,
+      "col": 410,
+      "text": ", not l",
+      "sentence": "…ional Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation; these measures stop hijacked origins, not leaks.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-5",
+      "rule": "under-nominalization",
+      "severity": "warn",
+      "line": 9,
+      "col": 223,
+      "text": "under evaluation",
+      "sentence": "…ember 2026; it is not yet an RFC, and the validation procedures remain under evaluation with two unresolved \"discuss\" positions; filtering a failed path is re…",
+      "hint": "agentless \"under X\" nominalization; name who evaluates/reviews/considers",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-6",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 9,
+      "col": 319,
+      "text": ", not r",
+      "sentence": "…t an RFC, and the validation procedures remain under evaluation with two unresolved \"discuss\" positions; filtering a failed path is recommended, not required.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

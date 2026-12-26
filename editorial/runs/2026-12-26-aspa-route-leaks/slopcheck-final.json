@@ -1,0 +1,43 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-26T14:28:04Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "1bc63be3ccfbc133b2970824de391e17fa476eaa1d0d755db88fd7c56da4a14f",
+    "proseSha256": "0f9f3428feed7661b9b16648fbb0b348fb49d88969eec142d2bad4667b131b11",
+    "prose": "# U.S. executive orders stop at hijacked origins; the ASPA route-leak fix is not yet a standard\n\nA route leak spreads routing announcements beyond their intended scope; the IETF's Autonomous System Provider Authorization (ASPA) mechanism is built to catch them. Its object format was approved on 17 December 2026, but the validation procedures remain under IESG evaluation, and the U.S. executive orders still in force address only origin security.\n\nThe executive orders in force stop at hijacked origins. They direct civilian agencies holding IP address blocks to publish Route Origin Authorizations, and the National Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation. A June 2025 amendment struck, without explanation, the NIST task to publish guidance on BGP security, including route-leak mitigation. Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the validation procedures, still under IESG evaluation. RFC 9234, a published standard, can catch accidental leaks; draft guidance from the National Institute of Standards and Technology (NIST) defers it, like ASPA, until router vendors ship support.\n\nRoute leaks, routing announcements propagated beyond their intended scope, can cause denial of service and eavesdropping. Executive Order 14144 (January 2025) directed civilian agencies holding IP address blocks to publish Route Origin Authorizations, and the National Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation. These measures target mis-originated routes, not leaks. Executive Order 14306 (June 2025) struck the NIST task to publish BGP-security guidance, including route-leak mitigation, without explanation.\n\nASPA counters leaks: an operator signs an object listing its transit providers; routers check paths against it. The IESG approved the profile on 17 December 2026; it is not yet an RFC. The IESG has two \"discuss\" positions open on the validation procedures; filtering a failed path is recommended, not required. NIST's January 2025 draft defers ASPA to \"future planning\" until router vendors ship support, recommending route tagging to stop an operator's own leaks.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 7,
+      "col": 417,
+      "text": ", not l",
+      "sentence": "These measures target mis-originated routes, not leaks.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-2",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 9,
+      "col": 296,
+      "text": ", not r",
+      "sentence": "The IESG has two \"discuss\" positions open on the validation procedures; filtering a failed path is recommended, not required.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

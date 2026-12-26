@@ -146,5 +146,19 @@
     "group": "stir",
     "stream": "ietf",
     "checkedAt": "2026-12-25"
+  },
+  "draft-ietf-sidrops-aspa-profile-34": {
+    "area": "ietf-area:ops",
+    "status": "adopted-wg-draft",
+    "group": "sidrops",
+    "stream": "ietf",
+    "checkedAt": "2026-12-26"
+  },
+  "draft-ietf-sidrops-aspa-verification-34": {
+    "area": "ietf-area:ops",
+    "status": "adopted-wg-draft",
+    "group": "sidrops",
+    "stream": "ietf",
+    "checkedAt": "2026-12-26"
   }
 }

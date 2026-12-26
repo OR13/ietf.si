@@ -1,0 +1,178 @@
+{
+  "checkedAt": "2026-12-26",
+  "fetches": [
+    {
+      "file": "draft-ietf-sidrops-aspa-profile-34.html",
+      "bytes": 104702,
+      "retrievedAt": "2026-12-26T14:16:13Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-profile-34.html",
+      "sha256": "e01461c08168c951b421625f1188fe5ff680dab531e5abb4cb468939222b0cfa"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-profile-34.txt",
+      "bytes": 40037,
+      "retrievedAt": "2026-12-26T14:16:13Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-profile-34.txt",
+      "sha256": "64e5c0e2db2e88721ebcc3c5987ddf9a2cb76e86d58d0a7af4bf3573212db9b8"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-profile.dt.json",
+      "bytes": 2789,
+      "retrievedAt": "2026-12-26T14:15:31Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-sidrops-aspa-profile/?format=json",
+      "sha256": "9ad9f3633d5258b838c69acae9dce9f011b4a5011317ec013926107b0f7eceaa"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-profile.events.json",
+      "bytes": 142489,
+      "retrievedAt": "2026-12-26T14:15:31Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-ietf-sidrops-aspa-profile&limit=300&order_by=-id",
+      "sha256": "5121e07ccabab1b2735b304c037d864e78ff29a8d6a00c97e8be78bc27290022"
+    },
+    {
+      "file": "aspa-profile.history.html",
+      "bytes": 227368,
+      "retrievedAt": "2026-12-26T14:16:42Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/history/",
+      "sha256": "a5b2585e3ce15bc87ec15a31abb9891ab67f0418c5011ef599ffa97f704878aa"
+    },
+    {
+      "file": "aspa-profile.replaces.json",
+      "bytes": 432,
+      "retrievedAt": "2026-12-26T14:16:40Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/relateddocument/?format=json&source__name=draft-ietf-sidrops-aspa-profile&relationship=replaces",
+      "sha256": "ae3d16ed9c523be2c7780d19f0f520404ad9c99c476387e820b13fdf7650b4a3"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-verification-34.html",
+      "bytes": 125997,
+      "retrievedAt": "2026-12-26T14:16:13Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-verification-34.html",
+      "sha256": "f630816b64662231c0f4194f7c31cfa97ea089826fee73a04a9af21a9cc950b9"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-verification-34.txt",
+      "bytes": 51621,
+      "retrievedAt": "2026-12-26T14:16:13Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-verification-34.txt",
+      "sha256": "2d19bafe02c9e57d47cd912e42d7848dfb64b3c0266c0b0ee7bf7d1896f35757"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-verification.dt.json",
+      "bytes": 2682,
+      "retrievedAt": "2026-12-26T14:15:31Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-sidrops-aspa-verification/?format=json",
+      "sha256": "f8c2d43ac6f7a8fd5d2ecf71410b920fc90e40dd106708217a78e7cc9f001215"
+    },
+    {
+      "file": "draft-ietf-sidrops-aspa-verification.events.json",
+      "bytes": 123804,
+      "retrievedAt": "2026-12-26T14:15:32Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-ietf-sidrops-aspa-verification&limit=300&order_by=-id",
+      "sha256": "1c4990f51abd911ea440981f514bf72125d677a9ed3deed71954d8990e17b66f"
+    },
+    {
+      "file": "aspa-verification.history.html",
+      "bytes": 198365,
+      "retrievedAt": "2026-12-26T14:16:43Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-verification/history/",
+      "sha256": "7309821744d5513c392644da0158c7cf3e2837119952c1b5c2603140a1c4c9bc"
+    },
+    {
+      "file": "aspa-verification.replaces.json",
+      "bytes": 447,
+      "retrievedAt": "2026-12-26T14:16:42Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/relateddocument/?format=json&source__name=draft-ietf-sidrops-aspa-verification&relationship=replaces",
+      "sha256": "f1e7e1afe5172be548b55ec85bfef117cb2b9e6490c0ccc74214086bc22a308b"
+    },
+    {
+      "file": "draft-ietf-sidrops-8210bis.events.json",
+      "bytes": 236858,
+      "retrievedAt": "2026-12-26T14:15:32Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-ietf-sidrops-8210bis&limit=300&order_by=-id",
+      "sha256": "7b98cb58a1ae8230f3e2206ff24fb20193fcd65ed165779adc6756b34d185a10"
+    },
+    {
+      "file": "eo14144.htm",
+      "bytes": 73148,
+      "retrievedAt": "2026-12-26T14:15:54Z",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01470.htm",
+      "sha256": "0dc44d9bea6eaaeb67040fe44310fc96b8633c546dd85a61c1f4a8b080b3baea"
+    },
+    {
+      "file": "eo14306.htm",
+      "bytes": 15502,
+      "retrievedAt": "2026-12-26T14:15:55Z",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-11/html/2025-10804.htm",
+      "sha256": "8296cbe92e5c4b4b5abfcc62af331d6c371fe5b8ad6dca15bafbe402b3e47a4b"
+    },
+    {
+      "file": "eo14144.fr.json",
+      "bytes": 3488,
+      "retrievedAt": "2026-12-26T14:16:30Z",
+      "url": "https://www.federalregister.gov/api/v1/documents/2025-01470.json",
+      "sha256": "4db9ba8456912ef41e24a30cea61297ec696fe02d1e12081d170dd0875da842d"
+    },
+    {
+      "file": "eo14306.fr.json",
+      "bytes": 3294,
+      "retrievedAt": "2026-12-26T14:16:30Z",
+      "url": "https://www.federalregister.gov/api/v1/documents/2025-10804.json",
+      "sha256": "7bd24444dd16cb49b10eee1ef81eb68e58be7590aa95a75c2a74bc64668a5bff"
+    },
+    {
+      "file": "NIST.SP.800-189r1.ipd.pdf",
+      "bytes": 3406221,
+      "retrievedAt": "2026-12-26T14:15:58Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-189r1.ipd.pdf",
+      "sha256": "dc3c60b71f23aac87772b35de729a8c2ebf2a3728565c4b96e7039191676106e"
+    },
+    {
+      "file": "nist-189r1-ipd.html",
+      "bytes": 48056,
+      "retrievedAt": "2026-12-26T14:15:56Z",
+      "url": "https://csrc.nist.gov/pubs/sp/800/189/r1/ipd",
+      "sha256": "7e49902f971f08c07e53f79dfaf75e513398b2afeec0c2cb0ed630bf00a72c36"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-sidrops-aspa-profile-34": {
+      "stream": "ietf",
+      "group": "sidrops",
+      "area": "ietf-area:ops",
+      "wgState": "Submitted to IESG for Publication (2026-11-03); WG -00 2019-05-17, replaces draft-azimov-sidrops-aspa-profile",
+      "iesgState": "RFC Ed Queue (IESG approved 2026-12-17)",
+      "rfcEditorState": "RPC status Awaiting Editor Assignment (2026-12-21)",
+      "intendedStatus": "Proposed Standard",
+      "checkedAt": "2026-12-26"
+    },
+    "draft-ietf-sidrops-aspa-verification-34": {
+      "stream": "ietf",
+      "group": "sidrops",
+      "area": "ietf-area:ops",
+      "wgState": "Submitted to IESG for Publication (2026-11-04); WG -00 2019-05-17, replaces draft-azimov-sidrops-aspa-verification",
+      "iesgState": "IESG Evaluation::AD Followup (2026-12-17); DISCUSS positions recorded for Jen Linkova (2026-12-09) and Ketan Talaulikar (2026-12-15) against -33",
+      "intendedStatus": "Proposed Standard",
+      "checkedAt": "2026-12-26"
+    }
+  },
+  "policyStatus": {
+    "EO 14144": "Federal Register disposition notes list EO 14306 as the only amendment. A Federal Register search for the order number on 2026-12-26 returned no later amending document in its results.",
+    "EO 14306": "Section 1(f) strikes EO 14144 subsection 4(b)(iv). Federal Register disposition notes list no later amendment.",
+    "NIST SP 800-189r1 ipd": "NIST page shows the initial public draft, comment period closed 2025-02-25; the address for a final version returned 404 on 2026-12-26."
+  },
+  "failures": [
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/189/r1/final",
+      "note": "404; read as no final version at that address."
+    },
+    {
+      "source": "FCC PS Docket 24-146",
+      "note": "Current status of the 2024 proposal not established; not used."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "The collector reported 23 changed and 2 unconfirmed sources; none is cited here."
+    }
+  ]
+}

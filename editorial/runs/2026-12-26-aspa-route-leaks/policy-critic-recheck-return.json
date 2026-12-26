@@ -1,0 +1,43 @@
+{
+  "role": "policy-critic",
+  "disposition": "accept",
+  "summary": "All five of my findings are resolved in the final text: the central claim is scoped to the executive orders in force, the deck's modality no longer claims a completed requirement, the struck NIST task is described by its full scope with 'only' dropped for a sound order-wide reason, the efficacy verb no longer overstates what origin validation achieves, and RFC 9234 now appears with its NIST deferral. The revision introduced no new error or overstatement. The body runs 149 words, every citation matches the final text, and the tags remain supported. Two minor wording notes remain in the judgment; neither blocks publication.",
+  "checks": [
+    "Scoping (policy-2): headline 'U.S. executive orders stop at hijacked origins' and judgment 'The executive orders in force stop at hijacked origins.' match the instruments the packet shows — S3 4(b)(i)-(iii) (registration agreements, ROA publication, ONCD contract-language recommendation on ROV filtering) with S2 Section 1's origin/leak distinction. The unestablishable sweep over all federal routing direction is gone.",
+    "Deck modality (policy-5): 'the U.S. executive orders still in force address only origin security' — 'address' no longer misstates 4(b)(iii)'s recommendation pipeline as a present requirement on providers, and accommodates 4(b)(i)'s registration agreements and 4(b)(iii)'s open 'including' list. No leak measure is named or implied; the routing context is clear from the sentence.",
+    "Struck-task description (policy-4): body and judgment now say 'the NIST task to publish BGP-security guidance, including route-leak mitigation', matching S3 4(b)(iv) ('current, operationally viable BGP security methods' plus 'such as route leak mitigation and source address validation'); 'without explanation' matches S4, which states no reason. Dropping 'only' is sound: EO 14306 struck provisions across the whole order (S4 Sections 1(a)-(i)), and the survival of 4(b)(i)-(iii) is carried by 'in force' and 'still in force'.",
+    "Efficacy verb (policy-3): 'These measures target mis-originated routes, not leaks.' claims scope, not efficacy; S2 Section 1 says RPKI-ROV 'can be used to detect and filter accidental mis-originations' and that malicious forged-origin hijacks can still occur. Resolved.",
+    "RFC 9234 addition (policy-1): 'RFC 9234, a published standard, can catch accidental leaks' is supported by S2 Section 1 ('can be used to detect and mitigate accidental route leaks'), and 'draft guidance ... defers it, like ASPA, until router vendors ship support' by S5 Sections 4.7.2-4.7.3, where both sets of recommendations are 'labeled as future planning (FP)' pending router vendor implementations. The published-standard gap is closed without broadening any claim; the conclusion that no leak measure is required of agencies or providers is unchanged.",
+    "DISCUSS positions (copy-6, SC-5): 'The IESG has two \"discuss\" positions open on the validation procedures' matches the S2 history — Linkova DISCUSS 2026-12-09, Talaulikar DISCUSS 2026-12-15 (his text cites v33), no position change through 2026-12-23, state 'IESG Evaluation::AD Followup'. 'Open' reports the ballot without asserting revision -34 fails to address positions recorded against -33 (claim C9), and the doer is named.",
+    "IETF status facts: IESG approved the profile on 2026-12-17 (S1 history iesg_approved 2026-12-17T17:20:36Z; RFC Ed Queue; no RFC number); 'not yet an RFC' and 'still under IESG evaluation' both match the record as of 2026-12-26.",
+    "NIST statements: 'defers ASPA to \"future planning\" until router vendors ship support' matches S5 Section 4.7.2; 'recommending route tagging to stop an operator's own leaks' matches S5 Section 4.8 (Table 22, Recommendations 39-40, intra-AS leak prevention). Supported.",
+    "Route-leak definition and effects: 'propagated beyond their intended scope' (S5 Section 2.3, RFC 7908) and 'denial of service and eavesdropping' (S2 Section 1; S5 Section 2.3). Supported.",
+    "Mechanism sentence: 'an operator signs an object listing its transit providers; routers check paths against it' — S1 Abstract and S2 Section 6.2 (edge routers, ingress side). Supported.",
+    "Mitigation discretion: 'filtering a failed path is recommended, not required' — S2 Section 5.7 (policy RECOMMENDED and operator-discretionary; Invalid SHOULD be ineligible). Supported.",
+    "Body word count: 149 words, within the 150-word limit.",
+    "Citations: all 17 'after' strings match the final text verbatim; each is supported by its cited sources (S2 for the origin/leak distinction, RFC 9234 and IESG state; S3 for the direction and the struck task's content; S4 for the strike; S1 for approval and RFC status; S5 for deferrals and tagging).",
+    "referenceDetails updates: S2's added 'RFC 9234 can detect and mitigate accidental route leaks' (Section 1) and S5's added Section 4.7.3 (RFC 9234 recommendations labeled future planning) both match the source sections.",
+    "Tags: us:white-house (EOs 14144 and 14306), us:nist (SP 800-189r1 ipd), us:oncd (National Cyber Director in 4(b)(iii), named in the judgment) — all still supported by the final text.",
+    "Reader handoff: unchanged; asks for post-cutoff developments with roles, dated primary sources and links; adequate within my remit.",
+    "Slopcheck residuals: the two kept ', not X' contrasts ('mis-originated routes, not leaks'; 'recommended, not required') each carry a core, source-backed distinction (S2 Sections 1 and 5.7); no accuracy impact.",
+    "New-error sweep: every revised sentence — the judgment's three opening sentences, the new RFC 9234 sentence, body paragraph 1 sentences 2-4, and body paragraph 2 sentence 3 — was checked against S1-S5. No new overstatement, unsupported claim, or unclear attribution found; the text describes directions still in force, not their completion, so the packet's unknowns (agency ROA publication, FAR Council action, ASPA registration) are not prejudged."
+  ],
+  "findings": [
+    {
+      "id": "policy-r1",
+      "passage": "judgment: 'draft guidance from the National Institute of Standards and Technology (NIST) defers it, like ASPA, until router vendors ship support.'",
+      "finding": "Strictly, the NIST draft defers its deployment recommendations for RFC 9234 and ASPA — S5 labels 'the security recommendations concerning BGP Roles and OTC [RFC9234]' and those 'concerning ASPA' as future planning — rather than delaying the standards themselves. A reader could momentarily read NIST as holding back a published standard rather than withholding its recommendation. The 'until router vendors ship support' clause conveys the actual condition, so the substance survives.",
+      "evidence": "S5 Sections 4.7.2 and 4.7.3 (recommendations 'labeled as future planning (FP) since ... deployment is not viable until router vendor implementations are available')",
+      "resolution": "Optional: 'defers recommending it, like ASPA, until router vendors ship support.' (the judgment sits outside the 150-word body limit); keeping the current words is also defensible.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-r2",
+      "passage": "judgment: 'Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the validation procedures, still under IESG evaluation.'",
+      "finding": "'Rests on' can be read as present protection supplied by unfinished specifications. The same sentence supplies the corrective facts (not yet an RFC; under IESG evaluation) and the next sentence adds the vendor-support condition, so no reader is left with an operative-protection claim.",
+      "evidence": "S1 status (approved, no RFC number); S2 Section 5.7 (mitigation operator-discretionary); S5 Section 4.7.2 (deployment not viable until vendor implementations)",
+      "resolution": "Optional: 'Protection against route leaks is being built instead on the ASPA documents — ...'; no change is required to publish.",
+      "severity": "minor"
+    }
+  ]
+}

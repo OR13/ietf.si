@@ -1,0 +1,111 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "The briefing's core holds on the packet: EO 14144 §4(b)(i)-(iii) directs only origin measures, EO 14306 §1(f) struck the NIST routing-guidance task with no stated reason, the ASPA profile is IESG-approved but not an RFC, and the validation procedures remain in IESG evaluation. Six repairs are needed: the headline's 'Federal routing rules' outruns the packet; the deck says 'require' where the order says 'recommend'; the struck NIST task is misdescribed as leak-only and 'only' mis-scopes the strike; the judgment omits RFC 9234, a published leak standard named in S2 and S5; 'stop hijacked origins' overstates ROV per S2 §1; and 'under evaluation' hides the IESG. All repairs keep the body at 149 words.",
+  "centralClaimTested": "U.S. routing-security direction stops at hijacked origins: civilian agencies holding IP address blocks were directed to publish Route Origin Authorizations and the National Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation",
+  "centralClaimResult": "Supported for the presidential direction. S3 §4(b)(ii) directs FCEB agencies holding IP address blocks to 'create and publish Route Origin Authorizations'; §4(b)(iii) directs the National Cyber Director to 'recommend contract language to the FAR Council' requiring providers to perform 'Route Origin Validation filtering'; S4 §1(f) strikes §4(b)(iv) (NIST guidance on 'operationally viable BGP security methods' and 'route leak mitigation') and states no reason; S2 §1 confirms ROV 'can be used to detect and filter accidental mis-originations' while leaks are a distinct phenomenon. The claim fails only in the headline's wider wording ('Federal routing rules'), which the packet's limits do not license.",
+  "sourceAccess": "Inspected the attached plain-text renderings of S1 (draft-ietf-sidrops-aspa-profile-34 with Datatracker history), S2 (draft-ietf-sidrops-aspa-verification-34 with Datatracker history), S3 (EO 14144 as issued), S4 (EO 14306) and S5 (NIST SP 800-189r1 ipd extract, §§2.3, 4.7, 4.8). No browsing. Claims about material outside the packet (FAR Council action, agency compliance, the 2024 FCC proposal's status, the 2019 final SP 800-189) could not be checked and are treated as unestablished, per the packet's own evidence limits.",
+  "checks": [
+    "Headline, deck, judgment and body read sentence by sentence against S1-S5; all dates, institutions and active verbs verified (EO 14144 January 2025; EO 14306 June 2025; IESG approval 2026-12-17; NIST draft January 2025).",
+    "S3 §4(b)(ii)-(iv) checked against the deck and body: ROA publication is a directive to agencies; Route Origin Validation filtering enters only through contract language the National Cyber Director 'shall recommend' to the FAR Council - modality problem found (copy-2).",
+    "S4 §1(f) and §2(c) checked: §4(b)(iv) struck, §4(b)(i)-(iii) intact, no reason stated - 'without explanation' upheld; but the struck task covered 'current, operationally viable BGP security methods' plus 'route leak mitigation and source address validation', not leak guidance alone (copy-3).",
+    "S1 and S2 Datatracker histories checked against status claims: iesg_approved 2026-12-17T17:20:36Z, RFC Ed Queue from 2026-12-17, RPC 'Awaiting Editor Assignment' 2026-12-21, no RFC number; S2 state 'IESG Evaluation::AD Followup' with Linkova DISCUSS 2026-12-09 and Talaulikar DISCUSS 2026-12-15 and no clearing entries through 2026-12-23 - 'two unresolved discuss positions' accepted per claim C9.",
+    "S2 §5.7 checked: mitigation policy 'is at the discretion of the network operator' and 'RECOMMENDED' - 'recommended, not required' upheld.",
+    "S2 §1 checked against 'stop hijacked origins': ROV filters 'accidental mis-originations' and 'malicious forged-origin prefix hijacks can still occur' - 'stop' overstates (copy-5).",
+    "S5 §§4.7, 4.7.2, 4.7.3, 4.8 checked: 'future planning' label, vendor-implementations condition, and route-tagging recommendations 39-40 all match; RFC 9234's absence from the judgment tested as the strongest credible alternative and confirmed as an omission (copy-4).",
+    "All 16 analysis.citations checked against their 'after' anchors and source locators; each supported; one new citation (sources 2, 5) needed after 'accidental leaks' if copy-4 is adopted.",
+    "referenceDetails for S1-S5 verified against the source texts and histories, including DISCUSS attributions and dates, section numbers and the RPC queue entries; all accurate.",
+    "Tags checked: us:white-house (both EOs), us:nist (SP 800-189r1 ipd), us:oncd (National Cyber Director in §4(b)(iii)) - all allowed and each institution features.",
+    "Reader prompt checked: URL slug and month match the candidate (route-leaks-and-federal-routing-security, 2026-12); it asks for material changes, roles of people/products/organizations, and dated primary sources with links; the evidence cutoff is carried by the linked article's asOf (2026-12-26) - usable.",
+    "Claude-isms pass over all published fields: no reflexive openers, no significance designations, no slop vocabulary, one em-dash pair total in the judgment; both flagged contrast pairs judged earned; body word count after proposed edits is 149, within the 150-word limit."
+  ],
+  "findings": [
+    {
+      "id": "copy-1",
+      "passage": "headline: 'Federal routing rules stop at hijacked origins; the ASPA route-leak fix is not yet a standard'",
+      "finding": "The judgment grounds its claim in the presidential direction, but the headline asserts a fact about all federal routing rules. The packet's own limits say a 2024 FCC proposal on routing-security reporting has 'current status... not established' and that the 2019 final NIST SP 800-189 is not in the packet, so the briefing cannot establish that no other federal rule touches route leaks. A reader could reasonably conclude the whole federal register is silent on leaks.",
+      "evidence": "S3 §4(b)(i)-(iii); S4 §1(f); evidence.json evidenceLimits entries 2, 6 and 7",
+      "resolution": "Replace the headline with: 'Federal routing direction stops at hijacked origins; the ASPA route-leak fix is not yet a standard'. Match the deck per copy-2. Residual uncertainty: even 'direction' rests on the presidential record alone; the FCC proposal's status remains unknown.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-2",
+      "passage": "deck: 'and the U.S. rules still in force require only origin checks'",
+      "finding": "'Require' misstates the mechanism. The order requires agencies to publish Route Origin Authorizations; Route Origin Validation filtering appears only in contract language the National Cyber Director 'shall recommend' to the FAR Council, and the packet does not show the FAR Council acted. A contracting officer reading the deck would think a filtering requirement is already in force. 'Origin checks' is also loose: ROA publication is not a check.",
+      "evidence": "S3 §4(b)(ii)-(iii): 'shall recommend contract language to the FAR Council to require contracted providers... including... performing Route Origin Validation filtering'; evidence.json evidenceLimits entry 2",
+      "resolution": "Replace 'the U.S. rules still in force require only origin checks' with 'the U.S. direction still in force addresses only origin security'. Keeps the scope claim (nothing on leaks), fixes the modality, and aligns with copy-1.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-3",
+      "passage": "body: 'Executive Order 14306 (June 2025) struck only the NIST task to publish route-leak guidance, without explanation.' and judgment: 'the NIST task to write guidance on route-leak mitigation'",
+      "finding": "Two imprecisions on a load-bearing fact. The struck provision tasked NIST with guidance on 'current, operationally viable BGP security methods' and on emerging technologies 'such as route leak mitigation and source address validation' - describing it as route-leak guidance alone understates what was removed. And 'only' is true within section 4(b) but false for the order: EO 14306 also struck subsections 2(a)-(b), 3(a)-(b), section 5 and others, so the sentence can be misread order-wide. The claim map (C2) states this correctly; the published text diverges from it.",
+      "evidence": "S3 §4(b)(iv); S4 §1(a)-(h)",
+      "resolution": "Body: replace with 'Executive Order 14306 (June 2025) struck the NIST task to publish BGP-security guidance, including route-leak mitigation, without explanation.' Judgment: replace 'the NIST task to write guidance on route-leak mitigation' with 'the NIST task to publish guidance on BGP security, including route-leak mitigation'. 'Including' keeps the struck task's full scope (source address validation) open; dropping 'only' removes the order-wide misreading while the deck's 'still in force' keeps the survival point.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-4",
+      "passage": "judgment: 'Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the validation procedures, still under IESG evaluation — and on draft guidance from the National Institute of Standards and Technology (NIST) that defers ASPA deployment until router vendors ship support.'",
+      "finding": "The sentence enumerates where leak protection rests and omits RFC 9234, a published standard the packet's own sources cite for leaks. A reader would conclude no published standard addresses route leaks. The evidence limits flag this as a contrary consideration: 'route leaks already have other partial defences that do not depend on ASPA, including RFC 9234 (cited in S2 and S5)'. The body's last sentence covers NIST's route tagging but the judgment, the opening conclusion, does not mention the one finished standard in view.",
+      "evidence": "S2 §1: '[RFC9234] can be used to detect and mitigate accidental route leaks'; S5 §4.7: 'ASPA together with... Only to Customer (OTC) [RFC9234] provides strong protection against route leaks'; S5 §4.7.3: RFC 9234 recommendations 'labeled as future planning (FP) since their deployment is not viable until router vendor implementations are available'",
+      "resolution": "Replace with two sentences: 'Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the validation procedures, still under IESG evaluation. RFC 9234, a published standard, can catch accidental leaks; draft guidance from the National Institute of Standards and Technology (NIST) defers it, like ASPA, until router vendors ship support.' Add a citation after 'accidental leaks' with sources [2,5]. This also resolves SC-2. Residual: the vendor-readiness statement dates from January 2025; S5 §4.7.3 notes an open-source RFC 9234 implementation deployed at some IXP route-server ASes.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-5",
+      "passage": "body: 'these measures stop hijacked origins, not leaks.'",
+      "finding": "'Stop' overstates what origin validation does. Per S2, ROV filters mis-originated routes and even then 'malicious forged-origin prefix hijacks can still occur' - a forged-origin hijack keeps the ROA-authorized origin and passes the filter. A reader would believe the surviving measures stop hijacks outright.",
+      "evidence": "S2 §1: 'RPKI-ROV can be used to detect and filter accidental mis-originations. [RFC9234] can be used to detect and mitigate accidental route leaks. While RPKI-ROV can prevent accidental prefix hijacks, malicious forged-origin prefix hijacks can still occur.'",
+      "resolution": "Replace with 'These measures catch mis-originated routes, not leaks.' Same word count; keeps the contrast (earned - it corrects the plausible conflation of RPKI measures with leak defense) while matching S2's own category.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-6",
+      "passage": "body: 'the validation procedures remain under evaluation with two unresolved \"discuss\" positions'",
+      "finding": "'Remain under evaluation' hides who is evaluating. The IESG is the evaluating body and is named two clauses earlier; the nominalization leaves the doer implicit at exactly the point where a reader wants to know who must still act.",
+      "evidence": "S2 Datatracker history: IESG state 'IESG Evaluation::AD Followup' (2026-12-17T22:42:49Z); ballot positions of Jen Linkova (2026-12-09) and Ketan Talaulikar (2026-12-15) with no clearing entry through 2026-12-23",
+      "resolution": "Replace with 'and the IESG has two \"discuss\" positions open on the validation procedures'. 'Open' reports the record without claiming revision -34 fails to address them (positions were recorded against -33, posted before -34 on 2026-12-17) - the same epistemic status claim C9 gives. With this and the other body edits, the body runs 149 words.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "The judgment's first sentence runs 54 words. Split after 'Route Origin Validation' and after the strike clause, per copy-3's replacement: thesis sentence, then the direction sentence, then 'A June 2025 amendment struck, without explanation, the NIST task to publish guidance on BGP security, including route-leak mitigation.' No fact, date or qualifier is lost."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "The judgment's second sentence runs 58 words. Split after 'still under IESG evaluation' and add the RFC 9234 sentence per copy-4's replacement, which also repairs the omission."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "The body sentence runs 41 words. Split at the semicolon: the EO 14144 sentence (34 words) then 'These measures catch mis-originated routes, not leaks.' (copy-5). No word-count change."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "The contrast is earned under item 3's own exception: it corrects the plausible conflation of RPKI origin measures with leak defense, which is the briefing's core distinction and the assignment's question. Keep it, with copy-5's verb fix."
+    },
+    {
+      "id": "SC-5",
+      "verdict": "upheld",
+      "item": "80",
+      "reason": "'Remain under evaluation' is the nominalization item 80 names ('a review of the data must be done' becomes 'review the data'). Replacement per copy-6: 'the IESG has two \"discuss\" positions open on the validation procedures' - the doer becomes the subject."
+    },
+    {
+      "id": "SC-6",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "The contrast is earned under item 3's exception: it corrects the plausible reading that deploying ASPA validation means leaks are filtered. S2 §5.7 makes mitigation 'RECOMMENDED' and 'at the discretion of the network operator', so 'recommended, not required' states a real limit of the evidence rather than adding rhythm."
+    }
+  ]
+}

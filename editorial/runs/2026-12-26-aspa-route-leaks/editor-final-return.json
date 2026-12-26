@@ -1,0 +1,116 @@
+{
+  "role": "editor",
+  "disposition": "accept",
+  "summary": "final-candidate.json carries exactly the headline, deck, judgment, body, 17 citations, five sources with referenceDetails and tags I returned, word for word (candidateSha256 1bc63be3…); the reader prompt is unchanged (5aa962c2…). All three rechecks ran on that exact text and that same final slopcheck report (d6052799…) and each returns accept. Every original finding is verified resolved in the assembled text: scoping to the orders in force, deck modality, the struck task's full scope with 'only' dropped, the RFC 9234 sentence with its NIST deferral, 'target mis-originated routes', and the IESG named as holder of the two open discuss positions. The four residual observations (ietf-r1, ietf-r2, policy-r1, policy-r2) and the copy critic's three accepted residuals are disposed below; none requires a word to change, and the optional rewordings are cosmetic or slightly worse than the current text. Both slopcheck reports are fully disposed. Reread as a published page, the copy is accurate to S1-S5, reads cleanly, and I would publish this exact text.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "All five original findings verified resolved; status facts re-verified against the Datatracker histories; 'open' rather than 'unresolved' correctly preserves claim C9's epistemic status; no new error found. Two minor residuals left to me, disposed below; the recheck itself required no change."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "All five findings verified resolved: scoping to the executive orders in force, deck modality, struck-task scope with 'only' dropped, efficacy verb, RFC 9234 addition with its deferral. Two minor optional rewordings offered, both judged by the critic as not required to publish; disposed below."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "All six findings resolved as adjudicated; no findings returned. Citation anchors, 149-word body count, tic pass, referenceDetails and the reader prompt rechecked; three residuals accepted in the recheck itself and disposed below."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-r1 ('stop at hijacked origins' could be read as efficacy)",
+      "action": "rejected",
+      "resultingWords": "kept: 'U.S. executive orders stop at hijacked origins' (headline); 'The executive orders in force stop at hijacked origins.' (judgment)",
+      "reason": "The idiom states a scope limit the record supports: the orders in force direct only origin-side measures (S3 4(b)(i)-(iii)) and the NIST leak-guidance task was struck (S4 1(f)). The deck ('address only origin security') and body ('target mis-originated routes') carry the precise claim on the same page, so no reader is left with an efficacy reading. The recheck required no change."
+    },
+    {
+      "issue": "ietf-r2 ('defers it' compresses deferral of recommendations)",
+      "action": "rejected",
+      "resultingWords": "kept: 'draft guidance from the National Institute of Standards and Technology (NIST) defers it, like ASPA, until router vendors ship support.'",
+      "reason": "The clause reports S5 4.7.2-4.7.3 exactly: the draft labels its ASPA and RFC 9234 recommendations future planning pending router vendor implementations. 'Until router vendors ship support' names the actual condition, so the operative fact (no current deployment recommendation) survives the compression; the suggested rewording adds no fact, attribution or certainty and would cost another recheck round."
+    },
+    {
+      "issue": "policy-r1 (same passage: defers recommendations, not the standard)",
+      "action": "rejected",
+      "resultingWords": "kept: same judgment sentence",
+      "reason": "The subject is 'draft guidance', a document that labels recommendations, not an actor holding back a published standard, and the recheck judged keeping the current words defensible. The published status of RFC 9234 is stated in the same sentence ('a published standard'), so the momentary misreading is corrected in place."
+    },
+    {
+      "issue": "policy-r2 ('rests on' could read as present protection)",
+      "action": "rejected",
+      "resultingWords": "kept: 'Protection against route leaks instead rests on the ASPA documents — the object profile, approved by the IESG on 17 December 2026 but not yet an RFC, and the validation procedures, still under IESG evaluation.'",
+      "reason": "The same sentence carries the correctives ('not yet an RFC', 'still under IESG evaluation') and the next sentence adds the vendor condition, so no operative-protection claim remains. 'Is being built instead' blurs the verb and gains nothing."
+    },
+    {
+      "issue": "copy residual: 'including route-leak mitigation' leaves the struck task's source-address-validation component unnamed",
+      "action": "accepted",
+      "resultingWords": "kept: 'struck the NIST task to publish BGP-security guidance, including route-leak mitigation, without explanation.'",
+      "reason": "'Including' is non-exhaustive and accurate to S3 4(b)(iv) ('such as route leak mitigation and source address validation'); the 150-word body budget and the published knownLimits carry the remainder. No change."
+    },
+    {
+      "issue": "copy residual: headline omits the word 'routing'",
+      "action": "accepted",
+      "resultingWords": "kept: 'U.S. executive orders stop at hijacked origins; the ASPA route-leak fix is not yet a standard'",
+      "reason": "'route-leak' in the second clause supplies the domain; adding 'routing' would lengthen the headline without adding information."
+    },
+    {
+      "issue": "copy residual: NIST vendor-readiness statements carry January 2025 provenance",
+      "action": "accepted",
+      "resultingWords": "kept: 'draft guidance' (judgment); \"NIST's January 2025 draft\" (body)",
+      "reason": "The wording dates the statements on the page and the knownLimits flag that they are unverified in the record. No change."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "revised",
+      "reason": "The 54-word judgment sentence is split into 'The executive orders in force stop at hijacked origins.' / 'They direct civilian agencies … Route Origin Validation.' / 'A June 2025 amendment struck …' (8, 30 and 19 words)."
+    },
+    {
+      "id": "SC-2",
+      "action": "revised",
+      "reason": "Split into 'Protection against route leaks instead rests … still under IESG evaluation.' (33 words) and the new RFC 9234 sentence (29 words), which also cures the omission."
+    },
+    {
+      "id": "SC-3",
+      "action": "revised",
+      "reason": "Body split at the semicolon: a 34-word EO 14144 sentence, then 'These measures target mis-originated routes, not leaks.'"
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Item 3 exception: the contrast corrects the plausible conflation of RPKI origin measures with leak defense, the briefing's core distinction (S2 section 1). The efficacy verb was separately corrected to 'target' under copy-5; the earned contrast stays."
+    },
+    {
+      "id": "SC-5",
+      "action": "revised",
+      "reason": "Doer named: body 'The IESG has two \"discuss\" positions open on the validation procedures'; the deck's 'remain in review' also became 'remain under IESG evaluation'."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "Item 3 exception: S2 section 5.7 makes the mitigation policy RECOMMENDED and 'at the discretion of the network operator', so 'recommended, not required' states a real limit of the draft rather than adding rhythm."
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "Item 3 exception: 'These measures target mis-originated routes, not leaks.' corrects the reading that origin measures address leaks; S2 section 1 distinguishes mis-originations from route leaks. All three rechecks judged it earned."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Item 3 exception: 'filtering a failed path is recommended, not required.' corrects the reading that deploying ASPA validation means leaks are filtered; S2 section 5.7 makes mitigation operator-discretionary under a RECOMMENDED policy."
+    }
+  ],
+  "finalCheck": "Reread as a reader who sees only the published page: the headline and deck state the scope claim and its instruments; the body defines route leaks, gives their effects, reports what EO 14144 directed, what EO 14306 struck and that no reason was stated, then gives the ASPA mechanism, its status and NIST's deferral; the judgment adds the published RFC 9234 and the vendor condition. Against items 3, 19, 21 and 94: two earned contrast pairs, each correcting a named misconception; no negation-first reveals; real subjects in subject slots (the executive orders, the IESG, the National Cyber Director, routers); no summary-tag closers. Body is 149 words in two paragraphs; all 17 'after' anchors appear verbatim and exactly once in their fields; only S1-S5 are cited and each referenceDetails matches the source texts; the drafts' in-progress status is never stated as binding. I would publish this exact text.",
+  "final": null,
+  "finalDecision": {
+    "candidateSha256": "1bc63be3ccfbc133b2970824de391e17fa476eaa1d0d755db88fd7c56da4a14f",
+    "handoffSha256": "5aa962c205e7fc64a88fb2e0e69f5b70f54f66c76413a0726378e684cba570f7"
+  }
+}

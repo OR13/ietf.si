@@ -1,0 +1,185 @@
+{
+  "assignment": {
+    "question": "What do the IETF's December 2026 records on Autonomous System Provider Authorization (ASPA), read together with the current text of the federal executive orders on internet routing and NIST's draft routing guidance, establish about protection against route leaks for federal agencies and the networks that serve them?",
+    "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+    "evidenceCutoff": "2026-12-26",
+    "window": "Current window 2026-12-12 to 2026-12-26; an older source is included only where it is operative and needed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "A Profile for Autonomous System Provider Authorization",
+      "issuer": "IETF SIDR Operations (sidrops) Working Group, Operations and Management Area",
+      "version": "draft-ietf-sidrops-aspa-profile-34, 17 December 2026",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-profile-34.html",
+      "publication": "2026-12-17",
+      "status": "Adopted working group draft in the IETF stream (WG -00 on 2019-05-17, replacing draft-azimov-sidrops-aspa-profile). Intended status Proposed Standard. The IESG approved it on 2026-12-17; Datatracker state 'RFC Ed Queue', RPC status 'Awaiting Editor Assignment' since 2026-12-21. Not yet an RFC; no RFC number in the records opened. Checked 2026-12-26.",
+      "locator": "Abstract; sections 1, 4, 5.1, 6, 8, 8.1; Datatracker history 2026-12-15 to 2026-12-23",
+      "excerpts": [
+        "Abstract: 'Through a digitally signed ASPA object the issuer (i.e., the holder of an Autonomous System identifier) can authorize one or more other Autonomous Systems (ASes) as its transit providers. When validated, an ASPA object's eContent can be used for detection and mitigation of route leaks.'",
+        "Section 1: 'When a Customer AS makes use of multiple providers, all Provider ASes are to be listed in the ASPA object'. 'If not all providers are listed, network reachability issues may occur'. 'The procedures for validating AS_PATHs in BGP UPDATE messages using ASPA objects are described in [I-D.ietf-sidrops-aspa-verification].'",
+        "Section 6: 'The data in an ASPA object is self-asserted.' 'If a Provider AS or a non-transparent RS AS is missing from the ASPA object for a CAS, routes of that CAS propagated through it can be evaluated as Invalid wherever such validation is deployed; if an AS is listed erroneously, route leak detection capabilities are reduced.'",
+        "Section 8.1 (to be removed before publication as an RFC): 'As of December 2026, roughly 4,700 ASPA objects have been published in the global RPKI.' Section 8 lists three validator and three signer implementations and says 'no effort has been spent to verify the information presented here'."
+      ],
+      "retrievedAt": "2026-12-26T14:16:13Z",
+      "representation": "html",
+      "sha256": "e01461c08168c951b421625f1188fe5ff680dab531e5abb4cb468939222b0cfa",
+      "bytesPath": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-profile-34.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "64e5c0e2db2e88721ebcc3c5987ddf9a2cb76e86d58d0a7af4bf3573212db9b8",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-profile-34.txt"
+        },
+        {
+          "representation": "Datatracker API document JSON",
+          "sha256": "9ad9f3633d5258b838c69acae9dce9f011b4a5011317ec013926107b0f7eceaa",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-profile.dt.json"
+        },
+        {
+          "representation": "Datatracker API events JSON",
+          "sha256": "5121e07ccabab1b2735b304c037d864e78ff29a8d6a00c97e8be78bc27290022",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-profile.events.json"
+        },
+        {
+          "representation": "Datatracker history page html",
+          "sha256": "a5b2585e3ce15bc87ec15a31abb9891ab67f0418c5011ef599ffa97f704878aa",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/aspa-profile.history.html"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "BGP AS_PATH Validation Based on Autonomous System Provider Authorization (ASPA) Objects",
+      "issuer": "IETF SIDR Operations (sidrops) Working Group, Operations and Management Area",
+      "version": "draft-ietf-sidrops-aspa-verification-34, 17 December 2026",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-sidrops-aspa-verification-34.html",
+      "publication": "2026-12-17",
+      "status": "Adopted working group draft in the IETF stream (WG -00 on 2019-05-17, replacing draft-azimov-sidrops-aspa-verification). Intended status Proposed Standard. NOT approved: IESG state 'IESG Evaluation::AD Followup' after the 2026-12-17 telechat; two DISCUSS positions remain recorded (Jen Linkova, 2026-12-09; Ketan Talaulikar, 2026-12-15), both entered against revision -33. Revision -34 was posted later on 2026-12-17. Checked 2026-12-26.",
+      "locator": "Abstract; sections 1, 4, 5.2, 5.3, 5.7, 6.2, 7.2, 7.3; Datatracker history 2026-12-09 to 2026-12-23",
+      "excerpts": [
+        "Section 1: route origin validation (RPKI-ROV) 'can be used to detect and filter accidental mis-originations'. 'While RPKI-ROV can prevent accidental prefix hijacks, malicious forged-origin prefix hijacks can still occur.' 'ASPA-based AS_PATH validation provides detection and mitigation of route leaks. It also provides protection, to some degree, against prefix hijacks with forged-origin or forged-path-segment'.",
+        "Section 1: 'Both route leaks and hijacks have similar effects on ISP operations. They redirect traffic and can result in denial of service (DoS), eavesdropping, increased latency, and packet loss.'",
+        "Section 5.7: 'The specific configuration of a mitigation policy based on AS_PATH validation using ASPA is at the discretion of the network operator.' Recommended policy: a route with an Invalid path 'SHOULD be considered ineligible for route selection'; an Unknown route 'SHOULD be treated at the same preference level as a route evaluated as Valid'.",
+        "Section 6.2: the procedures 'are intended for implementation on edge routers on the ingress side'.",
+        "Section 7.2: 'If a provider is included erroneously in the ASPA, route leak detection capabilities are reduced. If a provider is missing from the ASPA, routes may become falsely ASPA Invalid later on.'",
+        "Section 1: '[RFC9234] can be used to detect and mitigate accidental route leaks.' (RFC 9234 is a published IETF standard with a different mechanism.)"
+      ],
+      "retrievedAt": "2026-12-26T14:16:13Z",
+      "representation": "html",
+      "sha256": "f630816b64662231c0f4194f7c31cfa97ea089826fee73a04a9af21a9cc950b9",
+      "bytesPath": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-verification-34.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "2d19bafe02c9e57d47cd912e42d7848dfb64b3c0266c0b0ee7bf7d1896f35757",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-verification-34.txt"
+        },
+        {
+          "representation": "Datatracker API document JSON",
+          "sha256": "f8c2d43ac6f7a8fd5d2ecf71410b920fc90e40dd106708217a78e7cc9f001215",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-verification.dt.json"
+        },
+        {
+          "representation": "Datatracker API events JSON",
+          "sha256": "1c4990f51abd911ea440981f514bf72125d677a9ed3deed71954d8990e17b66f",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/draft-ietf-sidrops-aspa-verification.events.json"
+        },
+        {
+          "representation": "Datatracker history page html",
+          "sha256": "7309821744d5513c392644da0158c7cf3e2837119952c1b5c2603140a1c4c9bc",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/aspa-verification.history.html"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Executive Order 14144, Strengthening and Promoting Innovation in the Nation's Cybersecurity",
+      "issuer": "President of the United States (Joseph R. Biden Jr.)",
+      "version": "EO 14144 of January 16, 2025; 90 FR 6755 (January 17, 2025), document 2025-01470",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01470.htm",
+      "publication": "2025-01-17",
+      "status": "In force as amended by EO 14306 (S4). The Federal Register's disposition notes, retrieved 2026-12-26, list EO 14306 as the only amendment. Predates the current window; included because section 4(b) is the operative presidential direction on internet routing. This text is the original, before S4's amendments.",
+      "locator": "Section 4(b)(i)-(iv); definition of BGP; general provisions",
+      "excerpts": [
+        "Section 4(b)(ii): 'Within 120 days of the date of this order, all FCEB agencies that hold IP address blocks shall create and publish Route Origin Authorizations in the public Resource Public Key Infrastructure repository hosted or delegated by the American Registry for internet Numbers or the appropriate regional internet registry for the IP address blocks they hold.' (FCEB: Federal Civilian Executive Branch.)",
+        "Section 4(b)(iii): the National Cyber Director 'shall recommend contract language to the FAR Council to require contracted providers of internet services to agencies to adopt and deploy internet routing security technologies, including publishing Route Origin Authorizations and performing Route Origin Validation filtering'.",
+        "Section 4(b)(iv), as originally issued: 'Within 180 days of the date of this order, the Secretary of Commerce, acting through the Director of NIST, shall publish updated guidance to agencies on deployment of current, operationally viable BGP security methods for Federal Government networks and service providers. The Secretary of Commerce, acting through the Director of NIST, shall also provide updated guidance on other emerging technologies to improve internet routing security and resilience, such as route leak mitigation and source address validation.'"
+      ],
+      "retrievedAt": "2026-12-26T14:15:54Z",
+      "representation": "html",
+      "sha256": "0dc44d9bea6eaaeb67040fe44310fc96b8633c546dd85a61c1f4a8b080b3baea",
+      "bytesPath": ".state/candidates/2026-12-26-aspa-route-leaks/sources/eo14144.htm",
+      "additionalBytes": [
+        {
+          "representation": "Federal Register API JSON",
+          "sha256": "4db9ba8456912ef41e24a30cea61297ec696fe02d1e12081d170dd0875da842d",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/eo14144.fr.json"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Executive Order 14306, Sustaining Select Efforts To Strengthen the Nation's Cybersecurity and Amending Executive Order 13694 and Executive Order 14144",
+      "issuer": "President of the United States (Donald J. Trump)",
+      "version": "EO 14306 of June 6, 2025; 90 FR 24723 (June 11, 2025), document 2025-10804",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-11/html/2025-10804.htm",
+      "publication": "2025-06-11",
+      "status": "In force. The Federal Register's disposition notes, retrieved 2026-12-26, list no later amendment. Predates the current window; included because it sets the current text of section 4(b) of S3.",
+      "locator": "Section 1(f); section 2(c)",
+      "excerpts": [
+        "Section 1(f): amends EO 14144 by 'striking subsection 4(b)(iv)'.",
+        "Section 2(c): strikes the two sentences introducing subsection 4(b) and inserts 'Relevant agencies shall take the following actions:'. The order does not strike subsections 4(b)(i), (ii) or (iii)."
+      ],
+      "retrievedAt": "2026-12-26T14:15:55Z",
+      "representation": "html",
+      "sha256": "8296cbe92e5c4b4b5abfcc62af331d6c371fe5b8ad6dca15bafbe402b3e47a4b",
+      "bytesPath": ".state/candidates/2026-12-26-aspa-route-leaks/sources/eo14306.htm",
+      "additionalBytes": [
+        {
+          "representation": "Federal Register API JSON",
+          "sha256": "7bd24444dd16cb49b10eee1ef81eb68e58be7590aa95a75c2a74bc64668a5bff",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/eo14306.fr.json"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "NIST SP 800-189 Rev. 1 (Initial Public Draft), Border Gateway Protocol Security and Resilience",
+      "issuer": "National Institute of Standards and Technology (Kotikalapudi Sriram and Doug Montgomery)",
+      "version": "NIST SP 800-189r1 ipd, January 2025",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-189r1.ipd.pdf",
+      "publication": "2025-01-03",
+      "status": "Initial public draft; nonbinding guidance. Released 2025-01-03, before EO 14144 was signed. Comment period closed 2025-02-25. On 2026-12-26 the NIST page still showed the draft and the address for a final version returned 404; no final version found. When final it 'will supersede NIST SP 800-189' (2019). Predates the current window; included as NIST's latest text on the subject.",
+      "locator": "Audience; sections 2.3, 4.7, 4.7.2 (Table 20), 4.8 (Table 22)",
+      "excerpts": [
+        "Section 4.7: 'ASPA together with another technology called Only to Customer (OTC) [RFC9234] provides strong protection against route leaks (accidental as well as malicious), while it provides protection against some but not all forms of AS path manipulations.'",
+        "Section 4.7: commercial vendor implementations of 'BGPsec, ASPA-based AS path verification, and OTC are in the proof of concept (POC) stage and therefore not readily available for broad deployment.'",
+        "Section 4.7.2: 'For now, the security recommendations below concerning ASPA are labeled as future planning (FP) since its deployment is not viable until router vendor implementations are available.' Recommendations FP2 and FP4: an AS owner should register its ASPA objects, and ASes should deploy ASPA-based path verification in border routers.",
+        "Section 4.8, Security Recommendations 39 and 40 (not labeled future): operators should tag routes on ingress and apply an egress policy so the AS does not forward a transit provider's routes to another transit provider or lateral peer. This 'intra-AS' method prevents an operator's own network from leaking routes.",
+        "Section 2.3: 'Route leaks can be accidental or malicious but most often arise from accidental misconfigurations.'"
+      ],
+      "retrievedAt": "2026-12-26T14:15:58Z",
+      "representation": "pdf",
+      "sha256": "dc3c60b71f23aac87772b35de729a8c2ebf2a3728565c4b96e7039191676106e",
+      "bytesPath": ".state/candidates/2026-12-26-aspa-route-leaks/sources/NIST.SP.800-189r1.ipd.pdf",
+      "additionalBytes": [
+        {
+          "representation": "NIST publication page html",
+          "sha256": "7e49902f971f08c07e53f79dfaf75e513398b2afeec0c2cb0ed630bf00a72c36",
+          "path": ".state/candidates/2026-12-26-aspa-route-leaks/sources/nist-189r1-ipd.html"
+        }
+      ]
+    }
+  ],
+  "evidenceLimits": [
+    "S1 is approved but is not yet an RFC. S2 is not approved; whether and when it will be, and with what changes, is unknown. A third related draft, on delivering ASPA data to routers (draft-ietf-sidrops-8210bis), was in a new IETF Last Call ending 2027-01-07 as of 2026-12-24; it is not among the citable sources.",
+    "The packet does not show whether agencies published the Route Origin Authorizations that S3 section 4(b)(ii) required, whether the FAR Council acted on contract language, or whether any agency has registered or validates ASPA objects.",
+    "S4 gives no reason for striking subsection 4(b)(iv). Removing the direction does not prohibit NIST from publishing guidance or agencies from acting on routing security under other authority.",
+    "S3 section 4(b)(i)-(iii) is addressed to Federal Civilian Executive Branch agencies, the National Cyber Director and the FAR Council. It does not direct private network operators.",
+    "S5's statement about vendor readiness dates from January 2025. The packet has no current, independently verified evidence of router support for ASPA validation. S1's implementation list and its count of about 4,700 objects are self-reported and will be removed on publication as an RFC.",
+    "Contrary consideration: route leaks already have other partial defences that do not depend on ASPA, including RFC 9234 (cited in S2 and S5) and the intra-network tagging in S5 section 4.8. The 2019 final edition of NIST SP 800-189 remains NIST's final publication and is not in the packet.",
+    "A 2024 FCC proposal on routing-security reporting by broadband providers exists, but its current status was not established and it is not in the packet.",
+    "None of S1-S5 connects ASPA or route leaks to artificial intelligence. S4 contains separate AI provisions that do not concern routing."
+  ]
+}

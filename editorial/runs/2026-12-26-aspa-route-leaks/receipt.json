@@ -1,0 +1,201 @@
+{
+  "runId": "2026-12-26-aspa-route-leaks",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/route-leaks-and-federal-routing-security",
+  "generatedAt": "2026-12-26T14:21:11Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected GLM-5.3 (Ollama Cloud) as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "opencode-glm-5.3-cloud-author-ses_d4d487ccfffeJ8nnpAV2hjT7pL",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d4d487ccfffeJ8nnpAV2hjT7pL), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "opencode-glm-5.3-cloud-ietf-critic-ses_d4d45c2deffe3x06JxpH1RgX64",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d4d45c2deffe3x06JxpH1RgX64), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. The recheck continued the same session."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "opencode-glm-5.3-cloud-policy-critic-ses_d4d45c2ffffe4pAqlTPLW5QqrH",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d4d45c2ffffe4pAqlTPLW5QqrH), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. The recheck continued the same session."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "opencode-glm-5.3-cloud-copy-critic-ses_d4d45c2b4ffeZkkYJZW6ldH9X3",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d4d45c2b4ffeZkkYJZW6ldH9X3), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. The recheck continued the same session."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "opencode-glm-5.3-cloud-editor-ses_d4d422ec0ffedNlzFjYvnq4Qph",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d4d422ec0ffedNlzFjYvnq4Qph), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. The binding decision continued the same session."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "be57c5eb11c3ade92e38f97c4b250b7b0dd6b16dc556164ce7d43956caad5603"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "e80a2569e0b618ba5a0ba75ef69239143561f3b035425ce246bb4c5d735c37b3"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "99b92f5eb9902afba1fb23a23ec5e2d75db927c6d71b3ebce9e70e656d27c881"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "42c8c3e22bd7a9f3557571648b378b67a782d68e185f2c5dd1351a8db2985a7c"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "5aa962c205e7fc64a88fb2e0e69f5b70f54f66c76413a0726378e684cba570f7"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "a4236b200e144f3128f198d66ff6703c0acc52e1973dd37c4a1c6d1834116893"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "04238bd6a5154a4ce09aea3738d117a1f68b0634e47cb468e69cf671f303d783"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "ccb9d857382f9fbc5f16c9018e22e1ba7db43530716370c9e3a71ea39d507851"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "f9c669f4765d024cbef288e0964907a94b552a290113c074ca48b97e5a5503aa"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "c83d38b95ca4965330fd20c082ff3c70d411d84070faf0da1f9289d425c52643"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "2de283ab07c89ae220031033578586619cde2153f8a9402284212fdf57a9be74"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "5dd4b562fa91ea83878f5ab0dec24861e21a35d69694e045a7c3064d02133e8d"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "5f98ab1aa203caef7715917a8e932466c011c4782f5021f13a2c9ba8106381f4"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "a3bbcbf2157fef1230ddef2b5828e49e7e1eb54d253f98811aa9c22612d29954"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "3f3f7b58ee304c0284050b761c6964ffa961f3198ba222a12d8136b23791dfe4"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "4a28ffff01bf98cadefe536597660ce05cff32dfc4824b4a99f0485da3bf6b9b"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "96b21f8b122bb8988c6224177f847afa0d5c541d3bf6a59cff1927dd1274c9bb"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "373145823409ed29c555ecad8551e5881ace4340895155fd5dd71ed797d2df8f"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "aef3c89bdf1d86a478579d3fed6fa65807cfbf7b7bb786ed067805bfcc94ba91"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "4903bdbe6e1e78b4d6e52d6429f0c51fcca0877b5dbe7b78787608656f672faf"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "330d3684cb31420513ca4ad22b721dcd4592e4c32d650a47158524d267e4d0b1"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "1bc63be3ccfbc133b2970824de391e17fa476eaa1d0d755db88fd7c56da4a14f"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "d6052799c0b41afda79e6b1c7f60917bf3a38ae8d34ac6e608edfd2d746d6e89"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "be57c5eb11c3ade92e38f97c4b250b7b0dd6b16dc556164ce7d43956caad5603"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "e80a2569e0b618ba5a0ba75ef69239143561f3b035425ce246bb4c5d735c37b3"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "5aa962c205e7fc64a88fb2e0e69f5b70f54f66c76413a0726378e684cba570f7"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "a3b2206d22c658921ca62a3c219575f073caa2bc37c1b05ad28c81f320b87488"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "1bc63be3ccfbc133b2970824de391e17fa476eaa1d0d755db88fd7c56da4a14f",
+    "handoffSha256": "5aa962c205e7fc64a88fb2e0e69f5b70f54f66c76413a0726378e684cba570f7"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-26-aspa-route-leaks/packet.json",
+    "sha256": "be57c5eb11c3ade92e38f97c4b250b7b0dd6b16dc556164ce7d43956caad5603",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings of S1-S5."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "Reasoning effort not observed; no provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing. S5 was supplied as an extract of its front matter and sections 2.3, 4.7 and 4.8.",
+    "The claim map is the author's original. Claims C7 and C8 speak of federal direction and procurement generally; the final copy narrows this to the executive orders in force.",
+    "The coordinator corrected one misspelled citation anchor from the author ('eavesdrooping' to 'eavesdropping') when assembling the reviewed candidate; the article text already had the correct spelling. author-output.json keeps the original.",
+    "The author's and editor's first outputs reached a 32,000-token step limit and OpenCode continued them in the same session.",
+    "RFC 9234 is named in the judgment on the authority of S2 and S5; the RFC itself was not in the evidence packet."
+  ]
+}

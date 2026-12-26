@@ -1,0 +1,106 @@
+[
+  {
+    "id": "C1",
+    "type": "fact",
+    "text": "Executive Order 14144 (January 2025) directed Federal Civilian Executive Branch agencies holding IP address blocks to publish Route Origin Authorizations, and the National Cyber Director to recommend contract language requiring contracted providers to perform Route Origin Validation filtering.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Section 4(b)(ii)-(iii)",
+    "dependency": null,
+    "affected": "Federal civilian agencies and their contracted internet service providers"
+  },
+  {
+    "id": "C2",
+    "type": "fact",
+    "text": "Executive Order 14306 (June 2025) struck subsection 4(b)(iv) of EO 14144 — the NIST task to publish guidance on operationally viable BGP security, including route-leak mitigation — while leaving 4(b)(i)-(iii) in force, and states no reason for the strike.",
+    "sourceIds": [
+      "S4",
+      "S3"
+    ],
+    "locator": "S4 Section 1(f) and Section 2(c); S3 Section 4(b)(iv)",
+    "dependency": null,
+    "affected": "NIST and agencies that would rely on its routing-security guidance"
+  },
+  {
+    "id": "C3",
+    "type": "fact",
+    "text": "The IESG approved the ASPA object profile (draft-ietf-sidrops-aspa-profile-34) on 17 December 2026; it sits in the RFC Editor queue and is not yet an RFC.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Status; Datatracker history 2026-12-17 to 2026-12-23",
+    "dependency": null,
+    "affected": "Network operators and validators waiting for a stable specification"
+  },
+  {
+    "id": "C4",
+    "type": "fact",
+    "text": "The companion validation procedures (draft-ietf-sidrops-aspa-verification-34) are not approved: IESG state is 'IESG Evaluation::AD Followup' and two DISCUSS positions, recorded 2026-12-09 and 2026-12-15 against revision -33, remain on the ballot as of 2026-12-26.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Status; Datatracker history 2026-12-09 to 2026-12-23",
+    "dependency": null,
+    "affected": "Router and validator implementers; agencies waiting on final procedures"
+  },
+  {
+    "id": "C5",
+    "type": "fact",
+    "text": "NIST's January 2025 draft labels its ASPA recommendations 'future planning' because deployment 'is not viable until router vendor implementations are available' (commercial implementations then at proof-of-concept stage), while its route-tagging recommendations carry no such label.",
+    "sourceIds": [
+      "S5"
+    ],
+    "locator": "Sections 4.7, 4.7.2 (Table 20), 4.8 (Table 22)",
+    "dependency": null,
+    "affected": "Agency network operators; router vendors"
+  },
+  {
+    "id": "C6",
+    "type": "fact",
+    "text": "The validation draft leaves mitigation to each operator: an Invalid AS_PATH 'SHOULD' make a route ineligible for selection, and Unknown routes are treated at the same preference level as Valid.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Section 5.7",
+    "dependency": null,
+    "affected": "Anyone relying on leak filtering where ASPA is deployed"
+  },
+  {
+    "id": "C7",
+    "type": "inference",
+    "text": "The standing federal direction therefore addresses mis-originated (hijacked-origin) prefixes, not route leaks: the surviving text names only origin checks, origin checks do not detect leaks, and the only direction to write route-leak guidance was struck.",
+    "sourceIds": [
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "locator": "S3 Section 4(b)(i)-(iii); S4 Section 1(f); S2 Section 1",
+    "dependency": "C1 and C2, plus the drafts' distinction between origin validation and leak detection",
+    "affected": "Federal agencies and the networks serving them, which face no current federal direction on leak defense"
+  },
+  {
+    "id": "C8",
+    "type": "inference",
+    "text": "Route-leak protection for federal networks is consequently not yet something an agency can require or procure: the standard pair is unfinished (profile approved but not an RFC; procedures unapproved), NIST defers deployment pending vendor support, and filtering Invalid routes would be operator choice even where deployed.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S5"
+    ],
+    "locator": "S1 status; S2 status and Section 5.7; S5 Section 4.7.2",
+    "dependency": "C3, C4, C5, C6",
+    "affected": "Agency chief information officers, contracting officers, and their transit providers"
+  },
+  {
+    "id": "C9",
+    "type": "assumption",
+    "text": "The two DISCUSS positions are treated as unresolved for revision -34: they were recorded against revision -33, revision -34 was posted later on 2026-12-17, and the record shows the positions still on the ballot on 2026-12-26.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Status; Datatracker history 2026-12-09 to 2026-12-23",
+    "dependency": "C4",
+    "affected": "Readers judging how close the validation procedures are to approval"
+  }
+]
