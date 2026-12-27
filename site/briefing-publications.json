@@ -66,5 +66,9 @@
   "route-leaks-and-federal-routing-security": {
     "publishedAt": "2026-12-26T14:31:37Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/51961517722"
+  },
+  "deepfake-evidence-and-custody-records": {
+    "publishedAt": "2026-12-27T16:40:03Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/52139057338"
   }
 }
