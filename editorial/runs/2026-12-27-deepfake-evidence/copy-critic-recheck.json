@@ -1,0 +1,49 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "opencode-qwen4-35b-a3b-copy-critic-ses_d48064cbaffeN7cVhKp1vDU6oJ",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "copy-critic.json",
+  "inputs": {
+    "candidateSha256": "be781603db6a44c29c91dac6f20c8cebd1d2bdfc66e6f1c683c8b83622427946",
+    "evidenceSha256": "984f3225aa39c6f17bf09878afe041b246a7426317d085adfbcd2f7041551623",
+    "claimMapSha256": "fe79ca6d2f259da6c42f62504c9bca81741b39ce290256f157790c95428f6f49",
+    "handoffSha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10",
+    "slopcheckSha256": "5382ac765e0b51fdfd68fd38d98600148f9d0cc111694e1e0640c1b12e36923e"
+  },
+  "rawResultSha256": "b36ec000fa64e0e72d985f437f2ca662acf962f50dd309afabda71fc1bfc7202",
+  "startedAt": "2026-12-27T16:31:52Z",
+  "finishedAt": "2026-12-27T16:33:44Z",
+  "disposition": "accept",
+  "summary": "The only revision since my accepted recheck is the deck word: 'unpublished' becomes 'working draft'. That change is accurate and an improvement: S3's status field uses exactly the term 'working draft' ('The draft Rule 901(c) in it is a working draft: not finally approved, not published for public comment and not in force'), and the briefing links to the agenda book that publicly prints the draft text, so 'unpublished' risked a misreading of 'not publicly available.' All other text, citations, sources and tags are unchanged from what I verified. Body remains exactly 150 words; every citation anchor is verbatim. All seven slopcheck findings are dismissed. One residual note stands: the uneditable reader prompt omits the 2026-12-27 cutoff.",
+  "checks": [
+    "Deck status word: 'a working draft evidence rule' matches S3 status field ('a working draft') and the S3 page 150 heading ('Working Draft of Proposed Rule 901(c) and Committee Note'); it is also true that the draft was 'not published for public comment' and is 'not in force.' The editor's reasoning is correct: the linked agenda book is publicly posted, so 'unpublished' could misread as 'not publicly available.' Accurate.",
+    "Deck sentence 2 grammar and content: 'An IETF best current practice, a NIST request for information and a working draft evidence rule each address part of the problem, and none settles it.' Grammatical; the three named documents match S2 (BCP 55), S1 (request for information) and S3 (working draft). 'None settles it' is the briefing's substantive thesis, consistent with the judgment.",
+    "Judgment status words: 'a low courtroom threshold still applies' matches S4 (Rule 901(a) in force, unchanged); 'no record yet supplies a method for establishing that a recording is genuine' matches the evidence limits (S1 announces no detection standard; S2 describes no content-fabrication method; S3 draft not in force). 'no new obligation and no new standard has taken effect' — distributive 'no X and no Y' with singular verb is standard and grammatical.",
+    "Body paragraph 1: 'seeks input on the challenges forensic examiners face' matches S1 Summary ('requests information from stakeholders ... the operational challenges ... create for forensic examiners'); 'comments due February 16, 2027' matches S1 Dates; 'It announces no findings and imposes no requirement' matches the S1 RFI status; 'a challenge kit, guidelines, a benchmark and an evaluation framework' reproduces S1 Background's four-item list. Accurate and grammatical.",
+    "Body paragraph 2: 'guidance, not law' — earned contrast (S2 is a Best Current Practice, guidance; evidence limit: 'It is guidance, not a legal rule'); 'advises system administrators to document custody and be ready to testify to their tools' matches S2 sections 4.1 and 5; 'addresses authenticity through custody but provides no content-detection method' matches S2 section 2.4 and the evidence limit; 'Federal Rule of Evidence 901, in force' matches S4; the 901(c) two-step paraphrase matches S3 page 150 draft (1)-(2); the Reporter attribution matches S3 pages 152-153. All accurate and grammatical.",
+    "Citation anchors: all seven 'after' strings ('genuine.', 'has taken effect.', 'February 16, 2027.', 'evaluation framework.', 'content-detection method.', 'proponent claims.', 'one indicator.') appear verbatim in the final text; source assignments match the claim map (C9 depends on C1, C3, C5, C6, C7).",
+    "referenceDetails unchanged and previously verified: S1 '91 FR 83234-83235, FR Doc. 2026-25733, docket NIST-2026-0232' (the public comment docket per S1 ADDRESSES); S2 'BCP 55, February 2002'; S3 page list; S4 'December 1, 2025 print; Rule 901(a) and Rule 901(b)'. Tags: only us:nist, the one allowed manual tag.",
+    "Body word count: exactly 150 words as stated; the deck change does not affect the body.",
+    "Slopcheck SC-1 (long judgment sentence): dismissed — the central conclusion; the colon-and-clauses structure is source-anchored and splitting would break the 'at every level' synthesis.",
+    "Slopcheck SC-2 ('no new obligation and no new standard'): dismissed — the two 'no's map to the two audiences (examiners: S1 imposes no obligation, S2 is guidance; court parties: S3 draft not in force); a material distinction, not rhetorical stacking.",
+    "Slopcheck SC-3 (triad): dismissed — 'a challenge kit, guidelines, a benchmark and an evaluation framework' is a four-item list taken from S1 Background, a factual reproduction, not a forced triad.",
+    "Slopcheck SC-4 ('guidance, not law'): dismissed — earned contrast correcting the plausible misreading that an IETF best current practice is law; the misreading is named and the contrast carries a legal distinction (items 3/104 exception).",
+    "Slopcheck SC-5 ('proponent claims'): dismissed — 'proponent' is the legal term for the party offering evidence, mirroring Rule 901(a) ('what the proponent claims it is'); the subject slot holds a party, not an inanimate abstraction.",
+    "Slopcheck SC-6 (long 901(c) sentence): dismissed — the draft mechanism and the Reporter's chain-of-custody factor belong in one unit so the reader can place the factor; info severity, length justified.",
+    "Slopcheck SC-7 (', not in force'): dismissed — earned contrast correcting the misreading that draft Rule 901(c) is already in effect; crucial to the in-force/not-in-force theme.",
+    "Reader prompt: unchanged; still asks for material changes since the evidence date, developments, roles of people/products/organizations, and dated primary-source attribution. It still does not state the 2026-12-27 cutoff; the editor adopted this as a residual and it cannot be edited. Accepted as a residual note.",
+    "First-time-reader intelligibility: the headline names the three records; the deck glosses authentication in plain words and now labels the third record 'working draft,' matching the linked source; the judgment states the consequence; the body names each document, issuer, date and status. No acronym piles or unexplained terms. All terms intelligible to the stated audience.",
+    "New errors from the revision: none. The single deck word change improves accuracy against S3 and introduces no overstatement, unsupported claim, unclear passage or tic."
+  ],
+  "findings": [
+    {
+      "id": "copy-2",
+      "passage": "reader-handoff.txt: 'find what has changed since its evidence date'",
+      "finding": "Residual note from recheck 1, still open: the uneditable reader prompt does not state the evidence cutoff (2026-12-27), so a reader's agent must infer it from the page.",
+      "evidence": "reader-handoff.txt; candidate.json asOf '2026-12-27'; editor-adjudication.json residuals adopt this note.",
+      "resolution": "No change possible; the prompt is generated from the article URL. Readers should treat the briefing's asOf date, 2026-12-27, as the cutoff.",
+      "severity": "minor"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "role": "editor",
+  "disposition": "revise",
+  "summary": "One word changes in the deck: 'unpublished' becomes 'working draft.' The agenda book the briefing links to publicly prints the draft Rule 901(c) text, so 'unpublished' could misread as 'not publicly available.' All other text, citations, sources and tags are unchanged; the body remains exactly 150 words.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "Confirmed the two-step burden mechanism, the RFC 3227 description, the draft's status and the 150-word body. Its approval of the deck label is superseded by the agenda-book fact, addressed in residuals."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Both major findings resolved. Its note that 'evidence supporting a finding' is an acceptable compression at the word limit is adopted as a residual."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "copy-1 resolved. Its copy-2 (the uneditable reader prompt omits the cutoff date) is adopted as a residual."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "Deck word 'unpublished' vs. the agenda-book link",
+      "action": "modified",
+      "resultingWords": "deck: 'a working draft evidence rule'",
+      "reason": "S3, which the briefing links to, is publicly posted and prints the draft Rule 901(c) text. 'Unpublished' could be read by a link-follower as 'not publicly available,' which the visible draft contradicts. 'Working draft' is the exact term in S3's status field and is true both for the public agenda book and for the draft's not-published-for-comment status."
+    },
+    {
+      "issue": "copy-2: reader prompt does not state the evidence cutoff (2026-12-27)",
+      "action": "accepted",
+      "resultingWords": "",
+      "reason": "The finding is accurate. No change is possible: the prompt is generated from the article URL and cannot be edited. Readers should treat the briefing's asOf date, 2026-12-27, as the cutoff."
+    },
+    {
+      "issue": "Policy-critic's compression note: 'evidence supporting a finding' vs. the draft's 'evidence sufficient to support a finding'",
+      "action": "accepted",
+      "resultingWords": "",
+      "reason": "The policy-critic endorsed the compression as acceptable at the 150-word limit. Restoring 'sufficient to' would add two words and exceed the limit. The compressed phrase preserves the legal structure and the threshold concept."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "The 36-word judgment sentence is the central conclusion; its source-anchored clauses carry the 'at every level' synthesis, which splitting would break."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "The two 'no's map to the two audiences the briefing names: examiners face no new obligation (S1 imposes nothing, S2 is guidance) and court parties face no new standard (the draft is not in force)."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "'A challenge kit, guidelines, a benchmark and an evaluation framework' is a four-item list taken from S1 Background, a factual reproduction, not a forced triad."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "The original 'guidance rather than law' was reworked to 'guidance, not law.' The contrast is kept as earned: it corrects the plausible misreading that an IETF best current practice is law."
+    },
+    {
+      "id": "SC-5",
+      "action": "kept",
+      "reason": "'Proponent' is the legal term for the party offering evidence; the subject slot holds a party, not an inanimate abstraction."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "The contrast ', not in force' corrects the misreading that draft Rule 901(c) is already in effect; crucial to the in-force/not-in-force theme."
+    },
+    {
+      "id": "SC-7",
+      "action": "revised",
+      "reason": "The sentence was rewritten; the new version names the parties (opponent, proponent) as the actors who present and show, which addresses the agency concern."
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "The central conclusion sentence; splitting would break the 'at every level' synthesis."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "The two 'no's map to the two audiences (examiners; court parties), a material distinction."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Four-item list from S1 Background, factual, not a forced triad."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Earned contrast: corrects the misreading that an IETF best current practice is law; S2 is guidance, not a legal rule."
+    },
+    {
+      "id": "SC-5",
+      "action": "kept",
+      "reason": "'Proponent' is a legal actor (the party offering evidence), not an inanimate abstraction."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "The draft mechanism and the Reporter's chain-of-custody factor belong in one unit so the reader can place the factor; info severity, length justified."
+    },
+    {
+      "id": "SC-7",
+      "action": "kept",
+      "reason": "Earned contrast: corrects the misreading that draft Rule 901(c) is already in effect."
+    }
+  ],
+  "finalCheck": "final-candidate.json carries exactly the text, citations, sources and tags returned in the prior round. Re-read against Claude-isms items 3, 19, 21 and 94: the contrasts 'guidance, not law' and ', not in force' are earned; no negation-first reveal; 'proponent' and 'opponent' are legal actors; 'none settles it' is a substantive claim, not a summary tag. Only the deck word changes. The body remains 150 words; every anchor is verbatim and unique in its field.",
+  "final": {
+    "headline": "Deepfake evidence: a 2002 IETF guide, an open NIST question, and a draft rule",
+    "deck": "Authentication is the courtroom test of whether an item is what someone says it is. An IETF best current practice, a NIST request for information and a working draft evidence rule each address part of the problem, and none settles it.",
+    "judgment": "The records establish that the question is still open at every level: evidence handling is documented, a low courtroom threshold still applies, and no record yet supplies a method for establishing that a recording is genuine. For examiners and for parties in federal court, the practical effect today is that no new obligation and no new standard has taken effect.",
+    "paragraph1": "NIST's request for information, published December 17, 2026, seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027. It announces no findings and imposes no requirement; NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework.",
+    "paragraph2": "The IETF's 2002 best current practice, guidance, not law, advises system administrators to document custody and be ready to testify to their tools; it addresses authenticity through custody but provides no content-detection method. Federal Rule of Evidence 901, in force, requires evidence 'sufficient to support a finding' that an item is what its proponent claims. A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic; the Advisory Committee on Evidence Rules' Reporter has suggested chain-of-custody gaps as one indicator.",
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "91 FR 83234–83235, FR Doc. 2026-25733, docket NIST-2026-0232, December 17, 2026; Summary, Dates and Background sections"
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "BCP 55, February 2002; sections 1, 2.4, 3.1, 4.1 and 5"
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "Pages 5, 19, 83, 150 and 152–153 (working draft Rule 901(c), draft Committee Note, and the Reporter's suggested list of pertinent factors)"
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "December 1, 2025 print; Rule 901(a) and Rule 901(b)"
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "genuine.",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "has taken effect.",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "February 16, 2027.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "evaluation framework.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "content-detection method.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "proponent claims.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "one indicator.",
+        "sources": [
+          "S3"
+        ]
+      }
+    ]
+  },
+  "finalDecision": {
+    "candidateSha256": "bbe8ff7245dc886993ae8bcdaa370bd6f814ec43355917d95c7788013d60546c",
+    "handoffSha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10"
+  }
+}

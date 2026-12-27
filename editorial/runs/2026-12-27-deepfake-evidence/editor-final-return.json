@@ -1,0 +1,110 @@
+{
+  "role": "editor",
+  "disposition": "accept",
+  "summary": "All three rechecks accepted the text without new findings. The deck's 'working draft' label is the exact term from S3's status field and is accurate both for the publicly posted agenda book and for the draft's not-published-for-comment, not-in-force status; it removes the 'unpublished' misreading risk. The only residual is the uneditable reader prompt's missing cutoff date. I would publish this exact text.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "Confirmed the 'working draft' deck label against S3 page 150 and the evidence status field, the NIST RFI scope and dates, RFC 3227's guidance status and custody/tool duties, the in-force Rule 901(a) standard, the draft Rule 901(c) two-step mechanism, and the Reporter attribution. No findings."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Confirmed the deck word change is accurate against S3 and avoids the misreading, and that all prior major findings remain resolved. No new errors, overstatements or unclear passages. No findings."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "Confirmed the deck change improves accuracy and introduces no new tic. One residual (copy-2): the uneditable reader prompt omits the 2026-12-27 cutoff."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "copy-2: the reader prompt does not state the evidence cutoff (2026-12-27)",
+      "action": "accepted",
+      "resultingWords": "",
+      "reason": "The finding is accurate. No change is possible: the prompt is generated from the article URL and cannot be edited. Readers should treat the briefing's asOf date, 2026-12-27, as the cutoff."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "The 36-word judgment sentence is the central conclusion; its source-anchored clauses carry the 'at every level' synthesis, which splitting would break."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "The two 'no's map to the two audiences the briefing names: examiners face no new obligation (S1 imposes nothing, S2 is guidance) and court parties face no new standard (the draft is not in force)."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "'A challenge kit, guidelines, a benchmark and an evaluation framework' is a four-item list taken from S1 Background, a factual reproduction, not a forced triad."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "The original 'guidance rather than law' was reworked to 'guidance, not law.' The contrast is kept as earned: it corrects the plausible misreading that an IETF best current practice is law."
+    },
+    {
+      "id": "SC-5",
+      "action": "kept",
+      "reason": "'Proponent' is the legal term for the party offering evidence; the subject slot holds a party, not an inanimate abstraction."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "The contrast ', not in force' corrects the misreading that draft Rule 901(c) is already in effect; crucial to the in-force/not-in-force theme."
+    },
+    {
+      "id": "SC-7",
+      "action": "revised",
+      "reason": "The sentence was rewritten; the new version names the parties (opponent, proponent) as the actors who present and show, which addresses the agency concern."
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "The central conclusion sentence; splitting would break the 'at every level' synthesis."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "The two 'no's map to the two audiences (examiners; court parties), a material distinction."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Four-item list from S1 Background, factual, not a forced triad."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Earned contrast: corrects the misreading that an IETF best current practice is law; S2 is guidance, not a legal rule."
+    },
+    {
+      "id": "SC-5",
+      "action": "kept",
+      "reason": "'Proponent' is a legal actor (the party offering evidence), not an inanimate abstraction."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "The draft mechanism and the Reporter's chain-of-custody factor belong in one unit so the reader can place the factor; info severity, length justified."
+    },
+    {
+      "id": "SC-7",
+      "action": "kept",
+      "reason": "Earned contrast: corrects the misreading that draft Rule 901(c) is already in effect."
+    }
+  ],
+  "finalCheck": "final-candidate.json (sha256 be781603…) carries exactly the text, citations, sources and tags returned in the prior round; the deck now reads 'a working draft evidence rule.' Re-read against Claude-isms items 3, 19, 21 and 94: the contrasts 'guidance, not law' and ', not in force' are earned and correct specific misreadings; no negation-first reveal; 'proponent' and 'opponent' are legal actors in the subject slot; 'none settles it' is a substantive claim, not a summary tag. The body remains exactly 150 words; every after anchor is verbatim and unique in its field.",
+  "final": null,
+  "finalDecision": {
+    "candidateSha256": "be781603db6a44c29c91dac6f20c8cebd1d2bdfc66e6f1c683c8b83622427946",
+    "handoffSha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10"
+  }
+}

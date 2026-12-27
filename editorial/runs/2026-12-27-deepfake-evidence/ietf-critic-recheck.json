@@ -1,0 +1,37 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d481acd8bffe14plbChOPJURy4",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "ietf-critic.json",
+  "inputs": {
+    "candidateSha256": "be781603db6a44c29c91dac6f20c8cebd1d2bdfc66e6f1c683c8b83622427946",
+    "evidenceSha256": "984f3225aa39c6f17bf09878afe041b246a7426317d085adfbcd2f7041551623",
+    "claimMapSha256": "fe79ca6d2f259da6c42f62504c9bca81741b39ce290256f157790c95428f6f49",
+    "handoffSha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10",
+    "slopcheckSha256": "5382ac765e0b51fdfd68fd38d98600148f9d0cc111694e1e0640c1b12e36923e"
+  },
+  "rawResultSha256": "19ab37fa96f61c3611fcc729c93f59cad3f7ecea443c10c3ee5fd77bc9c8beb4",
+  "startedAt": "2026-12-27T16:25:37Z",
+  "finishedAt": "2026-12-27T16:30:24Z",
+  "disposition": "accept",
+  "summary": "Accept. The deck change to 'a working draft evidence rule' is accurate against S3 and evidence.json and is less likely to imply that the draft is unavailable publicly than the prior 'unpublished' label. The rest of the text remains accurate: NIST's RFI status, RFC 3227's guidance status and custody/tool duties, the in-force Rule 901(a) standard, the draft Rule 901(c) two-step mechanism, and the Reporter's suggested chain-of-custody factor are all supported. The body is exactly 150 words, every sentence is grammatical, and the unchanged reader prompt has only the known uneditable cutoff-date residual.",
+  "checks": [
+    "Deck status word: 'working draft evidence rule' matches S3 page 150, 'Working Draft of Proposed Rule 901(c) and Committee Note,' and evidence.json status, which says the draft is 'a working draft: not finally approved, not published for public comment and not in force.' It does not imply adoption, publication for comment, or effectiveness.",
+    "NIST sentence: S1 Summary says NIST 'requests information from stakeholders' about 'operational challenges' for forensic examiners 'including ... the limitations of current detection processes.' S1 Dates says comments must be received by 5:00 p.m. Eastern Time on February 16, 2027. The body's 'seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027' is accurate.",
+    "NIST scope and resources: S1 Background says the RFI 'will help inform NIST's development of various resources including, but not limited to, a challenge kit, guidelines, benchmark, and an evaluation framework.' The body's 'NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework' is accurate. Evidence limits state S1 'announces no findings, no detection standard and no requirement,' matching the body.",
+    "RFC 3227 status: S2 is 'RFC 3227 ... BCP: 55 ... Category: Best Current Practice ... February 2002.' The body's 'The IETF's 2002 best current practice, guidance, not law' is accurate. S2 section 1 also says the guidelines 'may not be appropriate under all jurisdictions' and are not meant to be followed rigidly in every incident.",
+    "RFC 3227 duties: S2 section 4.1 says 'You should be able to clearly describe how the evidence was found, how it was handled and everything that happened to it.' S2 section 5 says 'You should be prepared to testify to the authenticity and reliability of the tools that you use.' The body's custody-documentation and tool-testimony summary is accurate.",
+    "RFC 3227 authenticity gap: S2 section 2.4 lists 'Authentic' and 'Reliable' as legal considerations. Evidence.json says S2 'describes no method for deciding whether content was already fabricated when it was collected.' The body's 'provides no content-detection method' is supported; 'addresses authenticity through custody' is a compressed but fair summary of sections 2.4 and 4.1.",
+    "FRE 901 status and standard: S4 Rule 901(a) says the proponent 'must produce evidence sufficient to support a finding that the item is what the proponent claims it is.' The body's 'Federal Rule of Evidence 901, in force, requires evidence \"sufficient to support a finding\" that an item is what its proponent claims' is accurate. The omitted final 'it is' is acceptable legal shorthand at the 150-word limit and does not change the standard.",
+    "Draft Rule 901(c) mechanism: S3 page 150, 901(c)(1), says the challenging party 'must present evidence sufficient to support a finding of fabrication to warrant an inquiry by the court.' S3 page 150, 901(c)(2), says if that showing is made, the item 'is admissible only if the proponent demonstrates to the court that it is more likely than not authentic.' The body's sequence, requiring the opponent's showing before the proponent's more-likely-than-not showing, is accurate.",
+    "Reporter attribution: S3 pages 152-153 show the Reporter's suggested Committee Note list includes 'gaps in chain of custody that would raise an opportunity for tampering.' The body correctly says the Reporter 'has suggested chain-of-custody gaps as one indicator,' not that the factor is adopted rule text.",
+    "Judgment: S1 imposes no requirement; S2 is guidance; S3's draft is not in force; S4 Rule 901(a) remains the operative authentication standard. The judgment's claims that no record supplies a method for establishing genuineness and that no new obligation or standard has taken effect are supported.",
+    "Status-word audit: 'published December 17, 2026,' 'comments due February 16, 2027,' '2002 best current practice,' 'guidance, not law,' 'in force,' 'not in force,' 'working draft,' and 'draft' are each accurate against S1-S4 and evidence.json.",
+    "Grammar and length: All sentences are grammatical, including the compressed FRE 901 sentence as legal shorthand. The body is exactly 150 words.",
+    "Citations and tags: Each citation anchor appears in the judgment or body and resolves to the correct source. Tags contain only the allowed 'us:nist' tag.",
+    "Reader prompt: The prompt asks for updates since 'its evidence date' without stating the cutoff. Evidence.json gives evidenceCutoff 2026-12-27 and the candidate has asOf 2026-12-27. The prompt is generated from the article URL and is not editable; this is a minor residual, not a publication blocker.",
+    "October 15, 2026 meeting: The text does not state or imply an outcome of that meeting, matching evidence.json."
+  ],
+  "findings": []
+}

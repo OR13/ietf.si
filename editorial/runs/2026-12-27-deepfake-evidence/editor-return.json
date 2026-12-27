@@ -1,0 +1,182 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "Accepted copy-1, policy-1, policy-2, ietf-2, ietf-3; modified ietf-1 via the same repair as policy-1. Body rewritten to correct RFI audience, RFC 3227 authenticity description, and draft Rule 901(c) two-step mechanism. Judgment unchanged. Substantive revision; all three critics must recheck.",
+  "inputCheck": "All three reports record identical hashes: candidateSha256 593d05c9…, evidenceSha256 984f3225…, claimMapSha256 fe79ca6d…, handoffSha256 f6708cd7…, slopcheckSha256 df34eaf3…. They saw the same frozen candidate and packet.",
+  "readerTest": "A reader can explain that NIST's RFI seeks input from stakeholders on challenges forensic examiners face (not just examiners), that RFC 3227 addresses authenticity through custody but provides no content-detection method, and that draft Rule 901(c) would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic. Words carrying this are in body paragraphs 1–2. Primary passages: S1 Summary ('requests information from stakeholders'), S2 sections 2.4 and 4.1, S3 page 150 (working draft 901(c)(1)-(2)).",
+  "handoffCheck": "The reader prompt asks for developments since the evidence date and attributes updates to dated primary sources. It references 'its evidence date' without stating the cutoff (2026-12-27). The prompt is generated from the article URL and cannot be edited; I report this minor gap.",
+  "adjudications": [
+    {
+      "issueId": "copy-1",
+      "action": "accepted",
+      "resultingWords": "body: 'seeks input on the challenges forensic examiners face, including the limits of current detection'",
+      "reason": "S1 Summary says NIST 'requests information from stakeholders' about 'operational challenges … create for forensic examiners.' The original body narrowed the audience to examiners; the fix preserves the subject while correcting the audience."
+    },
+    {
+      "issueId": "policy-1",
+      "action": "accepted",
+      "resultingWords": "body: 'A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic'",
+      "reason": "S3 page 150 working draft 901(c)(1)-(2) requires the opponent to 'present evidence sufficient to support a finding of fabrication' and then the proponent to show 'more likely than not authentic.' The original body compressed this, risking misreading of the evidentiary threshold. The fix states the two-step structure and the 'more likely than not' standard."
+    },
+    {
+      "issueId": "policy-2",
+      "action": "accepted",
+      "resultingWords": "body: 'it addresses authenticity through custody but provides no content-detection method'",
+      "reason": "S2 section 2.4 requires evidence be 'Authentic' and 'Reliable'; section 4.1 requires chain-of-custody documentation. The original body's 'does not address whether content was fabricated' could be read as the RFC ignoring authenticity entirely. The fix acknowledges the RFC's authenticity treatment through custody while noting it provides no content-detection method."
+    },
+    {
+      "issueId": "ietf-1",
+      "action": "modified",
+      "resultingWords": "body: same repair as policy-1",
+      "reason": "The superseded ietf-critic said the body 'reverses the mechanism'; the returned ietf-critic said it was 'accurate, though compressed.' Adjudicating on the merits: the compression is ambiguous about what showing is required before the burden shifts. The repair (same as policy-1) is supported by S3 page 150 and is low-cost."
+    },
+    {
+      "issueId": "ietf-2",
+      "action": "accepted",
+      "resultingWords": "deck: 'an unpublished draft evidence rule'",
+      "reason": "S3 status field says the draft is 'not finally approved, not published for public comment and not in force.' The deck's 'a draft evidence rule' could lead a reader to think the draft has been published. Adding 'unpublished' clarifies the status."
+    },
+    {
+      "issueId": "ietf-3",
+      "action": "modified",
+      "resultingWords": "body: same repair as policy-2",
+      "reason": "The superseded ietf-critic said the absence claim should be softened. The repair (same as policy-2) states what the RFC does (authenticity through custody) and what it lacks (content-detection method), which is verifiable from the document text."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "The 36-word judgment sentence is the central conclusion; each clause is anchored to a source. Splitting would weaken the 'at every level' synthesis. Info severity; the copy-critic judged the length justified."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "The two 'no's correspond to the two audiences: examiners (no new obligation — S1 imposes nothing, S2 is guidance) and court parties (no new standard — draft 901(c) not in force). The distinction is material, not a rhetorical stacking."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "The list 'a challenge kit, guidelines, a benchmark and an evaluation framework' is four items taken verbatim from S1 Background. It is a factual reproduction, not a forced triad."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "Changed 'guidance rather than law' to 'guidance, not law' in the body to save one word. The contrast is still earned: RFC 3227 is a Best Current Practice (guidance), not law, and this distinction is material to the in-force/not-in-force theme."
+    },
+    {
+      "id": "SC-5",
+      "action": "kept",
+      "reason": "'Proponent' is the standard legal term for the party offering evidence in court. 'Its proponent claims' attributes the claim to the proponent (a party), which is the correct legal terminology from Rule 901(a)."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "The contrast ', not in force' corrects the misreading that draft Rule 901(c) is already in effect. This is a crucial legal distinction for the briefing's audience."
+    },
+    {
+      "id": "SC-7",
+      "action": "revised",
+      "reason": "The body sentence was rewritten (see policy-1). The new sentence names the parties (opponent, proponent) as actors doing the showing, which addresses the agency concern. The subjects remain legal actors (parties), not inanimate objects."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "policy-critic",
+    "ietf-critic",
+    "copy-critic"
+  ],
+  "final": {
+    "headline": "Deepfake evidence: a 2002 IETF guide, an open NIST question, and a draft rule",
+    "deck": "Authentication is the courtroom test of whether an item is what someone says it is. An IETF best current practice, a NIST request for information and an unpublished draft evidence rule each address part of the problem, and none settles it.",
+    "judgment": "The records establish that the question is still open at every level: evidence handling is documented, a low courtroom threshold still applies, and no record yet supplies a method for establishing that a recording is genuine. For examiners and for parties in federal court, the practical effect today is that no new obligation and no new standard has taken effect.",
+    "paragraph1": "NIST's request for information, published December 17, 2026, seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027. It announces no findings and imposes no requirement; NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework.",
+    "paragraph2": "The IETF's 2002 best current practice, guidance, not law, advises system administrators to document custody and be ready to testify to their tools; it addresses authenticity through custody but provides no content-detection method. Federal Rule of Evidence 901, in force, requires evidence 'sufficient to support a finding' that an item is what its proponent claims. A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic; the Advisory Committee on Evidence Rules' Reporter has suggested chain-of-custody gaps as one indicator.",
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "91 FR 83234–83235, FR Doc. 2026-25733, docket NIST-2026-0232, December 17, 2026; Summary, Dates and Background sections"
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "BCP 55, February 2002; sections 1, 2.4, 3.1, 4.1 and 5"
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "Pages 5, 19, 83, 150 and 152–153 (working draft Rule 901(c), draft Committee Note, and the Reporter's suggested list of pertinent factors)"
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "December 1, 2025 print; Rule 901(a) and Rule 901(b)"
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "genuine.",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "has taken effect.",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "February 16, 2027.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "evaluation framework.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "content-detection method.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "proponent claims.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "one indicator.",
+        "sources": [
+          "S3"
+        ]
+      }
+    ]
+  },
+  "knownLimits": [
+    "S1, S3 and S4 do not cite S2; any connection between S2 and the other records is an inference from comparing them.",
+    "S2 is guidance for system administrators, not a legal rule; following it does not establish admissibility.",
+    "Draft Rule 901(c) is a working draft, not in force; no outcome of the October 15, 2026 meeting may be stated or implied.",
+    "S1 asks questions and imposes no requirement; it announces no findings or detection standard.",
+    "The Federal Rules of Evidence govern federal courts; state courts have their own rules.",
+    "The reader prompt references 'its evidence date' without stating the cutoff (2026-12-27); the prompt is generated from the article URL and cannot be edited."
+  ]
+}

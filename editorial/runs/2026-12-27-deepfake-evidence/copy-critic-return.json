@@ -1,0 +1,77 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "The briefing is largely accurate but has one material gap: the body says NIST's RFI 'asks forensic examiners,' while the RFI actually solicits input from all stakeholders including government and non-governmental agencies. The central claim is defensible but requires careful reading — Rule 901 does supply a low authentication threshold, and the briefing's point is that this threshold is insufficient for deepfakes. All seven slopcheck findings are dismissed as earned contrasts, accurate legal terminology, or factual four-item lists from the source.",
+  "centralClaimTested": "The records establish that the question is still open at every level: evidence handling is documented, a low courtroom threshold still applies, and no record yet supplies a method for establishing that a recording is genuine.",
+  "centralClaimResult": "Defensible with nuance. S4 (Rule 901(a)) supplies a low authentication threshold ('evidence sufficient to support a finding that the item is what the proponent claims it is'), which the briefing acknowledges with 'a low courtroom threshold still applies.' S1 (NIST RFI) announces no detection method. S2 (RFC 3227) addresses custody, not detection of fabrication. S3 (draft Rule 901(c)) is not in force. No record supplies a current method for establishing a recording is genuine (as opposed to authenticated under the existing low threshold).",
+  "sourceAccess": "Inspected S1 (NIST RFI), S2 (RFC 3227), S3 (Evidence Rules agenda book extract), and S4 (Rule 901) from attached text files. No browsing. S3 is a partial extract of the agenda book.",
+  "checks": [
+    "Verified NIST RFI publication date (2026-12-17) and comment deadline (2027-02-16) against S1 Summary and Dates. Match.",
+    "Found the body says NIST 'asks forensic examiners' but S1 Background says NIST is 'seeking input from all levels of government and non-governmental agencies and from those with a range of experience and years in the field.' The body narrows the audience.",
+    "Verified RFC 3227 content: chain of custody (section 4.1), tools testimony (section 5), and that it does not address whether content was fabricated. Match.",
+    "Verified Rule 901(a) text against S4. Match.",
+    "Verified draft Rule 901(c) two-step framework and its not-in-force status against S3 pages 5 and 150. Match.",
+    "Verified the Reporter's suggested chain-of-custody factor against S3 pages 152-153; correctly attributed to the Reporter, not the rule text. Match.",
+    "Tested the central claim against all four sources; defensible with the nuance that Rule 901 supplies a low threshold.",
+    "Checked title, deck, judgment, and body for Claude-isms tics; no material tics found beyond the borderline 'the records establish' (item 21), which I judged acceptable as an intelligence-briefing formulation.",
+    "Judged all seven slopcheck findings; all dismissed (see slopcheck array).",
+    "Checked the reader-handoff prompt: it asks for material changes, roles, and dated primary sources, but references 'its evidence date' without stating the cutoff date (2026-12-27). Minor.",
+    "Checked source referenceDetails against the source documents; all match, though S1's internal docket number (261021-0006) differs from the public comment docket (NIST-2026-0232) used in referenceDetails.",
+    "Checked tags: only us:nist, which is the allowed manual tag. Match."
+  ],
+  "findings": [
+    {
+      "id": "copy-1",
+      "passage": "body: 'asks forensic examiners about their experience with deepfakes and the limits of current detection'",
+      "finding": "A reader could conclude that NIST's RFI is directed only at forensic examiners. S1 shows NIST is seeking input more broadly — 'from all levels of government and non-governmental agencies and from those with a range of experience and years in the field.' The body narrows the audience, which matters because the RFI's reach (and who should comment) is broader than examiners alone.",
+      "evidence": "S1, Summary and Background ('NIST is seeking input from all levels of government and non-governmental agencies').",
+      "resolution": "Replace with 'seeks input on the challenges forensic examiners face' or 'asks stakeholders about the challenges forensic examiners face.' This keeps the subject (forensic examiners' challenges) while correcting the audience. Minor; the briefing's core point is unaffected.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "The 36-word judgment is the central conclusion and is structured with a colon introducing three supporting clauses. The length is justified by the need to convey the central judgment in a single coherent statement."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "The distinction between 'no new obligation' (no duty to act, relevant to examiners) and 'no new standard' (no new authentication threshold, relevant to court parties) is a meaningful legal distinction. Each 'no' maps to one of the two audiences the briefing identifies."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "The list 'a challenge kit, guidelines, a benchmark and an evaluation framework' is four items, not three, and is directly from S1 Background ('a challenge kit, guidelines, benchmark, and an evaluation framework'). It is a factual reproduction of the source's list of resources, not a forced rhetorical triad."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "The contrast 'guidance rather than law' corrects a plausible misreading that an IETF 'best current practice' is legally binding. RFC 3227 is indeed guidance (BCP), not law, and this distinction is material to the briefing's point about what is in force."
+    },
+    {
+      "id": "SC-5",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "'Proponent' is the standard legal term for the party offering evidence in court. 'Its proponent claims' attributes the claim to the proponent (a party), which is the correct legal terminology from Rule 901(a)."
+    },
+    {
+      "id": "SC-6",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "The contrast ', not in force' corrects the misreading that draft Rule 901(c) is already in effect. This is a crucial legal distinction for the briefing's audience, and the briefing carefully distinguishes in-force (Rule 901) from not-in-force (draft Rule 901(c))."
+    },
+    {
+      "id": "SC-7",
+      "verdict": "dismissed",
+      "item": null,
+      "reason": "'Proponent' and 'opponent' are standard legal terms for the parties offering and challenging evidence in court. The subjects are legal actors (parties), not inanimate objects."
+    }
+  ]
+}

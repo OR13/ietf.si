@@ -1,5 +1,101 @@
 [
   {
+    "title": "Deepfake evidence: a 2002 IETF guide, an open NIST question, and a draft rule",
+    "summary": "Authentication is the courtroom test of whether an item is what someone says it is. An IETF best current practice, a NIST request for information and a working draft evidence rule each address part of the problem, and none settles it.",
+    "body": "NIST's request for information, published December 17, 2026, seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027. It announces no findings and imposes no requirement; NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework.\n\nThe IETF's 2002 best current practice, guidance, not law, advises system administrators to document custody and be ready to testify to their tools; it addresses authenticity through custody but provides no content-detection method. Federal Rule of Evidence 901, in force, requires evidence 'sufficient to support a finding' that an item is what its proponent claims. A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic; the Advisory Committee on Evidence Rules' Reporter has suggested chain-of-custody gaps as one indicator.",
+    "analysis": {
+      "judgment": "The records establish that the question is still open at every level: evidence handling is documented, a low courtroom threshold still applies, and no record yet supplies a method for establishing that a recording is genuine. For examiners and for parties in federal court, the practical effect today is that no new obligation and no new standard has taken effect.",
+      "citations": [
+        {
+          "after": "genuine.",
+          "sources": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "has taken effect.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "February 16, 2027.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "evaluation framework.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "content-detection method.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "proponent claims.",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "after": "one indicator.",
+          "sources": [
+            3
+          ]
+        }
+      ]
+    },
+    "asOf": "2026-12-27",
+    "urlMonth": "2026-12",
+    "slug": "deepfake-evidence-and-custody-records",
+    "format": "briefing",
+    "generationModel": "Qwen4-35B-A3B (Ollama, local)",
+    "generatedAt": "2026-12-27T14:26:14Z",
+    "publishedAt": null,
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "title": "Forensic Practices in Deepfake Detection (Request for Information)",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+        "referenceDetails": "91 FR 83234–83235, FR Doc. 2026-25733, docket NIST-2026-0232, December 17, 2026; Summary, Dates and Background sections"
+      },
+      {
+        "title": "RFC 3227, Guidelines for Evidence Collection and Archiving",
+        "url": "https://www.rfc-editor.org/rfc/rfc3227.html",
+        "referenceDetails": "BCP 55, February 2002; sections 1, 2.4, 3.1, 4.1 and 5"
+      },
+      {
+        "title": "Advisory Committee on Evidence Rules, agenda book for the October 15, 2026 meeting",
+        "url": "https://www.uscourts.gov/sites/default/files/document/2026-10_evidence_rules_agenda_book_9-23_final.pdf",
+        "referenceDetails": "Pages 5, 19, 83, 150 and 152–153 (working draft Rule 901(c), draft Committee Note, and the Reporter's suggested list of pertinent factors)"
+      },
+      {
+        "title": "Federal Rules of Evidence, Rule 901",
+        "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+        "referenceDetails": "December 1, 2025 print; Rule 901(a) and Rule 901(b)"
+      }
+    ],
+    "generationRunId": "2026-12-27-deepfake-evidence",
+    "generationModelId": "ollama-local-qwen4-35b-a3b",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null
+  },
+  {
     "title": "U.S. executive orders stop at hijacked origins; the ASPA route-leak fix is not yet a standard",
     "summary": "A route leak spreads routing announcements beyond their intended scope; the IETF's Autonomous System Provider Authorization (ASPA) mechanism is built to catch them. Its object format was approved on 17 December 2026, but the validation procedures remain under IESG evaluation, and the U.S. executive orders still in force address only origin security.",
     "body": "Route leaks, routing announcements propagated beyond their intended scope, can cause denial of service and eavesdropping. Executive Order 14144 (January 2025) directed civilian agencies holding IP address blocks to publish Route Origin Authorizations, and the National Cyber Director to recommend contract language requiring providers to filter by Route Origin Validation. These measures target mis-originated routes, not leaks. Executive Order 14306 (June 2025) struck the NIST task to publish BGP-security guidance, including route-leak mitigation, without explanation.\n\nASPA counters leaks: an operator signs an object listing its transit providers; routers check paths against it. The IESG approved the profile on 17 December 2026; it is not yet an RFC. The IESG has two \"discuss\" positions open on the validation procedures; filtering a failed path is recommended, not required. NIST's January 2025 draft defers ASPA to \"future planning\" until router vendors ship support, recommending route tagging to stop an operator's own leaks.",

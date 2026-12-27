@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-27",
+  "fetches": [
+    {
+      "file": "rfi.txt",
+      "bytes": 11364,
+      "retrievedAt": "2026-12-27T14:15:30Z",
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/17/2026-25733.txt",
+      "sha256": "725038eff343a771fe39d1c4258ce237628948c2aa8bfbd0c59f659d36bbcda6"
+    },
+    {
+      "file": "rfi.json",
+      "bytes": 4007,
+      "retrievedAt": "2026-12-27T14:15:30Z",
+      "url": "https://www.federalregister.gov/api/v1/documents/2026-25733.json",
+      "sha256": "93eafed36587f7132a520c95121827e27d218bed7fb77a3ba724b4eed9fed04d"
+    },
+    {
+      "file": "rfi.pdf",
+      "bytes": 193063,
+      "retrievedAt": "2026-12-27T14:15:30Z",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25733.pdf",
+      "sha256": "779a8c54e172ca29fe512bed66b15809429cb96b493426f923a1d84b002efff8"
+    },
+    {
+      "file": "rfc3227.html",
+      "bytes": 23141,
+      "retrievedAt": "2026-12-27T14:15:30Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc3227.html",
+      "sha256": "756d0983d517c150447236cc033888d2f6c52d52713e05befe55d4a0e9f831b8"
+    },
+    {
+      "file": "rfc3227.txt",
+      "bytes": 18468,
+      "retrievedAt": "2026-12-27T14:15:30Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc3227.txt",
+      "sha256": "32e81a23d3f6093a5968e7d8b1318f96efc5c10c16515dc14d97a19b7f40a6c5"
+    },
+    {
+      "file": "rfc3227.json",
+      "bytes": 1179,
+      "retrievedAt": "2026-12-27T14:15:30Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc3227.json",
+      "sha256": "de554cdebe5514787a95a10cff1d48574a22550d98e416836aac74fdd7ff1070"
+    },
+    {
+      "file": "rfc3227.dt.json",
+      "bytes": 1192,
+      "retrievedAt": "2026-12-27T14:15:31Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc3227/?format=json",
+      "sha256": "aee732c87932e0b5fe57fca492c866ac597c8d59a4bf3bd23977b93245ae86f3"
+    },
+    {
+      "file": "agenda-2026-10.pdf",
+      "bytes": 7346196,
+      "retrievedAt": "2026-12-27T14:15:45Z",
+      "url": "https://www.uscourts.gov/sites/default/files/document/2026-10_evidence_rules_agenda_book_9-23_final.pdf",
+      "sha256": "6fdc335e9306cc97b77fcc369eb56c502f60757dcf6202456525bf19fc2d7b8e"
+    },
+    {
+      "file": "fre.pdf",
+      "bytes": 165892,
+      "retrievedAt": "2026-12-27T14:16:23Z",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "sha256": "f6876184ae53b0e268cd5688e5bd7dba768ce15b12f5cfbb7ba6db0650de4ad1"
+    },
+    {
+      "file": "fre-page.html",
+      "bytes": 231452,
+      "retrievedAt": "2026-12-27T14:16:13Z",
+      "url": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-evidence",
+      "sha256": "b54e49da21e9fa6c7f30b08a798efc08366166f5d344c9a39955b188f6e7bbcd"
+    },
+    {
+      "file": "fre-proposed.html",
+      "bytes": 233783,
+      "retrievedAt": "2026-12-27T14:15:34Z",
+      "url": "https://www.uscourts.gov/forms-rules/proposed-amendments-published-public-comment",
+      "sha256": "7a0bba90254342d2bd11173306ea20f8c38ba87b290ca705e1d0c299d348db20"
+    }
+  ],
+  "ietfStatus": {
+    "rfc3227": {
+      "stream": "ietf",
+      "status": "Best Current Practice (BCP 55), February 2002; no updates or obsoleting RFC listed",
+      "group": "grip (concluded)",
+      "area": "ietf-area:ops",
+      "checkedAt": "2026-12-27"
+    }
+  },
+  "policyStatus": {
+    "NIST RFI 2026-25733": "Open for comment until 2027-02-16.",
+    "Draft Rule 901(c)": "Working draft in the October 15, 2026 agenda book; not among the proposed amendments open for comment on uscourts.gov on 2026-12-27 (Evidence Rules 104 and 902). Secondary web results describe the October meeting, but no official minutes or report was found, so the outcome is treated as unknown.",
+    "Federal Rule of Evidence 901": "In force. The rules were amended effective 2026-12-01; the Committee's status table (agenda book page 120) lists Rule 801 as the only evidence rule for that date."
+  },
+  "failures": [
+    {
+      "url": "https://www.uscourts.gov/forms-rules/records-rules-committees/meeting-minutes",
+      "note": "404; no October 2026 minutes located."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "2 collector sources unconfirmed on 2026-12-27; not used."
+    }
+  ]
+}

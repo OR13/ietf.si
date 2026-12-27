@@ -160,5 +160,11 @@
     "group": "sidrops",
     "stream": "ietf",
     "checkedAt": "2026-12-26"
+  },
+  "rfc3227": {
+    "area": "ietf-area:ops",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-27"
   }
 }

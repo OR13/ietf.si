@@ -1,0 +1,98 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-27T16:25:36Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "be781603db6a44c29c91dac6f20c8cebd1d2bdfc66e6f1c683c8b83622427946",
+    "proseSha256": "15743f768bd668dc0c6e0b8d1c0d77236e58a1282dd253580f7529c1a610071c",
+    "prose": "# Deepfake evidence: a 2002 IETF guide, an open NIST question, and a draft rule\n\nAuthentication is the courtroom test of whether an item is what someone says it is. An IETF best current practice, a NIST request for information and a working draft evidence rule each address part of the problem, and none settles it.\n\nThe records establish that the question is still open at every level: evidence handling is documented, a low courtroom threshold still applies, and no record yet supplies a method for establishing that a recording is genuine. For examiners and for parties in federal court, the practical effect today is that no new obligation and no new standard has taken effect.\n\nNIST's request for information, published December 17, 2026, seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027. It announces no findings and imposes no requirement; NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework.\n\nThe IETF's 2002 best current practice, guidance, not law, advises system administrators to document custody and be ready to testify to their tools; it addresses authenticity through custody but provides no content-detection method. Federal Rule of Evidence 901, in force, requires evidence 'sufficient to support a finding' that an item is what its proponent claims. A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic; the Advisory Committee on Evidence Rules' Reporter has suggested chain-of-custody gaps as one indicator.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 1,
+      "text": "The records establish that the question is still open at eve…",
+      "sentence": "The records establish that the question is still open at every level: evidence handling is documented, a low courtroom threshold still applies, and no record …",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-2",
+      "rule": "no-chain",
+      "severity": "warn",
+      "line": 5,
+      "col": 310,
+      "text": "no new obligation and no new standard has taken",
+      "sentence": "For examiners and for parties in federal court, the practical effect today is that no new obligation and no new standard has taken effect.",
+      "hint": "stacked \"no X\" list; name the concrete constraint or combine the items",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-3",
+      "rule": "triad",
+      "severity": "info",
+      "line": 7,
+      "col": 192,
+      "text": "It announces no findings and imposes no requirement; NIST sa…",
+      "sentence": "It announces no findings and imposes no requirement; NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework.",
+      "hint": "rule of three (\"A, B, and C\" with tiny items); cut to two or name why three",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-4",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 9,
+      "col": 48,
+      "text": ", not l",
+      "sentence": "The IETF's 2002 best current practice, guidance, not law, advises system administrators to document custody and be ready to testify to their tools; it address…",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-5",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 9,
+      "col": 350,
+      "text": "proponent claims",
+      "sentence": "Federal Rule of Evidence 901, in force, requires evidence 'sufficient to support a finding' that an item is what its proponent claims.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-6",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 9,
+      "col": 368,
+      "text": "A draft Rule 901(c), not in force, would require an opponent…",
+      "sentence": "A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more li…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-7",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 9,
+      "col": 387,
+      "text": ", not i",
+      "sentence": "A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more li…",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

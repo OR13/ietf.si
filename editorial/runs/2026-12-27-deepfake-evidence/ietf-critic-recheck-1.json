@@ -1,0 +1,36 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d481acd8bffe14plbChOPJURy4",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "ietf-critic.json",
+  "inputs": {
+    "candidateSha256": "bbe8ff7245dc886993ae8bcdaa370bd6f814ec43355917d95c7788013d60546c",
+    "evidenceSha256": "984f3225aa39c6f17bf09878afe041b246a7426317d085adfbcd2f7041551623",
+    "claimMapSha256": "fe79ca6d2f259da6c42f62504c9bca81741b39ce290256f157790c95428f6f49",
+    "handoffSha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10",
+    "slopcheckSha256": "8fca3f9feb5b0e6cede4aa7a85c9af0e6f296564a0ba3d1604b92041ea9b1230"
+  },
+  "rawResultSha256": "d0ebca8cd4805aaaab823845b84ede5ce1f186d9d16b7ce54c5bdeb8af36209a",
+  "startedAt": "2026-12-27T15:50:58Z",
+  "finishedAt": "2026-12-27T15:53:37Z",
+  "disposition": "accept",
+  "summary": "The final text resolves all three of my prior findings. The two-step burden mechanism of draft Rule 901(c) is now stated accurately: the opponent must first present evidence supporting a finding of fabrication, and only then must the proponent show authenticity by a preponderance. The deck correctly labels the draft as 'unpublished.' The RFC 3227 description now acknowledges what the document does address (authenticity through custody) while noting what it lacks (content-detection method). All status words are accurate against S3 and the evidence packet. The body stands at exactly 150 words. No new errors introduced.",
+  "checks": [
+    "S1 status and scope: The body says NIST's RFI 'seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027.' S1 Summary states NIST 'requests information from stakeholders' about 'operational challenges that SI driven technologies create for forensic examiners, including ... the limitations of current detection processes.' S1 Dates confirms February 16, 2027 deadline. The body correctly says the RFI 'announces no findings and imposes no requirement' and that 'NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework,' matching S1 Background. Result: accurate.",
+    "S2 stream, category, and status: The body calls RFC 3227 'The IETF's 2002 best current practice, guidance, not law.' S2 is BCP 55, February 2002, 'Category: Best Current Practice.' The evidence packet records no updates and no obsoleting RFC as of 2026-12-27. S2 section 1 states 'The guidelines in this document may not be appropriate under all jurisdictions.' Result: accurate.",
+    "S2 authenticity and content-detection: The body says RFC 3227 'addresses authenticity through custody but provides no content-detection method.' S2 section 2.4 lists 'Authentic' and 'Reliable' as legal considerations; section 4.1 requires chain-of-custody documentation. S2 provides no method for detecting fabricated content. The evidence packet states 'S2 describes no method for deciding whether content was already fabricated when it was collected.' Result: accurate.",
+    "S3 draft Rule 901(c) status: The deck calls it 'an unpublished draft evidence rule.' The body says 'A draft Rule 901(c), not in force.' S3 page 5 states 'The Committee has prepared, but not finally approved, a new Rule 901(c).' The evidence packet records the draft is 'not finally approved, not published for public comment and not in force.' Result: accurate.",
+    "S3 draft Rule 901(c) two-step mechanism: The body says draft 901(c) 'would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic.' S3 page 150, 901(c)(1): 'the party must present evidence sufficient to support a finding of fabrication to warrant an inquiry by the court.' 901(c)(2): 'If the opponent makes that showing, the item of evidence is admissible only if the proponent demonstrates to the court that it is more likely than not authentic.' The body accurately states the two-step structure and the conditional order of burdens. Result: accurate.",
+    "S3 chain-of-custody factor attribution: The body says 'the Advisory Committee on Evidence Rules' Reporter has suggested chain-of-custody gaps as one indicator.' S3 pages 152-153 show the Reporter's suggested note text including 'gaps in chain of custody that would raise an opportunity for tampering.' Result: accurate.",
+    "S4 FRE 901 status and text: The body says 'Federal Rule of Evidence 901, in force, requires evidence \\'sufficient to support a finding\\' that an item is what its proponent claims.' S4 Rule 901(a) confirms this language. Result: accurate.",
+    "Judgment synthesis: The judgment states 'no record yet supplies a method for establishing that a recording is genuine' and 'no new obligation and no new standard has taken effect.' This is supported: S1 asks questions and imposes no requirement; S2 is guidance; S3's draft is not in force; S4 remains the operative standard. Result: accurate.",
+    "Body word count: The body is exactly 150 words as required. Result: within limit.",
+    "Grammar: All sentences in the final text are grammatical. Result: correct.",
+    "Status words: 'unpublished,' 'draft,' 'in force,' 'not in force,' 'guidance, not law' — each is accurate against S3 and the evidence packet. Result: correct.",
+    "Citations: Each citation anchor in analysis.citations points to text that appears in the judgment or body, and the source indexes resolve correctly (1=NIST, 2=RFC, 3=agenda book, 4=FRE). Result: consistent.",
+    "Tags: The only manual tag is 'us:nist,' which is the allowed manual tag. Result: correct.",
+    "Reader-handoff prompt: The prompt asks for developments since the evidence date and attribution to dated primary sources. It references 'its evidence date' without stating the cutoff (2026-12-27). The editor notes this is generated from the article URL and cannot be edited. This is a minor gap but does not affect the accuracy of the briefing itself. Result: within remit, minor note only."
+  ],
+  "findings": []
+}

@@ -224,6 +224,14 @@
       "kind": "us-government-entity",
       "url": "https://www.fcc.gov/",
       "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "ietf-rfc:3227",
+      "label": "RFC 3227",
+      "name": "Guidelines for Evidence Collection and Archiving",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc3227",
+      "checkedAt": "2026-12-27"
     }
   ]
 }

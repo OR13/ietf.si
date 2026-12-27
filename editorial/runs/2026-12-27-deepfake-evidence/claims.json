@@ -1,0 +1,127 @@
+[
+  {
+    "id": "C1",
+    "type": "fact",
+    "text": "NIST published a request for information on December 17, 2026 asking stakeholders about the operational challenges that SI-driven technologies create for forensic examiners, including real-world experience with deepfakes and the limitations of current detection processes; comments are due by 5:00 p.m. Eastern Time on February 16, 2027.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Summary; Dates",
+    "dependency": null,
+    "affected": "Forensic examiners and organizations that would submit comments"
+  },
+  {
+    "id": "C2",
+    "type": "fact",
+    "text": "NIST states that forensic examiners require more than binary 'real or fake' classifications and need granular explanations of manipulations to support conclusions and testimony that can withstand judicial scrutiny, and that the RFI will help inform a challenge kit, guidelines, benchmark and evaluation framework.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Background",
+    "dependency": null,
+    "affected": "Forensic examiners; NIST as the body developing the resources"
+  },
+  {
+    "id": "C3",
+    "type": "fact",
+    "text": "The RFI announces no findings, no detection standard and no requirement for examiners; it asks how organizations handle suspected deepfake evidence.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Summary; questions 9–13",
+    "dependency": null,
+    "affected": "Forensic examiners"
+  },
+  {
+    "id": "C4",
+    "type": "fact",
+    "text": "RFC 3227 (BCP 55, February 2002) advises system administrators to document chain of custody — who discovered and collected the evidence, who handled it, how it was stored and when custody changed — and to be prepared to testify to the authenticity and reliability of the tools used.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Sections 4.1 and 5",
+    "dependency": null,
+    "affected": "System administrators collecting evidence of a security incident"
+  },
+  {
+    "id": "C5",
+    "type": "inference",
+    "text": "RFC 3227 contains no method for deciding whether content was fabricated before or at the time of collection, because its custody documentation begins when evidence is discovered or collected; the link between its custody discipline and the authenticity question is a comparison made in this briefing, since none of the other records cites it and it predates deepfakes.",
+    "sourceIds": [
+      "S2"
+    ],
+    "locator": "Sections 2.1, 3.2 and 4.1 (by comparison with S1, S3 and S4)",
+    "dependency": "C4",
+    "affected": "Forensic examiners handling multimedia evidence"
+  },
+  {
+    "id": "C6",
+    "type": "fact",
+    "text": "Federal Rule of Evidence 901, in force, requires the proponent to produce evidence sufficient to support a finding that the item is what the proponent claims it is, and its illustrations are not a complete list.",
+    "sourceIds": [
+      "S4"
+    ],
+    "locator": "Rule 901(a) and (b)",
+    "dependency": null,
+    "affected": "Parties offering or challenging evidence in federal court"
+  },
+  {
+    "id": "C7",
+    "type": "fact",
+    "text": "The Advisory Committee on Evidence Rules prepared but did not finally approve a draft Rule 901(c) under which an opponent challenging an item as fabricated by generative artificial intelligence must present evidence sufficient to support a finding of fabrication, after which the proponent must show more likely than not that the item is authentic; the draft is not in force and was not published for public comment.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Pages 5 and 150",
+    "dependency": null,
+    "affected": "Parties in federal court; the Advisory Committee on Evidence Rules"
+  },
+  {
+    "id": "C8",
+    "type": "fact",
+    "text": "The Reporter to the Committee suggested, as text for the Committee Note rather than the rule, a non-exhaustive list of pertinent facts including missing or anomalous metadata, absence of the native file when a derivative version is offered, and gaps in chain of custody that would raise an opportunity for tampering.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Pages 152–153",
+    "dependency": "C7",
+    "affected": "Parties in federal court; the Committee"
+  },
+  {
+    "id": "C9",
+    "type": "inference",
+    "text": "Read together, the records establish that no document yet supplies a method for establishing that a recording is genuine, and that no new obligation or standard has taken effect for examiners or for parties in federal court.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "locator": "S1 Summary and Background; S2 sections 4.1 and 5; S3 pages 5 and 150; S4 Rule 901(a)",
+    "dependency": "C1, C3, C5, C6, C7",
+    "affected": "Forensic examiners; parties offering or challenging recordings in federal court"
+  },
+  {
+    "id": "C10",
+    "type": "fact",
+    "text": "In a Federal Judicial Center survey, 15 of 931 responding judges reported encountering a deepfake challenge, and a strong majority indicated they would require a threshold showing akin to the proposed rule even without one; Committee members disagreed about whether a new rule is needed.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Pages 19 and 83",
+    "dependency": null,
+    "affected": "Federal judges; the Advisory Committee on Evidence Rules"
+  },
+  {
+    "id": "C11",
+    "type": "fact",
+    "text": "NIST defines a deepfake for its questions as media manipulated or generated by 'SI' (super intelligence) under executive order 14434, while the draft evidence rule uses 'generative artificial intelligence'; the two records therefore use different terminology for overlapping subject matter.",
+    "sourceIds": [
+      "S1",
+      "S3"
+    ],
+    "locator": "S1 Definitions note and footnote 1; S3 page 150",
+    "dependency": null,
+    "affected": "Readers comparing federal policy and court rules"
+  }
+]

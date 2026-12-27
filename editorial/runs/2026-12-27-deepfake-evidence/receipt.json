@@ -1,0 +1,252 @@
+{
+  "runId": "2026-12-27-deepfake-evidence",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/deepfake-evidence-and-custody-records",
+  "generatedAt": "2026-12-27T14:26:14Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected local Qwen4-35B-A3B as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "opencode-qwen4-35b-a3b-author-ses_d4822cf0cffeJ3mh1rGhBUtFU0",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d4822cf0cffeJ3mh1rGhBUtFU0), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (manifest digest 8669a5d169d3bcf633bb3b7fa6e2cfde3ec41d81468e213e4a1738958d256d91) as the loaded model. No reasoning effort was set or observed; the digest identifies the local package and is not a provider snapshot."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d481acd8bffe14plbChOPJURy4",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d481acd8bffe14plbChOPJURy4), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (manifest digest 8669a5d169d3bcf633bb3b7fa6e2cfde3ec41d81468e213e4a1738958d256d91) as the loaded model. No reasoning effort was set or observed; the digest identifies the local package and is not a provider snapshot. Rechecks continued the same session."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "opencode-qwen4-35b-a3b-policy-critic-ses_d480cf525ffeCHc7NfVY9rPz6w",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d480cf525ffeCHc7NfVY9rPz6w), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (manifest digest 8669a5d169d3bcf633bb3b7fa6e2cfde3ec41d81468e213e4a1738958d256d91) as the loaded model. No reasoning effort was set or observed; the digest identifies the local package and is not a provider snapshot. Rechecks continued the same session."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "opencode-qwen4-35b-a3b-copy-critic-ses_d48064cbaffeN7cVhKp1vDU6oJ",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d48064cbaffeN7cVhKp1vDU6oJ), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (manifest digest 8669a5d169d3bcf633bb3b7fa6e2cfde3ec41d81468e213e4a1738958d256d91) as the loaded model. No reasoning effort was set or observed; the digest identifies the local package and is not a provider snapshot. Rechecks continued the same session."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "opencode-qwen4-35b-a3b-editor-ses_d47f7c19affeL4heyPYoX14qVd",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d47f7c19affeL4heyPYoX14qVd), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (manifest digest 8669a5d169d3bcf633bb3b7fa6e2cfde3ec41d81468e213e4a1738958d256d91) as the loaded model. No reasoning effort was set or observed; the digest identifies the local package and is not a provider snapshot. The binding decision continued the same session."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "984f3225aa39c6f17bf09878afe041b246a7426317d085adfbcd2f7041551623"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "fe79ca6d2f259da6c42f62504c9bca81741b39ce290256f157790c95428f6f49"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "35ab2437e68f5082604925d979db40a56a5a122b7cc111ae19f563c005c11b51"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "593d05c9ce2c868a5017ad430ac54be64c41be832b0e1c337b96f0901e46fb46"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "df34eaf33e9a024517d2a97cac4532fe9dcfa16beabccc531c10ff580303ab92"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "52b3c970a59b6251944e44ec64f9cf5bd0cb786d0538da9b508ce6ad7e9e7060"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "5aa277a30453f8b60f2d6edc1cc4b84f2426ed2a9c62f0228119b859de72f789"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "966e5272bcafb9b2d844dd3ea66c6a6b96d06dddbbe2d8bbcfd8648b5bc6426f"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "2e74fca15e2b3ddfb096a73b40381fd1ce7af89ca9f034bb9e47453661197c29"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "5010b46e365a224f94749f46e0369d954adc1865baefdacb5a95bbd3325fbdcb"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "14f3cf86cde66bf760019e368072cc772686f46c0ea7600bc68e9d720f1f12bc"
+      }
+    ],
+    "supersededDrafts": [
+      {
+        "path": "ietf-critic-superseded-draft.json",
+        "sha256": "6b376fcb0248511fc3acc6e8c94d43475413a02f5674fde0df50b71a21056f30"
+      },
+      {
+        "path": "policy-critic-superseded-draft.json",
+        "sha256": "5ef26a54270b3e6db42e795a54f73af641a286a6919b1c819ed3f19013998337"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "fbc8df12ab781a028b18ef7f352eb27f9e625c164130716967be187908a3df85"
+    },
+    "intermediateCandidate": {
+      "path": "intermediate-candidate.json",
+      "sha256": "bbe8ff7245dc886993ae8bcdaa370bd6f814ec43355917d95c7788013d60546c"
+    },
+    "slopcheckIntermediate": {
+      "path": "slopcheck-intermediate.json",
+      "sha256": "8fca3f9feb5b0e6cede4aa7a85c9af0e6f296564a0ba3d1604b92041ea9b1230"
+    },
+    "earlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1.json",
+        "sha256": "96c182c430fb5b00990a53d53d2ffb66d6461fbe83a91636da54397ac28f64b7"
+      },
+      {
+        "path": "policy-critic-recheck-1.json",
+        "sha256": "d36096931d984f8d81dd851596b3240579923bf2350d509db37fdd642bb42a81"
+      },
+      {
+        "path": "copy-critic-recheck-1.json",
+        "sha256": "01d4c8ebf0af8895e845b04b646991c6bc1a6193a5ffbeb8052f1be84d445f23"
+      }
+    ],
+    "rawEarlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1-return.json",
+        "sha256": "d0ebca8cd4805aaaab823845b84ede5ce1f186d9d16b7ce54c5bdeb8af36209a"
+      },
+      {
+        "path": "policy-critic-recheck-1-return.json",
+        "sha256": "b9a736f660caee6f51dff94498590da78915e3b2b2943f7e2e7a6828d9295df3"
+      },
+      {
+        "path": "copy-critic-recheck-1-return.json",
+        "sha256": "c6e7ed452acd10eacbcf9b3562ec1d3ca314fa5da6a6142ba5465651ce08ac59"
+      }
+    ],
+    "editorRound1Output": {
+      "path": "editor-round-1-return.json",
+      "sha256": "ac8cbee736d2f034fa7cc6570ea74d5d7c0c36b42c0784edddc98b6e23fdb890"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "a4ad4ad0a9ca16d4fab51bf3d3e4cf8095a8ce168c27bf213228a312792fe9a1"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "c29fdaa4c7768457746f7b5b17b7e4403dd44872aaeca74dfa47b76218897240"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "fb894c71c819be13c11160ac4341861a92fa24e625149d4fcfee34e3c6964cee"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "19ab37fa96f61c3611fcc729c93f59cad3f7ecea443c10c3ee5fd77bc9c8beb4"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "851bf04952d83459b2837b9c3ae966d82bc8f8c06efccf48d94d2e26c81135aa"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "b36ec000fa64e0e72d985f437f2ca662acf962f50dd309afabda71fc1bfc7202"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "3ffd8c08be78d40113792878cadd913a8b670ea82bdb42e49e3ef0af138c254c"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "9bcf3f902af9b971de6801b50ee69786201a45ea45dbe28203c138e9be9b9cb8"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "be781603db6a44c29c91dac6f20c8cebd1d2bdfc66e6f1c683c8b83622427946"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "5382ac765e0b51fdfd68fd38d98600148f9d0cc111694e1e0640c1b12e36923e"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "984f3225aa39c6f17bf09878afe041b246a7426317d085adfbcd2f7041551623"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "fe79ca6d2f259da6c42f62504c9bca81741b39ce290256f157790c95428f6f49"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "61c0175665dfec93f6cb53dedf32e566f4a8c5804d5b97a5a50bcf3bbfbb6cff"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "be781603db6a44c29c91dac6f20c8cebd1d2bdfc66e6f1c683c8b83622427946",
+    "handoffSha256": "f6708cd79f43c0ff51b39e6fb763c1f0c3544869345e1a9bd139cccbb8364f10"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-27-deepfake-evidence/packet.json",
+    "sha256": "984f3225aa39c6f17bf09878afe041b246a7426317d085adfbcd2f7041551623",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings of S1-S4."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "Reasoning effort not observed; no provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing. S3 was supplied as an extract of 14 of the agenda book's 221 pages and S4 as Rule 901 only.",
+    "The IETF and policy critics each tried to write their report to a file; the write was denied. The IETF critic's attempted report said revise with three findings, while its returned report said accept with none. Both are retained; the editor was given the attempted IETF report and adjudicated its three findings.",
+    "The coordinator added a question about status words and grammar to both rechecks, and in the editor's first decision round pointed out that the draft rule text is publicly posted; the editor then replaced 'unpublished' with 'working draft' and all three critics rechecked that text.",
+    "The editor's first decision round returned a message cut off at the output limit followed by a complete one; the complete one is retained as editor-round-1-return.json.",
+    "No official record of the October 15, 2026 committee meeting was found.",
+    "The link between RFC 3227 and the other records is the briefing's comparison; none of them cites it."
+  ]
+}
