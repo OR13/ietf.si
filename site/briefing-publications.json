@@ -70,5 +70,9 @@
   "deepfake-evidence-and-custody-records": {
     "publishedAt": "2026-12-27T16:40:03Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/52139057338"
+  },
+  "privacy-pass-and-nist-privacy-framework": {
+    "publishedAt": "2026-12-28T22:11:49Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/52396387907"
   }
 }
