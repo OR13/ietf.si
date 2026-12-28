@@ -1,0 +1,43 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-28T22:02:26Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "99f76bb43154a5b4ef744f0c65623366863951765c7b97ce453da67e8e358371",
+    "proseSha256": "1e187445860d8c254aabe6fd43bbb0349bf431fa74a5ce551b4d3c72faba9e01",
+    "prose": "# Why timing still matters when Privacy Pass issues tokens in batches\n\nOn December 23, the Internet Engineering Steering Group approved a proposal to issue Privacy Pass tokens, digital proofs used to request access, in batches. The proposed standard awaits publication.\n\nA website could use Privacy Pass to verify a subscription without the token identifying the subscriber. That could advance NIST’s goal of limiting links between people and their activity, but approval alone doesn’t show that batching makes visitors harder to single out.\n\nThe National Institute of Standards and Technology leaves the choice of safeguards to organizations. Its voluntary Privacy Framework 1.1 describes linking activity to people or devices only when necessary for the system to work. Another goal is to limit what others can infer about someone’s behavior. Under the Privacy Pass architecture, a site can verify a token but cannot match it to the contents of the original token request.\n\nThe draft groups requests to avoid delays. The provider issuing tokens sees which requests arrive together. That alone doesn’t reveal which request produced a token presented later. Batch size and timing can still narrow the pool of possible users. Suppose a site demands a fresh token and gets it two seconds later. Only visitors who requested one in those two seconds fit that timeline. Accepting tokens saved for later can weaken that clue.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 9,
+      "col": 65,
+      "text": "tokens sees",
+      "sentence": "The provider issuing tokens sees which requests arrive together.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-2",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 9,
+      "col": 120,
+      "text": "doesn’t reveal",
+      "sentence": "That alone doesn’t reveal which request produced a token presented later.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

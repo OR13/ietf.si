@@ -1,0 +1,167 @@
+{
+  "checkedAt": "2026-12-28",
+  "fetches": [
+    {
+      "file": "batched-12.txt",
+      "bytes": 209505,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-privacypass-batched-tokens-12.txt",
+      "sha256": "61dbf88516768c47e17983b3dbfd62131c78e6f9c8ad78bc45682f996723b246"
+    },
+    {
+      "file": "rfc9576.json",
+      "bytes": 1012,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9576.json",
+      "sha256": "ac5f8eb049aa2c6e77aec0bbb3f65861cfc85afd464b3f0d5041fc39d1d31714"
+    },
+    {
+      "file": "rfc9576.txt",
+      "bytes": 70624,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9576.txt",
+      "sha256": "51f781afa07f32364203969b26fd31e63c415fc6f0fbd1f2e44d38433223b404"
+    },
+    {
+      "file": "rfc9578.txt",
+      "bytes": 92434,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9578.txt",
+      "sha256": "bc3cb0d503f6998813ea6c9815031865beb255e00cb194d725a5c4012c3f2c83"
+    },
+    {
+      "file": "nist-rss.xml",
+      "bytes": 23960,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.nist.gov/news-events/news/rss.xml",
+      "sha256": "7bdd57bb4cfa995a1c8018c4932e1aac0100434a0fb89e7ab6063ecd90213a09"
+    },
+    {
+      "file": "batched-doc.json",
+      "bytes": 1703,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-privacypass-batched-tokens/?format=json",
+      "sha256": "9c28a288db95abcbfb009212a273eaaab413561c4f3f04195317099971721b91"
+    },
+    {
+      "file": "rfc9576.html",
+      "bytes": 160536,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9576.html",
+      "sha256": "6070dcabef857222361ea995fd8e45919f872c7aeb5084c963191d13e45b626b"
+    },
+    {
+      "file": "batched-writeup.html",
+      "bytes": 26382,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-privacypass-batched-tokens/writeup/",
+      "sha256": "1a1968ccb6398e0118264be27769ad9ca1bc7d8a39c8774c6305d4ea96f36c18"
+    },
+    {
+      "file": "nist-pf.html",
+      "bytes": 98429,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://www.nist.gov/privacy-framework",
+      "sha256": "aa7c88d9bcab6165bdb7d52edaa2c6ab8a89bcb5c39f2f0d3ba7a88ea82d891e"
+    },
+    {
+      "file": "batched-events.json",
+      "bytes": 147701,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-privacypass-batched-tokens&limit=300&format=json",
+      "sha256": "58debbc8321c1188edeb12d2db97a708e46cd0d1b0f88523f75295767f72acdf"
+    },
+    {
+      "file": "batched-12.html",
+      "bytes": 326451,
+      "retrievedAt": "2026-12-28T21:55:56Z",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-privacypass-batched-tokens-12",
+      "sha256": "5e7fb41c17df4082ad76a034f43515393d4eaa73e576f6f93046eb24a2b9d273"
+    },
+    {
+      "file": "nist-news.html",
+      "bytes": 90727,
+      "retrievedAt": "2026-12-28T21:56:27Z",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "sha256": "cabbb78d4bb9f2f31c8380f839466119f97d299b3d1c64e1b4598b3c90848788"
+    },
+    {
+      "file": "csrc-cswp40.html",
+      "bytes": 43198,
+      "retrievedAt": "2026-12-28T21:56:27Z",
+      "url": "https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final",
+      "sha256": "dd3407e22c32626d259e150d83d98a34f22d73bd6f34ee30e9802dc9211d1f2d"
+    },
+    {
+      "file": "nist-pf-11.html",
+      "bytes": 93793,
+      "retrievedAt": "2026-12-28T21:56:27Z",
+      "url": "https://www.nist.gov/privacy-framework/new-projects/privacy-framework-version-11",
+      "sha256": "f30a158fa9f6382c775213e018efccb0cf4942c331eb11cdef87498b87401ac8"
+    },
+    {
+      "file": "nist-cswp-40.pdf",
+      "bytes": 1114364,
+      "retrievedAt": "2026-12-28T21:56:27Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "sha256": "8640aaf1f7a5159d922d299fbd1b1a08c60440c04872bf6d7f8180758386380d"
+    },
+    {
+      "file": "group-privacypass.html",
+      "bytes": 41600,
+      "retrievedAt": "2026-12-28T21:58:50Z",
+      "url": "https://datatracker.ietf.org/wg/privacypass/about/",
+      "sha256": "8ce346d5cc84a9282b82139627c33a173fe0f022c5a5e373a00b755a638c273c"
+    },
+    {
+      "file": "dt-rfc9576.json",
+      "bytes": 1105,
+      "retrievedAt": "2026-12-28T21:58:50Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc9576/?format=json",
+      "sha256": "700d8c5dc6a7b0c49ca86d90621d3a2faf93cdf3397159243b3e0b3d0475450d"
+    },
+    {
+      "file": "rfc9497.txt",
+      "bytes": 119096,
+      "retrievedAt": "2026-12-28T21:58:50Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9497.txt",
+      "sha256": "95160517617374655fe23af2c6cec311eae326deb7689239f97641fd5a560432"
+    },
+    {
+      "file": "batched-announce.html",
+      "bytes": 222572,
+      "retrievedAt": "2026-12-28T21:58:50Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-privacypass-batched-tokens/history/",
+      "sha256": "43837475afe67faedfb3f875015807d8eee0a61570cf3980352d22801af45570"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-privacypass-batched-tokens-12": {
+      "stream": "ietf",
+      "status": "Adopted by the Privacy Pass WG 2023-09-12; approved by the IESG as a Proposed Standard 2026-12-23; RFC Editor queue; not published as an RFC",
+      "group": "privacypass",
+      "area": "ietf-area:sec",
+      "checkedAt": "2026-12-28"
+    },
+    "rfc9576": {
+      "stream": "ietf",
+      "status": "Informational, June 2024; no updates, obsoletions or errata listed",
+      "group": "privacypass",
+      "area": "ietf-area:sec",
+      "checkedAt": "2026-12-28"
+    }
+  },
+  "policyStatus": {
+    "NIST CSWP 40": "Privacy Framework 1.1, final, dated 2026-12-08 on the publication and on its CSRC page. Voluntary."
+  },
+  "failures": [
+    {
+      "source": "coordinator fetches",
+      "note": "A first round of fetches failed with no connection while the machine was asleep; every file listed was retrieved on retry."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "Three collector sources were reported unconfirmed on 2026-12-28; not used."
+    }
+  ]
+}

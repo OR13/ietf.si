@@ -1,0 +1,191 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "The central assessment holds. The revision identifies who batches requests, who could compare issuance and use, and when checking a subscription could advance a NIST privacy goal. These changes affect the scope of the inference and require all three critics to recheck the exact revised copy and unchanged reader prompt.",
+  "inputCheck": "All three reports record identical SHA-256 hashes for the candidate, evidence, claim map, reader handoff and reviewed slopcheck report. I independently recomputed all five hashes and confirmed they match the supplied files. The three reports identify distinct agents. The IETF and policy reports contain no findings requiring separate adjudication.",
+  "readerTest": "A reader can explain how a website could check a subscription “without learning the subscriber’s identity from the token” and why visitors might still be easier to distinguish when few people request tokens in the same interval. RFC 9576 §§1, 3.1 and 3.2 support the subscription example. Its §6.3 supplies the timing window and the restriction to a particular provider. The draft’s §10 connects batch size and timing to that risk. Organizations choosing safeguards can explain why the possible benefit depends on needing only proof of subscription and why approval alone establishes no privacy improvement. NIST’s Table 2, CT.DP-P1, and Appendix B supply the relevant privacy outcome and operational limit.",
+  "handoffCheck": "Pass for the fixed prompt. https://ietf.si/2026-12/privacy-pass-and-nist-privacy-framework/ matches the candidate’s month and slug. The page displays “Evidence as of Dec 28, 2026”, which supplies the baseline for “what has changed since its evidence date”. The prompt requests named participants, their roles and dated, linked primary sources for each update. It need not repeat the date or source URLs. Recheck the unchanged prompt alongside the revised article before acceptance.",
+  "adjudications": [
+    {
+      "issueId": "copy-1",
+      "action": "accepted",
+      "resultingWords": "headline — Why timing still matters under the Privacy Pass batching proposal",
+      "reason": "The original headline can describe a protocol mechanism, as the other critics concluded, but its present tense also permits a reading that a deployed service already issues batches. S1 Abstract and §5 distinguish the proposed capability from deployment-specific support. The replacement preserves the timing finding and makes the proposal’s status clear independently of the deck, consistent with items 21, 80 and 88."
+    },
+    {
+      "issueId": "copy-2",
+      "action": "modified",
+      "resultingWords": "judgment — A website could use Privacy Pass to verify a subscription without learning the subscriber’s identity from the token. If the site needs only proof of subscription, it could advance NIST’s goal of limiting links between people and their activity. Organizations can’t infer from approval alone that batching makes visitors harder to single out.",
+      "reason": "S2 §§1 and 3.2 support the token-specific identity limit. S3 Appendix B makes operational necessity material to the comparison, so the revised judgment states the condition behind the inference. S3 CT.DP-P1 and S1 §10 support retaining the distinction between a possible privacy benefit and what approval establishes. The split gives organizations a concrete role and satisfies items 21, 80 and 83. The distinction earns the exception under items 3 and 104 because readers could otherwise mistake approval for evidence of improved privacy."
+    },
+    {
+      "issueId": "copy-3",
+      "action": "accepted",
+      "resultingWords": "paragraph2 — Under the proposal, a visitor’s software could batch requests to avoid delays.",
+      "reason": "S1 §§2, 7.1 and 8.1 assign batch construction to the Client. Section 3 describes potential performance bottlenecks. The original wording conveyed the motivation but obscured who groups the requests. The replacement resolves that ambiguity under items 21, 80 and 108 without promising a measured speedup or suggesting that providers pool different visitors’ requests."
+    },
+    {
+      "issueId": "copy-4",
+      "action": "modified",
+      "resultingWords": "paragraph2 — The token provider sees which requests arrive together. From that alone, it can’t match a request to a token presented later. Someone observing both stages could use batch size and timing to narrow down who presented the token. Suppose a site requires a fresh token and receives it two seconds later. Only visitors who started a token request with that provider in those two seconds fit the timeline.",
+      "reason": "S1 §10 establishes what the provider observes. S1 §§3 and 9.2 and S2 §3.1 support the limited inference about grouping alone. S2 §§3.3 and 4 make access to both contexts deployment-dependent. The original did not explicitly claim that either party sees both stages, but naming the observer prevents that inference. S2 §6.3 specifies clients who started issuance with a particular issuer during the interval, so the revision retains the provider restriction and uses “started a token request” for precision. The hypothetical remains explicit. These changes resolve the causal gap identified under items 21, 80 and 108."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "revised",
+      "reason": "“The token provider sees which requests arrive together.” The original grammatical subject was already the provider, as S1 §10 confirms. The shorter wording removes the misleading adjacent words flagged by the checker while retaining the correct observer."
+    },
+    {
+      "id": "SC-2",
+      "action": "revised",
+      "reason": "“From that alone, it can’t match a request to a token presented later.” The provider now performs the action, and “alone” preserves the evidentiary limit supported by S1 §§3, 9.2 and 10 and S2 §3.1."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "final": {
+    "headline": "Why timing still matters under the Privacy Pass batching proposal",
+    "deck": "On December 23, the Internet Engineering Steering Group approved a proposal to let providers issue Privacy Pass tokens in batches. Visitors can present these digital proofs to request access to a website. The draft is in the RFC Editor’s queue.",
+    "judgment": "A website could use Privacy Pass to verify a subscription without learning the subscriber’s identity from the token. If the site needs only proof of subscription, it could advance NIST’s goal of limiting links between people and their activity. Organizations can’t infer from approval alone that batching makes visitors harder to single out.",
+    "paragraph1": "Under NIST’s voluntary Privacy Framework 1.1, organizations choose safeguards based on risk. One goal is to limit inferences about people’s behavior. Another is to link activity to people or devices only as needed for the system to work. A site can verify a token but cannot match it to the contents of the original token request.",
+    "paragraph2": "Under the proposal, a visitor’s software could batch requests to avoid delays. The token provider sees which requests arrive together. From that alone, it can’t match a request to a token presented later. Someone observing both stages could use batch size and timing to narrow down who presented the token. Suppose a site requires a fresh token and receives it two seconds later. Only visitors who started a token request with that provider in those two seconds fit the timeline. Visitors can weaken that clue by using saved tokens where sites accept them.",
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "draft-ietf-privacypass-batched-tokens-12, December 22, 2026, work in progress. Abstract, Status of This Memo, §§2–3, 5, 7.1, 8.1, 9.1–9.2 and 10. Datatracker history, December 23, 2026, 00:09 UTC approval and 22:24 UTC RFC Editor queue entry."
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "June 2024, Informational. §§1–2, 3.1 steps 1–6, 3.2 subscription example, 3.3 privacy goals and deployment conditions, 3.4 redemption context, 4, 6, 6.3 and 7.1."
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "NIST CSWP 40, December 8, 2026. Abstract, §§1, 1.1, 1.2.3 and 2.2, Appendix A Table 2 category CT.DP-P and subcategories CT.DP-P1 and CT.DP-P3, Appendix B glossary entry Disassociability."
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "the subscriber’s identity from the token.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "links between people and their activity.",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "batching makes visitors harder to single out.",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "choose safeguards based on risk.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "limit inferences about people’s behavior.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "only as needed for the system to work.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "the contents of the original token request.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "batch requests to avoid delays.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "sees which requests arrive together.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "match a request to a token presented later.",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "narrow down who presented the token.",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "receives it two seconds later.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "in those two seconds fit the timeline.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "using saved tokens where sites accept them.",
+        "sources": [
+          "S2"
+        ]
+      }
+    ]
+  },
+  "knownLimits": [
+    "The evidence cutoff is December 28, 2026. The approved draft remains in RFC Editor processing and may change before publication.",
+    "The comparison with NIST is an editorial inference. The voluntary framework neither mentions nor endorses Privacy Pass.",
+    "The sources provide no measured deployment, performance improvement or privacy improvement attributable to batching.",
+    "The two-second interval is hypothetical. The number of visitors who fit it and which operators can compare observations depend on deployment.",
+    "Token verification alone does not guarantee anonymity across a service. Other observations and cooperation between operators can affect privacy.",
+    "Saved tokens can separate issuance from use when the site permits them. Batching alone does not establish that visitors will save tokens.",
+    "The draft identifies an unresolved security-analysis gap for amortized issuance. It reports no demonstrated break."
+  ]
+}

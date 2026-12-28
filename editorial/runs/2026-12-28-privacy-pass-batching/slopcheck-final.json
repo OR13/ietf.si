@@ -1,0 +1,20 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-28T22:07:51Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "1bc202b3a90bf6ca1ddfcc135cd6121a1655040a6206f2d9e89a576754271be2",
+    "proseSha256": "dc16225d0a3db6bcbaec9746920815d0b5660a4ee8b128920b509c02dddaae29",
+    "prose": "# Why timing still matters under the Privacy Pass batching proposal\n\nOn December 23, the Internet Engineering Steering Group approved a proposal to let providers issue Privacy Pass tokens in batches. Visitors can present these digital proofs to request access to a website. The draft is in the RFC Editor’s queue.\n\nA website could use Privacy Pass to verify a subscription without learning the subscriber’s identity from the token. If the site needs only proof of subscription, it could advance NIST’s goal of limiting links between people and their activity. Organizations can’t infer from approval alone that batching makes visitors harder to single out.\n\nUnder NIST’s voluntary Privacy Framework 1.1, organizations choose safeguards based on risk. One goal is to limit inferences about people’s behavior. Another is to link activity to people or devices only as needed for the system to work. A site can verify a token but cannot match it to the contents of the original token request.\n\nUnder the proposal, a visitor’s software could batch requests to avoid delays. The token provider sees which requests arrive together. From that alone, it can’t match a request to a token presented later. Someone observing both stages could use batch size and timing to narrow down who presented the token. Suppose a site requires a fresh token and receives it two seconds later. Only visitors who started a token request with that provider in those two seconds fit the timeline. Visitors can weaken that clue by using saved tokens where sites accept them.\n"
+  },
+  "exitCode": 0,
+  "findings": [],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

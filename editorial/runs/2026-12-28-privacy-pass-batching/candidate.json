@@ -1,0 +1,126 @@
+{
+  "title": "Why timing still matters when Privacy Pass issues tokens in batches",
+  "summary": "On December 23, the Internet Engineering Steering Group approved a proposal to issue Privacy Pass tokens, digital proofs used to request access, in batches. The proposed standard awaits publication.",
+  "body": "The National Institute of Standards and Technology leaves the choice of safeguards to organizations. Its voluntary Privacy Framework 1.1 describes linking activity to people or devices only when necessary for the system to work. Another goal is to limit what others can infer about someone’s behavior. Under the Privacy Pass architecture, a site can verify a token but cannot match it to the contents of the original token request.\n\nThe draft groups requests to avoid delays. The provider issuing tokens sees which requests arrive together. That alone doesn’t reveal which request produced a token presented later. Batch size and timing can still narrow the pool of possible users. Suppose a site demands a fresh token and gets it two seconds later. Only visitors who requested one in those two seconds fit that timeline. Accepting tokens saved for later can weaken that clue.",
+  "analysis": {
+    "judgment": "A website could use Privacy Pass to verify a subscription without the token identifying the subscriber. That could advance NIST’s goal of limiting links between people and their activity, but approval alone doesn’t show that batching makes visitors harder to single out.",
+    "citations": [
+      {
+        "after": "without the token identifying the subscriber.",
+        "sources": [
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "batching makes visitors harder to single out.",
+        "sources": [
+          1,
+          2,
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "leaves the choice of safeguards to organizations.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "only when necessary for the system to work.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "what others can infer about someone’s behavior.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "the contents of the original token request.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "The draft groups requests to avoid delays.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "sees which requests arrive together.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "which request produced a token presented later.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "after": "narrow the pool of possible users.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "after": "gets it two seconds later.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "in those two seconds fit that timeline.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "Accepting tokens saved for later can weaken that clue.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-28",
+  "urlMonth": "2026-12",
+  "slug": "privacy-pass-and-nist-privacy-framework",
+  "format": "briefing",
+  "generationModel": "GPT-6.3 Astra",
+  "generatedAt": "2026-12-28T22:02:23Z",
+  "publishedAt": null,
+  "tags": [
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "title": "Batched Token Issuance Protocol",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-privacypass-batched-tokens-12",
+      "referenceDetails": "draft-ietf-privacypass-batched-tokens-12, December 22, 2026, work in progress. Abstract, Status of This Memo, §§2–3, 5, 9.2 and 10. Datatracker history, December 23, 2026, 00:09 UTC approval and 22:24 UTC RFC Editor queue entry."
+    },
+    {
+      "title": "RFC 9576, The Privacy Pass Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9576.html",
+      "referenceDetails": "June 2024, Informational. §§1–2, 3.1 steps 2–6, 3.2 subscription example, 3.3 privacy goals and deployment conditions, 3.4 redemption context, 4, 6, 6.3 and 7.1."
+    },
+    {
+      "title": "NIST Privacy Framework 1.1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+      "referenceDetails": "NIST CSWP 40, December 8, 2026. Abstract, §§1, 1.1 and 2.2, Appendix A Table 2 category CT.DP-P and subcategories CT.DP-P1 and CT.DP-P3, Appendix B glossary entry Disassociability."
+    }
+  ],
+  "generationRunId": "2026-12-28-privacy-pass-batching",
+  "generationModelId": "gpt-6.3-astra",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "high"
+}

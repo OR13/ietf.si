@@ -1,0 +1,200 @@
+{
+  "runId": "2026-12-28-privacy-pass-batching",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/privacy-pass-and-nist-privacy-framework",
+  "generatedAt": "2026-12-28T22:02:23Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected GPT-6.3 Astra as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "codex-gpt-6.3-astra-author-01a2beaa-e817-7a10-94d7-8b6f66c0d048",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2beaa-e817-7a10-94d7-8b6f66c0d048), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "codex-gpt-6.3-astra-ietf-critic-01a2bead-2b05-7b13-bcee-6e034df4108c",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2bead-2b05-7b13-bcee-6e034df4108c), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. Rechecks resumed the same thread."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "codex-gpt-6.3-astra-policy-critic-01a2bead-2b04-78d1-a523-86117d4cdd19",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2bead-2b04-78d1-a523-86117d4cdd19), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. Rechecks resumed the same thread."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "codex-gpt-6.3-astra-copy-critic-01a2bead-2b05-72f3-82e8-0eca9f099242",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2bead-2b05-72f3-82e8-0eca9f099242), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. Rechecks resumed the same thread."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "codex-gpt-6.3-astra-editor-01a2beaf-a458-7470-99d9-2e1e5fff70fb",
+      "modelId": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "modelSnapshot": null,
+      "identityBasis": "Codex CLI 0.179.0 `codex exec -m gpt-6.3-astra -c model_reasoning_effort=\"high\"` in a fresh thread (01a2beaf-a458-7470-99d9-2e1e5fff70fb), user configuration ignored, subagents disabled, read-only sandbox, isolated working directory holding only this role's inputs. The thread's recorded turn context reports model gpt-6.3-astra and effort high. No immutable snapshot was exposed. The later decisions resumed the same thread."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "0522445cb6a43d3ba392ce4a8210f78bb6cc6d2caffa4c1802b4fdc8493ead57"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "14b3beaa94762efee39abf6e2c102cc1ff5f861e93150d024cf1a5d172956374"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "5cf3d376b84b0ea6073462a16488aa5ffeeee2a9bac6afd8c71eb7220b1861f3"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "99f76bb43154a5b4ef744f0c65623366863951765c7b97ce453da67e8e358371"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f3180e4587950fc8899f7f3519a95871c8c4a260be655c1d96038a43cf646a66"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "6b4d3ad113f4a2049fea7b41ea37345bcede9ceeaa4c66d20258fe7d46e3679d"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "ce04ab8f38fe96d9c97d2086e42764961d3e4f2b6f4af508a690de8b7980e0ea"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "30542dade39a8c8195a9ddf251cc4e1a9573495cc723d9a30b8b40a729eaecf5"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "64d0ea40844840fb6cf38e3ae470995833f182602c62e1b8e4b35e134137fc78"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "c509ea368d312d9827e931428f4e27d16c6a264d7f535718243a3a0fd96fa640"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "e76eb8825315618a32269028bb49650e025c19adc9a19ba8314ea8caf73247e3"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "be51970e9145a045a6cfa302abdb698557a377bd7d00cf0ecb6cfd2011c28932"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "3b962cf7e60ee34b3ecb8fc143304a761abf9706d80b4cf946adbd2d575c98b3"
+    },
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "ee0aee27af9c8f7377f69f7c31513ba097719846be0842f7e57b1b44fd254cba"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "08c451a3327e1b8b7c8a5b81ff2320d2097a617461a608ebdea3ace3502d939a"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "c5b9b1eb6e8f0777648a934f5b99b3bb0197c2db7b4e6d6cfc5dc4c4a6a98b3e"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "9587cec46dbf14489748ea0cb567f4ab43f7d417d084397edfb3337f97c1eb5f"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "7ec63d5a5ac5ca85302f9b493780d5a3fda2bb38e2285741f55282ce7ec9eaf1"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "07d7575be7ddb0233adb0490a35c2ca5d42192f52feefb9fb8d112bda546396f"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "0e82ec15320fce53e2c2bf59d0033d5c093c556e5ca8efe03ac90908b3385975"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "89208f017c741448b339feb33573ecfd7d08327840af95d376e0ad7a70d32aed"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "1bc202b3a90bf6ca1ddfcc135cd6121a1655040a6206f2d9e89a576754271be2"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "de819824f5335078f3ffdab4a1b7051c6a8fac96973a63cf039bc03d5af1f7e6"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "0522445cb6a43d3ba392ce4a8210f78bb6cc6d2caffa4c1802b4fdc8493ead57"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "14b3beaa94762efee39abf6e2c102cc1ff5f861e93150d024cf1a5d172956374"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f3180e4587950fc8899f7f3519a95871c8c4a260be655c1d96038a43cf646a66"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "ca24dd7b1e6808c8c5bcf02c971b17bb6d12d25b0afc21c2c6ad3ae82f4fe979"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "1bc202b3a90bf6ca1ddfcc135cd6121a1655040a6206f2d9e89a576754271be2",
+    "handoffSha256": "f3180e4587950fc8899f7f3519a95871c8c4a260be655c1d96038a43cf646a66"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-28-privacy-pass/packet.json",
+    "sha256": "0522445cb6a43d3ba392ce4a8210f78bb6cc6d2caffa4c1802b4fdc8493ead57",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings of S1-S3 with a Datatracker history extract."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "No provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing.",
+    "The claim map is the author's original and predates the editor's revision.",
+    "The comparison between the NIST framework and Privacy Pass is an inference; neither body's record refers to the other.",
+    "The RFC 9497 security-analysis gap recorded in section 9.1 of the draft is in the evidence but not in the published copy."
+  ]
+}

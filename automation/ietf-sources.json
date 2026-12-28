@@ -166,5 +166,18 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2026-12-27"
+  },
+  "draft-ietf-privacypass-batched-tokens-12": {
+    "area": "ietf-area:sec",
+    "status": "adopted-wg-draft",
+    "group": "privacypass",
+    "stream": "ietf",
+    "checkedAt": "2026-12-28"
+  },
+  "rfc9576": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2026-12-28"
   }
 }

@@ -232,6 +232,14 @@
       "kind": "ietf-rfc",
       "url": "https://www.rfc-editor.org/info/rfc3227",
       "checkedAt": "2026-12-27"
+    },
+    {
+      "id": "ietf-rfc:9576",
+      "label": "RFC 9576",
+      "name": "The Privacy Pass Architecture",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9576",
+      "checkedAt": "2026-12-28"
     }
   ]
 }

@@ -1,5 +1,139 @@
 [
   {
+    "title": "Why timing still matters under the Privacy Pass batching proposal",
+    "summary": "On December 23, the Internet Engineering Steering Group approved a proposal to let providers issue Privacy Pass tokens in batches. Visitors can present these digital proofs to request access to a website. The draft is in the RFC Editor’s queue.",
+    "body": "Under NIST’s voluntary Privacy Framework 1.1, organizations choose safeguards based on risk. One goal is to limit inferences about people’s behavior. Another is to link activity to people or devices only as needed for the system to work. A site can verify a token but cannot match it to the contents of the original token request.\n\nUnder the proposal, a visitor’s software could batch requests to avoid delays. The token provider sees which requests arrive together. From that alone, it can’t match a request to a token presented later. Someone observing both stages could use batch size and timing to narrow down who presented the token. Suppose a site requires a fresh token and receives it two seconds later. Only visitors who started a token request with that provider in those two seconds fit the timeline. Visitors can weaken that clue by using saved tokens where sites accept them.",
+    "analysis": {
+      "judgment": "A website could use Privacy Pass to verify a subscription without learning the subscriber’s identity from the token. If the site needs only proof of subscription, it could advance NIST’s goal of limiting links between people and their activity. Organizations can’t infer from approval alone that batching makes visitors harder to single out.",
+      "citations": [
+        {
+          "after": "the subscriber’s identity from the token.",
+          "sources": [
+            2
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "links between people and their activity.",
+          "sources": [
+            2,
+            3
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "batching makes visitors harder to single out.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "choose safeguards based on risk.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "after": "limit inferences about people’s behavior.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "after": "only as needed for the system to work.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "after": "the contents of the original token request.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "batch requests to avoid delays.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "sees which requests arrive together.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "match a request to a token presented later.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "after": "narrow down who presented the token.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "after": "receives it two seconds later.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "in those two seconds fit the timeline.",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "after": "using saved tokens where sites accept them.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    "asOf": "2026-12-28",
+    "urlMonth": "2026-12",
+    "slug": "privacy-pass-and-nist-privacy-framework",
+    "format": "briefing",
+    "generationModel": "GPT-6.3 Astra",
+    "generatedAt": "2026-12-28T22:02:23Z",
+    "publishedAt": null,
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "title": "Batched Token Issuance Protocol",
+        "url": "https://datatracker.ietf.org/doc/html/draft-ietf-privacypass-batched-tokens-12",
+        "referenceDetails": "draft-ietf-privacypass-batched-tokens-12, December 22, 2026, work in progress. Abstract, Status of This Memo, §§2–3, 5, 7.1, 8.1, 9.1–9.2 and 10. Datatracker history, December 23, 2026, 00:09 UTC approval and 22:24 UTC RFC Editor queue entry."
+      },
+      {
+        "title": "RFC 9576, The Privacy Pass Architecture",
+        "url": "https://www.rfc-editor.org/rfc/rfc9576.html",
+        "referenceDetails": "June 2024, Informational. §§1–2, 3.1 steps 1–6, 3.2 subscription example, 3.3 privacy goals and deployment conditions, 3.4 redemption context, 4, 6, 6.3 and 7.1."
+      },
+      {
+        "title": "NIST Privacy Framework 1.1",
+        "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
+        "referenceDetails": "NIST CSWP 40, December 8, 2026. Abstract, §§1, 1.1, 1.2.3 and 2.2, Appendix A Table 2 category CT.DP-P and subcategories CT.DP-P1 and CT.DP-P3, Appendix B glossary entry Disassociability."
+      }
+    ],
+    "generationRunId": "2026-12-28-privacy-pass-batching",
+    "generationModelId": "gpt-6.3-astra",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": "high"
+  },
+  {
     "title": "Deepfake evidence: a 2002 IETF guide, an open NIST question, and a draft rule",
     "summary": "Authentication is the courtroom test of whether an item is what someone says it is. An IETF best current practice, a NIST request for information and a working draft evidence rule each address part of the problem, and none settles it.",
     "body": "NIST's request for information, published December 17, 2026, seeks input on the challenges forensic examiners face, including the limits of current detection; comments due February 16, 2027. It announces no findings and imposes no requirement; NIST says responses will help shape a challenge kit, guidelines, a benchmark and an evaluation framework.\n\nThe IETF's 2002 best current practice, guidance, not law, advises system administrators to document custody and be ready to testify to their tools; it addresses authenticity through custody but provides no content-detection method. Federal Rule of Evidence 901, in force, requires evidence 'sufficient to support a finding' that an item is what its proponent claims. A draft Rule 901(c), not in force, would require an opponent to present evidence supporting a finding of fabrication before the proponent must show it more likely than not authentic; the Advisory Committee on Evidence Rules' Reporter has suggested chain-of-custody gaps as one indicator.",

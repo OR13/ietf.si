@@ -1,0 +1,79 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "The central assessment holds. A service could check subscriber status without learning the subscriber’s identity from the token. Whether batching improves privacy depends on how services and token providers operate. Minor revisions would distinguish the proposal from deployment, identify who batches requests and explain who could exploit timing information. No material factual error or missing authority was found.",
+  "centralClaimTested": "That could advance NIST’s goal of limiting links between people and their activity, but approval alone doesn’t show that batching makes visitors harder to single out.",
+  "centralClaimResult": "Supported as an editorial inference. S2 §3.2 says tokens can attest that “the Client is a valid subscriber,” and §1 describes authentication “without learning any unique, per-Client information through the authentication protocol.” S3 Appendix A, Table 2, CT.DP-P1 calls for processing that limits “observability, linkability, and singling out.” S1 §3 identifies possible “performance bottlenecks” as motivation, while §10 warns that “Batch sizes and issuance timing can contribute to the side channels described in Section 6.3 of [RFC9576].” S2 §7.1 supports the strongest alternative explanation for a privacy gain, since cached tokens separate issuance from redemption. S2 §3.4 makes that option conditional on the service’s challenge. The sources establish neither a measured improvement from batching nor NIST endorsement.",
+  "sourceAccess": "Inspected the supplied plain-text renderings of S1 draft-ietf-privacypass-batched-tokens-12 and its Datatracker history extract, S2 RFC 9576 and S3 NIST CSWP 40, including the cited sections and relevant surrounding qualifications. Verified all five assigned SHA-256 hashes and the retained S1 and S2 text hashes. Read the role card, claim map, evidence packet, both Claude-isms lists, checker report and reader prompt. Review was confined to the frozen directory. Live publication status, link availability, rendered build output and original PDF layout were not independently checked.",
+  "checks": [
+    "Headline and standalone preview. S1 Abstract permits Issuers to “issue more than one token at a time.” Section 5 makes support “deployment specific.” The headline’s present tense and attribution warrant a minor clarification.",
+    "Deck, first sentence. The S1 history records “IESG has approved the document” at 00:09 on December 23, 2026. S2 Status of This Memo confirms the expanded institutional name. S2 §§1–2 support calling tokens digital proofs used to request access. The deck correctly avoids promising access.",
+    "Deck, second sentence. The S1 history records “IESG state changed to RFC Ed Queue from Approved-announcement sent” at 22:24 on December 23. The draft identifies itself as “work in progress.” The publication qualifier earns its place.",
+    "Judgment, first sentence. S2 §§1 and 3.2 support the subscription example. “Could” and “without the token identifying the subscriber” appropriately limit the claim. The lead adds a concrete consequence for subscribers and websites beyond the deck’s procedural news.",
+    "Judgment, second sentence. The comparison with S3 is clearly conditional. The contrast corrects a plausible inference that approval demonstrates better privacy. The sentence runs to 26 words and can be split without losing that distinction.",
+    "Body, first sentence. S3 §§1.1 and 2.2 support organizational discretion. An organization “may select or tailor the Functions, Categories, and Subcategories to its specific needs.” The following sentence supplies the voluntary framework context.",
+    "Body, second sentence. S3 Abstract calls the framework “a voluntary tool.” Appendix B defines Disassociability as processing “without association to individuals or devices beyond the operational requirements of the system.” The word “only” preserves this boundary.",
+    "Body, third sentence. S3 Appendix A, Table 2, CT.DP-P3 explicitly seeks to “limit the formulation of inferences about individuals’ behavior or activities.” This adds a distinct outcome.",
+    "Body, fourth sentence. S2 §3.1, steps 5–6, says a token “cannot be linked to the content of the token request or token response.” The sentence correctly confines the limit to request contents. S2 §§3.3 and 4 explain why other observations can still permit linking.",
+    "Body, fifth sentence. S1 §§2–3 support the performance motivation. The subject obscures the client’s role in grouping requests. No measured speedup is claimed.",
+    "Body, sixth sentence. S1 §10 directly supports the provider’s observation. The grammatical subject is the provider.",
+    "Body, seventh sentence. S1 §§3, 9.2 and 10 and S2 §3.1 support the limited inference about grouping alone. S1 §9.1 cautions that the existing analysis gap for amortized issuance remains. The copy makes no claim that both variants have complete security proofs.",
+    "Body, eighth sentence. S1 §10 and S2 §§6 and 6.3 support the possibility of narrowing the pool. Identifying the observer would clarify how the timing comparison works.",
+    "Body, ninth and tenth sentences. “Suppose” properly marks two seconds as hypothetical. S2 §3.4 says a fresh and random redemption context requires issuance after the challenge. Section 6.3 defines the relevant group as Clients that “started issuance between the time of the Origin’s challenge and the corresponding token redemption.” The particular provider and the number of its clients in that interval matter. No observed count is available.",
+    "Body, closing sentence. S2 §7.1 says cached tokens “help improve privacy by separating the time of token issuance from the time of token redemption.” The sentence identifies a consequential choice for service operators. Its conditional wording preserves uncertainty about whether visitors actually use saved tokens.",
+    "Citations. All 13 anchors occur exactly once in their designated field and terminate the intended sentence. The two judgment citations and eleven body citations resolve to the appropriate one-based source indexes. The deck’s approval and publication claims are traceable through S1 referenceDetails. The hypothetical interval is distinguishable from the cited general mechanism.",
+    "Source titles, URLs and referenceDetails. All three titles and URLs match the packet. S1’s revision, December 22 date, status, sections and two history events agree with the retained texts. S2’s title page confirms “Category: Informational” and “June 2024.” S3’s cover confirms “NIST CSWP 40,” “NIST Privacy Framework 1.1” and “December 8, 2026.” The cited sections, table entries and glossary entry exist and support their stated purposes.",
+    "Tags and evidence date. The sole manual tag, us:nist, is authorized and supported. The candidate’s asOf matches the December 28, 2026 evidence cutoff and the specified visible date. Derived RFC and area tags were outside the supplied build output.",
+    "Reader handoff. The URL matches the candidate’s month and slug. The instruction to find “what has changed since its evidence date” gives the agent a recoverable cutoff through the visible date. It asks for roles and dated, linked primary sources. The wording does not explicitly prioritize material changes or embed the cutoff and source URLs. Its practical follow-up question is whether publication or deployment evidence changes the privacy assessment. The fixed prompt cannot be edited in this run.",
+    "Style and length. Read items 1–128 and evaluated every headline, deck, judgment and body sentence, including both mechanical hits. The approval caveat, verification limit, two uses of “only” and the caching conclusion carry substantive information. The original body contains 142 words. The combined body replacements below yield 150 words by whitespace count."
+  ],
+  "findings": [
+    {
+      "id": "copy-1",
+      "passage": "Headline: “Why timing still matters when Privacy Pass issues tokens in batches”",
+      "finding": "A reader seeing the headline alone could reasonably assume that Privacy Pass already issues tokens in batches as a deployed service. The protocol specifies an option for providers. The deck clarifies publication status, but the headline can carry that distinction independently. Items 21, 80 and 88 apply.",
+      "evidence": "S1 Abstract, “for Issuers to issue more than one token at a time.” S1 §5, “Whether an Issuer supports either variant, and how many tokens it issues per batch, is deployment specific.” S1 Datatracker history, December 23, 22:24, “RFC Editor state changed to In Progress.”",
+      "resolution": "Replace the headline with “Why timing still matters under the Privacy Pass batching proposal”. Deployment and adoption remain unmeasured.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-2",
+      "passage": "Judgment: “That could advance NIST’s goal of limiting links between people and their activity, but approval alone doesn’t show that batching makes visitors harder to single out.”",
+      "finding": "The 26-word sentence combines the potential benefit of subscriber verification with the limits of the approval decision. Naming the organizations assessing that decision gives the second claim a concrete subject. Items 21, 80 and 83 apply. The distinction itself is warranted under items 3 and 104.",
+      "evidence": "S3 Appendix A, Table 2, CT.DP-P1, “limit observability, linkability, and singling out.” S1 §10, “Batch sizes and issuance timing can contribute to the side channels”. S2 §6.3, “Depending on the number of Clients using a particular Issuer during that time window, the set can be small.”",
+      "resolution": "Replace with “That could advance NIST’s goal of limiting links between people and their activity. Organizations can’t infer from approval alone that batching makes visitors harder to single out.” Retain S2 and S3 on the first sentence and S1, S2 and S3 on the second. The actual privacy effect remains unknown.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-3",
+      "passage": "Body: “The draft groups requests to avoid delays.”",
+      "finding": "The draft cannot group requests. Readers could think that a provider pools requests from different visitors, which could itself sound like an anonymity benefit. The proposal enables a visitor’s software to group its own requests. Items 21, 80 and 108 apply.",
+      "evidence": "S1 §2, “Clients to request more than one token at a time”; §3, “may introduce performance bottlenecks”; §8.1, “The Client first generates all of the individual TokenRequest structures that are intended to be batched together.”",
+      "resolution": "Replace with “Under the proposal, a visitor’s software could batch requests to avoid delays.” Keep S1 and update the citation anchor. The intended benefit remains conditional and no delay reduction is quantified.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-4",
+      "passage": "Body: “The provider issuing tokens sees which requests arrive together. That alone doesn’t reveal which request produced a token presented later. Batch size and timing can still narrow the pool of possible users. Suppose a site demands a fresh token and gets it two seconds later. Only visitors who requested one in those two seconds fit that timeline.”",
+      "finding": "The passage moves from what the provider observes to a comparison involving the website without identifying who can make that comparison. A reader could conclude that either party automatically sees both events or that all visitors requesting any provider’s tokens belong in the relevant group. Items 21, 80 and 108 apply. The grouping limitation and the hypothetical interval should stay.",
+      "evidence": "S1 §10, “The Issuer observes which token requests are batched together”. S2 §3.1 step 5, “cannot be linked to the content of the token request or token response.” S2 §4, “Collusion can enable linking of attestation, issuance, and redemption contexts.” S2 §6.3 describes “timing correlation” and “the number of Clients using a particular Issuer during that time window”.",
+      "resolution": "Replace with “The token provider sees which requests arrive together. From that alone, it can’t match a request to a token presented later. Someone observing both stages could narrow the field using batch size and timing. Suppose a site demands a fresh token and gets it two seconds later. Only visitors who requested one from that provider in those two seconds fit.” Update the five citation anchors and retain their respective source indexes. The sources leave open who can compare observations in practice and how many visitors fit the interval. Together with copy-3, this keeps the body at 150 words.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "item": "21",
+      "reason": "The checker mistakes the object of “issuing” for the subject of “sees.” The provider is the observer. S1 §10 explicitly says “The Issuer observes which token requests are batched together.”"
+    },
+    {
+      "id": "SC-2",
+      "verdict": "upheld",
+      "item": "21",
+      "reason": "“That alone doesn’t reveal” gives the observation the grammatical role of explaining what the provider can infer. The inference limit is essential. Copy-4 preserves it with “From that alone, it can’t match a request to a token presented later.”"
+    }
+  ]
+}

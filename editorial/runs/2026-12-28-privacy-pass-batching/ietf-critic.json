@@ -1,0 +1,43 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "codex-gpt-6.3-astra-ietf-critic-01a2bead-2b05-7b13-bcee-6e034df4108c",
+  "modelId": "gpt-6.3-astra",
+  "inputs": {
+    "candidateSha256": "99f76bb43154a5b4ef744f0c65623366863951765c7b97ce453da67e8e358371",
+    "evidenceSha256": "0522445cb6a43d3ba392ce4a8210f78bb6cc6d2caffa4c1802b4fdc8493ead57",
+    "claimMapSha256": "14b3beaa94762efee39abf6e2c102cc1ff5f861e93150d024cf1a5d172956374",
+    "handoffSha256": "f3180e4587950fc8899f7f3519a95871c8c4a260be655c1d96038a43cf646a66",
+    "slopcheckSha256": "6b4d3ad113f4a2049fea7b41ea37345bcede9ceeaa4c66d20258fe7d46e3679d"
+  },
+  "rawResultSha256": "c509ea368d312d9827e931428f4e27d16c6a264d7f535718243a3a0fd96fa640",
+  "startedAt": "2026-12-28T22:02:29Z",
+  "finishedAt": "2026-12-28T22:03:42Z",
+  "disposition": "accept",
+  "summary": "The briefing accurately distinguishes IESG approval from RFC publication and deployment. It explains why timing can still narrow the set of possible users, qualifies the subscription example appropriately, and presents the connection to NIST as an inference. No material error found.",
+  "centralClaimTested": "That could advance NIST’s goal of limiting links between people and their activity, but approval alone doesn’t show that batching makes visitors harder to single out.",
+  "centralClaimResult": "Supported. S1 §3 identifies possible “performance bottlenecks” as the motivation. S1 §10 explicitly says “Batch sizes and issuance timing can contribute to the side channels described in Section 6.3 of [RFC9576].” S2 §6.3 explains how timing can reduce anonymity set size, and §7.1 attributes a potential privacy benefit to separating issuance from redemption through caching. S3 Appendix A, Table 2, CT.DP-P1 calls for limiting “observability, linkability, and singling out.” These records support the comparison and establish no measured privacy improvement from batching.",
+  "sourceAccess": "Inspected the local plain-text renderings of draft-ietf-privacypass-batched-tokens-12, its Datatracker history extract, RFC 9576 and NIST CSWP 40, including the cited sections and relevant surrounding provisions. Verified all five supplied file hashes. Reviewed the candidate, claim map, evidence packet, mechanical report and reader handoff. No browsing or external file access. Current publication status and RFC update, obsoletion and errata metadata are limited to the frozen history and evidence packet as of December 28, 2026.",
+  "checks": [
+    "Headline supported. S1 Abstract permits Clients to “request more than one token at a time,” and §10 expressly retains the timing concern for both variants. The headline describes the mechanism without asserting deployment.",
+    "Deck, first sentence supported. S1 history records “Adopted by PRIVACYPASS” on September 12, 2023, revision 12 on December 22, 2026, and “IESG has approved the document” at 00:09 UTC on December 23. S2 §§1–2 describes tokens as proofs used for authorization. The deck correctly attributes approval to the IESG.",
+    "Deck, second sentence supported at the cutoff. S1 identifies its intended status as “Standards Track” and calls the draft “work in progress.” The history records “IESG state changed to RFC Ed Queue from Approved-announcement sent” at 22:24 UTC on December 23. The frozen S1 status identifies the approved level as Proposed Standard and confirms no RFC number.",
+    "Judgment, first sentence supported. S2 §3.2 says “Tokens can attest that the Client is a valid subscriber for a proprietary service.” Section 1 describes authentication “without learning any unique, per-Client information through the authentication protocol.” The wording limits the claim to what the token identifies.",
+    "Judgment, second sentence supported as an inference. S2 §§3.3 and 4 make privacy dependent on deployment and trust relationships. Section 4 warns that “Collusion can enable linking of attestation, issuance, and redemption contexts.” S3 §1 is technology-agnostic. The article claims neither institutional endorsement nor an implementation outcome.",
+    "Body, sentences 1–3 supported. S3 Abstract calls the framework “a voluntary tool.” Section 2.2 permits organizations to “select or tailor the Functions, Categories, and Subcategories to its specific needs.” Appendix B defines disassociability in terms of avoiding associations “beyond the operational requirements of the system.” Appendix A, Table 2, CT.DP-P3 addresses limiting “inferences about individuals’ behavior or activities.”",
+    "Body, sentence 4 supported. S2 §3.1, steps 5–6, says a token “cannot be linked to the content of the token request or token response” and describes Origin validation. The restriction to request contents preserves the distinction from contextual correlation.",
+    "Body, sentence 5 supported as motivation. S1 §§2–3 describes replacing individual exchanges with a batch and explains how single-token issuance “may introduce performance bottlenecks.” Generic issuance remains linear. The article promises no measured speedup.",
+    "Body, sentence 6 supported. S1 §10 says “The Issuer observes which token requests are batched together.” The provider is the correct actor. The mechanical agency warning identifies no protocol error.",
+    "Body, sentence 7 supported as a bounded inference. S1 §3 describes tokens as “unlinkable during issuance and redemption.” Section 9.2 preserves the underlying token types’ security properties for generic batching. S2 §3.1, step 5, supports the distinction between observing grouping and matching a redeemed token to request contents. The phrase “That alone” excludes additional identifying observations. The mechanical warning identifies no substantive error.",
+    "Body, sentence 8 supported. S1 §10 identifies batch size and issuance timing as potential side channels. S2 §§6 and 6.3 explain how they can reduce anonymity set size. The conditional wording avoids claiming that every batch exposes a user.",
+    "Body, sentences 9–10 supported as a hypothetical. S2 §3.4 says a fresh and random redemption context means the token “must be issued only after the Client receives the challenge.” Section 6.3 limits the relevant set to Clients that “started issuance between the time of the Origin's challenge and the corresponding token redemption.” The two-second duration is explicitly illustrative. No actual population size or ability of the site alone to inspect issuance records is claimed.",
+    "Body, sentence 11 supported. S2 §3.1, step 2, permits an existing suitable token, and §7.1 says “Cached tokens help improve privacy by separating the time of token issuance from the time of token redemption.” S1 §2 expressly permits Clients to store issued tokens. This alternative correctly qualifies the fresh-token example.",
+    "Implementation and counterexample checks passed. S1 §§5, 7.1 and 8.1 require Client and Issuer support for the relevant exchange. Section 5 says support and batch size are “deployment specific.” S2 §3.4 permits an empty redemption context, and §§4.1–4.4 describe materially different trust arrangements. An Origin can accept cached tokens or require fresh ones independently of batching. The briefing preserves these distinctions.",
+    "Checked the security scope. S1 §9.1 acknowledges that the amortized variant has an outstanding analysis gap and says “This document does not close that gap.” The briefing makes no claim of comprehensive security proof, implementation readiness or demonstrated protection against all forms of correlation.",
+    "All 13 citation anchors occur uniquely and in order in the intended fields. Their one-based source indexes support the corresponding two judgment sentences and eleven body sentences. The body contains 142 words.",
+    "All three source titles, URLs, dates and referenceDetails match the retained records and relevant section numbering. S2 identifies itself as an IETF product, “Category: Informational,” June 2024. The frozen metadata reports no updates, obsoletions or errata. S1 §12.1 lists RFC 9576 normatively, and the history records approval of the downref on December 23.",
+    "The sole manual tag is us:nist. The evidence date matches the December 28, 2026 cutoff. No additional manual RFC or area tag is needed.",
+    "The fixed reader prompt URL matches the candidate month and slug. Its instructions request subsequent developments, named actors and dated primary sources. It makes no unsupported assertion about later publication, products, participants or deployment."
+  ],
+  "findings": []
+}

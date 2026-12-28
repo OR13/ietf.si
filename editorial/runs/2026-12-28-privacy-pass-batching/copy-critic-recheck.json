@@ -1,0 +1,62 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "codex-gpt-6.3-astra-copy-critic-01a2bead-2b05-72f3-82e8-0eca9f099242",
+  "modelId": "gpt-6.3-astra",
+  "recheckOf": "copy-critic.json",
+  "inputs": {
+    "candidateSha256": "1bc202b3a90bf6ca1ddfcc135cd6121a1655040a6206f2d9e89a576754271be2",
+    "evidenceSha256": "0522445cb6a43d3ba392ce4a8210f78bb6cc6d2caffa4c1802b4fdc8493ead57",
+    "claimMapSha256": "14b3beaa94762efee39abf6e2c102cc1ff5f861e93150d024cf1a5d172956374",
+    "handoffSha256": "f3180e4587950fc8899f7f3519a95871c8c4a260be655c1d96038a43cf646a66",
+    "slopcheckSha256": "de819824f5335078f3ffdab4a1b7051c6a8fac96973a63cf039bc03d5af1f7e6"
+  },
+  "rawResultSha256": "07d7575be7ddb0233adb0490a35c2ca5d42192f52feefb9fb8d112bda546396f",
+  "startedAt": "2026-12-28T22:07:55Z",
+  "finishedAt": "2026-12-28T22:09:04Z",
+  "disposition": "accept",
+  "summary": "All four previous findings are resolved. The revised briefing accurately distinguishes approval from deployment, explains who groups requests and who could compare observations, and makes the subscription example conditional on the site’s needs. The central judgment is supported. Two minor first-use explanations would improve accessibility, but neither prevents publication. The body contains 149 words.",
+  "checks": [
+    "Verified all five supplied SHA-256 hashes. The checker’s input prose matches the final candidate exactly, including its recorded prose hash. Inspected the retained S1 draft and Datatracker history, S2 RFC 9576 and S3 NIST CSWP 40. No external sources were consulted.",
+    "Headline. Previous copy-1 is resolved. “Under the Privacy Pass batching proposal” accurately describes the proposed capability without implying deployment. S1 §5 says support “is deployment specific.”",
+    "Deck, sentence 1. S1 history records “IESG has approved the document” on December 23 at 00:09 UTC. S1 Abstract permits “Issuers to issue more than one token at a time.” The approving institution and action are correct.",
+    "Deck, sentence 2. S2 §1 calls tokens “unlinkable proofs” and explains that sites make authorization decisions after verification. The definition is accessible and correctly distinguishes requesting access from obtaining it.",
+    "Deck, sentence 3. S1 history records “RFC Editor state changed to In Progress” and “IESG state changed to RFC Ed Queue” at 22:24 UTC. The status is accurate. Its significance could be clearer to readers unfamiliar with RFC publication.",
+    "Judgment, sentence 1. S2 §3.2 says tokens can attest that “the Client is a valid subscriber.” Section 1 describes authentication “without learning any unique, per-Client information through the authentication protocol.” The qualification “from the token” is important and correctly retained.",
+    "Judgment, sentence 2. The new condition that proof of subscription suffices is supported by S3 Appendix B’s limit of “the operational requirements of the system.” S3 Appendix A, CT.DP-P1 identifies “observability, linkability, and singling out.” The connection between the two sources remains an inference. NIST’s full institutional name is absent from the revised page.",
+    "Judgment, sentence 3. Previous copy-2 is resolved. Organizations are explicitly identified as the decision-makers. S1 §3 identifies potential “performance bottlenecks,” while §10 warns that timing and batch size can contribute to side channels. Approval supplies no measured privacy outcome. The contrast earns its place under items 3 and 104.",
+    "Body, sentence 1. S3 Abstract calls the framework “a voluntary tool.” Section 1.2.3 says organizations “may choose to prioritize and respond to privacy risk in different ways.” The wording accurately conveys discretion and risk-based selection.",
+    "Body, sentence 2. S3 Appendix A, CT.DP-P3 calls for limiting “the formulation of inferences about individuals’ behavior or activities.” The paraphrase is faithful.",
+    "Body, sentence 3. S3 Appendix B defines Disassociability as processing “without association to individuals or devices beyond the operational requirements of the system.” The word “only” preserves the operational limit.",
+    "Body, sentence 4. S2 §3.1, steps 5–6, states that a token can be validated but “cannot be linked to the content of the token request or token response.” The sentence maintains the distinction between matching request contents and correlating other observations.",
+    "Body, sentence 5. Previous copy-3 is resolved. S1 §§7.1 and 8.1 assign request creation to the Client. Section 3 identifies possible delays as motivation. The revision names the visitor’s software and makes no measured performance claim.",
+    "Body, sentences 6–7. S1 §10 states “The Issuer observes which token requests are batched together.” S1 §3 and S2 §3.1 support the limited inference about grouping alone. “It” clearly refers to the token provider. The wording makes no broader security guarantee.",
+    "Body, sentence 8. Previous copy-4 is resolved. “Someone observing both stages” supplies the missing condition. S2 §4 says collusion “can enable linking of attestation, issuance, and redemption contexts.” S1 §10 and S2 §6.3 support narrowing the possible users without establishing identification.",
+    "Body, sentences 9–10. “Suppose” clearly marks the two-second interval as hypothetical. S2 §3.4 requires issuance after the challenge for a fresh and random redemption context. Section 6.3 identifies Clients that “started issuance between the time of the Origin’s challenge and the corresponding token redemption” and specifies “a particular Issuer.” The revised example preserves both limits.",
+    "Body, sentence 11. S2 §7.1 says cached tokens improve privacy by “separating the time of token issuance from the time of token redemption.” Section 3.1, step 2, requires a saved token that satisfies the challenge. The conditional closing sentence gives visitors a concrete option and explains why site acceptance matters.",
+    "Citations and references. All 14 citation anchors occur uniquely at the intended sentence endings. All source indexes resolve correctly. The source titles and URLs match the evidence packet. The revised section locators, dates, status descriptions and approval times agree with the retained texts, including the added S1 §§7.1, 8.1 and 9.1 and S3 §1.2.3.",
+    "First-time reading. The deck explains tokens immediately, and the body gives clear antecedents for the provider, both stages, the two-second interval and the final timing clue. The proposal, NIST outcomes and editorial comparison remain distinguishable. The two minor accessibility exceptions are the unexplained NIST initialism and the meaning of the RFC Editor’s queue. Technical identifiers in the reference list function appropriately as source locators.",
+    "Tags and date. The sole manual tag us:nist is authorized and supported. The visible evidence date of December 28, 2026 matches the frozen cutoff. Build-derived tags were not supplied for inspection.",
+    "Reader prompt. The URL matches the final candidate’s month and slug. The visible evidence date supplies the requested baseline. The prompt asks what changed, requests the roles of people, products and organizations, and requires linked, dated primary sources. Its broad wording can elicit material publication or deployment changes. No change to the fixed prompt is necessary.",
+    "Style and length. Rechecked the revised prose against the Claude-isms items. No new material tic was found. The longest sentence has 21 words. The body contains 149 words by whitespace count. The mechanical report contains zero findings."
+  ],
+  "findings": [
+    {
+      "id": "copy-recheck-1",
+      "passage": "Judgment: “If the site needs only proof of subscription, it could advance NIST’s goal of limiting links between people and their activity.”",
+      "finding": "The revision removed the institution’s full name from the entire published page. Readers unfamiliar with NIST can understand the privacy outcome but must infer which institution established it. This is a minor accessibility issue.",
+      "evidence": "S3 cover identifies the “National Institute of Standards and Technology.” Appendix A, Table 2, CT.DP-P1 and Appendix B support the stated goal and operational condition.",
+      "resolution": "The National Institute of Standards and Technology (NIST) aims to limit links between people and their activity. If the site needs only proof of subscription, Privacy Pass could help meet that goal.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-recheck-2",
+      "passage": "Deck: “The draft is in the RFC Editor’s queue.”",
+      "finding": "The institutional status is correct. A reader unfamiliar with the RFC publication process may not immediately understand what the draft is waiting for.",
+      "evidence": "S1 Datatracker history, December 23, 2026, 22:24 UTC, “IESG state changed to RFC Ed Queue from Approved-announcement sent.” S1 Status of This Memo describes the draft as “work in progress.”",
+      "resolution": "The draft is in the RFC Editor’s queue for publication.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": []
+}
