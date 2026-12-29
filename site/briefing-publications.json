@@ -74,5 +74,9 @@
   "privacy-pass-and-nist-privacy-framework": {
     "publishedAt": "2026-12-28T22:11:49Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/52396387907"
+  },
+  "mobile-drivers-license-status-checks": {
+    "publishedAt": "2026-12-29T14:42:50Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/52543925828"
   }
 }
