@@ -1,0 +1,258 @@
+{
+ "headline": "Checking a mobile driver's license: what the state can learn, and what federal rules leave open",
+ "deck": "A mobile driver's license lives on a phone, and a business or agency may want to confirm it has not been revoked. An Internet standard nearing publication shapes what the issuing state sees when that happens.",
+ "judgment": "A Token Status List check can show the issuing state which verifier fetched a list and when, but not which license the verifier, a business or agency, was checking, provided the state puts many licenses on each list. The federal provisions reviewed neither require nor forbid such checks. NIST's draft guidance treats them as optional and urges a privacy risk assessment.",
+ "paragraph1": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, give each credential a position in a signed list covering many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still identify the verifier by network address unless a third party hosts the list. It warns that an issuer could give every credential its own list.",
+ "paragraph2": "TSA's regulation on federal acceptance of mobile licenses mentions revocation for a state's certificate systems and keys, not individual licenses; an incorporated ISO standard was not read. In 2024 TSA called lifecycle requirements premature, citing an absence of standardized mechanisms. NIST's draft financial-sector guide lists the IETF mechanism as a revocation option and calls correct implementation of its privacy controls essential. Read together, the records leave list size and hosting to each state.",
+ "tags": [
+  "us:nist",
+  "us:tsa"
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Token Status List (TSL), draft-ietf-oauth-status-list-22, IETF OAuth Working Group, December 15, 2026",
+   "referenceDetails": "Abstract; sections 1, 1.2, 6.3, 12.1, 12.2, 12.6. Status (IESG approval for Proposed Standard 2026-06-04, in RFC Editor queue, no RFC number) from the Datatracker record checked 2026-12-29."
+  },
+  {
+   "id": "S2",
+   "title": "NIST SP 1800-42, Digital Identities: Mobile Driver's License (mDL), Second Public Draft, November 2026",
+   "referenceDetails": "Pages i-ii (comment period November 17 to December 20, 2026; voluntary status); section 3.4 Figure 4 (Revocation row); section 5.2.2.2 lines 589-601 and the Caution that follows."
+  },
+  {
+   "id": "S3",
+   "title": "6 CFR part 37, subpart A, sections 37.7 to 37.10 and appendix A (eCFR text as of December 23, 2026)",
+   "referenceDetails": "Sections 37.8 (introductory text and paragraph (b)), 37.10(a)(2), 37.10(a)(4); appendix A (revocation of certificates and of staff authenticators)."
+  },
+  {
+   "id": "S4",
+   "title": "TSA final rule, Waiver for Mobile Driver's Licenses, 89 FR 85340, October 25, 2024",
+   "referenceDetails": "Part IV.V.8, mDL Lifecycle Management, 89 FR 85366; Part IV.G, Privacy, 89 FR 85358."
+  }
+ ],
+ "citations": [
+  {
+   "field": "judgment",
+   "after": "A Token Status List check can show the issuing state which verifier fetched a list and when, but not which license the verifier, a business or agency, was checking, provided the state puts many licenses on each list.",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "field": "judgment",
+   "after": "The federal provisions reviewed neither require nor forbid such checks.",
+   "sources": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "field": "judgment",
+   "after": "NIST's draft guidance treats them as optional and urges a privacy risk assessment.",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, give each credential a position in a signed list covering many credentials.",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "A verifier downloads the whole list, so the issuer does not learn which credential prompted the request.",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "The issuer may still identify the verifier by network address unless a third party hosts the list.",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "It warns that an issuer could give every credential its own list.",
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "TSA's regulation on federal acceptance of mobile licenses mentions revocation for a state's certificate systems and keys, not individual licenses; an incorporated ISO standard was not read.",
+   "sources": [
+    "S3"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "In 2024 TSA called lifecycle requirements premature, citing an absence of standardized mechanisms.",
+   "sources": [
+    "S4"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "NIST's draft financial-sector guide lists the IETF mechanism as a revocation option and calls correct implementation of its privacy controls essential.",
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "field": "body",
+   "after": "Read together, the records leave list size and hosting to each state.",
+   "sources": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "type": "fact",
+   "text": "The Token Status List assigns each credential an index in a signed list of many credentials; the verifier or holder fetches the list from an endpoint. ISO mdoc, the format mobile driver's licenses use, is a named token format.",
+   "sourceIds": [
+    "S1"
+   ],
+   "locator": "Abstract; sections 1, 6.3",
+   "dependency": null,
+   "affected": "License holders, verifiers, issuing states"
+  },
+  {
+   "id": "C2",
+   "type": "fact",
+   "text": "The draft was approved by the IESG as a Proposed Standard on 2026-06-04 and is in the RFC Editor queue without an RFC number.",
+   "sourceIds": [
+    "S1"
+   ],
+   "locator": "Datatracker status recorded with the source, checked 2026-12-29",
+   "dependency": null,
+   "affected": null
+  },
+  {
+   "id": "C3",
+   "type": "fact",
+   "text": "With a shared list the issuer does not learn which credential the verifier is checking; privacy improves with list size at a performance cost.",
+   "sourceIds": [
+    "S1"
+   ],
+   "locator": "Section 12.1",
+   "dependency": null,
+   "affected": "License holders"
+  },
+  {
+   "id": "C4",
+   "type": "fact",
+   "text": "The issuer may identify the requesting verifier from HTTP request data such as IP address; private relays or third-party hosting mitigate this.",
+   "sourceIds": [
+    "S1"
+   ],
+   "locator": "Sections 12.1, 12.6",
+   "dependency": null,
+   "affected": "Verifiers and, through them, holders"
+  },
+  {
+   "id": "C5",
+   "type": "fact",
+   "text": "An issuer could defeat herd privacy with a unique list or unique URI per credential; the draft says verifiers requesting large amounts of tokens can detect this.",
+   "sourceIds": [
+    "S1"
+   ],
+   "locator": "Section 12.2",
+   "dependency": null,
+   "affected": "License holders; small verifiers, which by implication lack the volume to detect it"
+  },
+  {
+   "id": "C6",
+   "type": "inference",
+   "text": "A check can show the state which verifier fetched a list and when, but not which license, only if the state hosts the list itself and places many licenses on each list.",
+   "sourceIds": [
+    "S1"
+   ],
+   "locator": "Sections 1, 12.1, 12.2, 12.6",
+   "dependency": "Applies the draft's general issuer analysis to a state issuing mobile licenses; depends on the state's own deployment choices, which no record here documents.",
+   "affected": "License holders"
+  },
+  {
+   "id": "C7",
+   "type": "fact",
+   "text": "6 CFR 37.8 lets federal agencies accept mobile licenses from waiver states and requires validation as ISO/IEC 18013-5:2021 requires; 37.10(a)(2) and appendix A mention revocation for certificate systems, keys and staff credentials.",
+   "sourceIds": [
+    "S3"
+   ],
+   "locator": "Sections 37.8, 37.10(a)(2); appendix A",
+   "dependency": null,
+   "affected": "Federal agencies, waiver states"
+  },
+  {
+   "id": "C8",
+   "type": "inference",
+   "text": "The federal provisions reviewed neither require nor forbid a check of whether an individual mobile license has been revoked.",
+   "sourceIds": [
+    "S3",
+    "S4"
+   ],
+   "locator": "Sections 37.8, 37.10; 89 FR 85366",
+   "dependency": "Depends on the absence of such a provision in the sections read. ISO/IEC 18013-5:2021, the AAMVA Implementation Guidelines v1.2 and TSA's Waiver Application Guidance were not read and could contain one.",
+   "affected": "Federal agencies, waiver states"
+  },
+  {
+   "id": "C9",
+   "type": "fact",
+   "text": "In October 2024 TSA said prescribing lifecycle requirements was premature, citing an absence of standardized mechanisms and minimal data, and noted that the AAMVA guidelines address lifecycle management.",
+   "sourceIds": [
+    "S4"
+   ],
+   "locator": "Part IV.V.8, 89 FR 85366",
+   "dependency": null,
+   "affected": "States"
+  },
+  {
+   "id": "C10",
+   "type": "fact",
+   "text": "NIST's second public draft, with comments accepted November 17 to December 20, 2026, lists the IETF Token Status List under Revocation, describes its herd privacy, says correct implementation of its privacy controls is essential if parties choose to use it, and says parties should conduct a privacy risk assessment.",
+   "sourceIds": [
+    "S2"
+   ],
+   "locator": "Pages i-ii; Figure 4; section 5.2.2.2 and Caution",
+   "dependency": null,
+   "affected": "Financial-sector relying parties, issuers"
+  },
+  {
+   "id": "C11",
+   "type": "inference",
+   "text": "List size and hosting, the choices that decide what a state can learn, are left to each state by the records reviewed.",
+   "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "locator": "S1 sections 12.1, 12.2, 12.6; S2 section 5.2.2.2; S3 section 37.10; S4 89 FR 85366",
+   "dependency": "Comparison of records: the IETF draft sets no minimum list size and makes third-party hosting optional, NIST's guide is voluntary, and no TSA provision read addresses status lists. Unread incorporated standards or state law could constrain these choices.",
+   "affected": "License holders in states that publish status lists"
+  },
+  {
+   "id": "C12",
+   "type": "assumption",
+   "text": "Gap that would most change the judgment: whether any state publishes a token status list for mobile licenses, whether any federal reader checks one, and what ISO/IEC 18013-5 and the AAMVA guidelines say about status checks. None is established by the records.",
+   "sourceIds": [
+    "S1",
+    "S3"
+   ],
+   "locator": "Not in the records",
+   "dependency": "If an incorporated standard mandates or constrains status checks, C8 and C11 would need revision.",
+   "affected": "License holders, federal agencies, states"
+  }
+ ],
+ "readerQuestion": "Which states publish a status list for their mobile driver's licenses, how many licenses sit on each list, and who hosts it?",
+ "mainLimit": "ISO/IEC 18013-5:2021 and the AAMVA mDL Implementation Guidelines, which the TSA regulation incorporates, and TSA's Waiver Application Guidance were not read, so the finding that federal rules neither require nor forbid individual status checks rests only on the regulation's own text and TSA's 2024 preamble. No record shows what any state or federal reader actually does.",
+ "strongestAlternative": "Federal rules may already reach status checks indirectly: 37.8 requires validation 'as required by' ISO/IEC 18013-5:2021, NIST's draft says ISO/IEC 18013-5 allows a privacy-preserving status list check, and TSA pointed to the AAMVA guidelines for lifecycle management. Against this, NIST gives no edition and says only that the standard allows the check, the regulation's text names revocation only for certificate systems, keys and staff credentials, and TSA in 2024 declined to prescribe lifecycle requirements as premature. The records do not settle the point."
+}

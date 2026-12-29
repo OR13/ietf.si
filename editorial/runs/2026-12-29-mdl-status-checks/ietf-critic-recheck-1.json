@@ -1,0 +1,61 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "fable-ietf-critic-2026-12-29-a8ac4f927b65014fa",
+  "modelId": "claude-fable-5-2",
+  "recheckOf": "ietf-critic.json",
+  "inputs": {
+    "candidateSha256": "b61ea11a114b7108ae1bc2ecfe33d46ad9c5aa0d56fd9c21866a6bd3d2f36c2d",
+    "evidenceSha256": "f20841673644f104b80c95372364fc0f3a54446f88d2bccb8fe4d4775f5ff8d6",
+    "claimMapSha256": "92e7966afcb2f9455e26de6a5150269565d7e17834b61924ee74b20b8d6ac90f",
+    "handoffSha256": "f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d",
+    "slopcheckSha256": "918fcb4223f4c3cde20910099c0e6d96537f2c75b2dac776a24b3b04c542d6c4"
+  },
+  "rawResultSha256": "f673a8cf59d493eaf4f7bb3ba4bfae8b41ba7a932873d6926ac22250fd9d3c67",
+  "startedAt": "2026-12-29T14:37:19Z",
+  "finishedAt": "2026-12-29T14:38:22Z",
+  "disposition": "accept",
+  "summary": "All four of my findings are resolved in the final text, and the revision introduced no new standards error. The judgment now states both conditions that draft-ietf-oauth-status-list-22 section 12.2 makes necessary (many licenses per list, and one shared list address), and the body names both bypasses and attributes the warning to the draft. The deck no longer implies deployment or the 'Internet Standard' maturity level, and says no record shows a state using the specification. The source note now gives the revision date and says -22 was posted after approval of -20. One limit carries over: the Datatracker record is not in this directory either, so the approval date, the approved revision number (-20) and the Proposed Standard level rest on the evidence packet and the editor's reading of the retained history; S1's own header and change log are consistent with them. I list one minor clarity note on the deck and still accept.",
+  "checks": [
+    "Files read: final-candidate.json, editor-dispositions.json, slopcheck-final.json, reader-handoff.txt, brief.md. Source sections relied on are those I read in the first review (S1 sections 1, 1.2, 6.1, 6.3, 8.1, 8.3, 11.6, 12.1 to 12.8, 13.1 to 13.9 and document history; S2 Figure 4 and lines 547 to 617; S3 37.10(a)(2) and appendix A by search; S4 89 FR 85366). I confirmed by hash that the S1 text here is the same file I read before (this compared it with the copy in my earlier role directory; no other outside file was touched). evidence.json and claims.json hashes match the brief. I did not browse.",
+    "ietf-1 resolved. Judgment: 'provided the state puts many licenses on each list and gives them all the same list address' now covers both routes in S1 section 12.2 ('Generating a unique Status List for every Referenced Token' and 'Encoding a unique URI in each Referenced Token which points to the underlying Status List'). Body: 'The draft warns an issuer could give each credential its own list or list address' matches the same section and fixes the speaker. 'List address' for URI is a fair plain-language rendering and cannot be confused with the verifier's network address.",
+    "ietf-2 resolved. Deck: 'what the issuing state learns from that check depends on how the state builds and hosts its lists. No record reviewed shows a state using the specification.' The dependency is what S1 sections 12.1 ('A larger size results in better privacy'), 12.2 and 12.6 support, and the last sentence matches the packet limit 'Nothing in the packet shows which states publish a token status list for mDLs'. The editor's reason for not using my 'would govern' is sound: section 12 obliges no one.",
+    "ietf-3 resolved. 'an IETF specification approved in June 2026 and awaiting publication' claims no maturity level and no publication date. It does not say who approved it; the source note names the IESG. Acceptable.",
+    "ietf-4 resolved as far as I can check. Source note: 'of revision -22 (2026-12-15), posted after the IESG approved revision -20'. S1 header gives '15 December 2026' and '-22'; S1 Document History lists -20 'extend requirements for IANA registries', -21 'editorial fixes' and -22 'clarify that the StatusListInfo CBOR structure may contain additional fields', which fits two revisions posted after approval of -20. The approval entry itself is quoted in editor-dispositions.json from a Datatracker history I cannot see. The editor notes that the excerpt does not show the words 'Proposed Standard'; the level appears only in the source note and is consistent with S1's 'Intended status: Standards Track'.",
+    "Judgment sentence 1, 'can show the issuing state which verifier, a business or agency, fetched a list and when'. S1 section 12.1: 'the Issuer may analyse data from the HTTP request to identify the Relying Party, e.g. through the sender's IP address.' Supported; 'can' allows for relay, third-party hosting, holder fetch and caching.",
+    "Body sentence 1, 'place each credential in a signed list of many credentials'. S1 section 1: 'Each Referenced Token is allocated an index during issuance that represents its position within this bit array'; the list is 'protected by cryptographic signature or MAC'. Supported, as before.",
+    "Body sentence 2 unchanged and supported by S1 section 12.1: 'the Issuer does not learn for which Referenced Token the Relying Party is requesting the Status List.'",
+    "Body sentence 3, 'The issuer may still see the verifier's network address unless a relay or third-party host hides it.' S1 section 12.1 lists 'private relay protocols or other mechanisms hiding the original sender' and 'trusted Third Party Hosting'; section 12.6: 'the Issuer has no means to identify the Relying Party or its request'. Supported and more complete than the frozen text.",
+    "Body, 'NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential.' S2 Figure 4 Revocation row lists 'IETF Token Status List'; the Caution says 'implementing these correctly is essential ... if issuers and verifiers choose to use this specification'. Supported. 'The mechanism' now sits four sentences after its referent with TSA material between; only one mechanism is discussed in the article, so a reader can resolve it. I do not ask for a change, because the body is at 150 words.",
+    "Body last sentence, 'No record read sets a minimum list size or requires third-party hosting.' On the IETF side S1 sets no minimum (sections 12.1, 13.4: the issuer 'may divide its Referenced Tokens up into multiple Status Lists') and makes separate hosting conditional (section 12.6, 'If the roles ... are performed by different entities'). Supported, and narrower than the frozen 'leave ... to each state'.",
+    "Body, 'In 2024 TSA called a commenter's proposed lifecycle requirements premature.' S4, 89 FR 85366: 'TSA believes it is premature to prescribe requirements that the commenter recommends.' Supported. Dropping the 'absence of standardized mechanisms' clause removes the juxtaposition I cautioned about; the body no longer invites the reading that the IETF draft fills a gap TSA named.",
+    "Institutional implication. No sentence says the IETF chose a policy, that NIST or TSA adopted the draft, or that any state deployed it. 'Here a state' still marks the application as the article's own. The dependency on ISO/IEC 18013-5 for how a license carries the status reference (S1 section 6.3 names 'ISO mdoc according to [ISO.mdoc]' and gives no mdoc placement) remains visible through 'that standard was not read'.",
+    "First-time reader pass. Headline and deck sentence 1 are plain. 'IETF' is not expanded anywhere on the page; the site's audience is told what the IETF is elsewhere and the source list links to ietf.org, so I let it stand. 'Its lists' in the deck arrives before any list has been mentioned: see r1-1. 'Token Status List' first appears in the judgment without a link to the deck's 'IETF specification'; the body's first sentence makes the link, and the name is self-describing enough to follow. 'The draft' in body sentence 4 refers to a document the same paragraph calls 'approved ... and awaiting publication'; the source URL shows it is a draft, and 'NIST's draft guide' in the next paragraph is clearly a different document. 'Verifier', 'issuer' and 'credential' are each glossed or clear from context ('which verifier, a business or agency'; 'an issuer, here a state').",
+    "Citations. Each mechanism sentence in the judgment and body cites source 1; the closing body sentence cites sources 1 to 4, which matches its scope. Source 1 title 'Token Status List (TSL)' matches S1.",
+    "Tags 'us:nist' and 'us:tsa' are the allowed manual tags and match the sources. S1 has no RFC number, so no RFC tag can come from it.",
+    "Reader prompt unchanged (hash in brief); it makes no standards claim. Nothing in my remit.",
+    "Word count: the body is 150 words (counted)."
+  ],
+  "findings": [
+    {
+      "id": "r1-1",
+      "passage": "summary (deck): \"depends on how the state builds and hosts its lists\"",
+      "finding": "A first-time reader has not yet been told that the specification works through lists, so 'its lists' has no referent at this point. The meaning becomes clear in the judgment and body. This is a clarity note and does not affect my acceptance.",
+      "evidence": "S1 section 1: 'This document defines a Status List data structure that describes the individual statuses of multiple Referenced Tokens'; section 8.1: the list is returned 'in response to an HTTP GET request'.",
+      "resolution": "Optional: replace with \"depends on how the state builds and hosts the status lists that verifiers download\". The deck has no stated word limit and the body is untouched.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "reason": "The contrast is the factual content of the sentence: it says which objects the regulation's revocation language covers (S3 37.10(a)(2): 'revocation, and destruction of the State's certificate systems and keys') and which it does not. Stating only the positive half would drop the point the article turns on. Within my remit it creates no standards claim."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "reason": "'Correct implementation ... essential' is an attributed paraphrase of NIST's own words (S2 Caution: 'implementing these correctly is essential to achieving appropriate privacy outcomes'), and the same sentence first says what NIST does with the mechanism (lists it as a revocation option). It is not the article's evaluation of the IETF work."
+    }
+  ]
+}

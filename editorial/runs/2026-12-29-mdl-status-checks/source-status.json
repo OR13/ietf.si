@@ -1,0 +1,129 @@
+{
+  "checkedAt": "2026-12-29",
+  "fetches": [
+    {
+      "file": "sl-22.html",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-status-list-22.html",
+      "bytes": 339042,
+      "retrievedAt": "2026-12-29T14:25:59Z",
+      "sha256": "433edc97e37b4f9aa7a91a255be925b03925304d293b5a344fd5029addd784e8"
+    },
+    {
+      "file": "sl-22.txt",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-status-list-22.txt",
+      "bytes": 160031,
+      "retrievedAt": "2026-12-29T14:25:59Z",
+      "sha256": "655219ce5c7fc2edff060f423c4800d04db769290a236efb1b38bf19c5396fda"
+    },
+    {
+      "file": "dt-sl.json",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-status-list/?format=json",
+      "bytes": 2213,
+      "retrievedAt": "2026-12-29T14:25:59Z",
+      "sha256": "46418dbcdd84ebee6f5dcadc14c4200ee383fe303f81c00d56acaeee146cced0"
+    },
+    {
+      "file": "dt-sl-history.html",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/history/",
+      "bytes": 203970,
+      "retrievedAt": "2026-12-29T14:25:59Z",
+      "sha256": "55ced45a66b29707f0091143cba801cf57f71c2160c0303388c98511af082ec9"
+    },
+    {
+      "file": "sp1800-42-2pd.pdf",
+      "url": "https://www.nccoe.nist.gov/sites/default/files/2026-11/nist-sp-1800-42-2pd.pdf",
+      "bytes": 1333779,
+      "retrievedAt": "2026-12-29T14:26:00Z",
+      "sha256": "caf78aff74ed6104ef4b994b7a97252b4da5bbd3a14a59231f1abab7be79372b"
+    },
+    {
+      "file": "csrc-1800-42.html",
+      "url": "https://csrc.nist.gov/pubs/sp/1800/42/2pd",
+      "bytes": 51339,
+      "retrievedAt": "2026-12-29T14:27:23Z",
+      "sha256": "e4106ae6ee5a1493d279cf3609dfda5ad815242c67778326be48588857c3398e"
+    },
+    {
+      "file": "ecfr-37.xml",
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-6.xml?part=37",
+      "bytes": 171115,
+      "retrievedAt": "2026-12-29T14:26:00Z",
+      "sha256": "f15e3e9b40b108ebd060b885c6586a73aa989749b044213ef614b4b64b572f75"
+    },
+    {
+      "file": "tsa-icr.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26353.pdf",
+      "bytes": 209541,
+      "retrievedAt": "2026-12-29T14:26:00Z",
+      "sha256": "bb32c087b364f3eb396a037a44d7303607357b90f951e268dd5c9b6e4b40b137"
+    },
+    {
+      "file": "mdl-final-rule.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/pdf/2024-23881.pdf",
+      "bytes": 824489,
+      "retrievedAt": "2026-12-29T14:26:01Z",
+      "sha256": "1520339dbf3438a405d5ea585f38837f11cab4b0a310139f4e4c219c8d14ef20"
+    },
+    {
+      "file": "tsa-mdl.html",
+      "url": "https://www.tsa.gov/real-id/mDL",
+      "bytes": 149653,
+      "retrievedAt": "2026-12-29T14:26:01Z",
+      "sha256": "cd1e903cd285ae52afc0f54b5a9ff7e9e027c9a1efd865b606ffc18107ad0ac7"
+    },
+    {
+      "file": "fr-search-mdl.json",
+      "url": "https://www.federalregister.gov/api/v1/documents.json (term \"mobile driver's license\", from 2024-10-26)",
+      "bytes": 5027,
+      "retrievedAt": "2026-12-29T14:26:01Z",
+      "sha256": "48318598395c2f8328c7472181cea43d9a7f251fd96010f27984e1185a178a6f"
+    },
+    {
+      "file": "rfc-queue.xml",
+      "url": "https://www.rfc-editor.org/queue2.xml",
+      "bytes": 80931,
+      "retrievedAt": "2026-12-29T14:26:01Z",
+      "sha256": "ec132583ce019d04a4c9534c20cad41af01d48cd9c3c247e98277603582bfe2d"
+    }
+  ],
+  "failedRetrievals": [
+    {
+      "url": "https://www.nccoe.nist.gov/projects/digital-identities-mdl",
+      "result": "HTTP 403"
+    },
+    {
+      "url": "https://www.regulations.gov/document/TSA-2023-0002-0049",
+      "result": "HTTP 403; TSA waiver application guidance not read"
+    },
+    {
+      "url": "https://aamva.org/getmedia/b801da7b-5584-466c-8aeb-f230cef6dda5/mDL-Implementation-Guidelines-Version-1-2_final.pdf",
+      "result": "HTTP 200 with an HTML page, not the PDF; guidelines not read"
+    },
+    {
+      "document": "ISO/IEC 18013-5",
+      "result": "Paid standard, not retrieved"
+    }
+  ],
+  "statusFindings": [
+    {
+      "source": "S1",
+      "finding": "Adopted oauth WG document (WG -00 approved 2023-10-23), Security Area, IETF stream; IESG approved 2026-06-04 as Proposed Standard; revision 22 dated 2026-12-15; Datatracker RPC status Awaiting Publisher 2026-12-23. The RFC Editor queue XML still listed revision 20."
+    },
+    {
+      "source": "S2",
+      "finding": "NIST file served 2026-12-29 is the second public draft, comment period 2026-11-17 to 2026-12-20."
+    },
+    {
+      "source": "S3",
+      "finding": "eCFR versioner text for 2026-12-23."
+    },
+    {
+      "source": "S4",
+      "finding": "No later TSA mobile driver's license rule or proposal in the Federal Register search result."
+    },
+    {
+      "source": "S5",
+      "finding": "Comments open to 2027-02-26."
+    }
+  ]
+}

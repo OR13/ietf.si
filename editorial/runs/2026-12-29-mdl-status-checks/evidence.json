@@ -1,0 +1,180 @@
+{
+  "assignment": {
+    "question": "When a business or agency checks whether a mobile driver's license is still valid, what can the issuing state learn from that check under the IETF's Token Status List, and what do current U.S. federal rules and draft guidance require or recommend about such checks?",
+    "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+    "evidenceCutoff": "2026-12-29",
+    "window": "Current window 2026-12-15 to 2026-12-29; an older source is included only where it is operative or pending and needed."
+  },
+  "evidenceLimits": [
+    "S1 is an approved Internet-Draft in the RFC Editor's queue, not yet an RFC. No RFC number has been assigned in the records opened.",
+    "S1 is a general mechanism for many token formats. It names ISO mdoc, the format mDLs use, as one of them. It does not mention U.S. agencies, REAL ID or AI. It does not oblige an issuer to publish a status list or a verifier to check one.",
+    "ISO/IEC 18013-5 is a paid standard and was not retrieved, in either the 2021 edition or any later one. Its content is known here only through S1 to S4. The packet does not establish whether the 2021 edition, which S3 incorporates, contains any status list mechanism. S2 cites ISO/IEC 18013-5 without giving an edition in the passages quoted.",
+    "S2 is a draft whose comment period closed on December 20, 2026. It is a voluntary guide focused on the financial sector, and it does not bind states, banks or agencies. NIST may change it.",
+    "S3 is a temporary waiver program for federal agencies' acceptance of mDLs for REAL ID official purposes. It does not govern acceptance by banks, shops or websites.",
+    "S3 mentions revocation in connection with a state's certificate systems, keys and staff credentials. The sections read contain no provision that names a check of whether an individual mDL has been revoked. S3 also incorporates AAMVA mDL Implementation Guidelines version 1.2 and ISO/IEC 18013-5:2021 for specified purposes. The AAMVA server returned a web page in place of the PDF, so those guidelines were not read. S4 says they address mDL lifecycle management.",
+    "TSA's non-binding Waiver Application Guidance could not be retrieved (regulations.gov refused automated access), so what it says about revocation is unknown here.",
+    "S4 records TSA's reasoning in October 2024. A Federal Register search on 2026-12-29 for documents since then that contain 'mobile driver's license' found no TSA phase 2 rule or proposal.",
+    "S5 asks about the paperwork burden of the waiver program. It does not mention revocation, status checks or the IETF.",
+    "Nothing in the packet shows which states publish a token status list for mDLs, or whether any federal mDL reader checks one.",
+    "By executive order of September 29, 2026, S2 uses 'super intelligence' (SI) where earlier federal documents used 'artificial intelligence' (S2, section 2.2 footnote)."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Token Status List (TSL)",
+      "issuer": "IETF Web Authorization Protocol (oauth) Working Group, Security Area; authors T. Looker (MATTR), P. Bastian (Bundesdruckerei) and C. Bormann (SPRIND)",
+      "version": "draft-ietf-oauth-status-list-22, December 15, 2026",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-status-list-22.html",
+      "publication": "2026-12-15",
+      "retrievedAt": "2026-12-29T14:25:59Z",
+      "status": "Adopted working group draft in the IETF stream (Datatracker: WG -00 approved 2023-10-23). The IESG approved it for Proposed Standard on 2026-06-04 and it has been in the RFC Editor queue since then. Datatracker showed the RFC Production Center status 'Awaiting Publisher' on 2026-12-23. Checked 2026-12-29.",
+      "locator": "Abstract; sections 1, 1.2, 6.3, 7.1, 8.1, 8.3, 11.5, 12.1 to 12.6, 13.2, 13.7",
+      "excerpts": [
+        "Section 1: the issuer allocates each credential ('Referenced Token') an index in a bit array. The bit value at that index is the credential's status. The list is signed and served at an endpoint. 'The Relying Party or the Holder may fetch the Status List Token to retrieve the status of the Referenced Token.' The issuer, the status issuer and the status provider may be the same entity.",
+        "Section 6.3: a Referenced Token may be encoded 'as an ISO mdoc according to [ISO.mdoc]'.",
+        "Section 7.1: status values include VALID, INVALID ('revoked, annulled, taken back, recalled or cancelled') and SUSPENDED.",
+        "Section 12.1: 'If an Issuer offers status information by referencing a specific token, this would enable the Issuer to create a profile for the issued token by correlating the date and identity of Relying Parties, that are requesting the status.' With a shared list 'the Issuer does not learn for which Referenced Token the Relying Party is requesting the Status List'. 'A larger size results in better privacy but also impacts the performance'.",
+        "Section 12.1: 'Additionally, the Issuer may analyse data from the HTTP request to identify the Relying Party, e.g. through the sender's IP address.' Mitigations: private relay protocols or trusted third-party hosting.",
+        "Section 12.2: 'An Issuer could maliciously or accidentally bypass the privacy benefits of the herd privacy by either' generating a unique status list for every token or encoding a unique URI in each token. 'This malicious behavior can be detected by Relying Parties that request large amounts of Referenced Tokens by comparing the number of different Status Lists and their sizes with the volume of Referenced Tokens being verified.'",
+        "Section 12.3: a relying party may keep the uri and index and re-check later, and so 'may create a profile of the Referenced Token's validity status'. This may be intended, for example in Know-Your-Customer processes, or abused.",
+        "Section 12.5.1: colluding parties may link two transactions by comparing status claims. Batches of one-time-use tokens are RECOMMENDED. Section 13.2: this 'does not prevent traceability by Issuers'.",
+        "Section 1.2: short-lived tokens with regular re-issuance are an alternative that 'puts additional burden on the Issuer's infrastructure'."
+      ],
+      "representation": "html",
+      "sha256": "433edc97e37b4f9aa7a91a255be925b03925304d293b5a344fd5029addd784e8",
+      "bytesPath": ".state/candidates/2026-12-29-mdl-status-checks/sources/sl-22.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "655219ce5c7fc2edff060f423c4800d04db769290a236efb1b38bf19c5396fda",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/sl-22.txt"
+        },
+        {
+          "representation": "Datatracker API document JSON",
+          "sha256": "46418dbcdd84ebee6f5dcadc14c4200ee383fe303f81c00d56acaeee146cced0",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/dt-sl.json"
+        },
+        {
+          "representation": "Datatracker document history HTML",
+          "sha256": "55ced45a66b29707f0091143cba801cf57f71c2160c0303388c98511af082ec9",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/dt-sl-history.html"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Digital Identities: Mobile Driver's License (mDL), Enabling Secure and Interoperable Online Use",
+      "issuer": "National Institute of Standards and Technology, National Cybersecurity Center of Excellence",
+      "version": "NIST SP 1800-42, Second Public Draft, November 2026",
+      "url": "https://www.nccoe.nist.gov/sites/default/files/2026-11/nist-sp-1800-42-2pd.pdf",
+      "publication": "2026-11-17",
+      "retrievedAt": "2026-12-29T14:26:00Z",
+      "status": "Draft. Public comment period November 17 to December 20, 2026 (page i-ii). The NIST file served on 2026-12-29 was still the second public draft.",
+      "locator": "Section 2.2 (lines 292-300); 2.3 (lines 316-329); 3.4 Figure 4; 5.2.2 to 5.2.2.3 (lines 547-624); 6.2",
+      "excerpts": [
+        "Section 2.2, lines 295-300: identity proofing methods are 'being eroded by new technologies'. Generative SI 'enables the creation of highly realistic driver's licenses images that can pass document-scanning tools. Combined with deepfakes designed to defeat \"selfie-match\" controls, these tools create a powerful toolkit for digital identity theft and fraud.'",
+        "Figure 4 lists 'IETF Token Status List' and 'ISO/IEC 18013-5 Identifier List' in the row 'Revocation'.",
+        "Section 5.2.2.1, lines 570-576: an mDL is revoked when the physical license expires, when it is reported lost or stolen, or through legal and administrative triggers. It can be revoked remotely from a wallet. Note: a credential on a phone that has been offline since its revocation 'could still be successfully presented even after it is revoked'. 'To mitigate this risk, relying parties can use validity checks and credential freshness signals'.",
+        "Section 5.2.2.2, lines 583-586: 'it is highly desirable to issue MSOs with significantly shorter validity periods, such as weeks or months'. (An MSO is the signed data structure in the credential.)",
+        "Section 5.2.2.2, lines 591-601: 'The draft IETF Token Status List specification defines a mechanism where an issuer provides a status list token on an accessible endpoint.' When the relying party pulls the list, 'the issuer does not know the specific credential for which the RP is requesting a status update'. Third-party hosting can 'create further separation between the issuer and the verifier'.",
+        "Section 5.2.2.2, Caution: 'Any architecture that requires a verifier to connect back to the issuer each time an mDL or VDC is presented has potential privacy implications and could allow the issuer to track the use of a credential holder.' The Token Status List specification 'requires specific privacy preserving controls to mitigate this risk–implementing these correctly is essential to achieving appropriate privacy outcomes if issuers and verifiers choose to use this specification for validity checks'. Parties 'should conduct a privacy risk assessment'."
+      ],
+      "representation": "pdf",
+      "sha256": "caf78aff74ed6104ef4b994b7a97252b4da5bbd3a14a59231f1abab7be79372b",
+      "bytesPath": ".state/candidates/2026-12-29-mdl-status-checks/sources/sp1800-42-2pd.pdf",
+      "additionalBytes": [
+        {
+          "representation": "text rendering of the PDF",
+          "sha256": "4ce1c4d4e44efbbeb6a5b88c0f66b875fdc8b55fed18e435d49f8ca589d1136d",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/sp1800-42-2pd.txt"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "6 CFR part 37, subpart A, sections 37.7 to 37.10, temporary waiver for mobile driver's licenses",
+      "issuer": "Department of Homeland Security, Transportation Security Administration; Electronic Code of Federal Regulations",
+      "version": "eCFR text as of December 23, 2026; sections added at 89 FR 85377, October 25, 2024",
+      "url": "https://www.ecfr.gov/current/title-6/section-37.10",
+      "publication": "2024-10-25",
+      "retrievedAt": "2026-12-29T14:26:00Z",
+      "status": "In force. Text read through the eCFR versioner API for 2026-12-23.",
+      "locator": "Sections 37.4(f)(3), 37.7, 37.8, 37.10(a) and (c); appendix A",
+      "excerpts": [
+        "37.7(a): TSA 'may issue a temporary certificate of waiver to a State that meets the requirements'.",
+        "37.8: federal agencies 'may accept' an mDL from a state with a valid waiver. An agency that does must confirm the state is on TSA's list, 'use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)', and verify that the data element 'DHS_compliance' is marked 'F'. It must report threats to TSA within 72 hours.",
+        "37.10(a): a state must establish that its mDLs 'are issued with controls sufficient to resist compromise and fraud attempts, provide privacy protections sufficient to safeguard an mDL holder's identity data, and provide interoperability'.",
+        "37.10(a)(2): a state must explain how it manages 'the creation, issuance, use, revocation, and destruction of the State's certificate systems and keys'.",
+        "37.10(a)(3): a state must explain how it protects personally identifiable information 'during processing, storage, and destruction of mDL records and provisioning records'.",
+        "37.10(a)(4): a state must explain how its mDLs are interoperable with ISO/IEC 18013-5:2021(E) and the AAMVA data element set."
+      ],
+      "representation": "xml",
+      "sha256": "f15e3e9b40b108ebd060b885c6586a73aa989749b044213ef614b4b64b572f75",
+      "bytesPath": ".state/candidates/2026-12-29-mdl-status-checks/sources/ecfr-37.xml",
+      "additionalBytes": []
+    },
+    {
+      "id": "S4",
+      "title": "Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Waiver for Mobile Driver's Licenses",
+      "issuer": "Transportation Security Administration",
+      "version": "Final rule, 89 FR 85340, October 25, 2024",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/pdf/2024-23881.pdf",
+      "publication": "2024-10-25",
+      "retrievedAt": "2026-12-29T14:26:01Z",
+      "status": "Final rule; its regulatory text is codified in S3. No phase 2 rule or proposal found in the Federal Register on 2026-12-29.",
+      "locator": "Part IV.G (Privacy), 89 FR 85358; Part IV.V.8 (mDL Lifecycle Management), 89 FR 85366",
+      "excerpts": [
+        "85366, comment: a commenter recommended requirements 'to manage the lifecycle of issued mDLs', for example 'validity periods, refresh periods, push-based updates'.",
+        "85366, response: 'Because mDL issuance and Federal agency experience are still in their infancies, together with an absence of standardized mechanisms to implement certain lifecycle management tasks and minimal data to support specific requirements, TSA believes it is premature to prescribe requirements that the commenter recommends.' 'TSA also notes that mDL lifecycle management is addressed in the AAMVA mDL Implementation Guidelines.'",
+        "85358: TSA 'receives passenger data only from the passenger's mobile device, and not from the issuing State driver's licensing agency'. TSA 'never communicates with driver's licensing agencies information regarding the locations or instances of passengers' mDL use'.",
+        "The rule calls itself part of 'an incremental rulemaking' and describes a later phase that 'would set comprehensive requirements for mDLs'."
+      ],
+      "representation": "pdf",
+      "sha256": "1520339dbf3438a405d5ea585f38837f11cab4b0a310139f4e4c219c8d14ef20",
+      "bytesPath": ".state/candidates/2026-12-29-mdl-status-checks/sources/mdl-final-rule.pdf",
+      "additionalBytes": [
+        {
+          "representation": "text rendering of the PDF",
+          "sha256": "8010d62a2950c23b483f3ce0126c279acf4f706bffc1991f7f5fdfc258074771",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/mdl-raw.txt"
+        },
+        {
+          "representation": "Federal Register search JSON, status check",
+          "sha256": "48318598395c2f8328c7472181cea43d9a7f251fd96010f27984e1185a178a6f",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/fr-search-mdl.json"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Intent To Request Revision From OMB of One Current Public Collection of Information: REAL ID; Waiver for Mobile Driver's License",
+      "issuer": "Transportation Security Administration",
+      "version": "60-day notice, 91 FR 86219, December 28, 2026, OMB control number 1652-0077",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26353.pdf",
+      "publication": "2026-12-28",
+      "retrievedAt": "2026-12-29T14:26:00Z",
+      "status": "Open for comment until February 26, 2027. Checked 2026-12-29.",
+      "locator": "Dates; Information Collection Requirement, 91 FR 86219-86220",
+      "excerpts": [
+        "Comments are due by February 26, 2027, on whether the collection is necessary, the burden estimate, the quality and utility of the information, and ways to minimize the burden.",
+        "'With the first phase of the rule finalized, TSA is focused on administering the waiver program'. A waiver is valid for up to 3 years.",
+        "TSA estimates an average of four initial applications and nine reapplications a year."
+      ],
+      "representation": "pdf",
+      "sha256": "bb32c087b364f3eb396a037a44d7303607357b90f951e268dd5c9b6e4b40b137",
+      "bytesPath": ".state/candidates/2026-12-29-mdl-status-checks/sources/tsa-icr.pdf",
+      "additionalBytes": [
+        {
+          "representation": "Federal Register text",
+          "sha256": "3a9ba4f119c5fb1c9c0d66634bd6289dd9d349c8d08317b1fe6b06976da7e790",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/fr-2026-26353.txt"
+        },
+        {
+          "representation": "Federal Register metadata JSON",
+          "sha256": "529e8f8884ce1dd5751ef8be982f36dc6c857f870d699304716bf698d5d5372d",
+          "path": ".state/candidates/2026-12-29-mdl-status-checks/sources/fr-2026-26353.json"
+        }
+      ]
+    }
+  ]
+}

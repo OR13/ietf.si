@@ -179,5 +179,12 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2026-12-28"
+  },
+  "draft-ietf-oauth-status-list-22": {
+    "area": "ietf-area:sec",
+    "status": "adopted-wg-draft",
+    "group": "oauth",
+    "stream": "ietf",
+    "checkedAt": "2026-12-29"
   }
 }

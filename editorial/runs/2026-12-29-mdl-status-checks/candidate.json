@@ -1,0 +1,121 @@
+{
+  "title": "Checking a mobile driver's license: what the state can learn, and what federal rules leave open",
+  "summary": "A mobile driver's license lives on a phone, and a business or agency may want to confirm it has not been revoked. An Internet standard nearing publication shapes what the issuing state sees when that happens.",
+  "body": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, give each credential a position in a signed list covering many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still identify the verifier by network address unless a third party hosts the list. It warns that an issuer could give every credential its own list.\n\nTSA's regulation on federal acceptance of mobile licenses mentions revocation for a state's certificate systems and keys, not individual licenses; an incorporated ISO standard was not read. In 2024 TSA called lifecycle requirements premature, citing an absence of standardized mechanisms. NIST's draft financial-sector guide lists the IETF mechanism as a revocation option and calls correct implementation of its privacy controls essential. Read together, the records leave list size and hosting to each state.",
+  "analysis": {
+    "judgment": "A Token Status List check can show the issuing state which verifier fetched a list and when, but not which license the verifier, a business or agency, was checking, provided the state puts many licenses on each list. The federal provisions reviewed neither require nor forbid such checks. NIST's draft guidance treats them as optional and urges a privacy risk assessment.",
+    "citations": [
+      {
+        "after": "A Token Status List check can show the issuing state which verifier fetched a list and when, but not which license the verifier, a business or agency, was checking, provided the state puts many licenses on each list.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The federal provisions reviewed neither require nor forbid such checks.",
+        "sources": [
+          3,
+          4
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "NIST's draft guidance treats them as optional and urges a privacy risk assessment.",
+        "sources": [
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, give each credential a position in a signed list covering many credentials.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "A verifier downloads the whole list, so the issuer does not learn which credential prompted the request.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "The issuer may still identify the verifier by network address unless a third party hosts the list.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "It warns that an issuer could give every credential its own list.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "TSA's regulation on federal acceptance of mobile licenses mentions revocation for a state's certificate systems and keys, not individual licenses; an incorporated ISO standard was not read.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "In 2024 TSA called lifecycle requirements premature, citing an absence of standardized mechanisms.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "NIST's draft financial-sector guide lists the IETF mechanism as a revocation option and calls correct implementation of its privacy controls essential.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "Read together, the records leave list size and hosting to each state.",
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-29",
+  "urlMonth": "2026-12",
+  "slug": "mobile-drivers-license-status-checks",
+  "format": "briefing",
+  "generationModel": "Claude Fable 5.2",
+  "generatedAt": "2026-12-29T14:29:23Z",
+  "publishedAt": null,
+  "tags": [
+    "us:nist",
+    "us:tsa"
+  ],
+  "sources": [
+    {
+      "title": "Token Status List (TSL)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-status-list-22.html",
+      "referenceDetails": "Abstract; sections 1, 1.2, 6.3, 12.1, 12.2, 12.6. Status (IESG approval for Proposed Standard 2026-06-04, in RFC Editor queue, no RFC number) from the Datatracker record checked 2026-12-29."
+    },
+    {
+      "title": "Digital Identities: Mobile Driver's License (mDL), Enabling Secure and Interoperable Online Use",
+      "url": "https://www.nccoe.nist.gov/sites/default/files/2026-11/nist-sp-1800-42-2pd.pdf",
+      "referenceDetails": "Pages i-ii (comment period November 17 to December 20, 2026; voluntary status); section 3.4 Figure 4 (Revocation row); section 5.2.2.2 lines 589-601 and the Caution that follows."
+    },
+    {
+      "title": "6 CFR part 37, subpart A, sections 37.7 to 37.10, temporary waiver for mobile driver's licenses",
+      "url": "https://www.ecfr.gov/current/title-6/section-37.10",
+      "referenceDetails": "Sections 37.8 (introductory text and paragraph (b)), 37.10(a)(2), 37.10(a)(4); appendix A (revocation of certificates and of staff authenticators)."
+    },
+    {
+      "title": "Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Waiver for Mobile Driver's Licenses",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/pdf/2024-23881.pdf",
+      "referenceDetails": "Part IV.V.8, mDL Lifecycle Management, 89 FR 85366; Part IV.G, Privacy, 89 FR 85358."
+    }
+  ],
+  "generationRunId": "2026-12-29-mdl-status-checks",
+  "generationModelId": "claude-fable-5-2",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "medium"
+}

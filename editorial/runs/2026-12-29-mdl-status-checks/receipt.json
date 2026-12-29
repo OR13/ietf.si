@@ -1,0 +1,248 @@
+{
+  "runId": "2026-12-29-mdl-status-checks",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/mobile-drivers-license-status-checks",
+  "generatedAt": "2026-12-29T14:29:23Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected Claude Fable 5.2 as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "fable-author-2026-12-29-a53595d04dc1b51e1",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a53595d04dc1b51e1) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "fable-ietf-critic-2026-12-29-a8ac4f927b65014fa",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a8ac4f927b65014fa) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. Rechecks resumed the same agent."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "fable-policy-critic-2026-12-29-ae9d376a275b54b60",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID ae9d376a275b54b60) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. Rechecks resumed the same agent."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "fable-copy-critic-2026-12-29-a90bb376f1972299b",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID a90bb376f1972299b) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. Rechecks resumed the same agent."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "fable-editor-2026-12-29-abab359a3f54d9084",
+      "modelId": "claude-fable-5-2",
+      "reasoningEffort": "medium",
+      "modelSnapshot": null,
+      "identityBasis": "Native Claude Code subagent (fresh agent, not a fork; agent ID abab359a3f54d9084) launched by the coordinator with the Agent tool model parameter 'fable', given a directory holding only this role's inputs. The harness transcript records model claude-fable-5-2 and effort medium for the agent's responses; effort was not set by the coordinator. No immutable snapshot was exposed. The decision after rechecks resumed the same agent."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "interruptedAttempts": [],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "f20841673644f104b80c95372364fc0f3a54446f88d2bccb8fe4d4775f5ff8d6"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "92e7966afcb2f9455e26de6a5150269565d7e17834b61924ee74b20b8d6ac90f"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "3d778c4b6a57f1e3c67e2a8db3b217eb545bd7d46a7f6a1f487bb58b391ad9cb"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "b3ba851c49cda5cb3ae27e0dfa90abc37ae68509b2f6536827ad641dea1efe3e"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "aafadb718e7fc4ff8be52bd180048ce590ad166bbcb949e9f015715fb296560d"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "c98939ac821a36d4dde845c559b1bd4d797f08ef6a27b7ffbb36cbe0b5092046"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "bc00bc19e4ea1022bba71fe7d7dc0055311afa829884269cd9935c8f13bf4a3f"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "f4f06670ce6779419d904738bf8319544acb186a597a94d5fa8d1fddfb70b951"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "f11ede1342882f73c204d813a88316b98e335922e4e95655d51ae92f57aacc8a"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "c4a4ceab2b5c5d5e830a64ea5b6d9b9eb95aaf3ebd638235eac8c24de28970ca"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "fa5cc054b0c10ad142d628b55cfb2232b3d4b6f4998a2dc033d38f36e618cac9"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "2bf44c79324a0f3daf9294906b1d50a448ab0719cf18fdb07f90a7987b4574db"
+    },
+    "intermediateCandidates": [
+      {
+        "path": "intermediate-candidate-1.json",
+        "sha256": "b61ea11a114b7108ae1bc2ecfe33d46ad9c5aa0d56fd9c21866a6bd3d2f36c2d"
+      }
+    ],
+    "slopcheckIntermediates": [
+      {
+        "path": "slopcheck-intermediate-1.json",
+        "sha256": "918fcb4223f4c3cde20910099c0e6d96537f2c75b2dac776a24b3b04c542d6c4"
+      }
+    ],
+    "earlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1.json",
+        "sha256": "27f41c03530f2bf55821e2781c34202a88ff6ebfb5df063f51e12960cf475a74"
+      },
+      {
+        "path": "policy-critic-recheck-1.json",
+        "sha256": "d939fbec752a6541b3b49f6102173299057ba2153d77f78f3b4cab5777742ef6"
+      },
+      {
+        "path": "copy-critic-recheck-1.json",
+        "sha256": "349316ab9cd33adb14656882812dec0131f953dfae656ddf1125ecf822c8d365"
+      }
+    ],
+    "rawEarlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1-return.json",
+        "sha256": "f673a8cf59d493eaf4f7bb3ba4bfae8b41ba7a932873d6926ac22250fd9d3c67"
+      },
+      {
+        "path": "policy-critic-recheck-1-return.json",
+        "sha256": "ca23bac044a9dcf00a7f8fc823b5231b2d5bab98665c73c90d398a9643846d1c"
+      },
+      {
+        "path": "copy-critic-recheck-1-return.json",
+        "sha256": "afea586e9883d3da770216797ec9b56145fcd1db20f4500b5ea80ea42d97b3b7"
+      }
+    ],
+    "editorEarlierOutputs": [
+      {
+        "path": "editor-round-1-return.json",
+        "sha256": "11cedb8ad6c6a84ddd50bdaaeca5e81742734711823adc40a3c93879206e6811"
+      }
+    ],
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "922884731a328c4a3a95dc22ed14b77d3515dc5864c801d3e9dde3882858076f"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "c425c408efae372d651b92b3adc6490a636828fdbda39088cbffc78a0e57ac98"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "14cf1858eb5e47136a42d9666170a7d612273da2426d0162a0571e61710d416d"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "48498072b2caa3a51ccb9f8d8a12c0fc2642a088ed837b9eddff7acae060e207"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "b1a39a45ada01aeb4eaa95f0b4a7efd273a31df6baa6860aa7fbbfd0d1aff613"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "0186ed52850eded53f00cba48cc29c359c0b82db5d047a056688cd3711ed09d4"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "0cdf62dcbc7d5e167429e6c705a863a67298de962ecbd19c9f1700c4d890c834"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "efc1ffa6c4285bc4e3199119bbd42966ac64467caaf61480c2962681f062796e"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "13bf470e8a778ebbdbcc5c4a92bba96b48d34292b53ee1e0e317bed5fb57ad47"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "bf3bd426ea6bd5b82f1a5884db0273b1df5c7321ead9d50f9b59331c0c90c553"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "f20841673644f104b80c95372364fc0f3a54446f88d2bccb8fe4d4775f5ff8d6"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "92e7966afcb2f9455e26de6a5150269565d7e17834b61924ee74b20b8d6ac90f"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "7f5489c1d88febb1c11c6732425fcf52933994f24d9168769f912892267949b5"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "13bf470e8a778ebbdbcc5c4a92bba96b48d34292b53ee1e0e317bed5fb57ad47",
+    "handoffSha256": "f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-29-mdl-status-checks/packet.json",
+    "sha256": "f20841673644f104b80c95372364fc0f3a54446f88d2bccb8fe4d4775f5ff8d6",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits, and plain-text renderings of S1-S5."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "No provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing.",
+    "The claim map is the author's original and was not revised with the final copy.",
+    "The evidence packet calls NIST SP 1800-42 focused on the financial sector, following that draft's Feedback note; its sections 1.1 to 1.3 describe a cross-sector base document. The critics caught this and the final copy calls it only a draft guide.",
+    "ISO/IEC 18013-5, the AAMVA mDL Implementation Guidelines and TSA's Waiver Application Guidance were not read.",
+    "The editor also received an excerpt of the retained Datatracker history, to settle which revision the IESG approved."
+  ]
+}

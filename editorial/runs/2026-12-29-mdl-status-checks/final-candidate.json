@@ -1,0 +1,133 @@
+{
+  "title": "What a state could learn when someone checks a mobile driver's license",
+  "summary": "A mobile driver's license is stored on a phone, and a business or agency may want to confirm it has not been revoked. Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state groups licenses into published status lists and who hosts them. No record reviewed shows a state using the specification.",
+  "body": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, place each credential in a signed list of many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still see the verifier's network address unless a relay or third-party host hides it. The specification warns an issuer could give each credential its own list or list address.\n\nTSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses. Accepting agencies must validate license data as an ISO standard requires; that standard was not read. In 2024 TSA called a commenter's lifecycle proposals premature. NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential. No record read sets a minimum list size or requires third-party hosting.",
+  "analysis": {
+    "judgment": "A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when. It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address. In the sections read, the Transportation Security Administration (TSA) regulation for federal agencies names no revocation check for an individual license. It has agencies that accept mobile licenses validate license data as an ISO standard requires, and that standard was not read.",
+    "citations": [
+      {
+        "after": "A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "In the sections read, the Transportation Security Administration (TSA) regulation for federal agencies names no revocation check for an individual license.",
+        "sources": [
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "It has agencies that accept mobile licenses validate license data as an ISO standard requires, and that standard was not read.",
+        "sources": [
+          3
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, place each credential in a signed list of many credentials.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "A verifier downloads the whole list, so the issuer does not learn which credential prompted the request.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "The issuer may still see the verifier's network address unless a relay or third-party host hides it.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "The specification warns an issuer could give each credential its own list or list address.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "Accepting agencies must validate license data as an ISO standard requires; that standard was not read.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "In 2024 TSA called a commenter's lifecycle proposals premature.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "No record read sets a minimum list size or requires third-party hosting.",
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "asOf": "2026-12-29",
+  "urlMonth": "2026-12",
+  "slug": "mobile-drivers-license-status-checks",
+  "format": "briefing",
+  "generationModel": "Claude Fable 5.2",
+  "generatedAt": "2026-12-29T14:29:23Z",
+  "publishedAt": null,
+  "tags": [
+    "us:nist",
+    "us:tsa"
+  ],
+  "sources": [
+    {
+      "title": "Token Status List (TSL)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-status-list-22.html",
+      "referenceDetails": "Abstract; sections 1, 1.2, 6.3, 12.1, 12.2, 12.6 of revision -22 (2026-12-15), posted after the IESG approved revision -20. Status (IESG approval for Proposed Standard 2026-06-04, in RFC Editor queue, no RFC number) from the Datatracker record checked 2026-12-29."
+    },
+    {
+      "title": "Digital Identities: Mobile Driver's License (mDL), Enabling Secure and Interoperable Online Use",
+      "url": "https://www.nccoe.nist.gov/sites/default/files/2026-11/nist-sp-1800-42-2pd.pdf",
+      "referenceDetails": "Pages ii-iii (comment period November 17 to December 20, 2026; voluntary status); section 3.4 Figure 4 (Revocation row); section 5.2.2.2 lines 589-601 and the Caution that follows."
+    },
+    {
+      "title": "6 CFR part 37, subpart A, sections 37.7 to 37.10, temporary waiver for mobile driver's licenses",
+      "url": "https://www.ecfr.gov/current/title-6/section-37.10",
+      "referenceDetails": "Sections 37.4 (incorporation by reference), 37.8 (introductory text and paragraph (b)), 37.10(a)(2), 37.10(a)(4); appendix A (revocation of certificates and of staff authenticators)."
+    },
+    {
+      "title": "Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes; Waiver for Mobile Driver's Licenses",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/pdf/2024-23881.pdf",
+      "referenceDetails": "Part IV.V.8, mDL Lifecycle Management, 89 FR 85366."
+    }
+  ],
+  "generationRunId": "2026-12-29-mdl-status-checks",
+  "generationModelId": "claude-fable-5-2",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "medium"
+}

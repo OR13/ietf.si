@@ -1,0 +1,47 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "fable-copy-critic-2026-12-29-a90bb376f1972299b",
+  "modelId": "claude-fable-5-2",
+  "recheckOf": "copy-critic.json",
+  "inputs": {
+    "candidateSha256": "13bf470e8a778ebbdbcc5c4a92bba96b48d34292b53ee1e0e317bed5fb57ad47",
+    "evidenceSha256": "f20841673644f104b80c95372364fc0f3a54446f88d2bccb8fe4d4775f5ff8d6",
+    "claimMapSha256": "92e7966afcb2f9455e26de6a5150269565d7e17834b61924ee74b20b8d6ac90f",
+    "handoffSha256": "f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d",
+    "slopcheckSha256": "bf3bd426ea6bd5b82f1a5884db0273b1df5c7321ead9d50f9b59331c0c90c553"
+  },
+  "rawResultSha256": "0186ed52850eded53f00cba48cc29c359c0b82db5d047a056688cd3711ed09d4",
+  "startedAt": "2026-12-29T14:40:01Z",
+  "finishedAt": "2026-12-29T14:40:39Z",
+  "disposition": "accept",
+  "summary": "The final text and the reader prompt are fit to publish within my remit. My three recheck-1 notes are resolved: the judgment now says the regulation 'has agencies that accept mobile licenses validate license data as an ISO standard requires', the deck says 'groups licenses into published status lists and who hosts them', and the body uses 'The specification warns' and 'Accepting agencies must'. The seven findings from my first review remain resolved. Every sentence is supported by S1 to S4, the revision introduced no new error, overstatement or tic, and a first-time reader can follow each term where it appears. No findings.",
+  "checks": [
+    "Hashes of final-candidate.json, slopcheck-final.json, reader-handoff.txt, evidence.json and claims.json match the brief; S1 to S5 are byte-identical to the texts inspected in the first review.",
+    "Headline: conditional 'could learn' matches the evidence limit that no state deployment is shown.",
+    "Deck: sentence 2 is supported by S1 12.1 (list size), 12.2 (unique list or URI) and 12.6 (separate Status Provider); 'published status lists' now introduces the lists before the judgment names the Token Status List. Sentence 3 matches evidence.json: 'Nothing in the packet shows which states publish a token status list for mDLs'. The approval date rests on evidence.json's status field; the Datatracker record is not in this directory.",
+    "Judgment sentences 1 and 2 against S1 12.1 and 12.2: 'the Issuer may analyse data from the HTTP request to identify the Relying Party'; 'the Issuer does not learn for which Referenced Token the Relying Party is requesting the Status List'; bypass by 'Generating a unique Status List for every Referenced Token' or 'Encoding a unique URI in each Referenced Token'. Supported, with both conditions stated.",
+    "Judgment sentence 3 against S3 37.10(a)(2) and a whole-file search for 'revo': revocation appears only for 'the State's certificate systems and keys', staff authenticators and CRL/OCSP logging. Supported, and limited to 'the sections read'. TSA is spelled out on first use.",
+    "Judgment sentence 4 against S3 37.8: 'A Federal agency that elects to accept mDLs under this section must ... Use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)'. Supported; the duty is now placed on accepting agencies and the unread standard is disclosed.",
+    "Body paragraph 1 against S1 section 1, section 8 (HTTP GET), 12.1, 12.2 and 12.6: all four sentences supported. 'The specification warns' matches the deck's term.",
+    "Body paragraph 2: sentence 1 against S3 37.10(a)(2); sentence 2 against S3 37.8(b); sentence 3 against S4 Part IV.V.8, 89 FR 85366 ('TSA believes it is premature to prescribe requirements that the commenter recommends'), where 'lifecycle proposals' fits a commenter's recommendations; sentence 4 against S2 Figure 4 and the 5.2.2.2 Caution ('implementing these correctly is essential'); sentence 5 against S1 (no minimum size; third-party hosting 'may' in 12.6), S2 (voluntary) and S3/S4 (no status-list provision found by search). All supported.",
+    "Citations: all 13 `after` strings match the text exactly and point to the right sources. Body is 150 words.",
+    "Source list and tags: unchanged from recheck 1 and correct against the texts; S1's note on revision -20 rests on a Datatracker history I cannot inspect and does not conflict with S1. Tags us:nist and us:tsa fit the cited records.",
+    "Claude-isms items 1 to 128 against each sentence: no new match beyond the two checker hits, both dismissed. 'Was not read' has no stated doer (item 98) in two places; 'the sections read' and 'No record reviewed' make the briefing the doer, so it stands.",
+    "First-time reader pass: 'status lists' (deck) precedes 'Token Status List' (judgment); 'verifier' and 'issuer, here a state' are defined in place; TSA is expanded; NIST, IETF and ISO appear as named bodies with their documents in the source list; 'relay', 'third-party host' and 'list address' are plain enough in context. 'Lifecycle proposals' is the one piece of jargon and is readable from the word itself.",
+    "Reader prompt: unchanged. The URL matches urlMonth and slug, and it asks for changes since the evidence date, the roles of people, products and organizations, and dated linked primary sources. The cutoff comes from the page line 'Evidence as of Dec 29, 2026'."
+  ],
+  "findings": [],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "reason": "Item 3 exception. ', not individual licenses' corrects the reading that the regulation's word 'revocation' covers revoking a person's license; S3 37.10(a)(2) limits it to 'the State's certificate systems and keys'."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "reason": "Item 16 does not apply. The evaluation is NIST's, attributed to NIST and close to its words ('implementing these correctly is essential to achieving appropriate privacy outcomes'), and it follows the statement of what the guide does."
+    }
+  ]
+}

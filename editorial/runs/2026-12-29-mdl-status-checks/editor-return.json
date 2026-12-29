@@ -1,0 +1,271 @@
+{
+ "role": "editor",
+ "version": "2.4",
+ "disposition": "revise",
+ "summary": "The mechanism account matches the IETF draft, but the frozen copy overstated three things that the primary text does not carry: that many licenses per list is enough to hide which license was checked, that the mechanism is in use, and that federal rules are known to leave the choices to states. All seventeen critic findings are accepted or accepted with modified wording and none is rejected or held. The revision changes the central finding's conditions, the federal sentence's scope and certainty, and the sources cited in the judgment, so it is substantive and all three critics must recheck the exact final text. I read the final headline, deck, judgment and body against Claude-isms items 3, 19, 21 and 94: one contrast pair remains (', not individual licenses', kept under item 3's exception), 'It does not show which license was checked' answers a reading the mechanism invites and is not a staged reveal, every subject is a real actor or document, and the closing sentence states a fact about the records and labels nothing.",
+ "inputCheck": "The three reports record identical input hashes: candidate b3ba851c49cda5cb3ae27e0dfa90abc37ae68509b2f6536827ad641dea1efe3e, evidence f20841673644f104b80c95372364fc0f3a54446f88d2bccb8fe4d4775f5ff8d6, claim map 92e7966afcb2f9455e26de6a5150269565d7e17834b61924ee74b20b8d6ac90f, handoff f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d, slopcheck aafadb718e7fc4ff8be52bd180048ce590ad166bbcb949e9f015715fb296560d. The candidate hash also equals candidateSha256 in slopcheck-reviewed.json. I did not recompute the file hashes myself.",
+ "readerTest": "A reader can explain that people who carry a mobile driver's license could have their state learn where the license is checked, and that under the IETF mechanism this turns on the state's own choices: the state can learn which business or agency fetched a list and when, and it cannot tell which license was checked only if it puts many licenses on each list and gives them one list address. The words that carry it are the headline, the deck's 'depends on how the state builds and hosts its lists' and the first two judgment sentences. They depend on S1 section 12.1 ('the Issuer does not learn for which Referenced Token the Relying Party is requesting the Status List'; 'the Issuer may analyse data from the HTTP request to identify the Relying Party') and section 12.2 (the two bypasses). The reader also learns that no record shows a state using the mechanism, and that the TSA regulation names no license-level revocation check in the sections read while its reader validation follows an ISO standard that was not read (6 CFR 37.8(b)).",
+ "handoffCheck": "The prompt uses the briefing URL https://ietf.si/2026-12/mobile-drivers-license-status-checks/, which matches urlMonth and slug, and asks for what has changed since the evidence date with dated, linked primary sources. It does not state the date; the reader's agent gets it from the page line 'Evidence as of Dec 29, 2026'. The wording is fixed by the build and this run cannot edit it, so no change is required. No revision here changes the URL, slug or asOf. The final copy and the prompt must be read together again after the rechecks, before binding.",
+ "adjudications": [
+  {
+   "issueId": "ietf-1",
+   "action": "modified",
+   "resultingWords": "judgment: \"It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address.\" body: \"The draft warns an issuer could give each credential its own list or list address.\"",
+   "reason": "S1 section 12.2 names two bypasses: 'Generating a unique Status List for every Referenced Token' and 'Encoding a unique URI in each Referenced Token which points to the underlying Status List'. The second works with a large list, so 'many licenses on each list' alone was not sufficient. I took the critic's judgment condition verbatim and wrote 'its own list or list address' in the body so that 'address' cannot be read as the verifier's network address from the sentence before. S1 section 1 supports 'place each credential in a signed list': each token 'is allocated an index' in a list 'protected by cryptographic signature or MAC'. 'The draft warns' also fixes the speaker."
+  },
+  {
+   "issueId": "ietf-2",
+   "action": "modified",
+   "resultingWords": "deck: \"Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state builds and hosts its lists. No record reviewed shows a state using the specification.\"",
+   "reason": "The frozen deck's present tense implied deployment. S1 section 6.1 makes use the issuer's choice, S2's Caution says 'if issuers and verifiers choose to use this specification', and S2 Figure 4 lists a second revocation option. I did not use 'would govern': S1 section 12 describes what an issuer can learn and obliges nobody. The deck now states the dependency that S1 sections 12.1, 12.2 and 12.6 support and says no record shows use."
+  },
+  {
+   "issueId": "ietf-3",
+   "action": "accepted",
+   "resultingWords": "deck: \"an IETF specification approved in June 2026 and awaiting publication\"",
+   "reason": "S1 is headed 'Internet-Draft', 'Intended status: Standards Track'. 'Internet standard' names a maturity level the document does not have and 'nearing publication' forecasts a date no record gives. The deck now avoids the word 'standard' altogether, which is narrower than the critic's 'proposed Internet standard' and adds no claim."
+  },
+  {
+   "issueId": "ietf-4",
+   "action": "accepted",
+   "resultingWords": "sources S1 referenceDetails: \"Abstract; sections 1, 1.2, 6.3, 12.1, 12.2, 12.6 of revision -22 (2026-12-15), posted after the IESG approved revision -20. Status (IESG approval for Proposed Standard 2026-06-04, in RFC Editor queue, no RFC number) from the Datatracker record checked 2026-12-29.\" Body words 'approved in June 2026' stand.",
+   "reason": "The retained Datatracker history supplied to me shows '2026-06-04 20 Morgan Condie IESG has approved the document' and 'IESG state changed to RFC Ed Queue', then revisions -21 (2026-06-21) and -22 (2026-12-15) posted during RFC Editor processing, with RPC status 'Awaiting Publisher' on 2026-12-23. The approval and its date are confirmed, and the approved revision was -20. The excerpt does not show the words 'Proposed Standard'; that level rests on the evidence record and S1's 'Intended status: Standards Track', and it appears only in the reference note."
+  },
+  {
+   "issueId": "policy-1",
+   "action": "modified",
+   "resultingWords": "judgment: \"In the sections read, TSA's regulation for federal agencies names no revocation check for an individual license, and it sets reader validation by an ISO standard that was not read.\" body: \"Agencies must validate license data as an ISO standard requires; that standard was not read.\" and \"No record read sets a minimum list size or requires third-party hosting.\"",
+   "reason": "6 CFR 37.8(b) requires an accepting agency to 'Use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)', and that standard was not read, so 'neither require nor forbid' said more than the text read can carry. S2 lines 589-591 say ISO/IEC 18013-5 'allows for relying parties to check the validity of an mDL using a privacy-preserving status list', so the unread standard bears on the question. I accepted the substance and reworded: the judgment names the absence in the sections read and the dependence on the unread standard. The closing sentence no longer says the records 'leave' choices 'to each state', because the sources show silence and not delegation; it states only what S1 sections 12.1, 12.6 and 13.4, S2 and S3 show. The NIST sentence left the judgment to keep it at three sentences. The body still reports NIST's listing and its statement on privacy controls; 'option' carries the voluntary character, and the 150-word limit left no room for the risk-assessment clause, which is a loss of detail and not a change of claim."
+  },
+  {
+   "issueId": "policy-2",
+   "action": "accepted",
+   "resultingWords": "body: \"NIST's draft guide\"",
+   "reason": "S2 section 1.1 (line 215) calls SP 1800-42 'the base document that covers information applicable generally across mDL deployments', section 1.2 lists 'State and Federal agencies' in its audience, and the financial-sector material is assigned to SP 1800-42A. The Feedback note (lines 49-51) says the opposite. The neutral wording is true under either reading."
+  },
+  {
+   "issueId": "policy-3",
+   "action": "accepted",
+   "resultingWords": "body: \"In 2024 TSA called a commenter's proposed lifecycle requirements premature.\"",
+   "reason": "S4 part IV.V.8, 89 FR 85366: the commenter's examples were validity periods, refresh periods, push-based updates, expiration dates and device limits, and TSA wrote that it 'believes it is premature to prescribe requirements that the commenter recommends'. Revocation is not named and the reason given was for 'certain lifecycle management tasks'. The reason clause is dropped. TSA's pointer to the AAMVA guidelines did not fit in 150 words and is recorded in the known limits."
+  },
+  {
+   "issueId": "policy-4",
+   "action": "accepted",
+   "resultingWords": "body: \"The draft warns\"",
+   "reason": "The warning is S1 section 12.2. 'It' followed a sentence whose subject was the issuer."
+  },
+  {
+   "issueId": "policy-5",
+   "action": "accepted",
+   "resultingWords": "judgment: \"TSA's regulation for federal agencies\"",
+   "reason": "S3 section 37.8 covers only 'A Federal agency that elects to accept mDLs'. No federal provision on business verifiers was reviewed. The judgment sentence is now tied to the TSA regulation and federal agencies, and the headline no longer speaks of 'federal rules'."
+  },
+  {
+   "issueId": "policy-6",
+   "action": "accepted",
+   "resultingWords": "sources S2 referenceDetails: \"Pages ii-iii (comment period November 17 to December 20, 2026; voluntary status); section 3.4 Figure 4 (Revocation row); section 5.2.2.2 lines 589-601 and the Caution that follows.\"",
+   "reason": "In the text rendering the comment period (line 63) sits above the page ii footer and the voluntary-status statement (lines 94-96) above the page iii footer. Checked against the text rendering only, not PDF page labels."
+  },
+  {
+   "issueId": "copy-1",
+   "action": "modified",
+   "resultingWords": "headline: \"What a state could learn when someone checks a mobile driver's license\" deck: \"A mobile driver's license is stored on a phone, and a business or agency may want to confirm it has not been revoked. Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state builds and hosts its lists. No record reviewed shows a state using the specification.\"",
+   "reason": "The headline is the critic's. The deck takes the critic's first and last sentences with 'is stored on a phone' and 'No record reviewed shows a state using' it. I replaced the critic's middle sentence, 'would limit what the issuing state learns', because S1 sections 12.1 and 12.2 show the outcome turns on the state's own choices; a flat 'would limit' is more certain than the source."
+  },
+  {
+   "issueId": "copy-2",
+   "action": "modified",
+   "resultingWords": "body paragraph 2: \"TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses. Agencies must validate license data as an ISO standard requires; that standard was not read. In 2024 TSA called a commenter's proposed lifecycle requirements premature. NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential. No record read sets a minimum list size or requires third-party hosting.\"",
+   "reason": "Accepted: the headline's federal half is dropped, the body says which duty the unread ISO standard defines, and the move narration 'Read together, the records leave' is gone. Modified: the TSA sentence follows policy-3 and drops the 'absence of standardized mechanisms' clause, because the critic's text kept it without 'certain'. The AAMVA guidelines are not named in the body: the 150-word limit did not allow it once the 37.8(b) duty was stated, and in the text read their incorporation is tied to data elements and records retention (S3 37.10(a)(1)(vii), (a)(1)(ix), (a)(4)(ii)), while 37.8(b) names only the ISO standard for reader validation. That they were not read, and that TSA said they address lifecycle management, is in the known limits. The closing sentence says 'No record read sets a minimum list size or requires third-party hosting' and not 'No provision read sets list size or hosting', because S1 section 13.4 does contain size recommendations of another kind."
+  },
+  {
+   "issueId": "copy-3",
+   "action": "accepted",
+   "resultingWords": "body: \"NIST's draft guide\"",
+   "reason": "Same evidence as policy-2: S2 abstract, sections 1.1 to 1.3 against the Feedback note."
+  },
+  {
+   "issueId": "copy-4",
+   "action": "accepted",
+   "resultingWords": "body: \"The draft warns\"",
+   "reason": "Same as policy-4."
+  },
+  {
+   "issueId": "copy-5",
+   "action": "modified",
+   "resultingWords": "judgment: \"A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when. It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address.\"",
+   "reason": "The split keeps every fact and the condition and moves the appositive next to 'verifier'. The second sentence also carries the ietf-1 condition. To stay within three sentences the NIST sentence left the judgment; the body reports NIST."
+  },
+  {
+   "issueId": "copy-6",
+   "action": "modified",
+   "resultingWords": "sources S2 referenceDetails: \"Pages ii-iii\"",
+   "reason": "Both facts are on pages ii and iii; nothing cited is on page i, so the narrower range from policy-6 is used."
+  },
+  {
+   "issueId": "copy-7",
+   "action": "modified",
+   "resultingWords": "body: \"The issuer may still see the verifier's network address unless a relay or third-party host hides it.\"",
+   "reason": "S1 section 12.1 lists two mitigations, 'private relay protocols or other mechanisms hiding the original sender' and 'trusted Third Party Hosting'. The sentence now names both. 'Unless ... hides it' is conditional on the address being hidden, which matches 'mechanisms hiding the original sender' and section 12.6's 'the Issuer has no means to identify the Relying Party'. 'See the verifier's network address' is the fact S1 gives ('the sender's IP address'); identification from it stays the draft's 'may'."
+  }
+ ],
+ "slopcheck": [
+  {
+   "id": "SC-1",
+   "action": "revised",
+   "reason": "Deck sentence replaced: \"Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state builds and hosts its lists.\" The state is a real actor (item 21 does not apply), but the sentence was revised under ietf-2 and copy-1."
+  },
+  {
+   "id": "SC-2",
+   "action": "revised",
+   "reason": "\"A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when. It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address.\" Two sentences of 21 and 25 words; every fact and the condition are kept."
+  },
+  {
+   "id": "SC-3",
+   "action": "kept",
+   "reason": "Item 3 exception: the contrast corrects a specific wrong reading, that the regulation's word 'revocation' covers a person's license. S3 37.10(a)(2) limits it to 'the State's certificate systems and keys'."
+  },
+  {
+   "id": "SC-4",
+   "action": "kept",
+   "reason": "Item 16 does not apply. The evaluation is NIST's, attributed to NIST and close to its words in the S2 Caution: 'implementing these correctly is essential to achieving appropriate privacy outcomes'."
+  }
+ ],
+ "revisionType": "substantive",
+ "requiredRecheckRoles": [
+  "ietf-critic",
+  "policy-critic",
+  "copy-critic"
+ ],
+ "final": {
+  "headline": "What a state could learn when someone checks a mobile driver's license",
+  "deck": "A mobile driver's license is stored on a phone, and a business or agency may want to confirm it has not been revoked. Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state builds and hosts its lists. No record reviewed shows a state using the specification.",
+  "judgment": "A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when. It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address. In the sections read, TSA's regulation for federal agencies names no revocation check for an individual license, and it sets reader validation by an ISO standard that was not read.",
+  "paragraph1": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, place each credential in a signed list of many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still see the verifier's network address unless a relay or third-party host hides it. The draft warns an issuer could give each credential its own list or list address.",
+  "paragraph2": "TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses. Agencies must validate license data as an ISO standard requires; that standard was not read. In 2024 TSA called a commenter's proposed lifecycle requirements premature. NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential. No record read sets a minimum list size or requires third-party hosting.",
+  "tags": [
+   "us:nist",
+   "us:tsa"
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "referenceDetails": "Abstract; sections 1, 1.2, 6.3, 12.1, 12.2, 12.6 of revision -22 (2026-12-15), posted after the IESG approved revision -20. Status (IESG approval for Proposed Standard 2026-06-04, in RFC Editor queue, no RFC number) from the Datatracker record checked 2026-12-29."
+   },
+   {
+    "id": "S2",
+    "referenceDetails": "Pages ii-iii (comment period November 17 to December 20, 2026; voluntary status); section 3.4 Figure 4 (Revocation row); section 5.2.2.2 lines 589-601 and the Caution that follows."
+   },
+   {
+    "id": "S3",
+    "referenceDetails": "Sections 37.4 (incorporation by reference), 37.8 (introductory text and paragraph (b)), 37.10(a)(2), 37.10(a)(4); appendix A (revocation of certificates and of staff authenticators)."
+   },
+   {
+    "id": "S4",
+    "referenceDetails": "Part IV.V.8, mDL Lifecycle Management, 89 FR 85366."
+   }
+  ],
+  "citations": [
+   {
+    "field": "judgment",
+    "after": "A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when.",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "field": "judgment",
+    "after": "It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address.",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "field": "judgment",
+    "after": "In the sections read, TSA's regulation for federal agencies names no revocation check for an individual license, and it sets reader validation by an ISO standard that was not read.",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, place each credential in a signed list of many credentials.",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "A verifier downloads the whole list, so the issuer does not learn which credential prompted the request.",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "The issuer may still see the verifier's network address unless a relay or third-party host hides it.",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "The draft warns an issuer could give each credential its own list or list address.",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses.",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "Agencies must validate license data as an ISO standard requires; that standard was not read.",
+    "sources": [
+     "S3"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "In 2024 TSA called a commenter's proposed lifecycle requirements premature.",
+    "sources": [
+     "S4"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential.",
+    "sources": [
+     "S2"
+    ]
+   },
+   {
+    "field": "body",
+    "after": "No record read sets a minimum list size or requires third-party hosting.",
+    "sources": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "knownLimits": [
+  "No record reviewed shows that any state publishes a token status list for mobile licenses or that any federal reader checks one.",
+  "ISO/IEC 18013-5:2021(E), which 6 CFR 37.8(b) makes the measure of reader validation, was not read. Neither were the AAMVA mDL Implementation Guidelines, which the regulation also incorporates and which TSA said in 2024 address lifecycle management, or TSA's Waiver Application Guidance. Any of them could require, permit or constrain status checks, list size or hosting.",
+  "The Token Status List is an approved Internet-Draft in the RFC Editor queue with no RFC number. The text read is revision -22, posted after the IESG approved revision -20, and the published RFC may differ. The 'Proposed Standard' level rests on the Datatracker record as summarized in the evidence file; the history excerpt given to the editor confirms the approval and its date but does not show that phrase.",
+  "The application of the IETF draft's general issuer analysis to a state issuing mobile licenses is an inference. The draft names ISO mdoc as a token format and does not mention states or U.S. agencies. How a mobile license would carry the status reference depends on the unread ISO standard.",
+  "NIST SP 1800-42 is a second public draft whose comment period closed on December 20, 2026. It is voluntary and may change. Its Feedback note and its sections 1.1 to 1.3 describe its scope differently, so the copy calls it only a draft guide.",
+  "The TSA regulation reviewed covers federal agencies' acceptance of mobile licenses for REAL ID purposes. No federal rule on business verifiers was reviewed.",
+  "TSA's 2024 statement answered a comment that did not name revocation, and it is not evidence of TSA's view on status lists.",
+  "The source title for the regulation names sections 37.7 to 37.10, while the reference details now also cite section 37.4, which is in the same retained text.",
+  "Page locators for the NIST draft were checked against the text rendering and not the PDF page labels.",
+  "The final text has not been run through slopcheck or rechecked by the critics. Both must happen before the decision is bound."
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "role": "policy-critic",
+ "disposition": "accept",
+ "summary": "The second revision changes wording only, and every changed passage is supported by the source texts. My six first-round findings remain resolved, two of my three optional notes from recheck 1 were taken (the duty now falls on 'Accepting agencies', and TSA is expanded at first use in the judgment), and the third (source 3 title omits section 37.4) was declined with a reason I accept. No new policy error, overstatement, unsupported claim or unclear attribution was introduced. Body is 150 words. Both slopcheck findings are dismissed. One optional note is carried forward; nothing must change before publication within my remit.",
+ "checks": [
+  "Hashes: final-candidate, slopcheck-final, reader-handoff, evidence and claims match brief.md. S1 to S5 hashes equal those of the files I read in recheck 1, so the earlier source reading applies; I reread the passages behind each changed sentence.",
+  "Body length: 150 words by whitespace count; within the limit.",
+  "Deck, 'what the issuing state learns from that check depends on how the state groups licenses into published status lists and who hosts them': S1 12.1 ('The herd privacy is depending on the number of entities within the Status List'), 12.2 (a unique list or unique URI per token defeats it) and 12.6 ('If the roles of the Status Issuer and the Status Provider are performed by different entities, this may give additional privacy assurances'). The lists now have a referent for a reader of the deck alone. The next sentence, 'No record reviewed shows a state using the specification', keeps the claim conditional and matches evidence.json evidenceLimits. Pass.",
+  "Judgment sentence 3, 'In the sections read, the Transportation Security Administration (TSA) regulation for federal agencies names no revocation check for an individual license': issuer per S4 opening ('Transportation Security Administration (TSA), Department of Homeland Security (DHS)', 'ACTION: Final rule'); in S3 'revocation' appears only at 37.10(a)(2) and in appendix A for certificate systems, keys, trusted-role authenticators and logging. Pass.",
+  "Judgment sentence 4, 'It has agencies that accept mobile licenses validate license data as an ISO standard requires, and that standard was not read': S3 37.8, 'A Federal agency that elects to accept mDLs under this section must— ... (b) Use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)'. Actor, duty and condition are now explicit; the unread-standard limit is stated in the judgment itself. Cited to source 3. Pass.",
+  "Body, 'Accepting agencies must validate license data as an ISO standard requires; that standard was not read': same provision; the duty is now limited to agencies that accept, consistent with S4 IV.G 'Nothing in this final rule requires a Federal agency to accept mDLs.' 'Accepting' is intelligible after 'federal acceptance' in the sentence before. Pass.",
+  "Body, 'In 2024 TSA called a commenter's lifecycle proposals premature': S4 IV.V.8, 89 FR 85366: 'A commenter recommended that the rule implement requirements on States to manage the lifecycle of issued mDLs' and 'TSA believes it is premature to prescribe requirements that the commenter recommends.' 'Proposals' is a fair word for recommended requirements and avoids implying the requirements already existed. Pass.",
+  "Body, 'The specification warns an issuer could give each credential its own list or list address': speaker is S1 (section 12.2). 'Specification' matches the deck's 'IETF specification', and 'awaiting publication' in the same paragraph keeps its unpublished status visible; it cannot be taken for the NIST guide or the regulation. Pass.",
+  "Unchanged sentences rechecked against the same passages as in recheck 1: 'TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses' (S3 37.10(a)(2), appendix A); 'NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential' (S2 Figure 4; Caution after line 601); 'No record read sets a minimum list size or requires third-party hosting' (S1 12.1, 12.6, 13.4; S2 lines 598-601; S3; S4 IV.V.8). All pass.",
+  "Status and category: deck and body still say 'approved in June 2026 and awaiting publication' for an IETF specification, not 'standard'; NIST document is 'draft guide'; TSA instrument is a 'regulation'. No claim of adoption by any state or agency, of legal compliance through the specification, or of IETF or government endorsement. The June approval date rests on the Datatracker record, which is not in this directory; nothing here contradicts it.",
+  "Source list and tags unchanged from recheck 1 and still correct: source 2 'Pages ii-iii'; source 3 details include 37.4; source 4 cites IV.V.8 at 89 FR 85366; tags us:nist and us:tsa supported. Evidence date 2026-12-29 consistent with the packet.",
+  "Reader prompt: unchanged fixed text; no policy claim. Nothing to change.",
+  "First-time reader pass: TSA is now expanded in the judgment before the body uses the abbreviation. 'Verifier' and 'issuer' are glossed at first use; 'status lists' is introduced in the deck; 'list address' is set up in the judgment. NIST and ISO remain unexpanded and 'lifecycle' unexplained; the source list gives NIST's full name by URL and document, and the body has no spare words. Acceptable; no change required."
+ ],
+ "findings": [
+  {
+   "id": "residual-3",
+   "passage": "sources[2].title: \"6 CFR part 37, subpart A, sections 37.7 to 37.10, temporary waiver for mobile driver's licenses\" with referenceDetails beginning \"Sections 37.4 (incorporation by reference)\"",
+   "finding": "Carried forward from recheck 1 and still optional. The title's range omits section 37.4, which the details cite. The editor declined because the title is outside the fields the editor returns; the details and the linked subpart let a reader find 37.4, so this does not block publication.",
+   "evidence": "S3 37.4(f)(3): ISO/IEC 18013-5:2021(E) 'IBR approved for §§ 37.8(b); 37.10(a); and appendix A to this subpart'.",
+   "resolution": "Optional, if titles can be edited without a new round: \"6 CFR part 37, subpart A, sections 37.4 and 37.7 to 37.10, temporary waiver for mobile driver's licenses\".",
+   "severity": "minor"
+  }
+ ],
+ "slopcheck": [
+  {
+   "id": "SC-1",
+   "verdict": "dismissed",
+   "reason": "The contrast states the finding: the regulation text read uses 'revocation' for 'the State's certificate systems and keys' (37.10(a)(2)) and for nothing about an individual license. The negative half is the fact the reader needs and it is accurate."
+  },
+  {
+   "id": "SC-2",
+   "verdict": "dismissed",
+   "reason": "The phrase is an attributed paraphrase of NIST's words ('implementing these correctly is essential to achieving appropriate privacy outcomes'), not the article's own evaluation, and the sentence first reports what NIST does with the mechanism."
+  }
+ ]
+}

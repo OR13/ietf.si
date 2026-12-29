@@ -1,0 +1,43 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-29T14:40:01Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "13bf470e8a778ebbdbcc5c4a92bba96b48d34292b53ee1e0e317bed5fb57ad47",
+    "proseSha256": "d86620c07c558b9bb55059a4acd5a8ad236fd572551250564f70ba8e50a6d291",
+    "prose": "# What a state could learn when someone checks a mobile driver's license\n\nA mobile driver's license is stored on a phone, and a business or agency may want to confirm it has not been revoked. Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state groups licenses into published status lists and who hosts them. No record reviewed shows a state using the specification.\n\nA Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when. It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address. In the sections read, the Transportation Security Administration (TSA) regulation for federal agencies names no revocation check for an individual license. It has agencies that accept mobile licenses validate license data as an ISO standard requires, and that standard was not read.\n\nThe IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, place each credential in a signed list of many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still see the verifier's network address unless a relay or third-party host hides it. The specification warns an issuer could give each credential its own list or list address.\n\nTSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses. Accepting agencies must validate license data as an ISO standard requires; that standard was not read. In 2024 TSA called a commenter's lifecycle proposals premature. NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential. No record read sets a minimum list size or requires third-party hosting.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 9,
+      "col": 102,
+      "text": ", not i",
+      "sentence": "TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-2",
+      "rule": "preframe",
+      "severity": "info",
+      "line": 9,
+      "col": 368,
+      "text": "correct implementation",
+      "sentence": "NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential.",
+      "hint": "evaluative preframe around work; state what the work does before judging it",
+      "kind": "preframe"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

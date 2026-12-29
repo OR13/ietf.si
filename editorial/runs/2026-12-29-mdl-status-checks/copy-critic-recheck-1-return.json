@@ -1,0 +1,66 @@
+{
+ "role": "copy-critic",
+ "disposition": "revise",
+ "summary": "All seven of my earlier findings are resolved, and every sentence of the final text is supported by S1 to S4. The revision introduced no factual error or overstatement. Two phrases in the most prominent fields fail the first-time-reader test and should change before publication: the judgment's 'sets reader validation by an ISO standard' (the mDL reader device is never introduced, so 'reader validation' is opaque) and the deck's 'its lists' (no list has been mentioned yet). Both fixes are wording only and change no claim. A third, optional note covers two small body clarifications that fit in 150 words. The reader prompt is unchanged and usable.",
+ "checks": [
+  "Hashes of final-candidate.json, slopcheck-final.json, reader-handoff.txt, evidence.json and claims.json match the brief; S1 to S5 are byte-identical to the texts I inspected in the first review.",
+  "Headline 'What a state could learn when someone checks a mobile driver's license': conditional mood matches the evidence (no state deployment shown). copy-1 resolved.",
+  "Deck sentence 1: plain fact, intelligible. Sentence 2: supported by S1 12.1 (list size), 12.2 (unique list or URI) and 12.6 (hosting); 'approved in June 2026 and awaiting publication' matches evidence.json's status field; 'its lists' has no antecedent for a first-time reader. Finding r-2. Sentence 3: matches the evidence limit 'Nothing in the packet shows which states publish a token status list for mDLs'.",
+  "Judgment sentence 1 against S1 12.1: 'the Issuer may analyse data from the HTTP request to identify the Relying Party'. Supported; 'verifier' is defined in place. copy-5 resolved.",
+  "Judgment sentence 2 against S1 12.1 and 12.2: 'the Issuer does not learn for which Referenced Token the Relying Party is requesting the Status List'; bypass by 'Generating a unique Status List for every Referenced Token' or 'Encoding a unique URI in each Referenced Token'. Both conditions are now stated. Supported.",
+  "Judgment sentence 3 against S3 37.8(b) and 37.10(a)(2): the content is supported ('Use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)'; revocation only for 'the State's certificate systems and keys'). The wording 'sets reader validation by' is unclear. Finding r-1.",
+  "Body sentence 1 against S1 section 1 ('Each Referenced Token is allocated an index'; 'protected by cryptographic signature or MAC'). Supported.",
+  "Body sentence 2 against S1 12.1 and the section 8 'HTTP GET request'. Supported.",
+  "Body sentence 3 against S1 12.1 ('private relay protocols or other mechanisms hiding the original sender'; 'trusted Third Party Hosting') and 12.6. Supported. copy-7 resolved.",
+  "Body sentence 4 against S1 12.2. Supported; 'list address' cannot be confused with the network address in the sentence before. copy-4 resolved. 'The draft' is the first time the page calls the IETF document a draft. Note r-3.",
+  "Body sentence 5 against S3 37.10(a)(2) and a whole-file search for 'revo'. Supported.",
+  "Body sentence 6 against S3 37.8: the duty falls on 'A Federal agency that elects to accept mDLs'. Supported; 'Agencies must' drops the election. Note r-3.",
+  "Body sentence 7 against S4 Part IV.V.8, 89 FR 85366: 'TSA believes it is premature to prescribe requirements that the commenter recommends'. Supported, and no longer ties the reasoning to revocation. 'Lifecycle requirements' is jargon but readable from the word 'lifecycle'; no change required.",
+  "Body sentence 8 against S2 Figure 4 and the 5.2.2.2 Caution. Supported; 'NIST's draft guide' is true under either reading of S2. copy-3 resolved.",
+  "Body sentence 9: S1 contains no minimum list size (search for 'minimum' finds none; 13.4 covers transmission size and byte alignment) and makes third-party hosting optional (12.6 'may'); S2 is voluntary; no S3 or S4 passage searched addresses status lists. Supported as a statement about the records read. copy-2 resolved: the 'leave to each state' claim and the headline's federal half are gone.",
+  "Citations: all 12 `after` strings match the text exactly and point to the right sources. Body is 150 words.",
+  "Source list: S2 pages 'ii-iii' is correct against the page footers (copy-6 resolved). S3 adds 37.4, which is in the text. S4 now lists only IV.V.8, the one passage used. S1's 'posted after the IESG approved revision -20' rests on a Datatracker history that is not in this directory, so I could not check it; it does not conflict with the S1 text (revision -22, 15 December 2026).",
+  "Tags us:nist and us:tsa: both agencies remain sources of cited body sentences.",
+  "Claude-isms items 1 to 128 against each sentence: no new tic. The one contrast pair is earned (SC-1). 'Was not read' appears in the judgment and the body without a doer (item 98); the page's 'sections read' and 'No record reviewed' make the doer the briefing, so I leave it.",
+  "First-time reader pass: 'Token Status List' is named in the judgment before the body explains it, but the deck's 'IETF specification' and the judgment's own description carry the reader. 'Verifier', 'issuer, here a state', 'relay', 'third-party host', 'TSA', 'NIST', 'ISO standard' are intelligible where they appear. Exceptions: r-1 and r-2.",
+  "Reader prompt: unchanged; URL matches urlMonth and slug; asks for changes since the evidence date, roles, and dated linked primary sources. The cutoff date comes from the page line 'Evidence as of Dec 29, 2026'."
+ ],
+ "findings": [
+  {
+   "id": "r-1",
+   "passage": "analysis.judgment: \"and it sets reader validation by an ISO standard that was not read.\"",
+   "finding": "A first-time reader has not been told that an agency checks a mobile license with a device the regulation calls an mDL reader. 'Reader validation' is a noun pair with no visible doer (item 121): it can be read as validating the reader, or as something done by the person reading the page. The opening conclusion is the place a non-specialist most needs the duty stated plainly: who must do what.",
+   "evidence": "S3 section 37.8(b): 'Use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)'.",
+   "resolution": "\"In the sections read, TSA's regulation for federal agencies names no revocation check for an individual license, and it has agencies validate license data as an ISO standard requires; that standard was not read.\" Update the judgment citation's `after` string to this sentence (source 3). No claim changes.",
+   "severity": "minor"
+  },
+  {
+   "id": "r-2",
+   "passage": "summary: \"depends on how the state builds and hosts its lists.\"",
+   "finding": "The deck has not mentioned any list, so 'its lists' points at nothing. On a home page the deck appears with the headline alone, and the reader cannot tell what kind of list a state would build or why it bears on a license check.",
+   "evidence": "S1 section 1: 'a Status List data structure that describes the individual statuses of multiple Referenced Tokens'; sections 12.1 and 12.6.",
+   "resolution": "\"Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state groups licenses into published status lists and who hosts them.\"",
+   "severity": "minor"
+  },
+  {
+   "id": "r-3",
+   "passage": "body: \"The draft warns an issuer could give each credential its own list or list address.\" and \"Agencies must validate license data as an ISO standard requires\"",
+   "finding": "Optional. The page calls the IETF document a 'specification ... approved ... and awaiting publication' and then 'the draft', while the only other draft named is NIST's guide, so a reader may pause over which draft warns. 'Agencies must validate' reads as a duty on all agencies; the regulation puts it on an agency 'that elects to accept mDLs'. Neither would mislead a careful reader, and I would accept the page without them.",
+   "evidence": "S3 section 37.8 introductory text: 'Federal agencies may accept ... A Federal agency that elects to accept mDLs under this section must'. S1 header 'Internet-Draft'.",
+   "resolution": "\"The specification warns an issuer could give each credential its own list or list address.\"; \"Accepting agencies must validate license data as an ISO standard requires; that standard was not read.\"; and, to stay at 150 words, \"In 2024 TSA called a commenter's lifecycle requirements premature.\" Update the three citation `after` strings to match.",
+   "severity": "minor"
+  }
+ ],
+ "slopcheck": [
+  {
+   "id": "SC-1",
+   "verdict": "dismissed",
+   "reason": "Item 3 exception. ', not individual licenses' corrects the reading that the regulation's word 'revocation' covers revoking a person's license; S3 37.10(a)(2) limits it to 'the State's certificate systems and keys'."
+  },
+  {
+   "id": "SC-2",
+   "verdict": "dismissed",
+   "reason": "Item 16 does not apply. The evaluation is NIST's, attributed to NIST and close to its words ('implementing these correctly is essential to achieving appropriate privacy outcomes'), and it follows the statement of what the guide does."
+  }
+ ]
+}

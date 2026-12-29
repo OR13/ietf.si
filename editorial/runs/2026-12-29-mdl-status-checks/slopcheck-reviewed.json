@@ -1,0 +1,65 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-29T14:29:29Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "b3ba851c49cda5cb3ae27e0dfa90abc37ae68509b2f6536827ad641dea1efe3e",
+    "proseSha256": "f52df93e0cb5c52b3aa390b6746980d5053de4f50d2af843c066683c850f69f1",
+    "prose": "# Checking a mobile driver's license: what the state can learn, and what federal rules leave open\n\nA mobile driver's license lives on a phone, and a business or agency may want to confirm it has not been revoked. An Internet standard nearing publication shapes what the issuing state sees when that happens.\n\nA Token Status List check can show the issuing state which verifier fetched a list and when, but not which license the verifier, a business or agency, was checking, provided the state puts many licenses on each list. The federal provisions reviewed neither require nor forbid such checks. NIST's draft guidance treats them as optional and urges a privacy risk assessment.\n\nThe IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, give each credential a position in a signed list covering many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still identify the verifier by network address unless a third party hosts the list. It warns that an issuer could give every credential its own list.\n\nTSA's regulation on federal acceptance of mobile licenses mentions revocation for a state's certificate systems and keys, not individual licenses; an incorporated ISO standard was not read. In 2024 TSA called lifecycle requirements premature, citing an absence of standardized mechanisms. NIST's draft financial-sector guide lists the IETF mechanism as a revocation option and calls correct implementation of its privacy controls essential. Read together, the records leave list size and hosting to each state.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "abstraction-agency-pos",
+      "severity": "warn",
+      "line": 3,
+      "col": 180,
+      "text": "state sees",
+      "sentence": "An Internet standard nearing publication shapes what the issuing state sees when that happens.",
+      "hint": "inanimate subject with agency; attribute the claim to a person or say who measured what",
+      "kind": "agency"
+    },
+    {
+      "id": "SC-2",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 1,
+      "text": "A Token Status List check can show the issuing state which v…",
+      "sentence": "A Token Status List check can show the issuing state which verifier fetched a list and when, but not which license the verifier, a business or agency, was che…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-3",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 9,
+      "col": 121,
+      "text": ", not i",
+      "sentence": "…eptance of mobile licenses mentions revocation for a state's certificate systems and keys, not individual licenses; an incorporated ISO standard was not read.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-4",
+      "rule": "preframe",
+      "severity": "info",
+      "line": 9,
+      "col": 384,
+      "text": "correct implementation",
+      "sentence": "NIST's draft financial-sector guide lists the IETF mechanism as a revocation option and calls correct implementation of its privacy controls essential.",
+      "hint": "evaluative preframe around work; state what the work does before judging it",
+      "kind": "preframe"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

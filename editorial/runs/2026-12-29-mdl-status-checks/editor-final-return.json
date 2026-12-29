@@ -1,0 +1,70 @@
+{
+ "role": "editor",
+ "disposition": "accept",
+ "summary": "I would publish this exact text. final-candidate.json carries the words, citations, source notes and tags I returned in round 1, and all three critics rechecked that candidate hash and accepted with no required change. The copy and IETF rechecks have no findings. The policy recheck carries one optional note on a source title, which I leave unchanged. Both slopcheck findings on this text are kept under the item exceptions, and all three critics dismissed them. The reader prompt is unchanged and usable.",
+ "rechecksReviewed": [
+  {
+   "role": "ietf-critic",
+   "disposition": "accept",
+   "note": "Recheck 2 of candidate 13bf470e…ad47. No findings. Its deck note from recheck 1 is resolved. Limit carried: the critic could not see the Datatracker history, so the approval date, the approved revision -20 and the Proposed Standard level rest on the evidence record and my first-round reading of the retained history excerpt."
+  },
+  {
+   "role": "policy-critic",
+   "disposition": "accept",
+   "note": "Recheck 2 of the same candidate hash. First-round findings remain resolved; two of three optional notes taken. One optional note, residual-3, carried forward and disposed of below."
+  },
+  {
+   "role": "copy-critic",
+   "disposition": "accept",
+   "note": "Recheck 2 of the same candidate hash. No findings. Its three recheck-1 notes are resolved."
+  }
+ ],
+ "residuals": [
+  {
+   "issue": "policy residual-3",
+   "action": "rejected",
+   "resultingWords": "no change; source title stays \"6 CFR part 37, subpart A, sections 37.7 to 37.10, temporary waiver for mobile driver's licenses\"",
+   "reason": "The note is optional and the critic says it does not block publication. Changing the title would change the candidate's bytes and void the three acceptances for a presentation point. The reference details name section 37.4 as a locator and the linked page is in the same subpart, so a reader can find it. The mismatch is recorded here for the published record."
+  }
+ ],
+ "slopcheck": [
+  {
+   "id": "SC-1",
+   "action": "revised",
+   "reason": "abstraction-agency on 'state sees' in the original deck. That sentence is gone; the deck now reads 'what the issuing state learns from that check depends on how the state groups licenses into published status lists and who hosts them.'"
+  },
+  {
+   "id": "SC-2",
+   "action": "revised",
+   "reason": "long-sentence on the original 41-word judgment sentence. Now two sentences of 21 and 25 words: 'A Token Status List check can show the issuing state which verifier, a business or agency, fetched a list and when. It does not show which license was checked, provided the state puts many licenses on each list and gives them all the same list address.'"
+  },
+  {
+   "id": "SC-3",
+   "action": "kept",
+   "reason": "contrast-pair-not on ', not individual licenses'. Item 3 exception: it corrects the reading that the regulation's 'revocation' covers a person's license. S3 37.10(a)(2) limits it to 'the State's certificate systems and keys'."
+  },
+  {
+   "id": "SC-4",
+   "action": "kept",
+   "reason": "preframe on 'correct implementation'. Item 16 does not apply: the evaluation is NIST's, attributed to NIST, after the sentence says what the guide does. S2 Caution: 'implementing these correctly is essential to achieving appropriate privacy outcomes'."
+  }
+ ],
+ "slopcheckFinal": [
+  {
+   "id": "SC-1",
+   "action": "kept",
+   "reason": "contrast-pair-not on ', not individual licenses'. Item 3 exception: the contrast corrects a specific wrong reading, and S3 37.10(a)(2) limits 'revocation' to 'the State's certificate systems and keys'. All three critics dismissed it on this text."
+  },
+  {
+   "id": "SC-2",
+   "action": "kept",
+   "reason": "preframe on 'correct implementation'. Item 16 does not apply: an attributed paraphrase of the S2 Caution, placed after the statement that the guide lists the mechanism as a revocation option. All three critics dismissed it on this text."
+  }
+ ],
+ "finalCheck": "Step 1: I recomputed the hashes: final-candidate.json is 13bf470e8a778ebbdbcc5c4a92bba96b48d34292b53ee1e0e317bed5fb57ad47 and reader-handoff.txt is f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d, both as the brief states. The headline, deck, judgment and body match my round-1 return sentence for sentence, the thirteen citations carry the same anchors and sources, each anchor occurs once in its field, the four source notes and the two tags are unchanged, and the body is 150 words. All three rechecks and slopcheck-final.json record this candidate hash; the rechecks also record the same evidence, claim map, handoff and slopcheck hashes. Step 4, reading the page with nothing else: the headline says what is at stake for someone who carries a mobile license. The deck says the answer depends on how a state groups licenses into status lists and who hosts them, and that no state is shown to use the specification. The judgment says what the state can learn, what it cannot learn and on which two conditions, and that the TSA regulation names no license-level revocation check in the sections read while agencies' validation follows an ISO standard that was not read. The body gives the mechanism, then the federal records, and ends on what no record sets. Item 3: one contrast pair, kept under its exception. Item 19: 'It does not show which license was checked' follows a sentence on what the check shows and stages nothing. Item 21: each subject is a body or document doing its own act. Item 94: the last sentence reports a fact about the records and labels nothing. The judgment has four sentences; the fourth is needed to name who must validate what. The prompt uses the briefing URL and asks for sourced changes since the evidence date, which the page prints as Dec 29, 2026. Limits the record should carry: no state deployment is shown; ISO/IEC 18013-5:2021(E), the AAMVA guidelines and TSA's Waiver Application Guidance were not read; the IETF text is revision -22 of an approved draft with no RFC number; the NIST guide is a voluntary draft; the application to states is an inference. Publication is a separate action.",
+ "final": null,
+ "finalDecision": {
+  "candidateSha256": "13bf470e8a778ebbdbcc5c4a92bba96b48d34292b53ee1e0e317bed5fb57ad47",
+  "handoffSha256": "f47cfe0878a072d8410883a3218509d901196c26f96fd388901f1e30d61df96d"
+ }
+}

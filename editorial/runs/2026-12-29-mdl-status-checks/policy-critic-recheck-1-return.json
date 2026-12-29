@@ -1,0 +1,63 @@
+{
+ "role": "policy-critic",
+ "disposition": "accept",
+ "summary": "All six of my findings stand resolved in the final text, and the revision introduced no new policy error, overstatement or unsupported claim. The judgment now states what the regulation text read shows (no revocation check named for an individual license) together with the dependency that matters (6 CFR 37.8(b) sets reader validation by ISO/IEC 18013-5:2021(E), which was not read), and ties the sentence to federal agencies. The closing body sentence reports silence in the records instead of a delegation to states. The NIST document is no longer mislabelled as a financial-sector guide, the 2024 TSA statement is attributed to a response to one commenter without the unqualified reason, the draft is named as the speaker of the warning, and the NIST page locator is corrected. Body is 150 words. Both slopcheck findings are dismissed. Three minor residual notes are listed; none requires a change before publication.",
+ "checks": [
+  "Hashes: final-candidate, slopcheck-final, reader-handoff, evidence and claims match brief.md. S3 is byte-identical to the copy I read in the first review; S1, S2 and S4 hashes match the text renderings recorded in evidence.json.",
+  "Body length: 150 words by whitespace count; within the limit.",
+  "Headline 'What a state could learn when someone checks a mobile driver's license': conditional verb, no federal-rule claim. Pass.",
+  "Deck sentence 2, 'what the issuing state learns from that check depends on how the state builds and hosts its lists': S1 12.1 ('A larger size results in better privacy'), 12.2 (unique list or unique URI) and 12.6 (separate status provider) support the dependency. Deck sentence 3, 'No record reviewed shows a state using the specification': matches evidence.json evidenceLimits ('Nothing in the packet shows which states publish a token status list for mDLs'); no source text I read shows a state deployment. Pass.",
+  "Judgment sentence 3, 'In the sections read, TSA's regulation for federal agencies names no revocation check for an individual license, and it sets reader validation by an ISO standard that was not read': S3 37.8(b) 'Use an mDL reader to retrieve and validate mDL data as required by standard ISO/IEC 18013-5:2021(E)'; whole-file search of S3 found 'revocation' only at 37.10(a)(2) and in appendix A (certificates, trusted-role authenticators, logging). Scope 'for federal agencies' matches 37.8 ('A Federal agency that elects to accept mDLs'). Cited to source 3 only, which is correct. policy-1 and policy-5 resolved.",
+  "Judgment no longer carries a NIST sentence. No policy claim is lost that the body does not make; the dropped 'privacy risk assessment' clause is a loss of detail, not a misstatement. The us:nist tag is still supported by the body's NIST sentence and source 2.",
+  "Body, 'TSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses': S3 37.10(a)(2) 'creation, issuance, use, revocation, and destruction of the State's certificate systems and keys'. Pass.",
+  "Body, 'Agencies must validate license data as an ISO standard requires; that standard was not read': S3 37.8(b), verb 'must' matches 'A Federal agency that elects to accept mDLs under this section must'. The duty falls only on agencies that elect to accept; see residual-1. policy-1 resolved.",
+  "Body, 'In 2024 TSA called a commenter's proposed lifecycle requirements premature': S4 IV.V.8, 89 FR 85366, 'TSA believes it is premature to prescribe requirements that the commenter recommends'. Speaker, year and object correct. policy-3 resolved.",
+  "Body, 'NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential': S2 Figure 4 row 'Revocation' lists 'IETF Token Status List'; Caution: 'implementing these correctly is essential to achieving appropriate privacy outcomes if issuers and verifiers choose to use this specification'. 'The mechanism' refers back to the Token Status List named in paragraph 1. policy-2 resolved.",
+  "Body, 'No record read sets a minimum list size or requires third-party hosting': S1 12.1 gives no minimum; S1 13.4 'Status List Size' concerns storage and transmission ('It is RECOMMENDED that the size of a Status List in bits is divisible in bytes') and sets no privacy minimum; S1 12.6 is permissive ('may give additional privacy assurances'); S2 lines 598-601 present third-party hosting as something that 'can' enhance privacy; S3 has no status-list provision; S4 IV.V.8 prescribes nothing. Accurate as a statement of silence, and it no longer asserts delegation to states. Pass.",
+  "Body paragraph 1 within remit: 'The draft warns an issuer could give each credential its own list or list address' names the speaker and matches S1 12.2 (unique Status List; unique URI). policy-4 resolved. 'unless a relay or third-party host hides it' matches the two mitigations in S1 12.1.",
+  "Status wording 'approved in June 2026 and awaiting publication' (deck and body): S1 is an Internet-Draft, 'Intended status: Standards Track', dated 15 December 2026, no RFC number; its Document History shows -20, -21 and -22 entries, consistent with the source 1 note 'posted after the IESG approved revision -20'. The approval date itself rests on the Datatracker record, which is not in this directory; I could not confirm it here and find nothing that contradicts it. The deck now says 'IETF specification', not 'Internet standard'. Pass within what the directory allows.",
+  "Source list: source 2 locator now 'Pages ii-iii', matching the text rendering (comment period above footer ii; 'may voluntarily adopt ... do not describe regulations or mandatory practices' above footer iii). policy-6 resolved. Source 3 details now include 37.4, where ISO/IEC 18013-5:2021(E) is 'IBR approved for §§ 37.8(b); 37.10(a); and appendix A'; see residual-3 on the title. Source 4 details now cite only IV.V.8 at 89 FR 85366, which is the only S4 passage the text relies on.",
+  "Tags us:nist and us:tsa: both supported by cited documents. Evidence date 2026-12-29: no present-tense claim conflicts with the packet's status records; S5 (December 28, 2026) shows the waiver program is still being administered.",
+  "No claim of IETF or government endorsement, of adoption by any state or agency, or that using the specification satisfies any legal requirement. No motive attribution. Wording is administration-neutral.",
+  "Reader prompt: unchanged fixed text; it asks for dated primary sources and makes no policy claim. Nothing to change.",
+  "First-time reader pass: headline, deck and judgment are intelligible in order. 'Verifier' is glossed in the judgment ('a business or agency') before the body uses it; 'issuer' is glossed ('here a state'); 'list address' is prepared by the judgment and distinguished from 'network address'. Unexpanded names and one term of art are noted in residual-2."
+ ],
+ "findings": [
+  {
+   "id": "residual-1",
+   "passage": "body: \"Agencies must validate license data as an ISO standard requires; that standard was not read.\"",
+   "finding": "Read alone, 'Agencies must' could suggest every federal agency has this duty. It applies only to an agency that chooses to accept mobile licenses. The preceding sentence's 'federal acceptance' and the judgment's 'TSA's regulation for federal agencies' supply enough scope that I do not require a change.",
+   "evidence": "S3 6 CFR 37.8: 'Federal agencies may accept an mDL ... A Federal agency that elects to accept mDLs under this section must'. S4 IV.G: 'Nothing in this final rule requires a Federal agency to accept mDLs.'",
+   "resolution": "Optional, same word count: \"Accepting agencies must validate license data as an ISO standard requires; that standard was not read.\" would need one word removed elsewhere, so leave as is unless the editor finds the room.",
+   "severity": "minor"
+  },
+  {
+   "id": "residual-2",
+   "passage": "judgment: \"TSA's regulation\"; body: \"NIST's draft guide\", \"an ISO standard\", \"a commenter's proposed lifecycle requirements\"",
+   "finding": "TSA, NIST and ISO are never expanded on the page, and 'lifecycle requirements' is the rule's own term for rules on managing a mobile license after it is issued (the commenter's examples were validity and refresh periods, updates, expiration dates and device limits). A reader who does not follow federal agencies may not know that TSA is the Transportation Security Administration or why it regulates licenses. The source list titles and tags give partial help, and the body has no spare words. This was also true of the first version and is not a new error.",
+   "evidence": "S4 opening: 'Transportation Security Administration (TSA), Department of Homeland Security (DHS)'; S4 IV.V.8 comment text, 89 FR 85366; S2 title page 'National Institute of Standards and Technology'.",
+   "resolution": "No change required. If the editor reopens the judgment, which has no word limit, \"the Transportation Security Administration's regulation for federal agencies\" would expand the first use.",
+   "severity": "minor"
+  },
+  {
+   "id": "residual-3",
+   "passage": "sources[2].title: \"6 CFR part 37, subpart A, sections 37.7 to 37.10, temporary waiver for mobile driver's licenses\" with referenceDetails now beginning \"Sections 37.4 (incorporation by reference)\"",
+   "finding": "The title's range omits section 37.4, which the details now cite. A reader can still find 37.4 from the details, and the linked page is in the same subpart, so this is a presentation mismatch only.",
+   "evidence": "S3 file covers sections 37.4 to 37.10 and appendix A; 37.4(f)(3) is the incorporation the judgment's ISO clause rests on.",
+   "resolution": "Optional: title \"6 CFR part 37, subpart A, sections 37.4 and 37.7 to 37.10, temporary waiver for mobile driver's licenses\".",
+   "severity": "minor"
+  }
+ ],
+ "slopcheck": [
+  {
+   "id": "SC-1",
+   "verdict": "dismissed",
+   "reason": "The contrast is the finding itself: the regulation text read uses 'revocation' for 'the State's certificate systems and keys' (37.10(a)(2)) and nowhere for an individual license. Stating only the positive half would drop the fact the paragraph exists to report, and the wording is accurate."
+  },
+  {
+   "id": "SC-2",
+   "verdict": "dismissed",
+   "reason": "'Correct implementation ... essential' is an attributed paraphrase of NIST's own words ('implementing these correctly is essential to achieving appropriate privacy outcomes'), not the article's evaluation, and the same sentence first says what NIST does with the mechanism (lists it as a revocation option)."
+  }
+ ]
+}
