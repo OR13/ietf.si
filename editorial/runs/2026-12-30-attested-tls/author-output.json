@@ -1,0 +1,277 @@
+{
+  "headline": "IETF adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it",
+  "deck": "An Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand proof about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.",
+  "judgment": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a first working-group draft — not yet a standard — that would let either end of a Transport Layer Security connection demand proof the peer holds its keys in a secure environment and runs untampered low-level software, with the proof cryptographically bound to that connection. Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, points to confidential computing enclaves and attestation but never specifies a way to verify them over a connection. Together they establish a specified mechanism, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+  "paragraph1": "On December 29 an Internet Engineering Task Force (IETF) working group adopted a draft letting either party on a Transport Layer Security (TLS) connection request attestation: signed evidence about the peer's secure boot, firmware, and key storage, sent after the handshake. The evidence is bound to that connection, preventing replay, and Cocos AI, a confidential-computing project for AI workloads, already carries implementing code.",
+  "paragraph2": "NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks, but never mention TLS or verifying a peer over a connection. The records connect only by inference: the adopted mechanism could let a party connecting to an AI system check protections NIST envisions; the draft warns that background-check verification tells a verifier when a person connects, and to whom.",
+  "tags": [
+    "us:nist"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Remote Attestation with Exported Authenticators (draft-ietf-seat-expat-00, 29 December 2026)",
+      "referenceDetails": "Abstract; Sections 1, 3, 3.1, 3.2, 3.4, 4, 5, 5.1, 5.2, 6, 7.1, 7.2, 7.3, 8.1, 9.1, 9.2; Appendix; Document History; Datatracker events of 2026-12-29"
+    },
+    {
+      "id": "S2",
+      "title": "Adoption call for draft-fossati-seat-expat-05 closed (SEAT chairs' message, 29 December 2026)",
+      "referenceDetails": "Paragraphs 1-2: rough consensus to adopt draft-fossati-seat-expat-05 \"and only this draft\"; Tirumal Reddy named editor; adopted document posted as draft-ietf-seat-expat"
+    },
+    {
+      "id": "S3",
+      "title": "NIST IR 8605A ipd, Control Overlays for Securing SI Systems: Controls for Securing Predictive SI Systems (December 2026)",
+      "referenceDetails": "Executive summary and footnote 1 (SI terminology, September 29, 2026 executive order); section 1.1; control SI-16 with Table 25 (\"confidential computing enclaves\" as example value); control SI-07(05) discussion (attestation as integrity reference); public comment period ending 2027-02-12; coordinator's note that \"TLS\" and \"remote attestation\" do not appear"
+    },
+    {
+      "id": "S4",
+      "title": "Cocos AI source repository, pkg/atls (commit e41fecb, 2026-11-18)",
+      "referenceDetails": "README.md (\"Confidential Computing System for AI\"); pkg/atls/ea/cmw_attestation.go (extension type 0xFF00); pkg/atls/eaattestation binding (ExporterLabelAttestation = \"Attestation\"); pkg/atls/transport.go; pkg/atls/provider.go; status: code read, not run"
+    },
+    {
+      "id": "S5",
+      "title": "Re: Call for adoption: draft-fossati-seat-expat-05 (SEAT mailing list, 3 December 2026)",
+      "referenceDetails": "Sardar's claim that Privasys and Cocos AI migrated to the draft; quoted dissent of Thomas Fossati (\"is not something two implementations can interoperate on\"); participant views, not a working group decision"
+    }
+  ],
+  "citations": [
+    {
+      "field": "judgment",
+      "after": "with the proof cryptographically bound to that connection.",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "field": "judgment",
+      "after": "never specifies a way to verify them over a connection.",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "field": "judgment",
+      "after": "not a requirement or finished standard;",
+      "sources": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "field": "judgment",
+      "after": "code that has been read, not run.",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "sent after the handshake.",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "preventing replay,",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "already carries implementing code.",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "verifying a peer over a connection.",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "check protections NIST envisions;",
+      "sources": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "when a person connects, and to whom.",
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "type": "fact",
+      "text": "On 2026-12-29 the SEAT chairs recorded rough consensus to adopt draft-fossati-seat-expat-05 \"and only this draft\"; it was posted the same day as draft-ietf-seat-expat-00, the working group's first revision, with no technical changes from the individual submission.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "locator": "S2 paragraphs 1-2; S1 Document History; Datatracker events 2026-12-29",
+      "dependency": null,
+      "affected": "SEAT working group participants; implementers waiting for an attested-TLS specification; the draft's editor and authors"
+    },
+    {
+      "id": "C2",
+      "type": "fact",
+      "text": "The adopted draft defines a cmw_attestation TLS extension that carries Evidence or Attestation Results inside the Certificate message of an Exported Authenticator, only in response to a post-handshake authenticator request; client or server can be the attester, under either the passport or the background-check model.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "S1 Abstract; Sections 1, 3, 3.1, 3.2, 3.4",
+      "dependency": null,
+      "affected": "Parties to TLS connections, including clients connecting to AI services and the services' operators"
+    },
+    {
+      "id": "C3",
+      "type": "fact",
+      "text": "The draft binds evidence to the active connection — an exporter value derived with the label \"EXPORTER-cmw-attestation\" and the certificate_request_context, hashed with the end-entity public key, plus a hash of the attestation identity key in the evidence — and prohibits session resumption, 0-RTT data, and application data before attestation completes.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "S1 Sections 5, 5.1, 5.2, 7.2, 7.3",
+      "dependency": [
+        "C2"
+      ],
+      "affected": "Connecting parties relying on freshness; verifiers appraising evidence; TLS stack implementers"
+    },
+    {
+      "id": "C4",
+      "type": "fact",
+      "text": "The draft leaves the evidence encoding (for example JOSE or COSE) and its processing to applications or future specifications, states that attested TLS by itself only guarantees the identity key is known to the confidential environment, and records that formal analysis of post-handshake attestation is a work-in-progress.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "S1 Sections 4, 7.1, Appendix",
+      "dependency": [
+        "C2"
+      ],
+      "affected": "Implementers who must fill the gaps; relying parties judging what the check proves"
+    },
+    {
+      "id": "C5",
+      "type": "fact",
+      "text": "Cocos AI, which describes itself as a \"Confidential Computing System for AI\", carries code implementing the extension-based approach, but its exporter label is \"Attestation\" rather than the draft's \"EXPORTER-cmw-attestation\" and its extension number 0xFF00 is a private value while the draft's IANA registration is still TBD.",
+      "sourceIds": [
+        "S4",
+        "S1"
+      ],
+      "locator": "S4 README.md, pkg/atls/ea/cmw_attestation.go, pkg/atls/eaattestation; S1 Sections 5.1, 9.1",
+      "dependency": [
+        "C2"
+      ],
+      "affected": "Cocos AI developers; anyone testing interoperability before IANA assigns the extension number"
+    },
+    {
+      "id": "C6",
+      "type": "fact",
+      "text": "During the adoption call, co-author Muhammad Usama Sardar wrote that at least two implementations, Privasys and Cocos AI, had migrated from intra-handshake attestation to this draft; co-author Thomas Fossati replied that on its own the draft \"is not something two implementations can interoperate on\" and opposed adopting it without a companion transport draft. These are participants' views, not working group findings, and a partial search found no matching Privasys code.",
+      "sourceIds": [
+        "S5",
+        "S4"
+      ],
+      "locator": "S5 message body including quoted passages; S4 repository",
+      "dependency": [
+        "C5"
+      ],
+      "affected": "Working group participants deciding the mechanism's completeness; readers weighing the migration claim"
+    },
+    {
+      "id": "C7",
+      "type": "fact",
+      "text": "NIST IR 8605A ipd, published 2026-12-11 with comments due 2027-02-12, is nonbinding draft guidance tailoring SP 800-53 controls to predictive \"SI\" systems; its footnote says NIST is adopting \"super intelligence\" per the September 29, 2026 executive order where it used to write artificial intelligence.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "S3 title pages and public comment period; executive summary footnote 1; section 1.1",
+      "dependency": null,
+      "affected": "Federal agencies and organizations securing predictive AI systems; commenters until February 2027"
+    },
+    {
+      "id": "C8",
+      "type": "fact",
+      "text": "The overlay lists \"confidential computing enclaves\" among example values for its memory-protection control (SI-16, Table 25), names attestation as one reference for integrity verification in SI-07(05), and the words \"TLS\" and \"remote attestation\" do not appear in the document.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "S3 Table 25; SI-16 discussion; SI-07(05) discussion; coordinator's extract note",
+      "dependency": [
+        "C7"
+      ],
+      "affected": "Organizations choosing control values for AI system deployments"
+    },
+    {
+      "id": "C9",
+      "type": "inference",
+      "text": "A party connecting to an AI system could use the adopted draft's connection-bound attestation exchange to check protections of the kind NIST's overlay points to — enclaves and attestation-based integrity — even though neither document references the other and NIST specifies no remote verification method.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "locator": "S1 Sections 1, 3, 5; S3 Table 25 and SI-07(05)",
+      "dependency": [
+        "C2",
+        "C3",
+        "C8"
+      ],
+      "affected": "Clients, services and agencies connecting to AI systems; AI providers who would have to produce evidence on request"
+    },
+    {
+      "id": "C10",
+      "type": "inference",
+      "text": "Nothing in the records shows the mechanism in actual use for AI system connections: the only implementation evidence is Cocos AI code that was read but never run, it deviates from the draft's exporter label, no record shows any federal agency or AI provider relying on the check, and there is no evidence of how widely Cocos AI is used.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S3"
+      ],
+      "locator": "S4 status and code; S5 participant claims; S3 absence of any attested-TLS reference",
+      "dependency": [
+        "C5",
+        "C6",
+        "C9"
+      ],
+      "affected": "Readers deciding whether the check is available today rather than specified only on paper"
+    },
+    {
+      "id": "C11",
+      "type": "fact",
+      "text": "The draft warns that when the attesting party is a client representing a person, the background-check model gives the Verifier \"the exact time and the party\" with whom the secure channel is attempted, and lists mitigations such as claim redaction, selective disclosure and anonymous attestation schemes.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "S1 Section 8.1",
+      "dependency": [
+        "C2"
+      ],
+      "affected": "People whose connections are attested; verifiers receiving connection metadata"
+    },
+    {
+      "id": "C12",
+      "type": "assumption",
+      "text": "The binding argument assumes the TLS identity key is generated inside a trusted environment and never leaves it, and the draft says a relying party cannot otherwise detect a key generated outside; separately, the overlay's transmission control assumes enterprise infrastructure already enforces encrypted communications.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "locator": "S1 Sections 5.2, 7; S3 SC-08 assumptions",
+      "dependency": null,
+      "affected": "Relying parties who must trust platform guarantees that neither document verifies"
+    }
+  ],
+  "readerQuestion": "Whether any agency or vendor proposes remote attestation of TLS connections — or names the IETF mechanism — in comments on NIST IR 8605A before the comment period closes on February 12, 2027.",
+  "mainLimit": "Neither set of records references the other: the NIST draft never uses the words \"TLS\" or \"remote attestation\" and the IETF draft never mentions AI, so the central conclusion — that the protocol could let a connecting party check the enclave and attestation protections NIST envisions — rests on inference alone, and the only implementation evidence is code that was read, not run, and deviates from the draft's exporter label.",
+  "strongestAlternative": "The strongest contrary reading is that the two records are independent and nothing changed for parties connecting to AI systems: NIST's overlay is nonbinding draft guidance that lists enclaves as one optional example value for one control and asks organizations to pick protections, not to verify remote peers, while the IETF draft is an unfinished first working-group revision whose own text notes that several remote attestation technologies are already in use and that encoding and processing are left to applications. On that reading, the December events establish parallel drafts, not a usable check. The evidence that resists it: the overlay's integrity control names attestation as a reference point, and a self-described confidential-computing-for-AI project already carries code for the mechanism — though that code deviates from the draft and was never run, so the alternative remains credible."
+}

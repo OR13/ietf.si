@@ -1,0 +1,278 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "All three critics saw identical input hashes. The adoption event, mechanism, connection binding, NIST gap and privacy warning verify against the primary texts. I accepted the converging major repair on the Cocos AI sentence (code for the approach, with a deviating exporter label), the 'signed evidence' rewording plus a body sentence carrying S1 Section 7.1's self-limit, 'at its first working-group revision', the Section 4 encoding gap in the judgment, and 'IETF working group adopts' in the headline; I split the three overlong body sentences and dropped a redundant restatement of the NIST gap to make room. Taking the encoding-gap fix rather than the adoption-call dissent leaves no sentence resting on S5, so S5 drops from the source list. The revision is substantive; all three critics must recheck the exact final text.",
+  "inputCheck": "Matched. All three reports record identical hashes: candidate cb99dcf0c7cfdff421715c1e81ffdedbd3dd00e1723f450ecab155bb246700eb, evidence c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073, claim map 871b61cf0856de8f9f04d78959e049a97ed11e48cd258e0871ae3438edab285c, handoff 567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe, slopcheck dea2e2e4c15934dc07cd7549f29d29330cb4c6ef23326c250f44ec5410394a3c; the slopcheck report itself records the same candidate hash. All three reviewed the same frozen candidate and packet.",
+  "readerTest": "A reader of headline, deck and judgment alone can now explain the people affected: after December 29 anyone who operates or contacts a service — an AI system included — falls under a draft, adopted by the SEAT working group at its first working-group revision, that lets either end of a TLS connection demand signed evidence about the peer's secure boot, firmware and key storage, bound to that connection; a person whose client connection is attested learns from 'when a person connects, and to whom' (S1 Section 8.1) that a background-check verifier sees their connection metadata; and anyone commenting on NIST's predictive-SI overlay until February 12, 2027 gets enclave examples and attestation references but no remote check (S3, Table 25 and SI-07(05)). The significance is stated, not left to invent: 'Neither document cites the other.' fixes the bridge as the analyst's, not either body's; 'The draft says the exchange only guarantees the peer's key is known to the confidential environment.' (S1 Section 7.1) bounds what the check proves; 'leaves evidence encoding and processing to applications' (S1 Section 4) bounds its completeness; and 'though its exporter label differs from the draft's' (S4 binding file vs S1 Section 5.1) bounds the sole implementation evidence.",
+  "handoffCheck": "The default prompt uses the briefing URL https://ietf.si/2026-12/attested-tls-and-ai-control-overlays/ (matching slug and urlMonth), asks the reader's agent for developments since the evidence date, requires named people, products and organizations with their roles, and requires every update attributed to a dated, linked primary source. It fits the record's open items (IANA extension value still TBD, NIST comments due 2027-02-12, further WG revisions expected). It is generated from the URL and cannot be edited; the evidence date is recoverable from the page's asOf of 2026-12-30. Pass.",
+  "adjudications": [
+    {
+      "issueId": "copy-1",
+      "action": "accepted",
+      "resultingWords": "body: 'Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.'",
+      "reason": "S4's binding file sets ExporterLabelAttestation = \"Attestation\" where S1 Section 5.1 normatively specifies \"EXPORTER-cmw-attestation\", and its extension type 0xFF00 is a private value where S1 Section 9.1 is still TBD; a draft-conformant peer would not verify against this code, so 'implementing code' claimed conformance the record does not show. All three critics independently flagged this; the S4 referenceDetails retains both deviations."
+    },
+    {
+      "issueId": "copy-2",
+      "action": "modified",
+      "resultingWords": "judgment: 'demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection'; body: 'The draft says the exchange only guarantees the peer's key is known to the confidential environment.' replaces the deleted clause 'but never mention TLS or verifying a peer over a connection.'",
+      "reason": "S1 Section 7.1 limits the as-is guarantee to the identity key being known to the confidential environment, so 'proof' overstated what the draft claims for itself. I took both halves of the copy critic's own trade: correct the verb (per ietf-1/policy-2) and add the caveat to the body, funded by deleting the third restatement of the NIST gap, which headline, deck and judgment already carry."
+    },
+    {
+      "issueId": "copy-3",
+      "action": "accepted",
+      "resultingWords": "judgment: 'adopted a draft at its first working-group revision'",
+      "reason": "draft-ietf-seat-expat-00 is the document's first working-group revision (Document History: adopted with no technical changes from draft-fossati-seat-expat-05); S2 records parallel adoptions of other drafts, so 'a first working-group draft' could misread as the WG's first work item."
+    },
+    {
+      "issueId": "copy-4",
+      "action": "accepted",
+      "resultingWords": "body: 'Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions.'",
+      "reason": "Removes the item-21 abstraction (records do not connect; the analyst does), keeps the inference label the evidence limits require, and splits the 38-word sentence. Supported: S3 contains no TLS, IETF or remote-attestation reference, and no S1-side source mentions NIST or its overlays."
+    },
+    {
+      "issueId": "copy-5",
+      "action": "accepted",
+      "resultingWords": "body: 'On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake.'",
+      "reason": "The 41-word sentence splits with no fact lost (S1 Sections 1 and 3.2). 'an IETF working group' is the shortening the ietf critic proposed, and the deck and judgment spell out the full name, so first-use expansion survives."
+    },
+    {
+      "issueId": "copy-6",
+      "action": "modified",
+      "resultingWords": "body: 'NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks.'",
+      "reason": "The proposed split is superseded by copy-2's trade: the trailing clause is deleted as a redundant third statement of the gap, and 'Neither document cites the other.' carries the non-citation. The remaining 28-word sentence is under the length threshold with every fact S3-supported (Table 25, SI-07(05), public comment period)."
+    },
+    {
+      "issueId": "ietf-1",
+      "action": "accepted",
+      "resultingWords": "judgment: 'demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection'; deck: 'can demand attestation evidence about'",
+      "reason": "S1 Section 7.1: attested TLS as-is 'only guarantees that the identity key used for TLS handshake is known by the confidential environment'; Section 5.2 concedes a relying party cannot detect a key generated outside the TEE. 'Proof' credited the protocol with more than the draft claims for itself; evidence about the listed properties is what Section 1 actually offers, and the body's new caveat carries the rest."
+    },
+    {
+      "issueId": "ietf-2",
+      "action": "accepted",
+      "resultingWords": "body: 'carries code for the approach, though its exporter label differs from the draft's', with the opening shortened to 'an IETF working group'",
+      "reason": "Same deviation evidence as copy-1 (S4 label \"Attestation\" vs S1 Section 5.1 \"EXPORTER-cmw-attestation\"; 0xFF00 vs Section 9.1's TBD). The body names the label deviation, the S4 referenceDetails keeps both, and no conformance claim survives in either direction. The shortening keeps the body at 149 words."
+    },
+    {
+      "issueId": "ietf-3",
+      "action": "accepted",
+      "resultingWords": "judgment: 'Together they establish a specified mechanism that leaves evidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.'",
+      "reason": "S1 Section 4: applications 'still need to negotiate the encoding format (e.g., JOSE or COSE) and specify how attestation credentials are processed'. I take the finding's own safer fix (the Section 4 gap) rather than importing the S5 dissent, which is participant views needing both co-authors credited and would not fit the caps. Recorded consequence: no sentence rests on S5, so S5 drops from final.sources; the chairs' 'and only this draft' determination is the operative fact and is not misrepresented."
+    },
+    {
+      "issueId": "ietf-4",
+      "action": "accepted",
+      "resultingWords": "headline: 'IETF working group adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it'",
+      "reason": "S2 records working-group rough consensus establishing a work item, not an IETF-wide approval; the deck and judgment already said 'working group'. The second clause stands on the coordinator's full-text note that 'TLS' and 'remote attestation' do not appear in S3."
+    },
+    {
+      "issueId": "policy-1",
+      "action": "accepted",
+      "resultingWords": "body: 'carries code for the approach, though its exporter label differs from the draft's' (citation anchor moved to this clause, sources S1 and S4)",
+      "reason": "Same evidence as copy-1 and ietf-2; claims map C5 records both deviations, and the availability claim must not rest on an overstated conformance. Body totals 149 of 150 words."
+    },
+    {
+      "issueId": "policy-2",
+      "action": "accepted",
+      "resultingWords": "judgment: 'demand signed evidence that the peer holds' and 'with that evidence cryptographically bound'",
+      "reason": "S1 Sections 3.1 (responder MAY include), 5.2 and 7.1; identical to ietf-1, and the deck's 'attestation evidence' carries the same correction. The body's new Section 7.1 sentence carries the platform-guarantee caveat the critic noted was otherwise unstated."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "Judgment sentence 1 runs long even after the accepted fixes, but the format caps the judgment at three sentences and the qualifiers must stay attached; the copy critic tested a full split and it forces the NIST sentence to merge, producing equal length. Item 83 exception applies, per the copy critic's tested rewrite."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Every clause is factual (issuer, issue date, SI gloss, enclave and attestation facts, documented gap) and the three-sentence cap leaves no place to orphan a qualifier. Item 83 exception, as dismissed by the copy critic."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Earned contrast under item 3's test: it corrects two misreadings the headline could create — that working-group adoption makes a standard (S1 is a draft, not an RFC) and that NIST draft guidance makes a requirement (S3 is nonbinding). The misconception is nameable, so the pair stays."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Earned limit-of-evidence contrast taken verbatim in substance from S4's own status ('The code was read, not run or tested'); items 89 and 112 require keeping the exact limit on the only implementation evidence, and removing 'not run' would broaden the claim."
+    },
+    {
+      "id": "SC-5",
+      "action": "revised",
+      "reason": "Resulting words: 'On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake.' The split loses no fact."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "The three items are distinct substantive claims from S1 Section 1 (secure boot enabled, low-level software and firmware untampered, keys in a secure element), which itself lists four; cutting to two would delete content that tells the reader what the evidence covers."
+    },
+    {
+      "id": "SC-7",
+      "action": "revised",
+      "reason": "Resulting words: 'It is bound to that connection, preventing replay. Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.' The garden-path coordination is removed by the split the copy critic proposed."
+    },
+    {
+      "id": "SC-8",
+      "action": "revised",
+      "reason": "Resulting words: 'NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks.' — 28 words once the redundant trailing clause is deleted under the copy-2 trade."
+    },
+    {
+      "id": "SC-9",
+      "action": "revised",
+      "reason": "Resulting words: 'Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions.' — this also removes the item-21 abstraction while keeping the inference label the evidence limits require."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "copy-critic",
+    "ietf-critic",
+    "policy-critic"
+  ],
+  "final": {
+    "headline": "IETF working group adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it",
+    "deck": "An Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand attestation evidence about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.",
+    "judgment": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a draft at its first working-group revision — not yet a standard — that would let either end of a Transport Layer Security (TLS) connection demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection. Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, points to confidential computing enclaves and attestation but never specifies a way to verify them over a connection. Together they establish a specified mechanism that leaves evidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+    "paragraph1": "On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake. It is bound to that connection, preventing replay. The draft says the exchange only guarantees the peer's key is known to the confidential environment. Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.",
+    "paragraph2": "NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks. Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions. The draft warns that background-check verification tells a verifier when a person connects, and to whom.",
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "Abstract; Sections 1, 3, 3.1, 3.2, 3.4, 4, 5, 5.1, 5.2, 6, 7.1, 7.2, 7.3, 8.1, 9.1, 9.2; Appendix; Document History; Datatracker events of 2026-12-29"
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "Paragraphs 1-2: rough consensus to adopt draft-fossati-seat-expat-05 \"and only this draft\"; Tirumal Reddy named editor; adopted document posted as draft-ietf-seat-expat"
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "Executive summary and footnote 1 (SI terminology, September 29, 2026 executive order); section 1.1; control SI-16 with Table 25 (\"confidential computing enclaves\" as example value); control SI-07(05) discussion (attestation as integrity reference); public comment period ending 2027-02-12; coordinator's note that \"TLS\" and \"remote attestation\" do not appear"
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "README.md (\"Confidential Computing System for AI\"); pkg/atls/ea/cmw_attestation.go (extension type 0xFF00); pkg/atls/eaattestation binding (ExporterLabelAttestation = \"Attestation\"); pkg/atls/transport.go; pkg/atls/provider.go; status: code read, not run"
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "with that evidence cryptographically bound to the connection.",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "never specifies a way to verify them over a connection.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "leaves evidence encoding and processing to applications,",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "not a requirement or finished standard;",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "code that has been read, not run.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "request attestation.",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "sent after the handshake.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "preventing replay.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "known to the confidential environment.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "differs from the draft's.",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "cite attestation in integrity checks.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Neither document cites the other.",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "check protections NIST envisions.",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "when a person connects, and to whom.",
+        "sources": [
+          "S1"
+        ]
+      }
+    ]
+  },
+  "knownLimits": [
+    "Neither record mentions the other's domain: S1 does not mention NIST or AI, and NIST IR 8605A ipd contains no reference to TLS, remote attestation or the IETF; the connection between them is inference, not something either body states.",
+    "draft-ietf-seat-expat-00 is a first working-group revision, not an RFC or standard; evidence encoding (for example JOSE or COSE) and credential processing are left to applications or future specifications, the extension codepoint is TBD at IANA, and the draft's appendix records that formal analysis of post-handshake attestation is a work-in-progress.",
+    "S1 Section 7.1: attested TLS as-is only guarantees the identity key is known to the confidential environment; the remaining guarantees depend on the platform and TLS stack, which the draft leaves out of scope, and Section 5.2 concedes a relying party cannot detect a key generated outside the TEE.",
+    "The only implementation evidence in the record is Cocos AI code that was read, not run; it uses exporter label \"Attestation\" where the draft specifies \"EXPORTER-cmw-attestation\" and extension type 0xFF00 where the IANA value is TBD, and the record cannot show whether these choices are provisional or a fork; the search for matching Privasys code was partial and neither proves nor disproves the co-author's migration claim.",
+    "NIST IR 8605A ipd is nonbinding draft guidance covering predictive SI systems only (the generative and agentic volumes are planned), lists confidential computing enclaves as one example value rather than a requirement, and is open for comment until February 12, 2027.",
+    "The record shows no use of this mechanism by any AI provider or federal agency, no evidence of how widely Cocos AI is used, and no working-group adoption of a companion transport draft as of 2026-12-30; the draft's criticism of intra-handshake attestation is its authors', not a working-group finding, and the recorded co-author disagreement during the adoption call remains participant views, not a working group decision."
+  ]
+}

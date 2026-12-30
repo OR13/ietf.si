@@ -1,0 +1,44 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "opencode-glm-5.3-cloud-policy-critic-ses_d38a33b60ffembVpxQGtBqxWXm",
+  "modelId": "ollama-glm-5.3-cloud",
+  "recheckOf": "policy-critic.json",
+  "inputs": {
+    "candidateSha256": "9355ff0d518a2b95b8982c33b71154f92c6312fe8d26d3bac46cad88c59415d8",
+    "evidenceSha256": "c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073",
+    "claimMapSha256": "871b61cf0856de8f9f04d78959e049a97ed11e48cd258e0871ae3438edab285c",
+    "handoffSha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe",
+    "slopcheckSha256": "6c5f0161637dc214386ac5bf44084cbfea4386db26d8c5e0568abf69a5f723ec"
+  },
+  "rawResultSha256": "3773349a84a98fd115a94d5a5b09c56f6339c5304fc93fbaae8d8e41862cc3fd",
+  "startedAt": "2026-12-30T14:36:26Z",
+  "finishedAt": "2026-12-30T14:37:31Z",
+  "disposition": "accept",
+  "summary": "The revision resolves both of my findings without introducing new error: the Cocos AI clause now says 'carries code for the approach, though its exporter label differs from the draft's' (sources S1 and S4), the judgment says 'demand signed evidence' and 'with that evidence cryptographically bound', and the new body sentence carries S1 Section 7.1's self-limit with correct attribution ('The draft says'). The encoding-gap addition rests on S1 Section 4. 'The sole implementation evidence' is accurate within the record; 'read, not run' is understandable from the page; all 14 citation anchors exist verbatim and support their words. One residual minor note: the S3 referenceDetails says 'coordinator's note', process wording with no counterpart at the cited NIST URL.",
+  "checks": [
+    "Input integrity: final-candidate.json's headline, deck, judgment, body, tags and all four referenceDetails match the editor-adjudication's final block word for word, and the slopcheck-final prose quotes the same text; the reader prompt is unchanged (URL matches slug and urlMonth).",
+    "Headline rechecked: 'IETF working group adopts draft' now attributes the act to the working group per S2 ('rough consensus to adopt draft-fossati-seat-expat-05 and only this draft'); 'never mentions it' stands on the packet's full-text search of S3 (''Remote attestation' and 'TLS' do not appear'). Supported.",
+    "Deck rechecked: 'demand attestation evidence about the other's software and key storage' resolves the proof/evidence concern (S1 Sections 1, 3.1); the SI gloss matches S3 footnote 1 and the packet's S3 excerpt; 'name enclaves and attestation, but specify no remote check' matches Table 25, SI-07(05) and the search note. Supported.",
+    "Judgment checked sentence by sentence: adoption date and 'at its first working-group revision' (S2; S1 Document History '-00 Adopted as a SEAT WG document'); mechanism and binding (S1 Sections 3.2, 3.4, 5); NIST sentence (comment period December 11 to February 12, 2027, Table 25, SI-07(05), absence of any remote check); sentence 3's encoding gap (S1 Section 4: applications 'still need to negotiate the encoding format (e.g., JOSE or COSE)'), nonbinding status of both instruments, and implementation status. All supported; three sentences, within cap.",
+    "Body checked sentence by sentence: adoption and request mechanism (S2, S1 Sections 3.4, 3.2), signed evidence content (S1 Section 1), binding and replay (Section 5), the Section 7.1 limit correctly attributed to the draft, the Cocos AI deviation clause, NIST's enclaves-and-attestation facts, non-citation, labeled inference, and the Section 8.1 privacy warning. All supported. Body is 149 of 150 words.",
+    "My prior findings: policy-1 resolved (deviation named in body, anchor moved to 'differs from the draft's.', sources 1 and 4, both deviations kept in S4 referenceDetails); policy-2 resolved (verb corrected in judgment and deck, and the platform-guarantee caveat added to the body with its own citation).",
+    "Test (a), 'sole implementation evidence': accurate. S5's statement that Privasys and Cocos AI migrated is a co-author's claim with no retained Privasys code (the packet's own limits call it a claim and note a partial, inconclusive search), so the only thing in the record that evidences implementation is the Cocos AI code. The sentence claims sole evidence, not sole implementation, and matches claim C10. Dropping S5 is consistent: no published sentence rests on it.",
+    "Test (b), 'read, not run': a reader of the page alone can tell the code was inspected but never executed or tested, so no behavioral claim is made; the examiner is implicitly the briefing's research, and the S4 referenceDetails 'status: code read, not run' attaches the status to the source. Adequate; no finding.",
+    "Test (c), process language: one instance, the S3 referenceDetails 'coordinator's note', filed as minor below. All other published fields, including S1, S2 and S4 referenceDetails, contain only source locators and verification statuses; no field references critics, editors, claim maps or checks.",
+    "Test (d), citations: all 14 anchors appear verbatim in the final text; each source set supports the words it follows (index 1=S1, 2=S2, 3=S3, 4=S4); the grouped [1,2] citations occur only where S2 supports the adoption statement in the same sentence; no citation references the dropped S5. Consistent.",
+    "Completeness after dropping S5: the concern behind the recorded co-author disagreement is now carried by the draft's own text ('leaves evidence encoding and processing to applications', S1 Section 4) rather than participant quotes, and the chairs' 'and only this draft' determination remains in the S2 referenceDetails. Nothing published contradicts or suppresses the disagreement; my first review required no body change for it.",
+    "slopcheck-final reviewed: SC-1 and SC-2 mark the two long judgment sentences, SC-3 and SC-4 the ', not ...' pairs, and SC-5 the secure-boot/firmware/key-storage triad. The kept contrasts carry the authority caveats my review requires ('not a requirement or finished standard', 'read, not run', both verbatim in substance from S3's nonbinding status and S4's recorded status), and the triad restates S1 Section 1's substantive list. No factual issue.",
+    "Neutrality recheck: the SI terminology change is reported without motive attribution, the operative adoption act (chairs) stays distinct from participant views, and no national-security or agency-wide claim is made. The same record would support the same wording under any administration. Passes."
+  ],
+  "findings": [
+    {
+      "id": "policy-3",
+      "passage": "S3 referenceDetails: 'coordinator's note that \"TLS\" and \"remote attestation\" do not appear'",
+      "finding": "This names the evidence packet's coordinator, a role that exists only in the review pipeline; the cited NIST URL contains no such note, so this locator points to packet metadata rather than to anything a reader could find in the source. It is honest provenance for the headline's absence claim and risks only mild confusion (a reader could take it for a note inside the NIST document), not misinformation. The wording predates the revision; nothing new introduced it.",
+      "evidence": "S3 is cited at https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605a.ipd.pdf; the search result (''Remote attestation' and 'TLS' do not appear') is part of the packet's extract of that PDF, not of the PDF itself. Every other locator in the field (footnote 1, section 1.1, Table 25, SI-07(05), comment period) is real.",
+      "resolution": "Replace '; coordinator's note that \"TLS\" and \"remote attestation\" do not appear' with '; full-text search finds no occurrence of \"TLS\" or \"remote attestation\"'. Publication is acceptable as-is; this is cosmetic provenance cleanup, and the uncertainty that the reader cannot re-run the search against the PDF remains either way.",
+      "severity": "minor"
+    }
+  ]
+}

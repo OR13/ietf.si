@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-12-30",
+  "fetches": [
+    {
+      "file": "draft-ietf-seat-expat-00.html",
+      "bytes": 131247,
+      "retrievedAt": "2026-12-30T14:18:04Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-seat-expat-00.html",
+      "sha256": "d3f02485524025b6499e39c3c87930a2625b8de0016c54def765ec83eb54ba7a"
+    },
+    {
+      "file": "draft-ietf-seat-expat-00.txt",
+      "bytes": 52824,
+      "retrievedAt": "2026-12-30T14:18:04Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-seat-expat-00.txt",
+      "sha256": "b5b3eab3d21cd0f1e875a220b2a1b36722ef73a67f82eeacb912be552ad9af9e"
+    },
+    {
+      "file": "draft-ietf-seat-expat.dt.json",
+      "bytes": 1400,
+      "retrievedAt": "2026-12-30T14:18:04Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-seat-expat/?format=json",
+      "sha256": "c4c1a46f0f81924234c8bc71a2f762590934fa4138b74cc7f0d3b15ce50f3967"
+    },
+    {
+      "file": "draft-ietf-seat-expat.events.json",
+      "bytes": 1650,
+      "retrievedAt": "2026-12-30T14:18:04Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-ietf-seat-expat&limit=300&order_by=-id",
+      "sha256": "1684bbfedec4a729d8598dda585318ebc3720cce79cfb0c509229497b6b2fe07"
+    },
+    {
+      "file": "draft-fossati-seat-expat.events.json",
+      "bytes": 11083,
+      "retrievedAt": "2026-12-30T14:18:05Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-fossati-seat-expat&limit=300&order_by=-id",
+      "sha256": "8336dddb6df6e988a5a288ec1f8c6b2f674d715313cb56f273c5722275065351"
+    },
+    {
+      "file": "seat-expat.history.html",
+      "bytes": 31382,
+      "retrievedAt": "2026-12-30T14:18:05Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-seat-expat/history/",
+      "sha256": "78e74ba1c0f2fb1fb8acabcb94895afbf59b70ca71b54d08ba123ed3d01f3c6d"
+    },
+    {
+      "file": "seat-about.html",
+      "bytes": 42513,
+      "retrievedAt": "2026-12-30T14:18:05Z",
+      "url": "https://datatracker.ietf.org/group/seat/about/",
+      "sha256": "cde6e99e8f3113d9b0a175213b4838e468e16a76d0d348c025ae7b9fe144d570"
+    },
+    {
+      "file": "adoption-close.html",
+      "bytes": 30273,
+      "retrievedAt": "2026-12-30T14:18:05Z",
+      "url": "https://mailarchive.ietf.org/arch/msg/seat/dLLsFxOsFNTN0aaS4X7CSHrorZI/",
+      "sha256": "de41184e5d47c788c51fab6da79012362179dd93c75126ced592dece8555b422"
+    },
+    {
+      "file": "sardar-2026-12-03.html",
+      "bytes": 27726,
+      "retrievedAt": "2026-12-30T14:28:16Z",
+      "url": "https://mailarchive.ietf.org/arch/msg/seat/v1AMpfq0oZd7b3nMIVdiebl-pSE/",
+      "sha256": "6ee56d19268a0fa2d135388936bf982de062300043da7557db12a7d53f434511"
+    },
+    {
+      "file": "NIST.IR.8605a.ipd.pdf",
+      "bytes": 1790037,
+      "retrievedAt": "2026-12-30T14:18:12Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605a.ipd.pdf",
+      "sha256": "234e4686d5c80a191577fe43ef0f51b7e7e8563521b3e3f35742b2e544c493d2"
+    },
+    {
+      "file": "NIST.IR.8605.ipd.pdf",
+      "bytes": 1118927,
+      "retrievedAt": "2026-12-30T14:18:10Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605.ipd.pdf",
+      "sha256": "1c1ffc0dcd0689609939dae86be3ef1776b8a755bd7ad13a28c714a91f9ec4fb"
+    },
+    {
+      "file": "nist-8605a-ipd.html",
+      "bytes": 50559,
+      "retrievedAt": "2026-12-30T14:18:12Z",
+      "url": "https://csrc.nist.gov/pubs/ir/8605/a/ipd",
+      "sha256": "8ec7e01fab2f59731260184b098e98eb4d9d8a1f749be9d368fdcc3ccb1a7c1c"
+    },
+    {
+      "file": "nist-8605-ipd.html",
+      "bytes": 50136,
+      "retrievedAt": "2026-12-30T14:18:13Z",
+      "url": "https://csrc.nist.gov/pubs/ir/8605/ipd",
+      "sha256": "c1b45133e1043e746b7874af7e2fb5ee2e96dd322aef65fb72aa322f74acb7f0"
+    },
+    {
+      "file": "cocos-tree.html",
+      "bytes": 190809,
+      "retrievedAt": "2026-12-30T14:28:17Z",
+      "url": "https://github.com/ultravioletrs/cocos/tree/e41fecb8b0dd3454c78d690b405ffe6f51badfad/pkg/atls",
+      "sha256": "71e18504617bb0aa25fd9be35d43c93156816acd4d08ce317619aedd5d985581"
+    },
+    {
+      "file": "cocos-commit.json",
+      "bytes": 21524,
+      "retrievedAt": "2026-12-30T14:28:17Z",
+      "url": "https://api.github.com/repos/ultravioletrs/cocos/commits/e41fecb8b0dd3454c78d690b405ffe6f51badfad",
+      "sha256": "4dd48f2bd9257a9e8b6f7a5744d2272d53f1d22bdaece9cb25347b71c94f88df"
+    },
+    {
+      "file": "cocos-README.md",
+      "bytes": 4308,
+      "retrievedAt": "2026-12-30T14:28:16Z",
+      "url": "https://raw.githubusercontent.com/ultravioletrs/cocos/e41fecb8b0dd3454c78d690b405ffe6f51badfad/README.md",
+      "sha256": "b1f44adc396c69ab3c6654ca4c0a294b75d656b9e91d98ff04f6e7db0bebeb09"
+    },
+    {
+      "file": "cocos-cmw_attestation.go",
+      "bytes": 1396,
+      "retrievedAt": "2026-12-30T14:28:16Z",
+      "url": "https://raw.githubusercontent.com/ultravioletrs/cocos/e41fecb8b0dd3454c78d690b405ffe6f51badfad/pkg/atls/ea/cmw_attestation.go",
+      "sha256": "7349f8e4fcfbb2c0c4204c702a0dcc9b0cc20dbe7336abb0c091b5bfe5bc45c1"
+    },
+    {
+      "file": "cocos-transport.go",
+      "bytes": 2393,
+      "retrievedAt": "2026-12-30T14:28:16Z",
+      "url": "https://raw.githubusercontent.com/ultravioletrs/cocos/e41fecb8b0dd3454c78d690b405ffe6f51badfad/pkg/atls/transport.go",
+      "sha256": "0915036416bc3d9da847cadf2dc31256ddab058fb8e37685e10a6443547f94d7"
+    },
+    {
+      "file": "cocos-provider.go",
+      "bytes": 2658,
+      "retrievedAt": "2026-12-30T14:28:16Z",
+      "url": "https://raw.githubusercontent.com/ultravioletrs/cocos/e41fecb8b0dd3454c78d690b405ffe6f51badfad/pkg/atls/provider.go",
+      "sha256": "7a404d06ba45bad41a8c1689466a68f7dd14998f00d79bfda62907ec59515434"
+    },
+    {
+      "file": "cocos-eaattestation.go",
+      "bytes": 2244,
+      "retrievedAt": "2026-12-30T14:28:17Z",
+      "url": "https://raw.githubusercontent.com/ultravioletrs/cocos/e41fecb8b0dd3454c78d690b405ffe6f51badfad/pkg/atls/eaattestation/binding.go",
+      "sha256": "b581ccc0d024e50f2b80e18adf4493dd03045e5b9ddab75d6bdcddf94b89a05f"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-seat-expat-00": {
+      "stream": "ietf",
+      "group": "seat",
+      "area": "ietf-area:sec",
+      "wgState": "WG Document; WG -00 approved 2026-12-29, replaces draft-fossati-seat-expat; chairs' adoption message 2026-12-29",
+      "iesgState": "I-D Exists",
+      "intendedStatus": "Standards Track (document header); not set in Datatracker",
+      "checkedAt": "2026-12-30"
+    }
+  },
+  "policyStatus": {
+    "NIST IR 8605A ipd": "Initial public draft published 2026-12-11; NIST page shows comments due 2027-02-12. Nonbinding.",
+    "NIST IR 8605 ipd": "Same dates; consulted for discovery, not cited in the final article."
+  },
+  "failures": [
+    {
+      "source": "Privasys implementation claim (S5)",
+      "note": "Text search on 2026-12-30 of nine public Privasys repositories (enclave-os-virtual, ra-tls-clients, confidential-ai before drafting; enclave-os-mini, attestation-server, platform-gateway, identity-platform, enclave-vaults and rustls after the editor's decision) found no code matching the draft. The ra-tls-clients protocol document (docs/ratls-v2.md, commit 8b1350129f88) says the RFC 9261 authenticator shape is not needed in its design. The claim is not confirmed; other repositories were not searched."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "The collector, run in the main checkout, reported 18 changed and 2 unconfirmed sources; none is cited here."
+    }
+  ]
+}

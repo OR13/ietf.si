@@ -1,5 +1,147 @@
 [
   {
+    "title": "IETF working group adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it",
+    "summary": "An Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand attestation evidence about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.",
+    "body": "On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake. It is bound to that connection, preventing replay. The draft says the exchange only guarantees the peer's key is known to the confidential environment. Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.\n\nNIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks. Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions. The IETF draft warns that background-check verification tells a verifier when a person connects, and to whom.",
+    "analysis": {
+      "judgment": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a draft at its first working-group revision — not yet a standard — that would let either end of a Transport Layer Security (TLS) connection demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection. Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, points to confidential computing enclaves and attestation but never specifies a way to verify them over a connection. Together they establish a specified mechanism that leaves evidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+      "citations": [
+        {
+          "after": "with that evidence cryptographically bound to the connection.",
+          "sources": [
+            1,
+            2
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "never specifies a way to verify them over a connection.",
+          "sources": [
+            3
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "leaves evidence encoding and processing to applications,",
+          "sources": [
+            1
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "not a requirement or finished standard;",
+          "sources": [
+            1,
+            3
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "code that has been read, not run.",
+          "sources": [
+            4
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "request attestation.",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "after": "sent after the handshake.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "preventing replay.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "known to the confidential environment.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "differs from the draft's.",
+          "sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "after": "cite attestation in integrity checks.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "after": "Neither document cites the other.",
+          "sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "after": "check protections NIST envisions.",
+          "sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "after": "when a person connects, and to whom.",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    },
+    "asOf": "2026-12-30",
+    "urlMonth": "2026-12",
+    "slug": "attested-tls-and-ai-control-overlays",
+    "format": "briefing",
+    "generationModel": "Z.ai GLM-5.3 (Ollama Cloud)",
+    "generatedAt": "2026-12-30T14:31:08Z",
+    "publishedAt": null,
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "title": "Remote Attestation with Exported Authenticators",
+        "url": "https://www.ietf.org/archive/id/draft-ietf-seat-expat-00.html",
+        "referenceDetails": "Abstract; Sections 1, 3, 3.1, 3.2, 3.4, 4, 5, 5.1, 5.2, 6, 7.1, 7.2, 7.3, 8.1, 9.1, 9.2; Appendix; Document History; Datatracker events of 2026-12-29"
+      },
+      {
+        "title": "Adoption call for draft-fossati-seat-expat-05 closed",
+        "url": "https://mailarchive.ietf.org/arch/msg/seat/dLLsFxOsFNTN0aaS4X7CSHrorZI/",
+        "referenceDetails": "Paragraphs 1-2: rough consensus to adopt draft-fossati-seat-expat-05 \"and only this draft\"; Tirumal Reddy named editor; adopted document posted as draft-ietf-seat-expat"
+      },
+      {
+        "title": "NIST IR 8605A (Initial Public Draft), Control Overlays for Securing SI Systems: Controls for Securing Predictive SI Systems",
+        "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605a.ipd.pdf",
+        "referenceDetails": "Executive summary and footnote 1 (SI terminology, September 29, 2026 executive order); section 1.1; control SI-16 with Table 25 (\"confidential computing enclaves\" as example value); control SI-07(05) discussion (attestation as integrity reference); public comment period ending 2027-02-12; full-text search of the document finds no occurrence of \"TLS\" or \"remote attestation\""
+      },
+      {
+        "title": "Cocos AI source repository, pkg/atls",
+        "url": "https://github.com/ultravioletrs/cocos/tree/e41fecb8b0dd3454c78d690b405ffe6f51badfad/pkg/atls",
+        "referenceDetails": "README.md (\"Confidential Computing System for AI\"); pkg/atls/ea/cmw_attestation.go (extension type 0xFF00); pkg/atls/eaattestation binding (ExporterLabelAttestation = \"Attestation\"); pkg/atls/transport.go; pkg/atls/provider.go; status: code read, not run"
+      }
+    ],
+    "generationRunId": "2026-12-30-attested-tls",
+    "generationModelId": "ollama-glm-5.3-cloud",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null
+  },
+  {
     "title": "What a state could learn when someone checks a mobile driver's license",
     "summary": "A mobile driver's license is stored on a phone, and a business or agency may want to confirm it has not been revoked. Under an IETF specification approved in June 2026 and awaiting publication, what the issuing state learns from that check depends on how the state groups licenses into published status lists and who hosts them. No record reviewed shows a state using the specification.",
     "body": "The IETF's Token Status List, approved in June 2026 and awaiting publication, has an issuer, here a state, place each credential in a signed list of many credentials. A verifier downloads the whole list, so the issuer does not learn which credential prompted the request. The issuer may still see the verifier's network address unless a relay or third-party host hides it. The specification warns an issuer could give each credential its own list or list address.\n\nTSA's regulation on federal acceptance mentions revocation for a state's certificate systems and keys, not individual licenses. Accepting agencies must validate license data as an ISO standard requires; that standard was not read. In 2024 TSA called a commenter's lifecycle proposals premature. NIST's draft guide lists the mechanism as a revocation option and calls correct implementation of its privacy controls essential. No record read sets a minimum list size or requires third-party hosting.",

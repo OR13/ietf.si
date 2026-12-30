@@ -1,0 +1,285 @@
+{
+  "role": "editor",
+  "disposition": "revise",
+  "summary": "final-candidate.json carries exactly the text, citations, sources and tags I returned: verified field by field, and all three rechecks plus the final slopcheck ran against its hash (9355ff0d...) and the unchanged handoff (567bea51...). The rechecks confirm every round-1 repair and found no new factual error. I accept all four residual findings, which reduce to two edits: 'The IETF draft warns' in body paragraph 2 (copy-r1: the paragraph opens with 'NIST's draft controls', so a skimming reader could attach the privacy warning to the NIST document, which never discusses background-check verification) and the removal of the pipeline role from S3's referenceDetails (ietf-5, policy-3, copy-r2: 'coordinator's note' names a role absent from the published page and from the cited NIST URL). Both keep every fact, attribution, qualifier and certainty, so the revision is mechanical, but the changed words must go back through the critics before I bind. Coordinator queries: (a) 'sole' is accurate as published - the sentence bounds the evidence in the record, and S5's two-implementation statement is a participant's claim, not an examined artifact, cited by no published sentence; (b) a reader cannot tell who read the code, and that is acceptable - the claim's force is the inspection-not-execution bound, attached to the source entry and reproducible against the linked repository, and naming the examiner would import pipeline vocabulary. The reader prompt is unchanged and passes: URL matches slug and urlMonth, and the page's asOf carries the evidence date.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "Ran against candidate 9355ff0d... and handoff 567bea51...; all four round-1 findings verified resolved and a sentence-by-sentence recheck found no new error. I concur with its four tests, including that 'the peer's key' acceptably compresses Section 7.1's 'the identity key used for TLS handshake', that 'demand' stands on Section 3.3's right to reject missing credentials, and that its overall accept rests on its sole finding being minor and non-blocking. That finding (ietf-5) is accepted below."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Both round-1 findings verified resolved; tests (a)-(d) pass. I concur with its completeness assessment after dropping S5 - the encoding gap in the judgment (S1 Section 4) and the chairs' 'and only this draft' determination in S2's referenceDetails carry the substance of the recorded co-author disagreement, and nothing published contradicts or suppresses it - and with its neutrality pass. Its one minor finding (policy-3) is accepted below."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "revise",
+      "note": "All six round-1 findings verified resolved in the final text; the reread was clean except its two minor findings, copy-r1 and copy-r2, both accepted below with their exact fixes. Its other observations are concurred with no change: 'Exporter label' is a term of art used correctly, the first-time reader sweep is otherwise clean, and S4's 'status: code read, not run' is epistemic provenance supporting a cited judgment claim, not pipeline vocabulary."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "copy-r1 (copy-critic recheck): 'The draft warns' in body paragraph 2",
+      "action": "accepted",
+      "resultingWords": "body, paragraph 2: 'The IETF draft warns that background-check verification tells a verifier when a person connects, and to whom.'",
+      "reason": "Real referent ambiguity: paragraph 2 opens with 'NIST's draft controls', so on a skim 'The draft' could attach the privacy warning to the NIST overlay, which never discusses background-check verification; the warning is S1 Section 8.1's and is cited to S1. The fix makes the already-cited actor explicit, changes no fact, attribution or certainty, keeps the body at 150 of 150 words, and leaves the anchor 'when a person connects, and to whom.' verbatim and unique."
+    },
+    {
+      "issue": "ietf-5 (ietf-critic recheck): 'coordinator's note' in S3 referenceDetails",
+      "action": "accepted",
+      "resultingWords": "S3 referenceDetails now ends: 'public comment period ending 2027-02-12; full-text search of the document finds no occurrence of \"TLS\" or \"remote attestation\"'",
+      "reason": "'Coordinator' names the evidence-packet assembler, a role that exists only in the review pipeline; a reader of the published page cannot resolve it and could misread it as a NIST or working-group role, and the cited NIST URL contains no such note. The replacement keeps the verification basis - a full-text search of the full document - and drops the pipeline role. The underlying absence claim is unchanged; all three critics proposed this fix."
+    },
+    {
+      "issue": "policy-3 (policy-critic recheck): same S3 referenceDetails passage",
+      "action": "accepted",
+      "resultingWords": "same edit as ietf-5, applied once",
+      "reason": "Same passage and same defect: the locator pointed at packet metadata rather than anything a reader could find at the cited URL. The proposed fix is the same wording change, so the single edit to S3's referenceDetails disposes of both findings."
+    },
+    {
+      "issue": "copy-r2 (copy-critic recheck): same S3 referenceDetails passage",
+      "action": "accepted",
+      "resultingWords": "same edit as ietf-5, applied once",
+      "reason": "Same passage; the copy critic's resolution is identical in substance to ietf-5 and policy-3. One edit disposes of all three findings."
+    },
+    {
+      "issue": "coordinator query (a): is 'sole' accurate given S5's co-author statement naming two implementations?",
+      "action": "accepted",
+      "resultingWords": "kept: 'the sole implementation evidence is code that has been read, not run.' (judgment)",
+      "reason": "Accurate as published. The sentence bounds the evidence in the record, not implementations in the world. S5's statement that 'at least two implementations Privasys and Cocos AI... have migrated to implement this draft' is a co-author's assertion during the adoption call, not an examined artifact: the packet's limits record that a partial search of four Privasys repositories found no matching code and that the claim was not otherwise verified. The Cocos AI code (S4) is the record's only retained implementation artifact, and it was read, not run. No published sentence cites or mentions S5 or Privasys, so 'sole' conflicts with nothing on the page and cannot be read as a claim that only one implementation exists. All three rechecks ran this test and passed it."
+    },
+    {
+      "issue": "coordinator query (b): can a reader of the published page alone tell who read the code?",
+      "action": "accepted",
+      "resultingWords": "kept: 'code that has been read, not run' (judgment) and 'status: code read, not run' (S4 referenceDetails)",
+      "reason": "No, and that is acceptable. The claim's force is the bound it states - the code was inspected as text and never executed or tested, so no behavioral claim is made. The S4 referenceDetails attaches the status to the source entry, and the reader can reproduce the inspection against the linked repository. Naming the examiner would import review-process vocabulary of exactly the kind removed from S3's referenceDetails. The ietf and policy rechecks both passed this test; the copy critic judged it intelligible as published."
+    },
+    {
+      "issue": "ietf-critic and copy-critic rechecks: keep S4 referenceDetails 'status: code read, not run'",
+      "action": "accepted",
+      "resultingWords": "kept: 'README.md (\"Confidential Computing System for AI\"); ...; status: code read, not run'",
+      "reason": "Concur: this is epistemic provenance grounding a cited judgment claim, not pipeline vocabulary; it names an inspection status, not a review role. Kept unchanged."
+    },
+    {
+      "issue": "policy-critic recheck: completeness of the record after dropping S5",
+      "action": "accepted",
+      "resultingWords": "kept: 'leaves evidence encoding and processing to applications' (judgment) and S2 referenceDetails 'rough consensus to adopt draft-fossati-seat-expat-05 \"and only this draft\"'",
+      "reason": "Concur: the substance of the recorded co-author disagreement - that the draft alone is incomplete - is carried by the draft's own text (S1 Section 4), and the chairs' operative determination stays in S2's referenceDetails. Nothing published contradicts or suppresses the participant views, which the record keeps as views, not findings."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "Judgment sentence 1 (59 words) falls under the item 83 exception: the format caps the judgment at three sentences, the 'not yet a standard' qualifier must stay attached to the adoption it bounds, and the copy critic tested a split that forces the NIST and status clauses to merge into a sentence of equal length. The sentence survives into the final text, grown only by accepted substantive fixes; see the kept SC-1 in the final report."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Item 83 exception: the three-sentence cap leaves nowhere to orphan a qualifier, and every clause is factual (issuer, issue date, SI gloss, enclave and attestation facts, documented gap). Unchanged in the final text."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Earned contrast under item 3's test: it corrects the nameable misreadings that working-group adoption makes a standard (S1 is a draft, not an RFC) and that NIST draft guidance makes a requirement (S3 is nonbinding)."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Earned limit-of-evidence contrast, matching S4's recorded status ('The code was read, not run or tested'); items 89 and 112 require keeping the exact bound on the only implementation evidence."
+    },
+    {
+      "id": "SC-5",
+      "action": "revised",
+      "reason": "Resulting words: 'On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake.' The 41-word sentence splits at the colon with no fact lost (S1 Sections 1, 3.2)."
+    },
+    {
+      "id": "SC-6",
+      "action": "kept",
+      "reason": "Item 5 exception: 'secure boot, firmware, and key storage' are three distinct substantive claims from S1 Section 1, which itself lists four attested properties; cutting to two would delete content that tells the reader what the evidence covers. The same triad is the final report's SC-5, also kept."
+    },
+    {
+      "id": "SC-7",
+      "action": "revised",
+      "reason": "Resulting words: 'It is bound to that connection, preventing replay.' followed by the separate Cocos AI sentence. The garden-path coordination ('...preventing replay, and Cocos AI...') is removed by the split the copy critic proposed."
+    },
+    {
+      "id": "SC-8",
+      "action": "revised",
+      "reason": "Resulting words: 'NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks.' - 28 words once the redundant trailing clause was deleted under the copy-2 trade; headline, deck and judgment already state the gap and 'Neither document cites the other.' carries the non-citation."
+    },
+    {
+      "id": "SC-9",
+      "action": "revised",
+      "reason": "Resulting words: 'Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions.' - this also removes the item-21 abstraction ('The records connect...') while keeping the inference label the evidence limits require."
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "Judgment sentence 1 is 64 words after the accepted substantive fixes (revision status, 'signed evidence'). Item 83 exception: the three-sentence cap plus the requirement that 'not yet a standard' stay attached to the adoption; the copy critic tested a split that forces the NIST and status clauses to merge into a sentence of equal length, and the deck and body restate the mechanism in short sentences."
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "Item 83 exception: 45 factual words under a three-sentence cap; no clause can be orphaned without losing the issuer, the issue date, the SI gloss, the enclave and attestation facts, or the documented gap."
+    },
+    {
+      "id": "SC-3",
+      "action": "kept",
+      "reason": "Earned contrast under item 3's test, unchanged from the original SC-3: corrects the nameable misreadings that working-group adoption makes a standard (S1's Internet-Draft status) and that NIST draft guidance makes a requirement (S3 nonbinding). All three rechecks required its survival."
+    },
+    {
+      "id": "SC-4",
+      "action": "kept",
+      "reason": "Earned contrast under item 3's test: the exact limit on the only implementation evidence, matching S4's recorded status ('The code was read, not run or tested'); removing 'not run' would broaden the claim against items 89, 96 and 112."
+    },
+    {
+      "id": "SC-5",
+      "action": "kept",
+      "reason": "Item 5 exception: 'secure boot, firmware, and key storage' are three distinct substantive claims from S1 Section 1, which lists four attested properties (keys in a secure element, known good state, secure boot, untampered software and firmware); cutting to two would delete content. This is the same triad the original report flagged as SC-6, also kept."
+    }
+  ],
+  "finalCheck": "Read fresh as a reader who sees only the published page: headline and deck name the actors and gloss every term (IETF expanded in deck and judgment before the body's abbreviation; TLS likewise; 'SI' glossed in both deck and judgment); the bridge between the two records is labeled as inference ('Neither document cites the other.' then 'The inference is that...'); and with copy-r1's fix the privacy warning attaches unmistakably to the IETF draft, removing the last referent ambiguity. Against items 3, 19, 21 and 94: the judgment's three ', not ...' constructions each pass item 3's test - 'not yet a standard' corrects reading WG adoption as approval, 'not a requirement or finished standard' corrects reading an adopted draft or draft guidance as binding, 'read, not run' states the exact limit on the only implementation evidence - and all three rechecks required their survival; no negation-first staging against a reading nobody proposed (item 19); no abstraction agency (item 21: documents, the draft and the exchange are real subjects, and 'The inference is' labels the claim's status per item 88); no summary-tag closers (item 94: both paragraphs and the judgment end on facts or an evidentiary limit, not a label). The two revisions add no new tic: the added 'IETF' and the referenceDetails phrase carry no contrast, dash, triad or tag.",
+  "final": {
+    "headline": "IETF working group adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it",
+    "deck": "An Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand attestation evidence about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.",
+    "judgment": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a draft at its first working-group revision — not yet a standard — that would let either end of a Transport Layer Security (TLS) connection demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection. Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, points to confidential computing enclaves and attestation but never specifies a way to verify them over a connection. Together they establish a specified mechanism that leaves evidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+    "paragraph1": "On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake. It is bound to that connection, preventing replay. The draft says the exchange only guarantees the peer's key is known to the confidential environment. Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.",
+    "paragraph2": "NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks. Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions. The IETF draft warns that background-check verification tells a verifier when a person connects, and to whom.",
+    "tags": [
+      "us:nist"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "Abstract; Sections 1, 3, 3.1, 3.2, 3.4, 4, 5, 5.1, 5.2, 6, 7.1, 7.2, 7.3, 8.1, 9.1, 9.2; Appendix; Document History; Datatracker events of 2026-12-29"
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "Paragraphs 1-2: rough consensus to adopt draft-fossati-seat-expat-05 \"and only this draft\"; Tirumal Reddy named editor; adopted document posted as draft-ietf-seat-expat"
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "Executive summary and footnote 1 (SI terminology, September 29, 2026 executive order); section 1.1; control SI-16 with Table 25 (\"confidential computing enclaves\" as example value); control SI-07(05) discussion (attestation as integrity reference); public comment period ending 2027-02-12; full-text search of the document finds no occurrence of \"TLS\" or \"remote attestation\""
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "README.md (\"Confidential Computing System for AI\"); pkg/atls/ea/cmw_attestation.go (extension type 0xFF00); pkg/atls/eaattestation binding (ExporterLabelAttestation = \"Attestation\"); pkg/atls/transport.go; pkg/atls/provider.go; status: code read, not run"
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "with that evidence cryptographically bound to the connection.",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "never specifies a way to verify them over a connection.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "leaves evidence encoding and processing to applications,",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "not a requirement or finished standard;",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "code that has been read, not run.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "request attestation.",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "sent after the handshake.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "preventing replay.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "known to the confidential environment.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "differs from the draft's.",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "cite attestation in integrity checks.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Neither document cites the other.",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "check protections NIST envisions.",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "when a person connects, and to whom.",
+        "sources": [
+          "S1"
+        ]
+      }
+    ]
+  },
+  "finalDecision": {
+    "candidateSha256": "9355ff0d518a2b95b8982c33b71154f92c6312fe8d26d3bac46cad88c59415d8",
+    "handoffSha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe"
+  }
+}

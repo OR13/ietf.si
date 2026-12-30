@@ -1,0 +1,140 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "opencode-glm-5.3-cloud-copy-critic-ses_d38a33b53ffeVr1mSA2VXgq7Ul",
+  "modelId": "ollama-glm-5.3-cloud",
+  "inputs": {
+    "candidateSha256": "cb99dcf0c7cfdff421715c1e81ffdedbd3dd00e1723f450ecab155bb246700eb",
+    "evidenceSha256": "c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073",
+    "claimMapSha256": "871b61cf0856de8f9f04d78959e049a97ed11e48cd258e0871ae3438edab285c",
+    "handoffSha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe",
+    "slopcheckSha256": "dea2e2e4c15934dc07cd7549f29d29330cb4c6ef23326c250f44ec5410394a3c"
+  },
+  "rawResultSha256": "aa244addc36f53ec502a5c929d7d297ca4fccd9f196336a36c001b5babc50ecf",
+  "startedAt": "2026-12-30T14:31:15Z",
+  "finishedAt": "2026-12-30T14:33:43Z",
+  "disposition": "revise",
+  "summary": "The briefing is accurate against the attached sources: the December 29 adoption (S2, plus the Datatracker record 'WG -00 approved'), the mechanism and its connection binding (S1 Sections 1, 3.2, 3.4, 5), the NIST gap (S3 Table 25, SI-07(05), coordinator's note) and the privacy warning (S1 Section 8.1) all check out. One material wording fix: 'already carries implementing code' overstates Cocos AI's conformance, since S4's code uses exporter label 'Attestation', not the draft's 'EXPORTER-cmw-attestation', and extension number 0xFF00 while the draft's IANA registration is TBD. Remaining findings are minor: the 'first working-group draft' ambiguity, the omitted Section 7.1 self-limit, one item-21 abstraction, and three long-sentence splits. Earned contrasts ('not yet a standard'; 'read, not run') stay.",
+  "centralClaimTested": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a first working-group draft — not yet a standard — that would let either end of a Transport Layer Security connection demand proof the peer holds its keys in a secure environment and runs untampered low-level software, with the proof cryptographically bound to that connection.",
+  "centralClaimResult": "Supported, with one caveat. S1 Section 1: attestation demonstrates 'that cryptographic keys are stored in a secure element, the device is in a known good state, secure boot has been enabled, and that low-level software and firmware have not been tampered with'; Section 3.4 makes it applicable to both client and server authentication; Section 5 says the binding 'prevents replay and relay of attestation Evidence across different TLS connections'. The event is supported by S2 ('rough consensus to adopt draft-fossati-seat-expat-05') and the attached Datatracker history ('WG -00 approved', 2026-12-29). The caveat: S1 Section 7.1 itself narrows what the proof shows — 'attested TLS as-is only guarantees that the identity key used for TLS handshake is known by the confidential environment' — which the candidate omits (copy-2).",
+  "sourceAccess": "I inspected only the attached plain-text renderings; I cannot browse. S1 draft text plus Datatracker history; S2 chairs' message; S3 extract of NIST IR 8605A ipd (front matter, section 1.1, controls SC-08, SC-23, SC-39, SI-07(05), SI-16 with Table 25, and the coordinator's note that 'TLS' and 'remote attestation' do not appear in the full document); S4 repository extract at pinned commit e41fecb; S5 list message. Claims about the full NIST document and the partial Privasys search rest on the coordinator's notes, which I could not independently re-run. The Cocos code was available as text only.",
+  "checks": [
+    "Headline vs sources: 'IETF adopts draft' is a fair compression of S2 and the 2026-12-29 'WG -00 approved' event; 'never mentions it' is supported — S3's extract and the coordinator's note show no TLS, IETF or remote-attestation reference, and no S1–S5 source mentions NIST's overlay. Accurate.",
+    "Deck vs sources: 'either end of an encrypted connection can demand proof' matches S1 Section 3.4 (client and server authentication; requester MAY reject if credentials are missing, Section 3.3); 'its new term for artificial intelligence' matches S3 footnote 1 and the evidence packet's excerpt ('in place of \"artificial intelligence\"'); 'name enclaves and attestation, but specify no remote check' matches Table 25 and SI-07(05) plus the coordinator's note. Accurate.",
+    "Judgment dates and attributions: December 29 adoption (S2; Datatracker events); December 11 issuance (S3 public comment period 'December 11, 2026 – February 12, 2027'); 'not yet a standard' (S1 status: first working-group revision, not an RFC); 'issued December 11' matches the evidence packet. All verified.",
+    "Body facts: post-handshake delivery (S1 Section 3.2: 'only in response to an Authenticator Request'); binding and replay prevention (Section 5); 'confidential computing enclaves among example memory protections' (Table 25, SI-16); 'cite attestation in integrity checks' (SI-07(05): 'integrity verification failure against a known state, baseline, signature, or attestation'); comment deadline February 12, 2027 (S3); privacy warning 'when a person connects, and to whom' (S1 Section 8.1: Verifier 'knows the exact time and the party'). All verified.",
+    "Cocos AI claim vs S4: code exists in pkg/atls (cmw_attestation.go, binding.go, provider.go) and the README says 'Confidential Computing System for AI', but ExporterLabelAttestation = \"Attestation\" differs from S1 Section 5.1's 'EXPORTER-cmw-attestation', and CMWAttestationExtensionType 0xFF00 differs from S1 Section 9.1's TBD registration. 'Implementing code' therefore overstates conformance — finding copy-1.",
+    "Citations: each 'after' anchor maps to the right sources at sentence level (adoption + mechanism to S1/S2; binding to S1; NIST gap to S3; read-not-run to S4; privacy to S1). Consistent.",
+    "referenceDetails: every section named in S1's entry exists in the S1 text (Abstract, 1, 3, 3.1, 3.2, 3.4, 4, 5, 5.1, 5.2, 6, 7.1, 7.2, 7.3, 8.1, 9.1, 9.2, Appendix, Document History, 2026-12-29 events); S2–S5 locators match the attached texts. Verified.",
+    "Tags: 'us:nist' is the one allowed manual tag and is correctly applied; no invalid manual tags present.",
+    "Reader prompt: the URL matches the candidate's slug and urlMonth (2026-12/attested-tls-and-ai-control-overlays); 'since its evidence date' is usable because the page's asOf is 2026-12-30, though naming the date in the prompt would be safer; it asks for changes, roles, and dated linked primary sources — one question worth pursuing. Pass.",
+    "Length: body is 140 words (cap 150); my proposed fixes land at 148, or 150 with copy-2's swap. Judgment is three sentences (cap three). Within limits.",
+    "Claude-isms items 1–128 pass over headline, deck, judgment and body: no unearned contrast pairs, no negation-first reveals against readings nobody proposed, no grading closers, no slop vocabulary; em-dash pairs each carry a qualifier; 'sole' states an exact limit, not padding (item 100 exception). One item-21 abstraction found ('The records connect only by inference') — finding copy-4."
+  ],
+  "findings": [
+    {
+      "id": "copy-1",
+      "passage": "body, first paragraph: 'Cocos AI, a confidential-computing project for AI workloads, already carries implementing code.'",
+      "finding": "A reader would conclude Cocos AI implements the adopted draft as written. The attached code deviates on a normative parameter: S4's binding.go sets ExporterLabelAttestation = \"Attestation\" while S1 Section 5.1 requires the label \"EXPORTER-cmw-attestation\" for the exporter derivation, and S4's extension type 0xFF00 is a private value while S1 Section 9.1's IANA registration is still TBD. A relying party computing the binding with the draft's label would not verify against this code, so 'implementing' overstates conformance and interoperability.",
+      "evidence": "S4 pkg/atls/eaattestation (ExporterLabelAttestation = \"Attestation\"), pkg/atls/ea/cmw_attestation.go (CMWAttestationExtensionType uint16 = 0xFF00); S1 Sections 5.1 and 9.1; evidence limits ('differs from S1's text on the exporter label... full conformance was not assessed')",
+      "resolution": "Replace 'already carries implementing code' with 'already carries code for this approach' (net +2 words; body 148 with the other splits). Uncertainty that remains: whether Cocos AI later updates to the draft's label and assigned extension number, and whether the code runs.",
+      "severity": "major"
+    },
+    {
+      "id": "copy-2",
+      "passage": "judgment: 'demand proof the peer holds its keys in a secure environment and runs untampered low-level software'; body carries no counterweight",
+      "finding": "The phrasing mirrors S1 Section 1's purpose statement, but the draft itself narrows the guarantee in Section 7.1: 'attested TLS as-is only guarantees that the identity key used for TLS handshake is known by the confidential environment', with platform assurances out of scope. A reader deciding whether to rely on the check could take the proof as established platform soundness, which the source explicitly disclaims.",
+      "evidence": "S1 Section 7.1 ('A number of additional guarantees must be provided by the platform and/or the TLS stack'); claim C4",
+      "resolution": "Either accept as-is (the wording tracks S1 Section 1, and the judgment's status qualifiers — not yet a standard, code read not run — frame immaturity), or make room: delete the body's third restatement of the NIST gap ('The document never mentions TLS or verifying a peer over a connection.', 12 words; deck and judgment already state it) and append after the Cocos sentence: 'The draft says the proof alone shows the key is known to the environment.' (14 words). Body stays at 150. Uncertainty that remains either way: the platform guarantees Section 7.1 lists are unverifiable from this packet.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-3",
+      "passage": "judgment: 'adopted a first working-group draft'",
+      "finding": "The phrase can be read as 'the working group's first draft'. It is the document's first working-group revision (-00); S2 records parallel adoptions of other drafts (e.g. the transport draft), so the working group has other items.",
+      "evidence": "S1 status ('First working group revision'); S1 Document History ('Adopted as a SEAT WG document. No technical changes from draft-fossati-seat-expat-05.'); S2 ('parallel adoptions for other drafts')",
+      "resolution": "Replace 'adopted a first working-group draft' with 'adopted a draft at its first working-group revision'. Keeps every fact and attribution; judgment stays three sentences. No uncertainty remains.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-4",
+      "passage": "body, second paragraph: 'The records connect only by inference:'",
+      "finding": "Item 21 (abstraction agency): records do not connect anything — the analyst connects them. The sentence also packs the inference and the privacy warning into 38 words behind a colon and a semicolon.",
+      "evidence": "evidence limits: 'S3 does not mention TLS, the IETF or remote attestation. S1, S2, S4 and S5 do not mention NIST or its overlays.'",
+      "resolution": "Replace with 'Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions.' then start a new sentence at 'The draft warns that background-check verification tells a verifier when a person connects, and to whom.' Keeps the epistemic status (the link is an inference) and every fact; with the other splits the body is 148 words.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-5",
+      "passage": "body, first paragraph: 'On December 29 an Internet Engineering Task Force (IETF) working group adopted a draft letting either party on a Transport Layer Security (TLS) connection request attestation: signed evidence about the peer's secure boot, firmware, and key storage, sent after the handshake.' (41 words)",
+      "finding": "Long sentence (items 18, 83); the colon clause carries a separate fact and can stand alone. The reader loses nothing from the split and gains the definition as its own sentence.",
+      "evidence": "S1 Sections 1, 3.2; slopcheck SC-5",
+      "resolution": "Split: '...request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, and is sent after the handshake.' (+3 words; body total with all fixes 148). All facts, including 'sent after the handshake', preserved.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-6",
+      "passage": "body, second paragraph: 'NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks, but never mention TLS or verifying a peer over a connection.' (39 words)",
+      "finding": "Long sentence (items 18, 83). Both halves are needed, but the 'but' clause is an independent finding and reads as its own sentence.",
+      "evidence": "S3 Table 25, SI-16, SI-07(05), public comment period; coordinator's note; slopcheck SC-8",
+      "resolution": "Split at 'checks': '...and cite attestation in integrity checks. The document never mentions TLS or verifying a peer over a connection.' If copy-2's swap is taken instead, this clause is deleted (deck and judgment already state the gap) — choose one, not both. Either way the body stays within 150 words.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "item": "83",
+      "reason": "The 59-word judgment sentence carries the event, the status qualifier and the mechanism, and the format caps the judgment at three sentences. Splitting it forces the NIST and status sentences to merge, producing a sentence of equal length (I tested a full rewrite: a three-sentence version that keeps every date, attribution and qualifier leaves one sentence at 38–57 words). The deck and body already restate the mechanism in shorter sentences. Keeping the qualifier attached ('not yet a standard') outranks the length rule."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "item": "83",
+      "reason": "Same constraint as SC-1: the sentence carries the issuer, the issue date, the SI gloss, the enclave/attestation facts and the documented gap, and every clause is factual. Splitting would exceed the three-sentence cap or orphan a qualifier."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "Earned contrast. It corrects two plausible misreadings a reader of the headline 'IETF adopts draft' could hold: that adoption makes a standard, and that NIST guidance makes a requirement (S1 status: not an RFC; S3 status: nonbinding draft guidance). The card's test — name the misreading — passes."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "Earned limit-of-evidence contrast, taken verbatim from S4's status ('The code was read, not run or tested'). Removing 'not run' would delete the exact limit on the only implementation evidence, which items 89 and 112 require keeping."
+    },
+    {
+      "id": "SC-5",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "41 words; the split at the colon loses no fact and is affordable. Replacement: '...request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, and is sent after the handshake.'"
+    },
+    {
+      "id": "SC-6",
+      "verdict": "dismissed",
+      "item": "5",
+      "reason": "The three items are distinct substantive claims from S1 Section 1 (secure boot enabled, low-level software and firmware untampered, keys in a secure element), not rhythm; the source itself lists four. Cutting to two would delete content the reader needs to know what attestation evidences."
+    },
+    {
+      "id": "SC-7",
+      "verdict": "dismissed",
+      "item": "5",
+      "reason": "Not a triad: the commas are a participial clause and an appositive, not three parallel items. The real defect is unrelated-facts coordination plus a momentary garden-path ('bound to that connection, preventing replay, and Cocos AI...'), which my copy-1 and copy-4-adjacent split fixes: 'The evidence is bound to that connection, preventing replay. Cocos AI, a confidential-computing project for AI workloads, already carries code for this approach.'"
+    },
+    {
+      "id": "SC-8",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "39 words; the trailing 'but' clause is an independent finding. Replacement: '...and cite attestation in integrity checks. The document never mentions TLS or verifying a peer over a connection.' (or delete that clause if copy-2's swap is taken)."
+    },
+    {
+      "id": "SC-9",
+      "verdict": "upheld",
+      "item": "83",
+      "reason": "38 words, and 'The records connect only by inference' is item 21 abstraction agency. Replacement: 'Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions. The draft warns that background-check verification tells a verifier when a person connects, and to whom.' Keeps the epistemic status; body stays within 150 words."
+    }
+  ]
+}

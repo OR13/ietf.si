@@ -186,5 +186,12 @@
     "group": "oauth",
     "stream": "ietf",
     "checkedAt": "2026-12-29"
+  },
+  "draft-ietf-seat-expat-00": {
+    "area": "ietf-area:sec",
+    "status": "adopted-wg-draft",
+    "group": "seat",
+    "stream": "ietf",
+    "checkedAt": "2026-12-30"
   }
 }

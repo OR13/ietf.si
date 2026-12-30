@@ -1,0 +1,120 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-30T14:31:08Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "cb99dcf0c7cfdff421715c1e81ffdedbd3dd00e1723f450ecab155bb246700eb",
+    "proseSha256": "ed0f47f59297f1ce684ed781833b1d3157308268f8727b40667b4ab98f0bb8f1",
+    "prose": "# IETF adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it\n\nAn Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand proof about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.\n\nOn December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a first working-group draft — not yet a standard — that would let either end of a Transport Layer Security connection demand proof the peer holds its keys in a secure environment and runs untampered low-level software, with the proof cryptographically bound to that connection. Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, points to confidential computing enclaves and attestation but never specifies a way to verify them over a connection. Together they establish a specified mechanism, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.\n\nOn December 29 an Internet Engineering Task Force (IETF) working group adopted a draft letting either party on a Transport Layer Security (TLS) connection request attestation: signed evidence about the peer's secure boot, firmware, and key storage, sent after the handshake. The evidence is bound to that connection, preventing replay, and Cocos AI, a confidential-computing project for AI workloads, already carries implementing code.\n\nNIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks, but never mention TLS or verifying a peer over a connection. The records connect only by inference: the adopted mechanism could let a party connecting to an AI system check protections NIST envisions; the draft warns that background-check verification tells a verifier when a person connects, and to whom.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 1,
+      "text": "On December 29 the Internet Engineering Task Force's Secure …",
+      "sentence": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a first working-group draft — not yet a s…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-2",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 396,
+      "text": "Draft guidance from the U.S. National Institute of Standards…",
+      "sentence": "Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, point…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-3",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 5,
+      "col": 712,
+      "text": ", not a r",
+      "sentence": "Together they establish a specified mechanism, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-4",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 5,
+      "col": 813,
+      "text": ", not r",
+      "sentence": "Together they establish a specified mechanism, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-5",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 7,
+      "col": 1,
+      "text": "On December 29 an Internet Engineering Task Force (IETF) wor…",
+      "sentence": "On December 29 an Internet Engineering Task Force (IETF) working group adopted a draft letting either party on a Transport Layer Security (TLS) connection req…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-6",
+      "rule": "triad",
+      "severity": "info",
+      "line": 7,
+      "col": 1,
+      "text": "On December 29 an Internet Engineering Task Force (IETF) wor…",
+      "sentence": "On December 29 an Internet Engineering Task Force (IETF) working group adopted a draft letting either party on a Transport Layer Security (TLS) connection req…",
+      "hint": "rule of three (\"A, B, and C\" with tiny items); cut to two or name why three",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-7",
+      "rule": "triad",
+      "severity": "info",
+      "line": 7,
+      "col": 276,
+      "text": "The evidence is bound to that connection, preventing replay,…",
+      "sentence": "The evidence is bound to that connection, preventing replay, and Cocos AI, a confidential-computing project for AI workloads, already carries implementing code.",
+      "hint": "rule of three (\"A, B, and C\" with tiny items); cut to two or name why three",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-8",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 9,
+      "col": 1,
+      "text": "NIST's draft controls for predictive \"SI\" systems, open for …",
+      "sentence": "NIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protect…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-9",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 9,
+      "col": 267,
+      "text": "The records connect only by inference: the adopted mechanism…",
+      "sentence": "The records connect only by inference: the adopted mechanism could let a party connecting to an AI system check protections NIST envisions; the draft warns th…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

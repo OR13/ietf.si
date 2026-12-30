@@ -1,0 +1,76 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2026-12-30T14:36:19Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "9355ff0d518a2b95b8982c33b71154f92c6312fe8d26d3bac46cad88c59415d8",
+    "proseSha256": "f43389b96760fa128528745b202faa09229d4b9f1e930ba94147335b90daca82",
+    "prose": "# IETF working group adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it\n\nAn Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand attestation evidence about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.\n\nOn December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a draft at its first working-group revision — not yet a standard — that would let either end of a Transport Layer Security (TLS) connection demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection. Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, points to confidential computing enclaves and attestation but never specifies a way to verify them over a connection. Together they establish a specified mechanism that leaves evidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.\n\nOn December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake. It is bound to that connection, preventing replay. The draft says the exchange only guarantees the peer's key is known to the confidential environment. Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.\n\nNIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks. Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions. The draft warns that background-check verification tells a verifier when a person connects, and to whom.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 1,
+      "text": "On December 29 the Internet Engineering Task Force's Secure …",
+      "sentence": "On December 29 the Internet Engineering Task Force's Secure Evidence and Attestation Transport working group adopted a draft at its first working-group revisi…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-2",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 5,
+      "col": 436,
+      "text": "Draft guidance from the U.S. National Institute of Standards…",
+      "sentence": "Draft guidance from the U.S. National Institute of Standards and Technology (NIST), issued December 11 for predictive \"SI\" (super intelligence) systems, point…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-3",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 5,
+      "col": 813,
+      "text": ", not a r",
+      "sentence": "…ied mechanism that leaves evidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code t…",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-4",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 5,
+      "col": 914,
+      "text": ", not r",
+      "sentence": "…vidence encoding and processing to applications, not a requirement or finished standard; the sole implementation evidence is code that has been read, not run.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-5",
+      "rule": "triad",
+      "severity": "info",
+      "line": 7,
+      "col": 116,
+      "text": "The signed evidence covers the peer's secure boot, firmware,…",
+      "sentence": "The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake.",
+      "hint": "rule of three (\"A, B, and C\" with tiny items); cut to two or name why three",
+      "kind": "sentence"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

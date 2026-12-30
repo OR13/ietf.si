@@ -1,0 +1,268 @@
+{
+  "runId": "2026-12-30-attested-tls",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2026-12/attested-tls-and-ai-control-overlays",
+  "generatedAt": "2026-12-30T14:31:08Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected GLM-5.3 (Ollama Cloud) as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "opencode-glm-5.3-cloud-author-ses_d38a58d61ffe40htOup125uYey",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d38a58d61ffe40htOup125uYey), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "opencode-glm-5.3-cloud-ietf-critic-ses_d38a33b62ffeNN7FvuPGri0Wz7",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d38a33b62ffeNN7FvuPGri0Wz7), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. Both rechecks continued the same session."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "opencode-glm-5.3-cloud-policy-critic-ses_d38a33b60ffembVpxQGtBqxWXm",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d38a33b60ffembVpxQGtBqxWXm), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. Both rechecks continued the same session."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "opencode-glm-5.3-cloud-copy-critic-ses_d38a33b53ffeVr1mSA2VXgq7Ul",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d38a33b53ffeVr1mSA2VXgq7Ul), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. Both rechecks continued the same session."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "opencode-glm-5.3-cloud-editor-ses_d38a0a9fbffe0gHJ1LLcyhhjEP",
+      "modelId": "ollama-glm-5.3-cloud",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/glm-5.3:cloud --format json` in a fresh session (ses_d38a0a9fbffe0gHJ1LLcyhhjEP), isolated working directory, tools denied, only this role's inputs in the message. Served through local Ollama 0.40.25 by Ollama Cloud. No reasoning effort was set or observed (`ollama show` lists thinking levels low, high and max with default max; the run events reported zero reasoning tokens); no immutable snapshot exposed. Both later decisions continued the same session."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "interruptedAttempts": [
+    {
+      "reason": "The first evidence packet said the record held no verified evidence of an implementation. While reading the adoption-call thread the coordinator found a co-author's message naming two implementations, which contradicted a statement the draft had built on that packet. The coordinator replaced two sources (NIST IR 8605 ipd and a message from Thomas Fossati) with the Cocos AI repository and Muhammad Usama Sardar's message, and commissioned a fresh author, critics and editor. No role in this run saw the first attempt.",
+      "stageReached": "editor returned revise; no rechecks were run",
+      "sessions": {
+        "author": "ses_d38ae4201ffe53M8ey138r74P7",
+        "ietf-critic": "ses_d38ac8ad5ffennCKlcxvfYR5NF",
+        "policy-critic": "ses_d38ac8ad4ffeEttugUf3BmjFYV",
+        "copy-critic": "ses_d38ac8a8fffevKu5SLVJbyvF11",
+        "editor": "ses_d38aa186affeBypFMK6G10KtqI"
+      },
+      "artifactSha256": {
+        "packet.json": "ad7a30a5c35b4f12098d273d10457f1753b7cb3b1477072ea7af9bb521e62a8a",
+        "author-output.json": "5ec64356027d7ee8cdbcda758ef472e4491e9a0a1dbde207232368a15479ec68",
+        "candidate.json": "07a4c95d70c7dbc1805425a04d31bea532fb6300bbe9634b7d742fc9d03a55cb",
+        "editor-return.json": "2261f7c8aae46030068b06e4dbf8b76baf7346dd11efd365bf9a4f179af348a2",
+        "final-candidate.json": "00be9a8dd967ff449088814592486a29d5bda6e3f185f86cc2d6929351f08dde"
+      }
+    }
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "871b61cf0856de8f9f04d78959e049a97ed11e48cd258e0871ae3438edab285c"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "fe373ee75d582aadde28c06ee72c309beaac7e1c8f5d3403765ce2b5a31c9e43"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "cb99dcf0c7cfdff421715c1e81ffdedbd3dd00e1723f450ecab155bb246700eb"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "dea2e2e4c15934dc07cd7549f29d29330cb4c6ef23326c250f44ec5410394a3c"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "6dce98d5a4ddab4e116fd223d5f9cff5fffc6ae2fb8df2dffa900ae238dcb06c"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "af6916fcd74d7e1fc78dbf354bb6b5370a3889c916e8a18240f3259262af74b6"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "3d1f73648e64a7a49b2e147c02e3165afd112c78bf026d75866dcaa02a4a43f0"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "d6bc4480a67422d933c02644f4142fc69aec99ed8fb422cbb6ea7cc5e29e18af"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "0acb687d2da6080802795f4e14f34dbeff62b7cb058ab68030e4e5ae0e0fc23c"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "aa244addc36f53ec502a5c929d7d297ca4fccd9f196336a36c001b5babc50ecf"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "397acf56f82c85760c7079fe5f52ad9c81e78a2ecbb1f3a55afb9050405fccdf"
+    },
+    "intermediateCandidates": [
+      {
+        "path": "intermediate-candidate-1.json",
+        "sha256": "9355ff0d518a2b95b8982c33b71154f92c6312fe8d26d3bac46cad88c59415d8"
+      }
+    ],
+    "slopcheckIntermediates": [
+      {
+        "path": "slopcheck-intermediate-1.json",
+        "sha256": "6c5f0161637dc214386ac5bf44084cbfea4386db26d8c5e0568abf69a5f723ec"
+      }
+    ],
+    "earlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1.json",
+        "sha256": "4a1758c004dd1212d7c12eb7e723034db2fbfb6b4f32ad50ae510a900e5426a8"
+      },
+      {
+        "path": "policy-critic-recheck-1.json",
+        "sha256": "4860f98513005b0d33b51fb4eacf0ecd856307ff878bf293f25290a8016f2261"
+      },
+      {
+        "path": "copy-critic-recheck-1.json",
+        "sha256": "db9bfcd29bb0cda5119284d7e3c29ac1338d5d12e705379b7e3f2d8cc5adc4f7"
+      }
+    ],
+    "rawEarlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1-return.json",
+        "sha256": "56ad754c66f20911a9c1520004d46cb6574a86383bbedd539f7a129a5152f2f1"
+      },
+      {
+        "path": "policy-critic-recheck-1-return.json",
+        "sha256": "3773349a84a98fd115a94d5a5b09c56f6339c5304fc93fbaae8d8e41862cc3fd"
+      },
+      {
+        "path": "copy-critic-recheck-1-return.json",
+        "sha256": "bd88697a46ba6285018030f1b7167c4001700fa824c6cfe044267a63fcd72950"
+      }
+    ],
+    "editorEarlierOutputs": [
+      {
+        "path": "editor-round-1-return.json",
+        "sha256": "4b6cbd0551573ed2537093aa4945680c018cd68fff9cb61ac690b55495d22701"
+      }
+    ],
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "9ad3f99f278115c3085b349bfa6a835c445c3a6ce3f3d58292af6aa51b5f6bb3"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "b6e1b9d6de837a5119d72c70d16ee8de62de2120a2a8542391bdf066971bd0a8"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "e89c11a00db9231e58802d1ae6586f675fe44be2558a2954c076eb69c03b4fd3"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "240cbf30c90ad00b7b47944f4c640111fc042cd8ae98800ad059cbe5ca57799b"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "2e1c6852f5fb3e17d351b52f862190af8484c1079fd318d1a7187e1a8fda68e2"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "80dc572e4cf614d1a1be8260d703375de9c3fdfd02fab788364f968222b5a456"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "5df27253a1453c33df34465f6cc7f2599f5f0ae5ccf5600ef6f5cd625cc6513e"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "86b2deece5511e7f9bbdb1753534b8c967ac5eb074687f771e0c488629120c26"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "9353521ca8cd2f4aede1b9c2fb53b37e5b90d403d360874cca0c5fa9aa5c0ccf"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "2c03cb8cce3d127a6d6f14974941034328a765e55e84921a763ab5b606c5e9f3"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "871b61cf0856de8f9f04d78959e049a97ed11e48cd258e0871ae3438edab285c"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "e5b76d8905c7d5eb08a48f2a7028d2534333eb204be447d123169ad6632e08a0"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "9353521ca8cd2f4aede1b9c2fb53b37e5b90d403d360874cca0c5fa9aa5c0ccf",
+    "handoffSha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2026-12-30-attested-tls/packet.json",
+    "sha256": "c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings of S1-S5."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "Reasoning effort not observed; no provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing. S3 was supplied as an extract (front matter, section 1.1, controls SC-08, SC-23, SC-39, SI-07(05) and SI-16) and S4 as selected files.",
+    "S5 was in the reviewed packet but is not cited by the final article. In it a co-author says two implementations, Privasys and Cocos AI, migrated to the draft. The article's words 'the sole implementation evidence is code that has been read, not run' refer to the Cocos AI code. The coordinator raised this wording with the roles more than once; the three critics and the editor each decided to keep it.",
+    "The evidence packet says four Privasys repositories were searched. The count at that time was three; source-status.json has the corrected list, extended to nine after the editor's decision, with the same result. The article does not rely on the count.",
+    "The Cocos AI code was read by the coordinator and in extract by the roles. It was not run, and conformance to the draft was not assessed.",
+    "The claim map is the author's original and was not revised with the final copy.",
+    "Several role outputs reached a 32,000-token step limit and OpenCode continued them in the same session."
+  ]
+}

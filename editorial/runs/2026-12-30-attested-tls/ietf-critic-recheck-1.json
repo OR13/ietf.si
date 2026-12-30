@@ -1,0 +1,46 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "opencode-glm-5.3-cloud-ietf-critic-ses_d38a33b62ffeNN7FvuPGri0Wz7",
+  "modelId": "ollama-glm-5.3-cloud",
+  "recheckOf": "ietf-critic.json",
+  "inputs": {
+    "candidateSha256": "9355ff0d518a2b95b8982c33b71154f92c6312fe8d26d3bac46cad88c59415d8",
+    "evidenceSha256": "c88841c13bbd32ff2a28a9264746129b0e79d12863856f16daa4e108c193b073",
+    "claimMapSha256": "871b61cf0856de8f9f04d78959e049a97ed11e48cd258e0871ae3438edab285c",
+    "handoffSha256": "567bea5119a13fe2b140c3172a14b60bb2b0453ec2fe148a5179002f8e22cebe",
+    "slopcheckSha256": "6c5f0161637dc214386ac5bf44084cbfea4386db26d8c5e0568abf69a5f723ec"
+  },
+  "rawResultSha256": "56ad754c66f20911a9c1520004d46cb6574a86383bbedd539f7a129a5152f2f1",
+  "startedAt": "2026-12-30T14:36:26Z",
+  "finishedAt": "2026-12-30T14:37:59Z",
+  "disposition": "accept",
+  "summary": "All four round-1 findings are correctly resolved against the sources, and a sentence-by-sentence recheck of the exact final text found no new error or overstatement: 'at its first working-group revision', the Section 7.1 limit sentence, the Cocos exporter-label deviation, the Section 4 encoding gap and the explicit inference labeling all verify, with the body at 149 words and the judgment at three sentences. The four specific tests pass: 'the sole implementation evidence' is accurate because S5's two-implementation statement is a participant's claim rather than an examined artifact; 'read, not run' conveys inspection without execution and the unnamed inspector does not weaken the claim; the only review-process wording in a published field is 'coordinator's note' in S3's referenceDetails (minor, non-blocking); and all 14 citation anchors appear verbatim and support the words they follow, with S5 cleanly dropped from sources. Fit to publish within my remit.",
+  "checks": [
+    "Rechecked the exact final text (candidate sha256 9355ff0d...915d8) against the S1-S5 renderings read earlier in this session; no tools and no browsing. Round-1 findings were tested first, then a full pass of headline, deck, judgment, body, referenceDetails, tags and the reader prompt, then the four specific tests (a)-(d).",
+    "ietf-1 resolved: judgment now reads 'demand signed evidence that the peer holds its keys in a secure environment and runs untampered low-level software, with that evidence cryptographically bound to the connection' and the deck 'demand attestation evidence about'; the body adds 'The draft says the exchange only guarantees the peer's key is known to the confidential environment.', matching S1 Section 7.1: 'attested TLS as-is only guarantees that the identity key used for TLS handshake is known by the confidential environment'.",
+    "ietf-2 resolved: 'carries code for the approach, though its exporter label differs from the draft's' matches S4 (ExporterLabelAttestation = \"Attestation\") against S1 Section 5.1 (\"EXPORTER-cmw-attestation\"); the second deviation (extension type 0xFF00 vs Section 9.1's 'TBD') is retained in S4's referenceDetails, and no conformance claim survives in either direction.",
+    "ietf-3 resolved: judgment sentence 3's 'a specified mechanism that leaves evidence encoding and processing to applications' matches S1 Section 4: applications 'still need to negotiate the encoding format (e.g., JOSE or COSE) and specify how attestation credentials are processed'; the editor took the Section 4 gap rather than importing the S5 dissent, and no published sentence rests on S5.",
+    "ietf-4 resolved: headline now 'IETF working group adopts draft...', matching S2's working-group rough consensus establishing a work item rather than an IETF-wide approval.",
+    "New phrase 'adopted a draft at its first working-group revision' verified: Document History '-00 Adopted as a SEAT WG document.  No technical changes from draft-fossati-seat-expat-05' and Datatracker 'WG -00 approved' on 2026-12-29; the phrasing also avoids implying expat was the WG's first work item, which S2's mention of parallel adoptions forecloses.",
+    "Sentence-by-sentence body verification: request after the handshake and by either party (S1 Sections 1, 3.2, 3.4); 'It is bound to that connection, preventing replay' (Section 5: 'This binding prevents replay and relay'); the Section 7.1 limit; the Cocos label deviation; Table 25 SI-16 'confidential computing enclaves' among example values; SI-07(05) attestation as integrity reference; comment period 'December 11, 2026 - February 12, 2027'; Section 8.1 ('knows the exact time and the party (i.e., the RP)'). All accurate. Body counts 149 of 150 words; judgment is three sentences.",
+    "'Neither document cites the other.' verified: S1's reference lists contain no NIST item, and S3 contains no IETF, TLS or remote-attestation text per the packet's full-document search note. The following sentence correctly labels the bridge as the analyst's ('The inference is that... could let...'), as the evidence limits require.",
+    "Test (a): 'the sole implementation evidence' is accurate. S5's statement that 'At least two implementations Privasys [1] and Cocos AI [2]... have migrated to implement this draft' is a participant's assertion during the adoption call, which the packet's own limits call a claim backed only by a partial repository search; the Cocos code (S4) is the record's only examined implementation artifact. Since no published sentence cites S5, the word 'sole' creates no conflict.",
+    "Test (b): a reader of the published page can tell what 'read, not run' means (source inspection, never executed or tested, per S4's status 'The code was read, not run or tested', echoed in S4 referenceDetails); the inspector is unnamed, but the claim's force as a bound on the evidence does not depend on who read it. Acceptable; no change required.",
+    "Test (c): headline, deck, judgment, body and tags are free of review-process wording; S4's 'status: code read, not run' is a legitimate provenance limit consistent with the judgment. The one process item is S3's referenceDetails phrase 'coordinator's note that...' -> finding ietf-5 (minor, non-blocking).",
+    "Test (d): all 14 citation anchors appear verbatim in the final text and each source set supports the words it follows: S2 is cited only on adoption-bearing sentences (its sole subject), S4 only on the Cocos deviation and the read-not-run claim, S3 only on NIST facts and the mutual non-citation, S1 elsewhere with matching sections. No citation indexes the dropped S5, and the sources array holds exactly the four cited entries.",
+    "Slopcheck-final cross-check: SC-3 and SC-4 (', not ...') are earned, load-bearing status contrasts (WG draft vs standard, per S1's Internet-Draft status and S2; code read vs run, per S4) and should survive any copy edit; SC-1, SC-2 and SC-5 (length, triad) are the copy critic's remit and cost no facts, since S1 Section 1 itself lists four attested properties and the split sentences lose nothing.",
+    "Reader handoff re-checked (unchanged hash): URL and slug match the candidate, the evidence date is recoverable from asOf 2026-12-30, and the open items it invites a reader to pursue are real and findable: the IANA extension value still 'TBD' (S1 Section 9.1), NIST comments due 2027-02-12 (S3), and further WG revisions of an adopted work item. Pass.",
+    "New-error scan found none: 'the peer's key' acceptably compresses Section 7.1's 'the identity key used for TLS handshake'; 'The draft says' attributes the limit correctly; 'demand' remains defensible because Section 3.3 permits implementations to reject connections where attestation is missing; tense matches the 2026-12-29 record and the asOf, and 'would let' properly marks the mechanism as not yet in force."
+  ],
+  "findings": [
+    {
+      "id": "ietf-5",
+      "passage": "Source 3 (NIST IR 8605A) referenceDetails: 'coordinator's note that \"TLS\" and \"remote attestation\" do not appear'",
+      "finding": "'Coordinator' names the evidence-packet assembler, an actor in this review process who is unknown to a reader of the published page; an IETF- or NIST-versed reader could even misread it as a working-group or NIST role. The negative claim itself is sound and the attribution is honest provenance, so this is presentation only and does not block publication.",
+      "evidence": "S3 extract header: 'EXTRACT made by the coordinator from the full NIST IR 8605A ipd (pdftotext)... A text search of the full document for attest finds three passages only... Remote attestation and TLS do not appear.'",
+      "resolution": "Optionally replace with 'a text search of the full document finds that \"TLS\" and \"remote attestation\" do not appear'. Non-blocking: the underlying claim stands either way, so the briefing is fit to publish with or without this tweak.",
+      "severity": "minor"
+    }
+  ]
+}
