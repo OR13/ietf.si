@@ -78,5 +78,9 @@
   "mobile-drivers-license-status-checks": {
     "publishedAt": "2026-12-29T14:42:50Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/52543925828"
+  },
+  "attested-tls-and-ai-control-overlays": {
+    "publishedAt": "2026-12-30T14:43:41Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/52772690052"
   }
 }
