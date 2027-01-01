@@ -1,0 +1,160 @@
+{
+  "assignment": {
+    "question": "RFC 10025, the IETF's revised specification for browser cookies, was published on December 31, 2026. What do that RFC and the federal sign-in guidance in NIST SP 800-63B-4, which OMB directs agencies to implement, each say about the cookies that keep a person signed in, and what does the RFC's publication change or leave unchanged for federal websites and the people who sign in to them?",
+    "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF or a government body.",
+    "evidenceCutoff": "2027-01-01",
+    "window": "Current window 2026-12-18 to 2027-01-01; an older source is included only where it is operative and needed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RFC 10025, Cookies: HTTP State Management Mechanism",
+      "issuer": "IETF HTTP (httpbis) Working Group, Web and Internet Transport Area; editors S. Bingler, M. West and J. Wilander",
+      "version": "RFC 10025, December 2026, Standards Track",
+      "url": "https://www.rfc-editor.org/rfc/rfc10025.html",
+      "publication": "2026-12-31",
+      "status": "Published RFC, IETF stream, Proposed Standard. Obsoletes RFC 6265 (2011). No updates, no obsoleting RFC and no errata listed on 2027-01-01. RFC Editor and Datatracker checked 2027-01-01.",
+      "locator": "Sections 1, 3.2, 4.1.2.5 to 4.1.3.2, 5.4, 5.5, 5.7 (steps 20-21), 7.4, 8.4, 8.8.1; Appendix A",
+      "excerpts": [
+        "Section 1: the document 'specifies the syntax and semantics of these header fields as they are actually used on the Internet. In particular, this document does not create new syntax or semantics beyond those in use today.'",
+        "Section 4.1.3: 'it is impossible for a server to have confidence that a given cookie was set with a particular set of attributes.' The prefixes exist 'to provide such confidence in a backwards-compatible way'. 'To maximize compatibility with user agents, servers SHOULD use prefixes as described below.'",
+        "Section 4.1.3.2: if a cookie's name begins with '__Host-', 'then the cookie will have been set with a Secure attribute, a Path attribute with a value of /, and no Domain attribute.' This locks 'the cookie to a particular host, rather than allowing it to span subdomains.'",
+        "Section 5.7, step 21: if the name begins with '__Host-', the user agent (for example, a browser) must 'ignore the cookie entirely unless' its secure-only-flag is true, its host-only-flag is true and its path is /.",
+        "Section 5.5: for a cookie with a specified lifetime, the user agent 'MUST limit the maximum age of the cookie. The limit SHOULD NOT be greater than 400 days'.",
+        "Section 7.4: 'a typical session identifier might reasonably be set to expire in two weeks.' This is an example, not a requirement.",
+        "Section 8.8.1: SameSite cookies 'offer a robust defense against CSRF attacks when deployed in strict mode and when supported by the client. It is, however, prudent to ensure that this designation is not the extent of a site's defense against CSRF'. CSRF is cross-site request forgery: another site causes a signed-in person's browser to send a request the person did not intend.",
+        "Appendix A, changes from RFC 6265: 'Adds the same-site concept and the SameSite attribute' and 'Introduces cookie prefixes'."
+      ],
+      "retrievedAt": "2027-01-01T14:15:45Z",
+      "representation": "html",
+      "sha256": "e1827bff3c50d2de9b3f025133bf7ca0f0f473dafd850c37ac3a6ba0161e0b4c",
+      "bytesPath": ".state/candidates/2027-01-01-cookies/sources/rfc10025.html",
+      "additionalBytes": [
+        {
+          "representation": "text",
+          "sha256": "5ce5a07afc643dd590ad8b03f3cc00fe62755e11bae6acf64c3bd5b41140726a",
+          "path": ".state/candidates/2027-01-01-cookies/sources/rfc10025.txt"
+        },
+        {
+          "representation": "RFC Editor metadata JSON",
+          "sha256": "9816749c763f2240c5ac71463e0e783eab3329e9d41cdac517ee2cff221e5da3",
+          "path": ".state/candidates/2027-01-01-cookies/sources/rfc10025.json"
+        },
+        {
+          "representation": "Datatracker API document JSON",
+          "sha256": "5f0668ad33c34f96b1a459fcb198607050393811c82df9f9bfb2152421fa99b0",
+          "path": ".state/candidates/2027-01-01-cookies/sources/rfc10025.dt.json"
+        },
+        {
+          "representation": "Datatracker API events JSON, draft-ietf-httpbis-rfc6265bis",
+          "sha256": "340eae787241bd2ef2de16c8f57a5a83a99d723ea34e9e81e3f91f459dfe5d5c",
+          "path": ".state/candidates/2027-01-01-cookies/sources/rfc6265bis.events.json"
+        },
+        {
+          "representation": "RFC Editor errata page html",
+          "sha256": "05754c399651440dfe3b5e94a646a55f3af0583b3ccdeaee67ffe6cd7e67d706",
+          "path": ".state/candidates/2027-01-01-cookies/sources/errata.html"
+        },
+        {
+          "representation": "RFC 6265 text",
+          "sha256": "dc4177094813e85a44a7897b892b76bc09160b3a03aea44f0f511f3a98f91933",
+          "path": ".state/candidates/2027-01-01-cookies/sources/rfc6265.txt"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "NIST SP 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management",
+      "issuer": "National Institute of Standards and Technology (NIST), U.S. Department of Commerce",
+      "version": "SP 800-63B-4, final, July 2025",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "publication": "2025-07-31",
+      "status": "Final and current; NIST's publication page, checked 2027-01-01, lists no later revision. Predates the 14-day current window; included because it is the operative guidance. NIST guidelines do not apply to national security systems without approval, and nongovernmental organizations may use them voluntarily.",
+      "locator": "Front matter, Authority and Notations; sections 2.1.3, 2.2.3, 2.3.3, 5.1, 5.1.1, 5.2; References; Change log",
+      "excerpts": [
+        "Section 5.1.1: 'Browser cookies are the predominant mechanism by which a session is created and tracked when a subscriber accesses a service.'",
+        "Section 5.1.1, cookies used for session maintenance: 'SHALL be tagged to be accessible only on secure (i.e., HTTPS) sessions'; 'SHALL be accessible to the minimum practical hostnames and paths'; 'SHOULD have the \"__Host-\" prefix and set \"Path=/\"'; 'SHOULD set \"SameSite=Lax\" or \"SameSite=Strict\"'.",
+        "Section 5.1.1: cookies 'SHOULD be tagged to expire at or soon after the session's validity period', but this 'SHALL NOT be relied upon to enforce session timeouts'.",
+        "Notations: SHALL marks requirements 'from which no deviation is permitted' in order to conform. SHOULD marks a course that is 'preferred but not necessarily required'.",
+        "Sections 2.1.3, 2.2.3, 2.3.3, overall time before a person must sign in again: SHOULD be no more than 30 days at assurance level 1 and 24 hours at level 2; SHALL be no more than 12 hours at level 3.",
+        "Section 5.1: 'POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect against cross-site request forgery (CSRF).' RP means relying party, the service a person signs in to.",
+        "Section 5.1.1 cites no specification for the prefix or SameSite. The reference list contains neither RFC 6265 nor any other cookie specification.",
+        "Change log: section 5.1.1 'Adds requirements for browser cookies used for session maintenance', compared with the previous revision."
+      ],
+      "retrievedAt": "2027-01-01T14:15:48Z",
+      "representation": "html",
+      "sha256": "fda12a5b1b03a06f14f8d086bc0d85ba0d08235d9faf8835fe9ff243401bcc86",
+      "bytesPath": ".state/candidates/2027-01-01-cookies/sources/sp800-63b.html",
+      "additionalBytes": [
+        {
+          "representation": "PDF",
+          "sha256": "d9ab89576b5ae2cfb3ba37781110788dea27a85a5079496dbfc1a79834670afd",
+          "path": ".state/candidates/2027-01-01-cookies/sources/sp800-63b.pdf"
+        },
+        {
+          "representation": "NIST publication page html",
+          "sha256": "018ac90b98e457f4ea151bb88e2d15e813131ad79aedf4e582259977c2dc94ee",
+          "path": ".state/candidates/2027-01-01-cookies/sources/sp800-63b-csrc.html"
+        },
+        {
+          "representation": "session chapter html",
+          "sha256": "2e7b705eae5f34898cb7a19005e7a4da0b1c738d65a3742a15e95d8fabce8ca2",
+          "path": ".state/candidates/2027-01-01-cookies/sources/sp800-63b-session.html"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "OMB Memorandum M-26-18, Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+      "issuer": "Office of Management and Budget (OMB), Executive Office of the President",
+      "version": "M-26-18, August 31, 2026",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+      "publication": "2026-08-31",
+      "status": "In force; listed on OMB's memoranda page, checked 2027-01-01. Predates the current window; included because its agency deadline is pending.",
+      "locator": "Scope & Applicability; section I.C with footnote 9; footnote 5; Appendix, Agencies item 2",
+      "excerpts": [
+        "Scope: applies to all agencies, for 'public-facing agency websites for services accessed by the public through user authentication'.",
+        "Appendix, Agencies item 2: 'Within 240 days, conduct a Digital Identity Risk Management (DIRM) process for public-facing digital services that have authentication and/or verification, including selection of assurance levels, consistent with the process outlined in NIST SP 800-63-4.' Counting 240 days from August 31, 2026 gives April 28, 2027 (coordinator's arithmetic; the memorandum states no calendar date).",
+        "Footnote 5: agencies should follow 'existing Office of Management and Budget (OMB) policy, including OMB M-19-17'. Footnote 9 says M-26-18 supersedes only Section V.5 of M-19-17."
+      ],
+      "retrievedAt": "2027-01-01T14:16:26Z",
+      "representation": "pdf",
+      "sha256": "bc9453321b5ddac02eb0c66323ac6b778b15233d0095efc8a4ab1c6a3eca36bb",
+      "bytesPath": ".state/candidates/2027-01-01-cookies/sources/m-26-18.pdf",
+      "additionalBytes": [
+        {
+          "representation": "OMB memoranda page html",
+          "sha256": "4c245b5626a28f92214452b9d3add3484cd01f3634cf6dd93d11be35957dd35f",
+          "path": ".state/candidates/2027-01-01-cookies/sources/omb-memos.html"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "OMB Memorandum M-19-17, Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+      "issuer": "Office of Management and Budget (OMB), Executive Office of the President",
+      "version": "M-19-17, May 21, 2019",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+      "publication": "2019-05-21",
+      "status": "In force except Section V.5, which M-26-18 superseded on August 31, 2026 (S3, footnotes 5 and 9). Predates the current window; included because it is the instruction that directs agencies to NIST's guidelines. Not applicable to national security systems (footnote 1).",
+      "locator": "Section II, page 2; footnote 1",
+      "excerpts": [
+        "Section II: 'agencies must implement National Institute of Standards and Technology (NIST) Special Publication (SP) 800-63-3 and any successive versions'."
+      ],
+      "retrievedAt": "2027-01-01T14:15:50Z",
+      "representation": "pdf",
+      "sha256": "751627782157ffa1ab36f9519ada643f90f1345cd6cb7d14fd4e9a8b719c2b5d",
+      "bytesPath": ".state/candidates/2027-01-01-cookies/sources/m-19-17.pdf"
+    }
+  ],
+  "evidenceLimits": [
+    "S1 does not mention NIST, OMB or federal guidance. S2, S3 and S4 do not mention RFC 10025. S2 names the '__Host-' prefix and the SameSite attribute without citing a specification for them. That RFC 10025 specifies the same two features is an observation from comparing the texts, not something either body states.",
+    "S1 section 1 says it creates no new syntax or semantics beyond those in use today. The prefix and SameSite were therefore in use before publication. Do not say that browsers gained a new protection on December 31, 2026, or that federal sites could not use these features before.",
+    "S2's prefix and SameSite items are SHOULD (recommended). Its HTTPS-only and minimum-hostname items are SHALL (required to conform).",
+    "S4 tells agencies to implement NIST SP 800-63 and its successors. A companion volume, SP 800-63-4 (not in this packet), lets organizations modify selected controls through a documented risk process, so 'must implement' does not mean every site is configured identically.",
+    "S3's 240-day task is the risk management process in SP 800-63-4. S3 does not mention cookies. The records do not say that agencies will review cookie settings as part of it.",
+    "The packet has no measurement of how many federal websites use the prefix, SameSite or any other setting, and no evidence that any agency or browser fails to follow these documents.",
+    "S1's two-week session identifier is an example for websites generally. It is longer than the overall limits S2 sets for assurance levels 2 and 3, and shorter than the 30 days at level 1. S1's 400-day limit applies to how long a browser keeps a cookie, not to how long a service honors a sign-in.",
+    "None of the records mentions artificial intelligence. S2's requirements concern how people sign in to services generally."
+  ]
+}

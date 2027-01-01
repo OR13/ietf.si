@@ -1,0 +1,251 @@
+{
+  "runId": "2027-01-01-cookies",
+  "origin": "machine-authored",
+  "decision": "accept",
+  "handoffFormat": "briefing-update",
+  "articleId": "2027-01/sign-in-cookies-and-federal-identity-guidance",
+  "generatedAt": "2027-01-01T14:26:33Z",
+  "coordinator": {
+    "model": "claude-opus-5-6",
+    "note": "Scheduled task ietf-si-daily-briefing; selected local Qwen4-35B-A3B as least recently used in the pool, assembled evidence, moved artifacts between roles, mechanically assembled returned fields into candidate objects, and ran checks. Wrote no article copy."
+  },
+  "roles": [
+    {
+      "role": "author",
+      "version": "2.2",
+      "agent": "opencode-qwen4-35b-a3b-author-ses_d2e630bdfffeOpiEc116qjKi9i",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d2e630bdfffeOpiEc116qjKi9i), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (ID 8669a5d169d3) as the loaded model. No reasoning effort was set or observed; the ID identifies the local package and is not a provider snapshot."
+    },
+    {
+      "role": "ietf-critic",
+      "version": "2.0",
+      "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d2e5aaa29ffeHjaf6t513pOV8n",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d2e5aaa29ffeHjaf6t513pOV8n), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (ID 8669a5d169d3) as the loaded model. No reasoning effort was set or observed; the ID identifies the local package and is not a provider snapshot. Rechecks continued the same session."
+    },
+    {
+      "role": "policy-critic",
+      "version": "2.1",
+      "agent": "opencode-qwen4-35b-a3b-policy-critic-ses_d2e4d7674ffe2lGGpyUsgSbg5J",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d2e4d7674ffe2lGGpyUsgSbg5J), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (ID 8669a5d169d3) as the loaded model. No reasoning effort was set or observed; the ID identifies the local package and is not a provider snapshot. Rechecks continued the same session."
+    },
+    {
+      "role": "copy-critic",
+      "version": "2.4",
+      "agent": "opencode-qwen4-35b-a3b-copy-critic-ses_d2e40ebbcffeYO5sB2QAwrZHae",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d2e40ebbcffeYO5sB2QAwrZHae), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (ID 8669a5d169d3) as the loaded model. No reasoning effort was set or observed; the ID identifies the local package and is not a provider snapshot. Rechecks continued the same session."
+    },
+    {
+      "role": "editor",
+      "version": "2.4",
+      "agent": "opencode-qwen4-35b-a3b-editor-ses_d2e3a6a41ffe78qVx0vmD0dMDh",
+      "modelId": "ollama-local-qwen4-35b-a3b",
+      "reasoningEffort": "not-observed",
+      "modelSnapshot": null,
+      "identityBasis": "OpenCode v2.5.1 `opencode run -m ollama/qwen4:35b-a3b --format json` in a fresh session (ses_d2e3a6a41ffe78qVx0vmD0dMDh), isolated working directory, tools denied, only this role's inputs in the message. Served by local Ollama 0.40.25; `ollama ps` listed qwen4:35b-a3b (ID 8669a5d169d3) as the loaded model. No reasoning effort was set or observed; the ID identifies the local package and is not a provider snapshot. Later decisions continued the same session."
+    }
+  ],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "artifacts": {
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "262e33a6684f453ac88712d1715094b72dccf8e919ce0a71b6336cee2b16fdff"
+    },
+    "claimMap": {
+      "path": "claims.json",
+      "sha256": "331ea3ce568b105027e562173a388e84fdcc25ef205eee61cd8c21f4f65ca834"
+    },
+    "authoredOutput": {
+      "path": "author-output.json",
+      "sha256": "2e7e4bc70bd558e59ef9fc686fea35f9b173a6068bc8ff426aa11063586f1843"
+    },
+    "reviewedCandidate": {
+      "path": "candidate.json",
+      "sha256": "ea9a6f5213bb86eb0305b3d8d31b226a1a0c089f9aa3328b685b6c9379ed322c"
+    },
+    "reviewedHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42"
+    },
+    "slopcheckReviewed": {
+      "path": "slopcheck-reviewed.json",
+      "sha256": "2fc486e03f703a1573fa79c8d0ade24cc327672fcc48ad31c1fa585c76bbda15"
+    },
+    "reviews": [
+      {
+        "path": "ietf-critic.json",
+        "sha256": "297d1cefedaa814a04c3bf09c59a50f586727f25fc0aa3f1e2f2549c859750b0"
+      },
+      {
+        "path": "policy-critic.json",
+        "sha256": "a62459c8af804c79c82ac28b46bafd19e0f33e196f19ff7ed9e70c5cac3634b9"
+      },
+      {
+        "path": "copy-critic.json",
+        "sha256": "e611a4fa8dd80ccf4086fa8b73a1ea0620aa99bdd90fc768e22ad6bd79e3a14d"
+      }
+    ],
+    "rawReviews": [
+      {
+        "path": "ietf-critic-return.json",
+        "sha256": "5d053a2e302d4e8d1e4dceeccc7c88931293c4064ef33ac1371abc45d597de2a"
+      },
+      {
+        "path": "policy-critic-return.json",
+        "sha256": "99cabc6d5770d60cd02e16f20884be74e470e7b739c343f6c3c53ed8916cf6de"
+      },
+      {
+        "path": "copy-critic-return.json",
+        "sha256": "dcc5114e40cb538670b276584ccc2440a0a9e4185c323826ab94f56ecbbcad1c"
+      }
+    ],
+    "editorOutput": {
+      "path": "editor-return.json",
+      "sha256": "092c8c7c6218bfb7f988a6ba4535a1af949790fa8d9ac0431e8a616611a9cfc0"
+    },
+    "intermediateCandidates": [
+      {
+        "path": "intermediate-candidate-1.json",
+        "sha256": "11b431cc82690d41438e0579f9b2898f8677a53b8b5330d77e0f3ede2cd3cf6d"
+      }
+    ],
+    "slopcheckIntermediates": [
+      {
+        "path": "slopcheck-intermediate-1.json",
+        "sha256": "2e67a72ffb54613d4c3c35fa5a066c0f183bc66d5cf8c45c09ccad3c50fc46a5"
+      }
+    ],
+    "earlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1.json",
+        "sha256": "2132bcb9cb799123a011893b318aa2ee2d8f2cc835017d71a93dbe26a38f9ad1"
+      },
+      {
+        "path": "policy-critic-recheck-1.json",
+        "sha256": "3d9de1dff5fe1ee4db2d3cd4bbff25cbf109d1d0ad5ebd4a7cbf58af5c143ed2"
+      },
+      {
+        "path": "copy-critic-recheck-1.json",
+        "sha256": "29ef629e2a8a83759b70a0b5090c2644451474536a81c6113aa42cffecaeb7e1"
+      }
+    ],
+    "rawEarlierRechecks": [
+      {
+        "path": "ietf-critic-recheck-1-return.json",
+        "sha256": "fad92b61b4945e3bcbf2889cdcff2c2e01741ebacbc69269a1ae0ac1026b71f5"
+      },
+      {
+        "path": "policy-critic-recheck-1-return.json",
+        "sha256": "115b6ef9a1d0a868e3a43a3009e3d91a9b1bd31a6ecd2e67893e0f7908320645"
+      },
+      {
+        "path": "copy-critic-recheck-1-return.json",
+        "sha256": "b2ea23d1f33439dd91447e0f731dfd9c85e95e66d830fe9b35243f3ef2620f80"
+      }
+    ],
+    "editorEarlierOutputs": [
+      {
+        "path": "editor-round-1-return.json",
+        "sha256": "129227a775245f935cf58ebacc3bb4ee7beb25ab6966142a51949aa6e45ffe21"
+      }
+    ],
+    "verbatimUnparsedOutputs": [],
+    "rechecks": [
+      {
+        "path": "ietf-critic-recheck.json",
+        "sha256": "08df051f66d24dabc833fc350ca8917582587e570e9feeae581331c761b671a9"
+      },
+      {
+        "path": "policy-critic-recheck.json",
+        "sha256": "dc31001988701dd477077bc7fb2643396d6c5ad289a255d86c8145f56c3a0c88"
+      },
+      {
+        "path": "copy-critic-recheck.json",
+        "sha256": "54ed31750ed71be40a26ea4b9b2978f48365f9fb93d63fde29f522611952cf37"
+      }
+    ],
+    "rawRechecks": [
+      {
+        "path": "ietf-critic-recheck-return.json",
+        "sha256": "0677b4ada84d55ed39d3a4e51ad2561571812ec5c5388ac3accddf599cd6b883"
+      },
+      {
+        "path": "policy-critic-recheck-return.json",
+        "sha256": "90bd076cc7ef85dbbd5ed5cc492a57492ed053c912862d50cacf1047e84e06b6"
+      },
+      {
+        "path": "copy-critic-recheck-return.json",
+        "sha256": "cbbc12f92f0a988d68736363148043c2237d1cc4a9788d1c5595af361982d2db"
+      }
+    ],
+    "editorFinalOutput": {
+      "path": "editor-final-return.json",
+      "sha256": "617d457cb883095d6f17ff0ef758893c58032255a9585e7349e0f7653bf3d010"
+    },
+    "adjudication": {
+      "path": "adjudication.json",
+      "sha256": "b8744d8a383ef2cdeaba85c022fbae535104fcdfa3ab656cf680a3aad77f1ccc"
+    },
+    "finalCandidate": {
+      "path": "final-candidate.json",
+      "sha256": "ec89274307214b0a98a8eb49d96d10727a4efb787dcddfcd3d6e7f3cf340c544"
+    },
+    "slopcheckFinal": {
+      "path": "slopcheck-final.json",
+      "sha256": "34e5255e2946010e3d0d109820275bbbfdf8305bdf89881bfa819897bd56f464"
+    },
+    "finalEvidence": {
+      "path": "evidence.json",
+      "sha256": "262e33a6684f453ac88712d1715094b72dccf8e919ce0a71b6336cee2b16fdff"
+    },
+    "finalClaimMap": {
+      "path": "claims.json",
+      "sha256": "331ea3ce568b105027e562173a388e84fdcc25ef205eee61cd8c21f4f65ca834"
+    },
+    "finalHandoff": {
+      "path": "reader-handoff.txt",
+      "sha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42"
+    },
+    "sourceStatus": {
+      "path": "source-status.json",
+      "sha256": "40332ac16071392500073efd1fac8aae7ac050950bdebc2e3020ac9c3176a29c"
+    }
+  },
+  "finalDecision": {
+    "candidateSha256": "ec89274307214b0a98a8eb49d96d10727a4efb787dcddfcd3d6e7f3cf340c544",
+    "handoffSha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42"
+  },
+  "authorPacket": {
+    "path": ".state/candidates/2027-01-01-cookies/packet.json",
+    "sha256": "262e33a6684f453ac88712d1715094b72dccf8e919ce0a71b6336cee2b16fdff",
+    "note": "Byte-identical to evidence.json. The author also received author.md, a brief with field limits and plain-text renderings or extracts of S1-S4."
+  },
+  "knownLimits": [
+    "Machine review only; no human review.",
+    "Reasoning effort not observed; no provider snapshot exposed.",
+    "Critics and editor read plain-text renderings of the retained source bytes, without live browsing. S1, S2 and S4 were supplied as extracts.",
+    "The claim map is the author's original and was not revised with the final copy.",
+    "The link between RFC 10025 and the federal records is the briefing's comparison; none of them cites the other.",
+    "No record reviewed shows how any browser or federal website actually handles the '__Host-' prefix or SameSite. 'Already in use' rests on RFC 10025 section 1.",
+    "The coordinator asked the editor to test the draft's words 'changes nothing for browsers', and asked the critics in both recheck rounds about clarity, spelling and whether the page explains what the '__Host-' prefix achieves. The roles judged that explanation unnecessary; the page states the prefix's requirements and not its purpose.",
+    "In the first decision round the editor tried to write its decision to a file; no such tool was available, and it then returned the retained decision.",
+    "Several role outputs reached a 32,000-token step limit and OpenCode continued them in the same session.",
+    "April 28, 2027 is arithmetic from the memorandum's 240 days; the memorandum states no calendar date."
+  ]
+}

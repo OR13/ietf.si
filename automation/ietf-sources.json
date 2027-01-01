@@ -193,5 +193,11 @@
     "group": "seat",
     "stream": "ietf",
     "checkedAt": "2026-12-30"
+  },
+  "rfc10025": {
+    "area": "ietf-area:wit",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2027-01-01"
   }
 }

@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2027-01-01",
+  "fetches": [
+    {
+      "file": "rfc10025.html",
+      "bytes": 284904,
+      "retrievedAt": "2027-01-01T14:15:45Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10025.html",
+      "sha256": "e1827bff3c50d2de9b3f025133bf7ca0f0f473dafd850c37ac3a6ba0161e0b4c"
+    },
+    {
+      "file": "rfc10025.txt",
+      "bytes": 126790,
+      "retrievedAt": "2027-01-01T14:15:45Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10025.txt",
+      "sha256": "5ce5a07afc643dd590ad8b03f3cc00fe62755e11bae6acf64c3bd5b41140726a"
+    },
+    {
+      "file": "rfc10025.json",
+      "bytes": 1189,
+      "retrievedAt": "2027-01-01T14:15:45Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc10025.json",
+      "sha256": "9816749c763f2240c5ac71463e0e783eab3329e9d41cdac517ee2cff221e5da3"
+    },
+    {
+      "file": "rfc10025.dt.json",
+      "bytes": 1228,
+      "retrievedAt": "2027-01-01T14:15:46Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/rfc10025/?format=json",
+      "sha256": "5f0668ad33c34f96b1a459fcb198607050393811c82df9f9bfb2152421fa99b0"
+    },
+    {
+      "file": "rfc6265bis.events.json",
+      "bytes": 103131,
+      "retrievedAt": "2027-01-01T14:15:46Z",
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?format=json&doc__name=draft-ietf-httpbis-rfc6265bis&limit=200&order_by=-id",
+      "sha256": "340eae787241bd2ef2de16c8f57a5a83a99d723ea34e9e81e3f91f459dfe5d5c"
+    },
+    {
+      "file": "httpbis-about.html",
+      "bytes": 44143,
+      "retrievedAt": "2027-01-01T14:15:46Z",
+      "url": "https://datatracker.ietf.org/group/httpbis/about/",
+      "sha256": "1b6eb0b5e2c700a2f8e3c90eda0956f7f20fded4ee38aedc1699cfee2dd0815b"
+    },
+    {
+      "file": "errata.html",
+      "bytes": 7062,
+      "retrievedAt": "2027-01-01T14:16:27Z",
+      "url": "https://errata.rfc-editor.org/rfc10025",
+      "sha256": "05754c399651440dfe3b5e94a646a55f3af0583b3ccdeaee67ffe6cd7e67d706"
+    },
+    {
+      "file": "rfc6265.txt",
+      "bytes": 79724,
+      "retrievedAt": "2027-01-01T14:15:47Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc6265.txt",
+      "sha256": "dc4177094813e85a44a7897b892b76bc09160b3a03aea44f0f511f3a98f91933"
+    },
+    {
+      "file": "sp800-63b.html",
+      "bytes": 353933,
+      "retrievedAt": "2027-01-01T14:15:48Z",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "sha256": "fda12a5b1b03a06f14f8d086bc0d85ba0d08235d9faf8835fe9ff243401bcc86"
+    },
+    {
+      "file": "sp800-63b-session.html",
+      "bytes": 26493,
+      "retrievedAt": "2027-01-01T14:15:48Z",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b/session/",
+      "sha256": "2e7b705eae5f34898cb7a19005e7a4da0b1c738d65a3742a15e95d8fabce8ca2"
+    },
+    {
+      "file": "sp800-63b.pdf",
+      "bytes": 993734,
+      "retrievedAt": "2027-01-01T14:15:49Z",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf",
+      "sha256": "d9ab89576b5ae2cfb3ba37781110788dea27a85a5079496dbfc1a79834670afd"
+    },
+    {
+      "file": "sp800-63b-csrc.html",
+      "bytes": 45957,
+      "retrievedAt": "2027-01-01T14:15:49Z",
+      "url": "https://csrc.nist.gov/pubs/sp/800/63/b/4/final",
+      "sha256": "018ac90b98e457f4ea151bb88e2d15e813131ad79aedf4e582259977c2dc94ee"
+    },
+    {
+      "file": "sp800-63.html",
+      "bytes": 232509,
+      "retrievedAt": "2027-01-01T14:16:26Z",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63.html",
+      "sha256": "039fc717765cbb257f677105dd683d9b011be33274f34c68f9c135179c4e1e45"
+    },
+    {
+      "file": "m-26-18.pdf",
+      "bytes": 307678,
+      "retrievedAt": "2027-01-01T14:16:26Z",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+      "sha256": "bc9453321b5ddac02eb0c66323ac6b778b15233d0095efc8a4ab1c6a3eca36bb"
+    },
+    {
+      "file": "m-19-17.pdf",
+      "bytes": 1024193,
+      "retrievedAt": "2027-01-01T14:15:50Z",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+      "sha256": "751627782157ffa1ab36f9519ada643f90f1345cd6cb7d14fd4e9a8b719c2b5d"
+    },
+    {
+      "file": "omb-memos.html",
+      "bytes": 286393,
+      "retrievedAt": "2027-01-01T14:15:49Z",
+      "url": "https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/",
+      "sha256": "4c245b5626a28f92214452b9d3add3484cd01f3634cf6dd93d11be35957dd35f"
+    }
+  ],
+  "ietfStatus": {
+    "rfc10025": {
+      "stream": "ietf",
+      "group": "httpbis",
+      "area": "ietf-area:wit",
+      "status": "Proposed Standard; published 2026-12-31; obsoletes RFC 6265; no errata listed",
+      "checkedAt": "2027-01-01"
+    }
+  },
+  "policyStatus": {
+    "SP 800-63B-4": "Final, July 2025; NIST publication page lists no later revision.",
+    "M-26-18": "Listed on OMB memoranda page; August 31, 2026.",
+    "M-19-17": "Not on OMB's current memoranda page, which lists mainly recent memoranda. M-26-18 footnotes 5 and 9 treat it as existing policy and supersede only Section V.5."
+  },
+  "failures": [
+    {
+      "source": "npm run refresh",
+      "note": "The collector reported 23 changed and 2 unconfirmed sources; none is cited here."
+    }
+  ]
+}

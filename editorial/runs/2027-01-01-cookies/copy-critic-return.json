@@ -1,0 +1,69 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "disposition": "accept",
+  "summary": "The briefing's central claim — that RFC 10025's publication changes nothing for browsers, federal websites or sign-in users — is supported by S1 Section 1 and the packet's evidence limits, and the federal-guidance chain (M-19-17 to SP 800-63B-4, with M-26-18's pending task) is accurately reported. Two minor presentation issues remain: an ambiguous sentence in which the SameSite attribute can be read as a __Host- requirement, and an incomplete citation for 'The federal instructions predate the RFC.' All four slopcheck findings are dismissed as earned contrasts or false positives.",
+  "centralClaimTested": "\"Publishing RFC 10025 changes nothing for browsers, federal websites or the people who sign in.\"",
+  "centralClaimResult": "Supported. S1 Section 1: the document \"specifies the syntax and semantics of these header fields as they are actually used on the Internet\" and \"does not create new syntax or semantics beyond those in use today.\" The packet's evidenceLimits direct: \"Do not say that browsers gained a new protection on December 31, 2026, or that federal sites could not use these features before.\" S2 (July 2025) Section 5.1.1 already says cookies \"SHOULD have the '__Host-' prefix and set 'Path=/'\" and \"SHOULD set 'SameSite=Lax' or 'SameSite=Strict'\", and S4 Section II directs agencies to implement \"NIST Special Publication (SP) 800-63-3 and any successive versions\" — both predating the RFC.",
+  "sourceAccess": "Inspected the attached plain-text renderings only: S1 (RFC 10025 extract), S2 (SP 800-63B-4 extract), S3 (M-26-18 full text), S4 (M-19-17 extract), plus evidence.json, claims.json, slopcheck-reviewed.json and reader-handoff.txt. No browsing; the underlying HTML/PDF bytes were not re-verified.",
+  "checks": [
+    "Title/deck: 'codifies features federal sign-in guidance already recommends' — matches S2 Section 5.1.1 ('SHOULD have the \"__Host-\" prefix'; 'SHOULD set \"SameSite=Lax\" or \"SameSite=Strict\"') and S1 Appendix A ('Adds the same-site concept and the SameSite attribute'; 'Introduces cookie prefixes'). Accept.",
+    "Deck date: RFC publication 'December 31' matches evidence.json S1 publication 2026-12-31; the year is omitted but the article's asOf is 2027-01-01. Accept as minor context loss.",
+    "Body: 'obsoletes RFC 6265 and states that it creates no syntax or semantics beyond those in use today' — S1 front matter 'Obsoletes: 6265' and Section 1 quote verified. Accept.",
+    "Body: '__Host-' prefix 'requires the Secure attribute, Path=/ and no Domain attribute' and 'Browsers must reject ... unless it meets those conditions' — S1 Section 4.1.3.2 and Section 5.7 step 21 ('abort this algorithm and ignore the cookie entirely unless' secure-only-flag, host-only-flag true and path /) verified. Accept.",
+    "Body: 'The RFC is a Proposed Standard' — S1 extract says 'Category: Standards Track' and 'This is an Internet Standards Track document'; the evidence packet's S1 status field records the maturity label. The label does not affect the claim. Accept.",
+    "Body: 'imposes no duty on federal websites' — RFCs are not law and S1 creates no obligation; consistent with the packet. Accept.",
+    "Body: M-19-17 'tells agencies to implement NIST SP 800-63 and successors' — S4 Section II verified. Body: M-26-18 'requires agencies to run a Digital Identity Risk Management process within 240 days' — S3 Appendix Agencies item 2 verified; April 28, 2027 arithmetic (Aug 31, 2026 + 240 days) independently confirmed and correctly labeled as arithmetic, not a stated date. Accept.",
+    "Body: 'SP 800-63B-4 requires session cookies to be HTTPS-only' — S2 Section 5.1.1 'SHALL be tagged to be accessible only on secure (i.e., HTTPS) sessions' for cookies used for session maintenance; SHALL/SHOULD distinction in the packet is respected ('requires' for SHALL, 'recommends' for SHOULD). Accept.",
+    "Body: 'cites no cookie specification, so the overlap is my comparison' — evidence.json confirms S2's reference list contains no cookie specification and that the overlap is a comparison, not a statement by either body; claims C7 matches. Accept.",
+    "Judgment 'two of them' count: the two NIST-recommended features are the __Host- prefix and SameSite; the count matches what the RFC codifies that NIST recommends. Accept.",
+    "Citations: each 'after' string matches body or judgment text exactly; source indexes checked against candidate.sources. One incomplete citation flagged (copy-2).",
+    "Tags: us:nist and us:omb are within the allowed manual set. Accept.",
+    "Reader prompt: asks what changed since the evidence date, names people/products/organizations and their roles, and requests dated primary sources with links; the URL identifies the article and its asOf supplies the cutoff. Accept.",
+    "Length: body is within 150 words; judgment is three sentences. Accept."
+  ],
+  "findings": [
+    {
+      "id": "copy-1",
+      "passage": "body: \"It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute, and the SameSite attribute.\"",
+      "finding": "The trailing 'and the SameSite attribute' can be read as a third requirement of the __Host- prefix. S1 Section 4.1.3.2 does not tie SameSite to the prefix, so a reader could conclude __Host- cookies must also set SameSite — a wrong obligation.",
+      "evidence": "S1 Sections 4.1.2.7, 4.1.3.2: the __Host- requirements are Secure, Path=/ and no Domain; SameSite is a separate attribute.",
+      "resolution": "Replace with: \"It defines the '__Host-' name prefix and the SameSite attribute. The prefix requires the Secure attribute, Path=/ and no Domain attribute.\" This keeps every fact and qualifier and removes the ambiguous attachment.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-2",
+      "passage": "body: \"The federal instructions predate the RFC.\" with citation sources [2, 4]",
+      "finding": "The sentence covers all federal instructions discussed, including M-26-18 (source 3), but the citation lists only SP 800-63B-4 (2) and M-19-17 (4). A reader checking the citation finds it does not support the full scope of the sentence.",
+      "evidence": "S3 (M-26-18, August 31, 2026) and S2 (July 2025) and S4 (May 2019) all predate the RFC's December 2026 publication.",
+      "resolution": "Change the citation sources for that sentence from [2, 4] to [2, 3, 4]. No prose change needed.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "Earned contrast under the item 3 exception. The packet's evidenceLimits warn against saying browsers 'gained a new protection on December 31, 2026', so the misreading the contrast corrects — that a new RFC means a new protection — is one a reader could plausibly hold. 'The RFC adds a standards-track record, not a new protection' states the limit of the evidence."
+    },
+    {
+      "id": "SC-2",
+      "verdict": "dismissed",
+      "item": "83",
+      "reason": "False positive. The flagged sentence ('RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics beyond those in use today.') is about 22 words, under the 35-word threshold; the hit appears to have been raised at paragraph level. No single sentence in the paragraph exceeds the cap."
+    },
+    {
+      "id": "SC-3",
+      "verdict": "dismissed",
+      "item": "5",
+      "reason": "False positive. 'The RFC is a Proposed Standard, not law, and imposes no duty on federal websites' has one contrast and one predicate, not three parallel items. No forced triad."
+    },
+    {
+      "id": "SC-4",
+      "verdict": "dismissed",
+      "item": "3",
+      "reason": "Earned contrast under the item 3 exception. In a story that ties an IETF standard to federal websites, a non-specialist could plausibly read 'standard' as carrying force; 'not law' corrects that specific misreading and the following clause narrows it to federal websites, so the two clauses differ in scope rather than repeating each other."
+    }
+  ]
+}

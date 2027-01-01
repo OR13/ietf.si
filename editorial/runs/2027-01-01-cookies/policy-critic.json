@@ -1,0 +1,30 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "opencode-qwen4-35b-a3b-policy-critic-ses_d2e4d7674ffe2lGGpyUsgSbg5J",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "inputs": {
+    "candidateSha256": "ea9a6f5213bb86eb0305b3d8d31b226a1a0c089f9aa3328b685b6c9379ed322c",
+    "evidenceSha256": "262e33a6684f453ac88712d1715094b72dccf8e919ce0a71b6336cee2b16fdff",
+    "claimMapSha256": "331ea3ce568b105027e562173a388e84fdcc25ef205eee61cd8c21f4f65ca834",
+    "handoffSha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42",
+    "slopcheckSha256": "2fc486e03f703a1573fa79c8d0ade24cc327672fcc48ad31c1fa585c76bbda15"
+  },
+  "rawResultSha256": "99cabc6d5770d60cd02e16f20884be74e470e7b739c343f6c3c53ed8916cf6de",
+  "startedAt": "2027-01-01T14:41:08Z",
+  "finishedAt": "2027-01-01T14:54:50Z",
+  "disposition": "accept",
+  "summary": "The briefing accurately reports the relationship between RFC 10025 and existing U.S. federal identity guidance (NIST SP 800-63B-4, OMB M-19-17). It correctly identifies that the technical features codified in the new RFC were already operative recommendations in federal policy. The distinction between the IETF's codification and OMB's operational mandate is preserved.",
+  "centralClaimTested": "Publishing RFC 10025 changes nothing for browsers, federal websites or the people who sign in. Browsers already enforced the features the RFC codifies, and NIST guidance that OMB directs agencies to implement already recommends two of them.",
+  "centralClaimResult": "Supported. RFC 10025 Section 1 states it creates no new syntax beyond those in use. NIST SP 800-63B-4 Section 5.1.1 explicitly recommends the '__Host-' prefix and SameSite attributes for session maintenance, years prior to the RFC's publication. OMB M-19-17 mandates implementation of NIST guidelines. Thus, the federal policy baseline already incorporated the technical mechanisms the RFC now standardizes.",
+  "sourceAccess": "Inspected extracted text for RFC 10025 (S1), NIST SP 800-63B-4 (S2), OMB M-26-18 (S3), and OMB M-19-17 (S4). Verified quotes against provided excerpts.",
+  "checks": [
+    "Verified RFC 10025 status (Proposed Standard, obsoletes RFC 6265) and content regarding '__Host-' prefix (Section 4.1.3.2) and SameSite attribute (Section 4.1.2.7).",
+    "Verified NIST SP 800-63B-4 Section 5.1.1 requirements: SHALL for HTTPS/minimum hostname, SHOULD for '__Host-' prefix and SameSite.",
+    "Verified OMB M-19-17 mandate to implement NIST SP 800-63.",
+    "Verified OMB M-26-18 timeline (240 days for DIRM process) and lack of specific cookie mandates in that text.",
+    "Confirmed that the briefing correctly attributes the 'overlap' between NIST and RFC as an author comparison rather than a stated fact in the source documents.",
+    "Checked slopcheck findings; determined they are stylistic and do not alter the factual or policy accuracy of the briefing."
+  ],
+  "findings": []
+}

@@ -1,0 +1,207 @@
+{
+  "headline": "Revised cookie standard codifies features federal sign-in guidance already recommends",
+  "deck": "A cookie is a small piece of data a website stores in your browser to keep you signed in. The IETF's revised specification, RFC 10025, published December 31, codifies features that federal sign-in guidance already recommends.",
+  "judgment": "Publishing RFC 10025 changes nothing for browsers, federal websites or the people who sign in. Browsers already enforced the features the RFC codifies, and NIST guidance that OMB directs agencies to implement already recommends two of them. The RFC adds a standards-track record, not a new protection.",
+  "paragraph1": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics 'beyond those in use today.' It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute, and the SameSite attribute. Browsers must reject a '__Host-' cookie unless it meets those conditions. The RFC is a Proposed Standard, not law, and imposes no duty on federal websites.",
+  "paragraph2": "The federal instructions predate the RFC. OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic). SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.",
+  "tags": [
+    "us:nist",
+    "us:omb"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RFC 10025, Cookies: HTTP State Management Mechanism",
+      "referenceDetails": "Sections 1, 4.1.3.2, 5.7 (step 21), Appendix A"
+    },
+    {
+      "id": "S2",
+      "title": "NIST SP 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management",
+      "referenceDetails": "Section 5.1.1; Notations; References"
+    },
+    {
+      "id": "S3",
+      "title": "OMB Memorandum M-26-18, Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+      "referenceDetails": "Appendix, Agencies item 2"
+    },
+    {
+      "id": "S4",
+      "title": "OMB Memorandum M-19-17, Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+      "referenceDetails": "Section II"
+    }
+  ],
+  "citations": [
+    {
+      "field": "judgment",
+      "after": "Publishing RFC 10025 changes nothing for browsers, federal websites or the people who sign in.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "field": "judgment",
+      "after": "Browsers already enforced the features the RFC codifies, and NIST guidance that OMB directs agencies to implement already recommends two of them.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "field": "judgment",
+      "after": "The RFC adds a standards-track record, not a new protection.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics 'beyond those in use today.'",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute, and the SameSite attribute.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "Browsers must reject a '__Host-' cookie unless it meets those conditions.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "The RFC is a Proposed Standard, not law, and imposes no duty on federal websites.",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "The federal instructions predate the RFC.",
+      "sources": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic).",
+      "sources": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "field": "body",
+      "after": "SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.",
+      "sources": [
+        "S2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "type": "fact",
+      "text": "RFC 10025 obsoletes RFC 6265 and states that it creates no syntax or semantics beyond those in use today.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Section 1",
+      "dependency": null,
+      "affected": null
+    },
+    {
+      "id": "C2",
+      "type": "fact",
+      "text": "RFC 10025 defines the '__Host-' prefix (Secure attribute, Path=/, no Domain attribute) and the SameSite attribute; user agents must ignore a '__Host-' cookie unless it meets those conditions.",
+      "sourceIds": [
+        "S1"
+      ],
+      "locator": "Sections 4.1.3.2, 5.7 step 21, Appendix A",
+      "dependency": null,
+      "affected": null
+    },
+    {
+      "id": "C3",
+      "type": "fact",
+      "text": "OMB M-19-17 directs agencies to implement NIST SP 800-63 and any successive versions.",
+      "sourceIds": [
+        "S4"
+      ],
+      "locator": "Section II",
+      "dependency": null,
+      "affected": null
+    },
+    {
+      "id": "C4",
+      "type": "fact",
+      "text": "OMB M-26-18 requires agencies to conduct a Digital Identity Risk Management process within 240 days of August 31, 2026; April 28, 2027 is coordinator arithmetic, not a date the memorandum states.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "Appendix, Agencies item 2",
+      "dependency": null,
+      "affected": null
+    },
+    {
+      "id": "C5",
+      "type": "fact",
+      "text": "SP 800-63B-4 requires session-maintenance cookies to be HTTPS-only and accessible to the minimum practical hostnames and paths (SHALL), and recommends the '__Host-' prefix with Path=/ and SameSite=Lax or Strict (SHOULD); it cites no cookie specification.",
+      "sourceIds": [
+        "S2"
+      ],
+      "locator": "Sections 5.1.1, Notations, References",
+      "dependency": null,
+      "affected": null
+    },
+    {
+      "id": "C6",
+      "type": "inference",
+      "text": "RFC 10025's publication changes no browser behavior and adds no federal obligation, because the features were already in use and the federal guidance predates and recommends them.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "locator": "S1 Section 1; S2 Section 5.1.1; S4 Section II",
+      "dependency": "C1, C3, C5",
+      "affected": "Operators of federal public-facing websites; the people who sign in to them"
+    },
+    {
+      "id": "C7",
+      "type": "inference",
+      "text": "Treating NIST's recommended cookie settings and RFC 10025's features as one program is the author's comparison; neither body mentions the other.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "locator": "S1; S2",
+      "dependency": "C2, C5",
+      "affected": null
+    },
+    {
+      "id": "C8",
+      "type": "fact",
+      "text": "M-26-18 nowhere mentions cookies; its pending task is the SP 800-63-4 risk-management process, and no record measures how federal websites configure session cookies.",
+      "sourceIds": [
+        "S3"
+      ],
+      "locator": "Whole memorandum; packet evidenceLimits",
+      "dependency": "C4",
+      "affected": "Readers judging federal cookie security"
+    }
+  ],
+  "readerQuestion": "Will the Digital Identity Risk Management process OMB requires agencies to run by April 2027 examine federal websites' cookie settings, and do those settings already use the '__Host-' prefix and SameSite?",
+  "mainLimit": "No record measures how federal websites configure session cookies or whether agencies will review cookies during the DIRM process, and the connection between the RFC and NIST's recommendations is the author's comparison, stated by neither body.",
+  "strongestAlternative": "A reader could argue RFC 10025 changes the federal picture by supplying the specification that NIST's cookie recommendations previously lacked, making them more citable and stronger over time. The evidence confines that to a possible future effect: the RFC says it creates no syntax or semantics beyond those in use, NIST's guidance predates it, and no record shows agencies revisiting cookie settings, so no present-tense change is documented."
+}

@@ -248,6 +248,14 @@
       "kind": "us-government-entity",
       "url": "https://www.tsa.gov/",
       "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "ietf-rfc:10025",
+      "label": "RFC 10025",
+      "name": "Cookies: HTTP State Management Mechanism",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc10025",
+      "checkedAt": "2027-01-01"
     }
   ]
 }

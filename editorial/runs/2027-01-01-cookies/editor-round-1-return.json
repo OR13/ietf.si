@@ -1,0 +1,219 @@
+{
+  "role": "editor",
+  "disposition": "revise",
+  "summary": "All three recheck reports record the same candidate (11b431cc) and handoff (d7b428ec). The IETF critic returned revise with a major finding (ietf-4): the repair introduced a referent problem where 'those conditions' now sits two sentences back behind a sentence about SameSite, and SameSite's function is never stated. The policy and copy critics returned accept with the same observations as minor. I accepted the IETF critic's reorder (ietf-4), which also resolves copy-3 and copy-4 by putting the enforcement sentence next to its conditions and adding a SameSite gloss supported by S1 Section 4.1.2.7. I accepted the spelling fix (ietf-5/policy-r1-2) and the locator fix (ietf-6). The body is 144 words, within the 150-word limit. The judgment is two sentences. Revision is substantive: the central finding's wording changed and a cited source's locator changed, so all three critics must recheck.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "revise",
+      "note": "Major finding ietf-4 accepted: the reorder fixes the referent distance and adds a SameSite gloss. Minor findings ietf-5 and ietf-6 also accepted. The critic's checks confirm the enforcement claim is gone, the __Host-/SameSite split is correct, and the M-26-18 citation fix is correct."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Accept with two minor observations (policy-r1-1, policy-r1-2) that are subsumed by the IETF critic's findings. The critic confirms the judgment is accurate, the SHALL/SHOULD strengths are kept distinct, and the M-26-18 citation fix is correct. No independent basis to override the accept."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "Accept with two minor observations (copy-3, copy-4) that are subsumed by the IETF critic's findings. The critic confirms copy-1 and copy-2 are resolved and the revised judgment complies with the editor's knownLimits. No independent basis to override the accept."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-4: 'those conditions' refers back across a sentence about SameSite; SameSite's function is never stated",
+      "action": "modified",
+      "resultingWords": "body paragraph 1, sentences 2-4 reordered and SameSite gloss added: \"It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute. Browsers must reject a '__Host-' cookie unless it has all three. The RFC also carries the SameSite attribute, which limits which requests carry the cookie.\"",
+      "reason": "S1 Section 5.7 step 21 ties the three criteria to the '__Host-' name alone. The enforcement sentence now follows its conditions immediately. The SameSite sentence arrives after the rule it is not part of. S1 Section 4.1.2.7 supports the gloss: 'limits the scope of the cookie such that it will only be attached to requests if those requests are same site.'"
+    },
+    {
+      "issue": "ietf-5 / policy-r1-2: 'behaviour' is British spelling",
+      "action": "modified",
+      "resultingWords": "judgment: \"RFC 10025 records cookie behavior already in use and adds no new duty for federal websites.\"",
+      "reason": "U.S. convention and S1 both use American spelling. No source is affected."
+    },
+    {
+      "issue": "ietf-6: 'Proposed Standard' locator does not point at where the maturity level appears in S1",
+      "action": "modified",
+      "resultingWords": "body: \"The RFC is an Internet Standards Track document.\" and S1 referenceDetails extended to \"Front matter; Sections 1, 4.1.2.7, 4.1.3.2, 5.7 (step 21), Appendix A\"",
+      "reason": "S1 front matter states 'This is an Internet Standards Track document' verbatim. The maturity level 'Proposed Standard' comes from the Datatracker record, not from the cited sections. The fallback the IETF critic offered is the plainer and more locatable claim."
+    },
+    {
+      "issue": "policy-r1-1: 'those conditions' referent distance",
+      "action": "modified",
+      "resultingWords": "subsumed by ietf-4 reorder",
+      "reason": "Same finding as ietf-4, resolved by the same repair."
+    },
+    {
+      "issue": "copy-3: SameSite function not stated",
+      "action": "modified",
+      "resultingWords": "subsumed by ietf-4 reorder and gloss",
+      "reason": "Same finding as ietf-4, resolved by the same repair. The gloss 'which limits which requests carry the cookie' is supported by S1 Section 4.1.2.7."
+    },
+    {
+      "issue": "copy-4: 'those conditions' referent distance",
+      "action": "modified",
+      "resultingWords": "subsumed by ietf-4 reorder",
+      "reason": "Same finding as ietf-4, resolved by the same repair."
+    },
+    {
+      "issue": "observation: 'by arithmetic' is acceptable and worth keeping",
+      "action": "accepted",
+      "resultingWords": "no change; phrase retained",
+      "reason": "All three critics agree it correctly flags that the date is derived rather than stated. S3 Appendix item 2 says 'Within 240 days' and states no calendar date."
+    },
+    {
+      "issue": "observation: 'my comparison' is acceptable",
+      "action": "accepted",
+      "resultingWords": "no change; phrase retained",
+      "reason": "All three critics agree it honestly attributes an inference the sources do not make. S2 Section 5.1.1 cites no cookie specification, so the overlap is the writer's comparison, not a statement by either body."
+    }
+  ],
+  "slopcheck": [
+    {
+      "id": "SC-1",
+      "action": "revised",
+      "reason": "The sentence carrying the contrast ('The RFC adds a standards-track record, not a new protection.') was removed from the judgment in the first revision. The revised judgment does not contain this contrast. Resulting judgment words: 'RFC 10025 records cookie behavior already in use and adds no new duty for federal websites. NIST guidance that OMB directs agencies to implement already recommends two of the features it records.'"
+    },
+    {
+      "id": "SC-2",
+      "action": "kept",
+      "reason": "False positive. The flagged sentence is about 22 words, under the checker's own 35-word threshold. The 'sentence' field in the report spans two sentences, so the hit appears to be an artifact of paragraph-level detection."
+    },
+    {
+      "id": "SC-3",
+      "action": "revised",
+      "reason": "The sentence carrying the alleged triad ('The RFC is a Proposed Standard, not law, and imposes no duty on federal websites.') was changed to 'The RFC is an Internet Standards Track document. It imposes no duty on federal websites.' Two short sentences, one claim each."
+    },
+    {
+      "id": "SC-4",
+      "action": "revised",
+      "reason": "The ', not law' contrast is gone. Resulting words: 'The RFC is an Internet Standards Track document. It imposes no duty on federal websites.'"
+    }
+  ],
+  "slopcheckFinal": [
+    {
+      "id": "SC-1",
+      "action": "kept",
+      "reason": "False positive. The flagged sentence is about 22 words, well under the checker's own 35-word threshold. The 'sentence' field spans two sentences, so the hit appears to be an artifact of paragraph-level detection. The copy critic in the recheck report independently dismissed this as a false positive."
+    }
+  ],
+  "finalCheck": "Read headline, deck, judgment and body as a reader who sees only the published page. Item 3 (contrast pair): no contrast pairs remain; the previous 'not law' and 'not a new protection' tics are gone. Item 19 (negation-first reveal): none present. Item 21 (abstraction agency): all subjects are real entities (RFC 10025, NIST guidance, Browsers, The RFC, OMB, M-26-18, SP 800-63B-4); no tables or abstractions are given agency. Item 94 (summary-tag closer): the last sentence of paragraph 1 ('It imposes no duty on federal websites.') is a factual statement, not a label; the last sentence of paragraph 2 ('so the overlap is my comparison.') is an attribution, not a summary tag. The headline names its subject without evaluative pre-framing. The deck states the two facts a reader needs. The judgment is two sentences stating the principal conclusion and its main condition. The body carries the chain from IETF specification through OMB routing to NIST cookie requirements without asking the reader to care before making the claim.",
+  "final": {
+    "headline": "Revised cookie standard codifies features federal sign-in guidance already recommends",
+    "deck": "A cookie is a small piece of data a website stores in your browser to keep you signed in. The IETF's revised specification, RFC 10025, published December 31, codifies features that federal sign-in guidance already recommends.",
+    "judgment": "RFC 10025 records cookie behavior already in use and adds no new duty for federal websites. NIST guidance that OMB directs agencies to implement already recommends two of the features it records.",
+    "paragraph1": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics \"beyond those in use today.\" It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute. Browsers must reject a '__Host-' cookie unless it has all three. The RFC also carries the SameSite attribute, which limits which requests carry the cookie. The RFC is an Internet Standards Track document. It imposes no duty on federal websites.",
+    "paragraph2": "The federal instructions predate the RFC. OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic). SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.",
+    "tags": [
+      "us:nist",
+      "us:omb"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "Front matter; Sections 1, 4.1.2.7, 4.1.3.2, 5.7 (step 21), Appendix A"
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "Section 5.1.1; Notations; References"
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "Appendix, Agencies item 2"
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "Section II"
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "RFC 10025 records cookie behavior already in use and adds no new duty for federal websites.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "NIST guidance that OMB directs agencies to implement already recommends two of the features it records.",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics \"beyond those in use today.\"",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Browsers must reject a '__Host-' cookie unless it has all three.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The RFC also carries the SameSite attribute, which limits which requests carry the cookie.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The RFC is an Internet Standards Track document.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "It imposes no duty on federal websites.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "The federal instructions predate the RFC.",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic).",
+        "sources": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.",
+        "sources": [
+          "S2"
+        ]
+      }
+    ]
+  },
+  "finalDecision": {
+    "candidateSha256": "11b431cc82690d41438e0579f9b2898f8677a53b8b5330d77e0f3ede2cd3cf6d",
+    "handoffSha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42"
+  }
+}

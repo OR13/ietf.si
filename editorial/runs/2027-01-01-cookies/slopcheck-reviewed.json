@@ -1,0 +1,65 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2027-01-01T14:26:37Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "ea9a6f5213bb86eb0305b3d8d31b226a1a0c089f9aa3328b685b6c9379ed322c",
+    "proseSha256": "8f4b1639572727a91b434c4979b4ecc59f2c6fa18d1fcaab3238d69be8b224b8",
+    "prose": "# Revised cookie standard codifies features federal sign-in guidance already recommends\n\nA cookie is a small piece of data a website stores in your browser to keep you signed in. The IETF's revised specification, RFC 10025, published December 31, codifies features that federal sign-in guidance already recommends.\n\nPublishing RFC 10025 changes nothing for browsers, federal websites or the people who sign in. Browsers already enforced the features the RFC codifies, and NIST guidance that OMB directs agencies to implement already recommends two of them. The RFC adds a standards-track record, not a new protection.\n\nRFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics 'beyond those in use today.' It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute, and the SameSite attribute. Browsers must reject a '__Host-' cookie unless it meets those conditions. The RFC is a Proposed Standard, not law, and imposes no duty on federal websites.\n\nThe federal instructions predate the RFC. OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic). SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.\n"
+  },
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "SC-1",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 5,
+      "col": 279,
+      "text": ", not a n",
+      "sentence": "The RFC adds a standards-track record, not a new protection.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    },
+    {
+      "id": "SC-2",
+      "rule": "long-sentence",
+      "severity": "info",
+      "line": 7,
+      "col": 1,
+      "text": "RFC 10025, published December 31, obsoletes RFC 6265 and sta…",
+      "sentence": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics 'beyond those in use today.' It defines the '__Host-' n…",
+      "hint": "sentence over 35 words (p95 of household chat corpus); split it",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-3",
+      "rule": "triad",
+      "severity": "info",
+      "line": 7,
+      "col": 342,
+      "text": "The RFC is a Proposed Standard, not law, and imposes no duty…",
+      "sentence": "The RFC is a Proposed Standard, not law, and imposes no duty on federal websites.",
+      "hint": "rule of three (\"A, B, and C\" with tiny items); cut to two or name why three",
+      "kind": "sentence"
+    },
+    {
+      "id": "SC-4",
+      "rule": "contrast-pair-not",
+      "severity": "warn",
+      "line": 7,
+      "col": 372,
+      "text": ", not l",
+      "sentence": "The RFC is a Proposed Standard, not law, and imposes no duty on federal websites.",
+      "hint": "contrast pair via \", not ...\"; state the positive claim on its own",
+      "kind": "regex"
+    }
+  ],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

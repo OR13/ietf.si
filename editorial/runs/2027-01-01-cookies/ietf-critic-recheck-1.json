@@ -1,0 +1,64 @@
+{
+  "role": "ietf-critic",
+  "version": "2.0",
+  "agent": "opencode-qwen4-35b-a3b-ietf-critic-ses_d2e5aaa29ffeHjaf6t513pOV8n",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "ietf-critic.json",
+  "inputs": {
+    "candidateSha256": "11b431cc82690d41438e0579f9b2898f8677a53b8b5330d77e0f3ede2cd3cf6d",
+    "evidenceSha256": "262e33a6684f453ac88712d1715094b72dccf8e919ce0a71b6336cee2b16fdff",
+    "claimMapSha256": "331ea3ce568b105027e562173a388e84fdcc25ef205eee61cd8c21f4f65ca834",
+    "handoffSha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42",
+    "slopcheckSha256": "2e67a72ffb54613d4c3c35fa5a066c0f183bc66d5cf8c45c09ccad3c50fc46a5"
+  },
+  "rawResultSha256": "fad92b61b4945e3bcbf2889cdcff2c2e01741ebacbc69269a1ae0ac1026b71f5",
+  "startedAt": "2027-01-01T15:18:40Z",
+  "finishedAt": "2027-01-01T15:23:53Z",
+  "disposition": "revise",
+  "summary": "The revision cured the enforcement overstatement and the __Host-/SameSite attachment ambiguity, and every factual sentence in the final text matches S1-S4 on the points I checked. One new defect appeared in the repair: the split inserted the SameSite sentence between the '__Host-' conditions and the sentence that refers to \"those conditions\", so the referent of \"those conditions\" now sits two sentences back behind a sentence about a different attribute. The same edit leaves SameSite's function unexplained, which S1 Section 4.1.2.7 supports in a clause. Both are fixed by reordering two sentences, which keeps the body at 142 words. Two minor items: British spelling in the judgment, and a locator for \"Proposed Standard\" that the cited S1 sections do not carry.",
+  "checks": [
+    "Prior finding ietf-1 (enforcement claim): resolved. The judgment no longer says browsers enforced anything. \"RFC 10025 records cookie behaviour already in use\" tracks S1 Section 1 (\"specifies the syntax and semantics of these header fields as they are actually used on the Internet\"; \"does not create new syntax or semantics beyond those in use today\") without asserting deployment, and the editor's knownLimits records the same boundary. \"adds no new duty for federal websites\" is a fair reading of an IETF specification against S3 and S4, which are the federal instruments.",
+    "Prior finding ietf-2 (citation for \"The federal instructions predate the RFC.\"): resolved. Sources are now [2, 3, 4]. S2 is dated July 2025, S3 August 31, 2026, S4 May 21, 2019; all precede December 31, 2026. No prose change needed.",
+    "Prior finding ietf-3 (SameSite read as a __Host- condition): partly resolved. The sentence split removed the list-attachment problem, but see ietf-4: the same material now creates a referent problem one sentence later.",
+    "New defect, sentence 4 of paragraph 1: \"Browsers must reject a '__Host-' cookie unless it meets those conditions.\" The nearest preceding sentence is \"The RFC also carries the SameSite attribute, which it does not tie to any prefix\", which contains no conditions. The conditions the sentence means are in sentence 2. S1 Section 5.7 step 21 makes the conditions specific to the '__Host-' name: secure-only-flag true, host-only-flag true, and path is /. A reader who skims could attach the rejection rule to SameSite, which is the opposite of what the RFC says. Repair in ietf-4.",
+    "Coordinator (a), what the '__Host-' prefix does for a signed-in person: the body supports an answer. Sentence 2 gives the three requirements (\"requires the Secure attribute, Path=/ and no Domain attribute\") and S1 Section 4.1.3.2 states the same (\"a Secure attribute, a Path attribute with a value of /, and no Domain attribute\") plus the effect (\"locking the cookie to a particular host, rather than allowing it to span subdomains\"). The body does not state the effect, but the requirements are enough for a newcomer to say what it constrains.",
+    "Coordinator (a), what SameSite does for a signed-in person: the final text does not support an answer. It says only that the RFC \"carries\" the attribute and that NIST recommends it. S1 Section 4.1.2.7 does support a short gloss: \"The SameSite attribute limits the scope of the cookie such that it will only be attached to requests if those requests are same site\". The repair in ietf-4 adds that gloss in six words.",
+    "Coordinator (b), is \"those conditions\" clear where it now stands: no, for the reason in the fourth check. The phrase was acceptable when it followed the conditions sentence directly; the split moved the conditions out of reach. \"unless it has all three\" restores a one-sentence reach.",
+    "Coordinator (c), \"by arithmetic\": acceptable and worth keeping. It tells the reader the date is derived rather than stated, which matches S3 Appendix item 2 (\"Within 240 days\") and the packet's note that the memorandum states no calendar date. I recomputed 240 days from August 31, 2026 as April 28, 2027.",
+    "Coordinator (c), \"my comparison\": acceptable. It is honest attribution of an inference the sources do not make (S2 Section 5.1.1 cites no cookie specification), and an unsigned independent piece can use the first person. If the editor prefers a neutral voice, \"so the overlap is this briefing's comparison\" works and costs one word.",
+    "Coordinator (c), \"behaviour\": not suitable for this audience; U.S. style is \"behavior\". The rest of the text has no other -our forms, so this reads as an inconsistency rather than a house style. Minor, in ietf-5.",
+    "Status and stream: \"The RFC is a Proposed Standard\" matches the packet's status field (\"Published RFC, IETF stream, Proposed Standard\", checked 2027-01-01). Note that the S1 extract itself carries only \"Category: Standards Track\" and \"This is an Internet Standards Track document\"; the maturity level comes from the Datatracker record, not from the cited sections. Minor locator point in ietf-6.",
+    "Verbs and keyword strength in paragraph 2: \"requires session cookies to be HTTPS-only\" matches S2 Section 5.1.1 (\"SHALL be tagged to be accessible only on secure (i.e., HTTPS) sessions\"); \"recommends the '__Host-' prefix and SameSite\" matches the two SHOULD items and the Notations gloss on SHOULD (\"preferred but not necessarily required\"); \"requires agencies to run a Digital Identity Risk Management process within 240 days\" matches S3 Appendix item 2. \"OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors\" matches S4 Section II.",
+    "Judgment length: two sentences, within the three-sentence limit, and the citation on each is attached to a claim the sources carry. The second judgment sentence cites S1, S2 and S4, which is the right set for \"two of the features it records\".",
+    "Word count: paragraph 1 currently runs 42 words across the three affected sentences; the proposed reorder uses 41, so the body goes from 143 to 142 words, inside the 150-word limit. The judgment is unchanged in length.",
+    "Tags: us:nist and us:omb only, both within the allowed manual set; no RFC or area tags are hand-set.",
+    "Reader handoff prompt: unchanged and not editable. It asks for dated primary sources and named roles and does not assert that the RFC remains current, so it does not push the brief past what the packet supports. Accepted as is.",
+    "Institutional reading: no sentence suggests the IETF set federal policy, that any employer committed to an outcome, or that all participants agreed. The narrowest accurate actors are stated: the IETF writes the specification, OMB and NIST set the duties."
+  ],
+  "findings": [
+    {
+      "id": "ietf-4",
+      "passage": "body, paragraph 1, sentences 2-4: \"It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute. The RFC also carries the SameSite attribute, which it does not tie to any prefix. Browsers must reject a '__Host-' cookie unless it meets those conditions.\"",
+      "finding": "The split that fixed the attachment ambiguity left \"those conditions\" referring back across a sentence about SameSite. The conditions the sentence means are two sentences earlier, and S1 Section 5.7 step 21 ties them to the '__Host-' name alone (secure-only-flag true, host-only-flag true, path is /). A newcomer reading linearly has no conditions in the adjacent sentence to attach, and could reasonably conclude the rejection rule involves SameSite or that SameSite is a '__Host-' requirement. Separately, the text never says what SameSite does for a person who is signed in, although S1 Section 4.1.2.7 supports a short gloss.",
+      "evidence": "S1 Section 5.7 step 21 (\"abort this algorithm and ignore the cookie entirely unless\" the three criteria hold); S1 Section 4.1.3.2; S1 Section 4.1.2.7 (\"The SameSite attribute limits the scope of the cookie such that it will only be attached to requests if those requests are same site\"); S1 Sections 4.1.3.1-4.1.3.2 examples (\"would be rejected by a conformant user agent\")",
+      "resolution": "Replace the three sentences with, in this order: \"It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute. Browsers must reject a '__Host-' cookie unless it has all three. The RFC also carries the SameSite attribute, which limits which sites receive the cookie.\" The enforcement sentence now follows its conditions immediately, and SameSite arrives after the rule it is not part of, so neither adjacency problem remains. Body becomes 142 words. What still remains uncertain: the RFC's own word for the outcome is \"ignore the cookie entirely\"; \"reject\" is used in the RFC's examples and is the plainer term, but a strict reader should know the algorithm aborts and stores nothing.",
+      "severity": "major"
+    },
+    {
+      "id": "ietf-5",
+      "passage": "analysis.judgment: \"RFC 10025 records cookie behaviour already in use\"",
+      "finding": "British spelling in a briefing aimed at U.S. readers about U.S. federal guidance, and the only -our form in the text, so it reads as an inconsistency rather than a house style.",
+      "evidence": "Convention for the audience named in the assignment; no source is affected.",
+      "resolution": "Replace \"behaviour\" with \"behavior\": \"RFC 10025 records cookie behavior already in use and adds no new duty for federal websites.\"",
+      "severity": "minor"
+    },
+    {
+      "id": "ietf-6",
+      "passage": "body: \"The RFC is a Proposed Standard.\" with source 1 referenceDetails \"Sections 1, 4.1.2.7, 4.1.3.2, 5.7 (step 21), Appendix A\"",
+      "finding": "None of the cited S1 sections states the maturity level. The S1 extract carries \"Category: Standards Track\" and \"This is an Internet Standards Track document\"; \"Proposed Standard\" comes from the packet's status field, which was read off the Datatracker. The claim is supported by the packet, but the locator does not point at it, and a reader who follows the link looking for the maturity level will not find it in the listed sections.",
+      "evidence": "S1 front matter (\"Category: Standards Track\"; \"This is an Internet Standards Track document\"); evidence.json S1 status field (\"Published RFC, IETF stream, Proposed Standard\", Datatracker and RFC Editor checked 2027-01-01)",
+      "resolution": "Keep the sentence and extend the locator so it names where the status actually appears: source 1 referenceDetails \"Front matter; Sections 1, 4.1.2.7, 4.1.3.2, 5.7 (step 21), Appendix A\", with the maturity level attributed to the RFC Editor and Datatracker records. If the editor would rather cite only what the sections carry, the fallback is \"The RFC is an Internet Standards Track document.\", which S1 states verbatim. What remains uncertain either way: the packet gives no errata or later status after 2027-01-01 beyond \"no errata listed\", so currency past that date is unverified.",
+      "severity": "minor"
+    }
+  ]
+}

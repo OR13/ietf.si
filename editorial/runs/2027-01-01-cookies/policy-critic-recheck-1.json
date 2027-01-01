@@ -1,0 +1,52 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "opencode-qwen4-35b-a3b-policy-critic-ses_d2e4d7674ffe2lGGpyUsgSbg5J",
+  "modelId": "ollama-local-qwen4-35b-a3b",
+  "recheckOf": "policy-critic.json",
+  "inputs": {
+    "candidateSha256": "11b431cc82690d41438e0579f9b2898f8677a53b8b5330d77e0f3ede2cd3cf6d",
+    "evidenceSha256": "262e33a6684f453ac88712d1715094b72dccf8e919ce0a71b6336cee2b16fdff",
+    "claimMapSha256": "331ea3ce568b105027e562173a388e84fdcc25ef205eee61cd8c21f4f65ca834",
+    "handoffSha256": "d7b428ecef405fef1eaa679f310eb30bfeef8f2a1eb4a27347411b2918bb6f42",
+    "slopcheckSha256": "2e67a72ffb54613d4c3c35fa5a066c0f183bc66d5cf8c45c09ccad3c50fc46a5"
+  },
+  "rawResultSha256": "115b6ef9a1d0a868e3a43a3009e3d91a9b1bd31a6ecd2e67893e0f7908320645",
+  "startedAt": "2027-01-01T15:23:53Z",
+  "finishedAt": "2027-01-01T15:30:31Z",
+  "disposition": "accept",
+  "summary": "The revised text is accurate and fit to publish within my remit. The enforcement claim from the earlier draft is gone; the judgment now rests on S1 Section 1's own scope statement and the S2/S4 federal routing, both of which the sources state. The __Host-/SameSite split is correct, the M-26-18 citation fix is correct, and the SHALL/SHOULD strengths are kept distinct. Two minor residuals (the referent distance of \"those conditions\" and the British spelling \"behaviour\") are optional polish with zero or near-zero word cost; neither blocks publication.",
+  "checks": [
+    "Judgment sentence 1 — \"RFC 10025 records cookie behaviour already in use and adds no new duty for federal websites.\" S1 Section 1 states the document \"does not create new syntax or semantics beyond those in use today\" and specifies syntax/semantics \"as they are actually used on the Internet.\" The judgment attributes the recording to the RFC and does not assert any browser's deployment behaviour; the earlier enforcement claim is removed. Appendix A shows the revision adds the prefixes and SameSite relative to RFC 6265, so the features are new to the specification text, but the judgment does not claim the revision is inert. Pass.",
+    "Judgment sentence 2 — S2 Section 5.1.1 lists \"SHOULD have the '__Host-' prefix and set 'Path=/\"' and \"SHOULD set 'SameSite=Lax' or 'SameSite=Strict'\" — two recommended features. S4 Section II: \"agencies must implement National Institute for Standards and Technology (NIST) Special Publication (SP) 800-63-3 and any successive versions.\" The count of two and the OMB routing are correct; citations [S1, S2, S4] match. Pass.",
+    "Body __Host- sentence — S1 Section 4.1.3.2 states a '__Host-' cookie \"will have been set with a Secure attribute, a Path attribute with a value of /, and no Domain attribute.\" The body's \"requires the Secure attribute, Path=/ and no Domain attribute\" matches. Pass.",
+    "Body SameSite sentence — S1 Section 4.1.2.7 defines SameSite separately from the prefixes in Section 4.1.3; neither prefix section ties SameSite to a prefix, and the prefix enforcement in Section 5.7 references only Secure, host-only and Path. \"does not tie to any prefix\" is supportable. Pass.",
+    "Body reject sentence and coordinator question (b) — S1 Section 5.7 step 21 says a user agent must \"abort this algorithm and ignore the cookie entirely unless\" the __Host- criteria are met; \"Browsers must reject\" is a fair paraphrase. \"those conditions\" refers to the three requirements in the sentence before the SameSite aside. The referent is recoverable because the SameSite sentence states no conditions, but the intervening sentence increases the distance. Minor; a zero-cost fix is to move the SameSite sentence after this one. Publishable as is.",
+    "Body status sentences — The evidence packet records S1 as \"IETF stream, Proposed Standard\"; \"The RFC is a Proposed Standard\" matches, and Standards Track (the extract header) is the category within which Proposed Standard is a maturity level, so there is no conflict. \"It imposes no duty on federal websites\" is correct: an RFC is not law and creates no federal obligation. Pass.",
+    "Body \"The federal instructions predate the RFC.\" S2 (2025-07-31), S3 (2026-08-31) and S4 (2019-05-21) all predate 2026-12-31. The citation now includes S3, correct. Pass.",
+    "Body M-19-17/M-26-18 sentence — S4 Section II supports \"tells agencies to implement NIST SP 800-63 and successors\"; S3 Appendix item 2 requires a DIRM process \"Within 240 days\", and \"(April 28, 2027 by arithmetic)\" correctly flags that the memorandum states no calendar date. Residual: S4 footnote 1 excludes national security systems; the briefing makes no universal-coverage claim, so the omission does not mislead. Pass.",
+    "Body SP 800-63B-4 sentence — S2 Section 5.1.1 uses SHALL for HTTPS-only and minimum hostname/path (rendered \"requires\") and SHOULD for the prefix and SameSite (rendered \"recommends\"), keeping the two strengths distinct. \"cites no cookie specification\" matches the packet's note that the reference list contains no cookie specification. \"the overlap is my comparison\" matches claim C7 and the evidence limit that neither body mentions the other. Pass.",
+    "Coordinator question (a) — Reading only the page, a newcomer can list the __Host- requirements but not their effect, and is given no purpose for SameSite. S1 supports short glosses: Section 4.1.3.2 says the combination locks the cookie \"to a particular host, rather than allowing it to span subdomains\", and Section 4.1.2.7 says SameSite limits the cookie so it is attached only to same-site requests (Section 8.8.1 notes Strict mode is a CSRF defence). The briefing's central claims do not depend on these glosses, and the body has about 7 words of headroom (143 of 150), so a SameSite purpose clause would fit if the editor wants one. Not a must-change.",
+    "Coordinator question (c) — \"my comparison\" honestly attributes the overlap to the author in an unsigned briefing, which the record requires since neither body states it; it suits. \"by arithmetic\" correctly flags the computed deadline; it suits. \"behaviour\" is British spelling; U.S. convention and the RFC text use \"behavior\", a one-character mismatch that does not affect accuracy. Minor, optional.",
+    "Reader handoff — unchanged, generated from the article URL, not editable. It asks the reader's agent to find post-evidence-date changes and attribute them to dated primary sources; it does not assert the RFC remains current or press any status claim the candidate does not make. Acceptable as is.",
+    "Tags and sources — tags are us:nist and us:omb, the allowed manual tags; referenceDetails match the locators used. No issue."
+  ],
+  "findings": [
+    {
+      "id": "policy-r1-1",
+      "passage": "body paragraph 1: \"Browsers must reject a '__Host-' cookie unless it meets those conditions.\"",
+      "finding": "\"those conditions\" refers back over the intervening SameSite sentence to the three __Host- requirements. The referent is recoverable because the SameSite sentence states no conditions, but the distance is suboptimal for a newcomer reader.",
+      "evidence": "S1 Section 5.7 step 21 lists the criteria; S1 Section 4.1.2.7 (SameSite) is the intervening sentence and states no conditions.",
+      "resolution": "Optional zero-cost reorder: move \"The RFC also carries the SameSite attribute, which it does not tie to any prefix.\" to after this sentence. No word-count change (stays 143). Publishable as is.",
+      "severity": "minor"
+    },
+    {
+      "id": "policy-r1-2",
+      "passage": "judgment: \"RFC 10025 records cookie behaviour already in use and adds no new duty for federal websites.\"",
+      "finding": "\"behaviour\" is British spelling. A briefing on a U.S. site conventionally uses American \"behavior\", and the RFC text uses American spelling. The mismatch does not affect accuracy.",
+      "evidence": "Style convention; S1 uses American spelling throughout.",
+      "resolution": "Replace \"behaviour\" with \"behavior\" (judgment only; no body word-count impact). Publishable as is.",
+      "severity": "minor"
+    }
+  ]
+}

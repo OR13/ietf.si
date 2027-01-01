@@ -1,0 +1,33 @@
+{
+  "role": "copy-critic",
+  "disposition": "accept",
+  "summary": "The revision resolved both of my earlier findings and the core claims are accurate against S1-S4. Two minor clarity gaps remain (SameSite's function is named but not explained; 'those conditions' refers across an intervening sentence). The single slopcheck hit is a false positive. The text and prompt are fit to publish.",
+  "checks": [
+    "copy-1 resolved: the __Host-/SameSite attachment ambiguity is gone; the split sentences keep the prefix requirements and SameSite separate, matching S1 4.1.3.2 and 4.1.2.7.",
+    "copy-2 resolved: the citation for 'The federal instructions predate the RFC' now lists [2,3,4], covering M-26-18 as well as S2 and S4.",
+    "Coordinator (a): A newcomer could NOT say what SameSite does. The body names it ('The RFC also carries the SameSite attribute') but never states its function, and it lists the prefix's required attributes without saying what they accomplish for a signed-in person. S1 does support a short explanation: 4.1.2.7 ('limits the scope of the cookie such that it will only be attached to requests if those requests are same site') and 4.1.3.2 ('locking the cookie to a particular host, rather than allowing it to span subdomains').",
+    "Coordinator (b): 'those conditions' is recoverable but not tight. Its referent (the prefix requirements) sits two sentences back, with the SameSite sentence in between. A careful reader gets it; a quick reader may briefly mis-attach it.",
+    "Coordinator (c): 'by arithmetic' is good and should stay. 'my comparison' is transparent about provenance but is first person in an unsigned briefing; acceptable, though 'the author's comparison' (as in the claim map C7) would be steadier. 'behaviour' is British spelling; on a U.S.-focused site 'behavior' is the conventional variant (item 125).",
+    "Slopcheck SC-1 (long-sentence): dismissed. The flagged first sentence is 22 words, well under the checker's own 35-word threshold; the 'sentence' field spans two sentences, so the hit appears to be an artifact.",
+    "The revised judgment is accurate and complies with the editor's knownLimits: it does not assert that browsers enforced the features, and 'records cookie behaviour already in use' tracks S1 Section 1's own scope claim.",
+    "Body is 143 words, within the 150-word limit; judgment is two sentences, within the three-sentence limit."
+  ],
+  "findings": [
+    {
+      "id": "copy-3",
+      "passage": "body: \"The RFC also carries the SameSite attribute, which it does not tie to any prefix.\"",
+      "finding": "SameSite is named as one of the two recommended features but its function is never stated, so a signed-in reader is left without the consequence the deck invites ('keep you signed in'). This is a catalogue of features without a consequence (item 106) and a name without its property (item 107).",
+      "evidence": "S1 4.1.2.7: SameSite 'limits the scope of the cookie such that it will only be attached to requests if those requests are same site.' The body omits any statement of this.",
+      "resolution": "Optional, and within the word limit: replace with \"The RFC also defines SameSite, which limits which requests carry the cookie and is not tied to any prefix.\" This keeps the body at roughly 147 words. The exact phrasing should be confirmed by the substantive reviewers, since it is a claim about behavior.",
+      "severity": "minor"
+    },
+    {
+      "id": "copy-4",
+      "passage": "body: \"Browsers must reject a '__Host-' cookie unless it meets those conditions.\"",
+      "finding": "'those conditions' refers back across the intervening SameSite sentence, so the referent is not adjacent. A quick reader may momentarily mis-attach the conditions.",
+      "evidence": "The prefix requirements appear in the sentence 'It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute.' Two sentences earlier.",
+      "resolution": "Optional: move the SameSite sentence to after this one, or name the conditions ('unless it has Secure, Path=/ and no Domain'). Either keeps the body within 150 words.",
+      "severity": "minor"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "role": "copy-critic",
+  "disposition": "accept",
+  "summary": "The revision resolved copy-3 and copy-4 and introduced no new error. The page now states what SameSite does and keeps the '__Host-' enforcement sentence next to its three conditions. A newcomer still cannot say what the '__Host-' prefix achieves for a signed-in person beyond the attributes it requires, but that is not needed for the page to make its claim; the slopcheck hit is a false positive. Fit to publish.",
+  "checks": [
+    "copy-3 resolved: the SameSite sentence now states a function ('which limits which requests carry the cookie'), matching S1 4.1.2.7 ('will only be attached to requests if those requests are same site').",
+    "copy-4 resolved: 'Browsers must reject a '__Host-' cookie unless it has all three' now sits immediately after the sentence naming the three attributes (Secure, Path=/, no Domain), so 'all three' has a local referent. S1 5.7 step 21 ties the three criteria to the '__Host-' name alone.",
+    "Coordinator's question: No. Reading only the page, a newcomer can say which attributes the '__Host-' prefix requires and that browsers reject the cookie without all three, but cannot say what the prefix achieves for a signed-in person. The page lists requirements, not effects; S1 4.1.3.2 supplies the effects ('locking the cookie to a particular host, rather than allowing it to span subdomains'; 'The Secure attribute ensures that the cookie is unaltered by non-secure origins'). That gap is not needed for the page to make sense: the load-bearing claim is that the RFC records behavior in use and adds no federal duty, and the deck already frames cookies as keeping the reader signed in. Adding the effect would also cost more than the six words of headroom (body is 144 of 150) without changing the claim. I therefore do not propose replacement wording.",
+    "Slopcheck SC-1 (long-sentence): dismissed as false positive. The flagged first sentence is about 22 words, well under the checker's own 35-word threshold, and the report's 'sentence' field spans two sentences, so the hit appears to be a paragraph-level detection artifact.",
+    "Judgment verified: 'RFC 10025 records cookie behavior already in use and adds no new duty for federal websites' tracks S1 Section 1 ('does not create new syntax or semantics beyond those in use today') and asserts no browser enforcement; 'NIST guidance ... already recommends two of the features it records' matches S2 5.1.1's two SHOULD items (__Host- prefix with Path=/, and SameSite).",
+    "'The RFC is an Internet Standards Track document' is supported verbatim by S1 front matter ('This is an Internet Standards Track document'); the referenceDetails now cite Front matter, so the locator points at where the claim appears.",
+    "Word counts: body is 144 words (within 150); judgment is two sentences (within three). American spelling 'behavior' is used consistently.",
+    "'by arithmetic' and 'my comparison' are retained and remain accurate: S3 states 'Within 240 days' with no calendar date, and S2 5.1.1 cites no cookie specification, so the overlap is the writer's comparison."
+  ],
+  "findings": []
+}

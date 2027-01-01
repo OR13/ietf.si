@@ -1,5 +1,126 @@
 [
   {
+    "title": "Revised cookie standard codifies features federal sign-in guidance already recommends",
+    "summary": "A cookie is a small piece of data a website stores in your browser to keep you signed in. The IETF's revised specification, RFC 10025, published December 31, codifies features that federal sign-in guidance already recommends.",
+    "body": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics \"beyond those in use today.\" It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute. Browsers must reject a '__Host-' cookie unless it has all three. The RFC also carries the SameSite attribute, which limits which requests carry the cookie. The RFC is an Internet Standards Track document. It imposes no duty on federal websites.\n\nThe federal instructions predate the RFC. OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic). SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.",
+    "analysis": {
+      "judgment": "RFC 10025 records cookie behavior already in use and adds no new duty for federal websites. NIST guidance that OMB directs agencies to implement already recommends two of the features it records.",
+      "citations": [
+        {
+          "after": "RFC 10025 records cookie behavior already in use and adds no new duty for federal websites.",
+          "sources": [
+            1
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "NIST guidance that OMB directs agencies to implement already recommends two of the features it records.",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "field": "judgment"
+        },
+        {
+          "after": "RFC 10025, published December 31, obsoletes RFC 6265 and states that it creates no syntax or semantics \"beyond those in use today.\"",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "It defines the '__Host-' name prefix, which requires the Secure attribute, Path=/ and no Domain attribute.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "Browsers must reject a '__Host-' cookie unless it has all three.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "The RFC also carries the SameSite attribute, which limits which requests carry the cookie.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "The RFC is an Internet Standards Track document.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "It imposes no duty on federal websites.",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "after": "The federal instructions predate the RFC.",
+          "sources": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "after": "OMB's M-19-17 tells agencies to implement NIST SP 800-63 and successors; M-26-18, dated August 31, 2026, requires agencies to run a Digital Identity Risk Management process within 240 days (April 28, 2027 by arithmetic).",
+          "sources": [
+            3,
+            4
+          ]
+        },
+        {
+          "after": "SP 800-63B-4 requires session cookies to be HTTPS-only and recommends the '__Host-' prefix and SameSite, but cites no cookie specification, so the overlap is my comparison.",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    "asOf": "2027-01-01",
+    "urlMonth": "2027-01",
+    "slug": "sign-in-cookies-and-federal-identity-guidance",
+    "format": "briefing",
+    "generationModel": "Qwen4-35B-A3B (Ollama, local)",
+    "generatedAt": "2027-01-01T14:26:33Z",
+    "publishedAt": null,
+    "tags": [
+      "us:nist",
+      "us:omb"
+    ],
+    "sources": [
+      {
+        "title": "RFC 10025, Cookies: HTTP State Management Mechanism",
+        "url": "https://www.rfc-editor.org/rfc/rfc10025.html",
+        "referenceDetails": "Front matter; Sections 1, 4.1.2.7, 4.1.3.2, 5.7 (step 21), Appendix A"
+      },
+      {
+        "title": "NIST SP 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management",
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+        "referenceDetails": "Section 5.1.1; Notations; References"
+      },
+      {
+        "title": "OMB Memorandum M-26-18, Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+        "referenceDetails": "Appendix, Agencies item 2"
+      },
+      {
+        "title": "OMB Memorandum M-19-17, Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+        "referenceDetails": "Section II"
+      }
+    ],
+    "generationRunId": "2027-01-01-cookies",
+    "generationModelId": "ollama-local-qwen4-35b-a3b",
+    "generationModelPrecision": "variant",
+    "generationModelSnapshot": null,
+    "generationReasoningEffort": null
+  },
+  {
     "title": "IETF working group adopts draft to verify the far end of a connection; NIST's new AI-security draft never mentions it",
     "summary": "An Internet Engineering Task Force (IETF) working group adopted a draft protocol under which either end of an encrypted connection can demand attestation evidence about the other's software and key storage. Draft controls from the U.S. National Institute of Standards and Technology (NIST) for predictive \"SI\" systems — its new term for artificial intelligence — name enclaves and attestation, but specify no remote check.",
     "body": "On December 29 an IETF working group adopted a draft letting either party on a TLS connection request attestation. The signed evidence covers the peer's secure boot, firmware, and key storage, sent after the handshake. It is bound to that connection, preventing replay. The draft says the exchange only guarantees the peer's key is known to the confidential environment. Cocos AI, a confidential-computing project for AI workloads, carries code for the approach, though its exporter label differs from the draft's.\n\nNIST's draft controls for predictive \"SI\" systems, open for comment until February 12, 2027, name confidential computing enclaves among example memory protections and cite attestation in integrity checks. Neither document cites the other. The inference is that the adopted mechanism could let a party connecting to an AI system check protections NIST envisions. The IETF draft warns that background-check verification tells a verifier when a person connects, and to whom.",
