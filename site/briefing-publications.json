@@ -82,5 +82,9 @@
   "attested-tls-and-ai-control-overlays": {
     "publishedAt": "2026-12-30T14:43:41Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/52772690052"
+  },
+  "sign-in-cookies-and-federal-identity-guidance": {
+    "publishedAt": "2027-01-01T16:31:06Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/53166261856"
   }
 }
