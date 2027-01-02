@@ -86,5 +86,9 @@
   "sign-in-cookies-and-federal-identity-guidance": {
     "publishedAt": "2027-01-01T16:31:06Z",
     "deployment": "https://github.com/OR13/ietf.si/actions/runs/53166261856"
+  },
+  "vpn-key-groups-and-post-quantum-migration": {
+    "publishedAt": "2027-01-02T14:27:44Z",
+    "deployment": "https://github.com/OR13/ietf.si/actions/runs/53310445962"
   }
 }
