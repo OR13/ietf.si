@@ -1,0 +1,156 @@
+[
+  {
+    "id": "C1",
+    "type": "fact",
+    "text": "IKEv2 negotiates keys for protected communications. Its numbered Diffie-Hellman groups identify mathematical choices for establishing those keys.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Sections 1 and 2.4, opening paragraphs.",
+    "dependency": null,
+    "affected": "VPN developers, operators and people whose communications travel through encrypted tunnels."
+  },
+  {
+    "id": "C2",
+    "type": "fact",
+    "text": "The five agencies advise the private sector to mitigate exposure to deprecated Diffie-Hellman groups immediately, naming 22, 23 and 24 as examples. They allow configuration changes, updates, compensating controls or additional protection.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "December 30 joint statement, private-sector introduction, accelerated migration list, immediate mitigation paragraph and issuing agencies.",
+    "dependency": null,
+    "affected": "Private organizations protecting sensitive information with the listed groups."
+  },
+  {
+    "id": "C3",
+    "type": "fact",
+    "text": "The agencies attribute the urgency to mathematical findings from U.S. frontier super intelligence labs. They give no technical details or report of a successful attack on these groups.",
+    "sourceIds": [
+      "S1"
+    ],
+    "locator": "Opening two paragraphs and full statement.",
+    "dependency": null,
+    "affected": "Organizations assessing the urgency and practical consequences of the warning."
+  },
+  {
+    "id": "C4",
+    "type": "fact",
+    "text": "RFC 8247 sets implementation requirements and leaves use to local security policy. Group 22 is MUST NOT, while groups 23 and 24 are SHOULD NOT. A stronger future restriction on 23 and 24 was anticipated in 2017.",
+    "sourceIds": [
+      "S3"
+    ],
+    "locator": "Sections 1.1, 1.4 and 2.4, group table and final paragraph.",
+    "dependency": null,
+    "affected": "IKEv2 software developers and administrators choosing which supported groups to enable."
+  },
+  {
+    "id": "C5",
+    "type": "fact",
+    "text": "RFC 9395 deprecates no additional Diffie-Hellman groups. Its registry table marks groups 1 and 22 as deprecated and leaves 23 and 24 without a status value.",
+    "sourceIds": [
+      "S4"
+    ],
+    "locator": "Sections 5 and 7, Table 4 and following sentence. Registry status checked January 2, 2027.",
+    "dependency": null,
+    "affected": "Developers and operators who use registry status fields to identify groups for removal."
+  },
+  {
+    "id": "C6",
+    "type": "fact",
+    "text": "NIST classifies groups 22, 23 and 24 as disallowed for establishing new keys. This is an algorithm approval status. The records establish no general legal prohibition on private use.",
+    "sourceIds": [
+      "S1",
+      "S2"
+    ],
+    "locator": "Joint statement, private-sector advice. NIST introduction, Status definitions and Finite-field DH table, new key establishment rows and IKEv2 identifiers 22–24.",
+    "dependency": null,
+    "affected": "Organizations using NIST approval criteria to configure VPNs."
+  },
+  {
+    "id": "C7",
+    "type": "inference",
+    "text": "A filter based solely on the registry's deprecated label would overlook two groups named for immediate mitigation and already disallowed by NIST for new keys.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S4"
+    ],
+    "locator": "Joint statement, migration list and mitigation paragraph. NIST Finite-field DH table. RFC 9395 Section 7, Table 4.",
+    "dependency": "C2, C5 and C6. The conclusion concerns the coverage of that filter. Actual exposure depends on whether the products and configurations allow groups 23 or 24.",
+    "affected": "VPN operators relying on registry labels and users of any tunnels that still negotiate these groups."
+  },
+  {
+    "id": "C8",
+    "type": "fact",
+    "text": "RFC 8247 requires implementation of group 14 and recommends implementation of group 19. NIST accepts group 14 for new keys through 2028 and identifies group 19 as P-256.",
+    "sourceIds": [
+      "S2",
+      "S3"
+    ],
+    "locator": "RFC 8247 Section 2.4 table. NIST Finite-field DH safe-prime row and identifier 14, ECDH identifier 19.",
+    "dependency": null,
+    "affected": "Developers maintaining IKEv2 compatibility and operators choosing interim configurations."
+  },
+  {
+    "id": "C9",
+    "type": "fact",
+    "text": "The joint statement calls for a quick transition from P-256. NIST deprecates it now, permits continued use with risk assessment through 2027 and disallows standalone new key establishment afterward. An approved combined exchange may retain P-256 if another input comes from an approved scheme.",
+    "sourceIds": [
+      "S1",
+      "S2"
+    ],
+    "locator": "Joint statement, elliptic curve list entry and quick transition paragraph. NIST Status definitions and ECDH P-256 new key establishment row and attached condition.",
+    "dependency": null,
+    "affected": "Operators of tunnels using group 19 and developers planning combined key exchanges."
+  },
+  {
+    "id": "C10",
+    "type": "inference",
+    "text": "Developers can follow the IETF recommendation to support group 19 while operators phase out its standalone use. Group 14 remains an interim option under the current NIST timeline.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "locator": "Joint statement, interim migration paragraph. NIST ECDH and Finite-field DH tables. RFC 8247 Sections 1.4 and 2.4.",
+    "dependency": "C4, C8 and C9. Actual choices depend on both ends supporting the selected exchange and on local security policy.",
+    "affected": "VPN vendors and administrators coordinating changes across different products."
+  },
+  {
+    "id": "C11",
+    "type": "fact",
+    "text": "NIST accepts ML-KEM. The IETF working group draft specifies its use alone or alongside a traditional exchange, with restrictions on some initial exchanges where network packet sizes are constrained. It has approval for publication as a Proposed Standard and remains in editing.",
+    "sourceIds": [
+      "S2",
+      "S5"
+    ],
+    "locator": "NIST ML-KEM table. Draft abstract, Sections 1 and 2.1, and publication history through January 2, 2027.",
+    "dependency": null,
+    "affected": "Implementers adding quantum-resistant exchanges and operators evaluating migration options."
+  },
+  {
+    "id": "C12",
+    "type": "inference",
+    "text": "Publication approval alone cannot establish that deployed VPN products can negotiate ML-KEM with one another or that a particular combination meets NIST's approval conditions.",
+    "sourceIds": [
+      "S2",
+      "S5"
+    ],
+    "locator": "NIST ECDH new key establishment condition. Draft abstract, Sections 1 and 2.1 and publication status.",
+    "dependency": "C9 and C11. Product support, interoperability results and the approval status of the particular combination remain unverified.",
+    "affected": "Operators assessing whether an immediate migration is feasible."
+  },
+  {
+    "id": "C13",
+    "type": "inference",
+    "text": "The practical reach of the registry gap cannot be quantified. Current negotiation records could show that few tunnels use groups 23 and 24 or reveal substantial exposure.",
+    "sourceIds": [
+      "S1",
+      "S3",
+      "S4"
+    ],
+    "locator": "RFC 8247 Section 2.4, historical deployment observation. RFC 9395 Section 7, Table 4. December 30 joint statement, full text.",
+    "dependency": "C4, C5 and C7. The only deployment observation for these groups dates to 2017. Current product configurations and negotiated group counts would most change the assessment of operational impact.",
+    "affected": "Private organizations prioritizing upgrades and people relying on the confidentiality of their VPN traffic."
+  }
+]

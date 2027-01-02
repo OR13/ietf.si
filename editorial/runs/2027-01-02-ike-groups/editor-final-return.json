@@ -1,0 +1,50 @@
+{
+  "role": "editor",
+  "disposition": "accept",
+  "summary": "Accept the exact rechecked candidate and unchanged reader prompt. The assembled copy matches my revision, all three critics accepted the same inputs, and both mechanical reports contain zero findings. The optional clarification about RFC 9395 is supported, but the existing wording and citations adequately establish the registry connection.",
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "Confirmed the registry inference, implementation requirements, draft status and endpoint interoperability prerequisite. Adjudicated the optional clarification in ietf-1."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Confirmed that policy-1 is resolved and that the revised scope, mitigation conditions, approval timelines and advisory authority are accurate. Adjudicated policy-2."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "Confirmed that copy-1 is resolved and that the revised copy and reader prompt are fit to publish. Adjudicated the first-time-reader concern in copy-2."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-1",
+      "action": "rejected",
+      "resultingWords": "Body, paragraph 1. “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "reason": "RFC 9395 §7, Table 4 and the following instruction support the proposed clarification. The existing sentence preserves the explicit comparison among three groups and identifies group 22 unambiguously. The opening already names the IKEv2 registry, and both passages cite the same reference, whose details identify the registry table. The document’s IKEv1 title does not undermine that explicit locator."
+    },
+    {
+      "issue": "policy-2",
+      "action": "rejected",
+      "resultingWords": "Body, paragraph 1. “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "reason": "The preceding sentence attributes the disallowance of all three groups to NIST. The retained sentence separately attributes the recorded deprecation to RFC 9395. Section 5 establishes that the RFC introduced no additional Diffie-Hellman deprecations, and Section 7 records the existing designation. The verb “lists” preserves that distinction. The proposed change adds no necessary qualification concerning authority or scope."
+    },
+    {
+      "issue": "copy-2",
+      "action": "rejected",
+      "resultingWords": "Body, paragraph 1. “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "reason": "The judgment introduces the registry label and identifies the two groups a filter would miss. The body supplies the remaining group and documentary basis. A reader can follow that comparison without prior knowledge of RFC numbering. Retaining “those three” and “group 22” makes the count and identifier explicit, while the proposed parenthetical citation would duplicate the attached reference."
+    }
+  ],
+  "slopcheck": [],
+  "slopcheckFinal": [],
+  "finalCheck": "Independently verified the candidate, handoff, evidence, claim-map and final slopcheck hashes against all three rechecks. The assembled headline, deck, judgment, two body paragraphs, four tags, five source records and reference details match my previous revision exactly. The reordered sources resolve to S1, S4, S2, S3 and S5. All 15 citations preserve their intended source assignments and have unique verbatim anchors in the correct fields. The body contains 150 whitespace-separated words and the judgment contains three sentences. Both slopcheck reports reproduce their respective candidate prose and contain no findings. On a standalone reading, the headline identifies VPN operators, the deck explains the numbered groups, and the opening explains why a registry-only check misses groups 23 and 24 and which private companies the agencies urged to act. The joint statement’s migration list and mitigation paragraph, together with RFC 9395 §7 Table 4, support that consequence. The body distinguishes implementation requirements, local configuration, NIST approval and the practical need for compatible endpoints. It makes no claim about deployment prevalence or a successful attack. Against items 3 and 19, the qualifications convey substantive distinctions without a staged reversal. Against item 21, document attribution identifies the source of specific requirements and the people responsible for implementation and configuration remain explicit. Against item 94, the closing sentence adds an interoperability prerequisite. The unchanged prompt uses the correct briefing URL and requests linked, dated primary sources for developments since the displayed January 2, 2027 evidence date. The separate registry and draft-history records remain documented through the supplied evidence metadata. No wording change is required. I would publish this exact copy.",
+  "final": null,
+  "finalDecision": {
+    "candidateSha256": "cc458f73913f608c70fc31e89df899e8c158dbc9711f00be818a4e126bba7b58",
+    "handoffSha256": "a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef"
+  }
+}

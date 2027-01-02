@@ -1,0 +1,153 @@
+{
+  "title": "Why VPN operators could miss two groups in the U.S. warning",
+  "summary": "IKEv2 is a protocol that lets both ends of a virtual private network (VPN) tunnel agree on encryption keys. Numbered Diffie-Hellman groups specify the math for that exchange.",
+  "body": "The agencies cited mathematical findings from U.S. AI labs without reporting a successful attack. They urged faster migration to post-quantum cryptography. The National Institute of Standards and Technology (NIST) disallows all three groups for new keys. Of those three, RFC 9395 lists only group 22 as deprecated. In RFC 8247, the Internet Engineering Task Force (IETF) bars developers from implementing 22 and discourages implementing 23 and 24. Operators enable groups according to local policy.\n\nRFC 8247 requires support for group 14, which NIST accepts through 2028. It recommends supporting group 19 (P-256), which the agencies urge companies to replace quickly. NIST deprecated P-256 but permits it through 2027 with a risk assessment. Afterward, NIST allows it for new keys only in an approved combination with another approved method such as ML-KEM. An IETF draft describes quantum-resistant key exchange with ML-KEM alone or alongside Diffie-Hellman. Both ends must support the exchange.",
+  "analysis": {
+    "judgment": "VPN operators who exclude only groups marked “deprecated” in the IKEv2 registry would miss groups 23 and 24. On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.",
+    "citations": [
+      {
+        "after": "would miss groups 23 and 24.",
+        "sources": [
+          1,
+          2
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "to protect sensitive information or systems.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "until companies can reconfigure or update their systems.",
+        "sources": [
+          1
+        ],
+        "field": "judgment"
+      },
+      {
+        "after": "without reporting a successful attack.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "faster migration to post-quantum cryptography.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "after": "disallows all three groups for new keys.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "lists only group 22 as deprecated.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "after": "discourages implementing 23 and 24.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "according to local policy.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "after": "which NIST accepts through 2028.",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "after": "which the agencies urge companies to replace quickly.",
+        "sources": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "after": "through 2027 with a risk assessment.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "another approved method such as ML-KEM.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "after": "with ML-KEM alone or alongside Diffie-Hellman.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "after": "Both ends must support the exchange.",
+        "sources": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "asOf": "2027-01-02",
+  "urlMonth": "2027-01",
+  "slug": "vpn-key-groups-and-post-quantum-migration",
+  "format": "briefing",
+  "generationModel": "GPT-6.3 Astra",
+  "generatedAt": "2027-01-02T14:19:10Z",
+  "publishedAt": null,
+  "tags": [
+    "us:nist",
+    "us:nsa",
+    "us:cisa",
+    "us:oncd"
+  ],
+  "sources": [
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "referenceDetails": "December 30, 2026. Opening two paragraphs, accelerated migration list, paragraphs beginning “In addition to practicing good cyber hygiene”, “Of the above” and “Elliptic curve cryptography”, and issuing agencies listed at the end."
+    },
+    {
+      "title": "Deprecation of the Internet Key Exchange Version 1 (IKEv1) Protocol and Obsoleted Algorithms (RFC 9395)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9395.html",
+      "referenceDetails": "April 2023. Abstract, Section 5 and Section 7, Table 4 and the instruction immediately following it. IKEv2 key exchange registry status checked January 2, 2027."
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions: Transition Timelines",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+      "referenceDetails": "December 30, 2026 update. Introduction and Status definitions. Finite-field DH key establishment table and IKEv2 identifiers 14 and 22–24. ECDH table, identifier 19 and the P-256 condition for new key establishment. ML-KEM table, All uses."
+    },
+    {
+      "title": "Algorithm Implementation Requirements and Usage Guidance for the Internet Key Exchange Protocol Version 2 (IKEv2) (RFC 8247)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8247.html",
+      "referenceDetails": "September 2017. Abstract and Sections 1, 1.1, 1.4 and 2.4, including endpoint negotiation, local security policy and the implementation requirements for groups 14, 19 and 22–24."
+    },
+    {
+      "title": "Post-quantum Key Exchange with ML-KEM in the Internet Key Exchange Protocol Version 2 (IKEv2)",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-mlkem-09",
+      "referenceDetails": "draft-ietf-ipsecme-ikev2-mlkem-09, July 5, 2026. Abstract, Status of This Memo and Sections 1, 2, 2.1 and 3. Publication history records July 7 approval for publication as a Proposed Standard and December 2 entry into first editing, checked January 2, 2027."
+    }
+  ],
+  "generationRunId": "2027-01-02-ike-groups",
+  "generationModelId": "gpt-6.3-astra",
+  "generationModelPrecision": "variant",
+  "generationModelSnapshot": null,
+  "generationReasoningEffort": "high"
+}

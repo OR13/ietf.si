@@ -1,0 +1,48 @@
+{
+  "role": "policy-critic",
+  "version": "2.1",
+  "agent": "codex-gpt-6.3-astra-policy-critic-01a2d6c4-e4e2-7d93-a3c5-1d3ff94b511f",
+  "modelId": "gpt-6.3-astra",
+  "recheckOf": "policy-critic.json",
+  "inputs": {
+    "candidateSha256": "cc458f73913f608c70fc31e89df899e8c158dbc9711f00be818a4e126bba7b58",
+    "evidenceSha256": "6fed92e2506c974d1943f0ef8280e7ce1b5a5f424bdfdbc4c560841be86d13ec",
+    "claimMapSha256": "d0ace5bed8f594e32fb9ac1fe539b8ffc63bf040624057a9d0c5916ee3733d3d",
+    "handoffSha256": "a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef",
+    "slopcheckSha256": "69689597e9ce2c33581c99b40c33eaead4986363c4b1b2a791f36c230984c3a0"
+  },
+  "rawResultSha256": "78b8a226ab0fcbc9b6f0294150331674e8f9a2cbdb7498d79f2fe3755121e306",
+  "startedAt": "2027-01-02T14:23:38Z",
+  "finishedAt": "2027-01-02T14:24:36Z",
+  "disposition": "accept",
+  "summary": "Policy-1 is resolved. The revised briefing accurately distinguishes private-sector advice, NIST approval conditions, IETF implementation requirements and operator choices. No new material error or unsupported policy claim was introduced. The body is exactly 150 words. One optional clarification would help first-time readers connect RFC 9395 to the registry.",
+  "checks": [
+    "All five specified SHA-256 hashes matched. I inspected the retained S1–S5 texts and rechecked the relevant provisions against the final candidate. The January 2 registry and publication-history checks remain supported by evidence.json, without separately available registry or history files.",
+    "Headline and deck. The conditional headline accurately describes the registry gap. S3 §§1 and 2.4 support the explanation of endpoint key negotiation and groups “identified by group number”. VPN, IKEv2 and Diffie-Hellman groups receive sufficient functional explanation in the deck.",
+    "Judgment sentence 1. S1 names “IKE groups 22, 23 and 24”. S4 §7 Table 4 marks 22 “DEPRECATED [RFC8247]” and instructs that unmentioned entries receive “no value in the new Status field”. The January 2 evidence record confirms blank statuses for 23 and 24. The conditional inference is supported.",
+    "Judgment sentences 2–3. Policy-1 is resolved. S1 addresses the private sector “when securing sensitive information or systems” and distinguishes controls that “eliminate exposure to adversary attack” from additional protection “until full configuration or updates can be implemented”. The revision preserves the addressee, urgency, alternatives and temporary nature of added protection. The five issuers and December 30 date are correct.",
+    "Body sentences 1–2. S1 attributes the mathematical findings to “US frontier SI labs” and calls for “accelerated Post Quantum Cryptographic (PQC) migration”. The packet explains the AI terminology. The statement reports no successful attack. The revised attribution and migration goal are supported.",
+    "Body sentences 3–4. S2’s finite-field table identifies groups 22–24 and marks new key establishment “Disallowed”. S4 §§5 and 7 distinguish newly deprecated groups from existing registry markings. The wording accurately attributes the differing classifications. The connection between RFC 9395 and the registry could be clearer on first reading.",
+    "Body sentences 5–6. S3 §§1.1, 1.4 and 2.4 establish implementation levels MUST NOT for 22 and SHOULD NOT for 23 and 24. Actual use is dictated by users’ “own security policy requirements”. The distinction between developers and operators is accurate.",
+    "Body sentence 7. S3 §2.4 requires implementation of group 14. S2 identifies it as a safe-prime group and specifies “Acceptable through 2028 Deprecated from 2029”. The candidate accurately states the acceptance period.",
+    "Body sentence 8. S3 §2.4 gives group 19 SHOULD status. S2 maps it to P-256. S1 names EC DH P-256 and says elliptic curve cryptography “should be quickly transitioned”. The sentence correctly distinguishes this recommendation from immediate mitigation of groups 22–24.",
+    "Body sentences 9–10. S2’s deprecated definition requires relying parties to “carefully assess this risk”. Its P-256 new-key condition permits continued participation in “an approved composite (hybrid) key-establishment technique” if another input comes from an approved scheme. The revision preserves both approval conditions and the 2027 cutoff. ML-KEM is identified as an example in S2.",
+    "Body sentences 11–12. S5 abstract and §1 describe “quantum-resistant key establishment” using ML-KEM alone or with traditional Diffie-Hellman. S3 §1 and S5 §3 support the interoperability inference that both endpoints must support the selected exchange. The statement creates no new regulatory obligation and makes no assertion of deployed product support.",
+    "Authority and scope. The article accurately uses “urged” and “advised”. It claims no general legal prohibition, federal procurement requirement, national security system mandate, product validation or agency adoption of a particular RFC. The distinct NIST and IETF roles remain clear.",
+    "First-time reading. The deck establishes the meaning of groups and tunnel endpoints. The named agencies, three affected groups, P-256, subsequent dates, approved combination and final reference to both ends are traceable in context. ML-KEM is introduced as an approved method and immediately described through its quantum-resistant function. RFC 9395 is the one reference whose registry role remains unnecessarily implicit.",
+    "All 15 citation anchors occur exactly once in their intended fields. The reordered source indexes correctly map to S1, S4, S2, S3 and S5. All five titles and URLs match the packet. Reference details accurately identify the retained editions, sections, tables and recorded status checks.",
+    "The January 2, 2027 evidence date matches the cutoff. All four manual agency tags correspond to S1 issuers. The reader prompt uses the correct article URL and asks for subsequent developments with dated primary-source attribution. It introduces no unsupported policy premise.",
+    "The body contains exactly 150 whitespace-delimited words. The mechanical report’s candidate hash, prose and prose hash match the revised text. Its findings array is empty. No additional policy-related prose tic requires correction."
+  ],
+  "findings": [
+    {
+      "id": "policy-2",
+      "passage": "Body: “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "finding": "A first-time reader encounters RFC 9395 without an explicit explanation that its table records the registry markings discussed in the opening. The statement is accurate, but identifying the table would make the relationship between the two authorities easier to follow.",
+      "evidence": "S4 §7, Table 4, “Transform Type 4 - Key Exchange Method Transform IDs”, and the instruction immediately following it. Section 5 separately states “Diffie-Hellman groups: none” among newly deprecated algorithms.",
+      "resolution": "Of those, RFC 9395’s registry table marks only 22 as deprecated.",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": []
+}

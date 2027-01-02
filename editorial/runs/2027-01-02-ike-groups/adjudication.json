@@ -1,0 +1,108 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "agent": "codex-gpt-6.3-astra-editor-01a2d6c6-4b4b-7692-aa93-47ad1502f7e3",
+  "modelId": "gpt-6.3-astra",
+  "disposition": "accept",
+  "summary": "Accept the exact rechecked candidate and unchanged reader prompt. The assembled copy matches my revision, all three critics accepted the same inputs, and both mechanical reports contain zero findings. The optional clarification about RFC 9395 is supported, but the existing wording and citations adequately establish the registry connection.",
+  "firstRound": {
+    "disposition": "revise",
+    "summary": "The registry comparison holds. The revision restores the scope of the agencies’ advice, distinguishes temporary protection from controls that eliminate exposure, and explains the migration goal. It also makes explicit that both VPN endpoints must support the selected exchange. These substantive changes require rechecking. The body contains 150 words in two paragraphs, the judgment contains three sentences, and all 15 citation anchors occur exactly once in their designated fields.",
+    "inputCheck": "All three critic reports record identical SHA-256 hashes for all five inputs. I independently verified each against the local files. Candidate 2bbf0c14e66709a157e39bb5704e8a17f84101802f7f2d7d316db4bf8148e893, evidence 6fed92e2506c974d1943f0ef8280e7ce1b5a5f424bdfdbc4c560841be86d13ec, claim map d0ace5bed8f594e32fb9ac1fe539b8ffc63bf040624057a9d0c5916ee3733d3d, handoff a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef, slopcheck a9912d5be3e1034678481845719de97da7b6d3f268d9a2aa13b55ed464e1ed94. The reports identify distinct critic agents.",
+    "readerTest": "A reader can explain why operators protecting sensitive company information could overlook two key exchanges covered by the U.S. warning. The deck explains how VPN endpoints agree on keys. The words “exclude only groups marked ‘deprecated’” and “would miss groups 23 and 24” identify the precise limitation. S4 §7, Table 4 and its following instruction establish the registry distinction. S1’s accelerated migration list and immediate mitigation paragraph name all three groups and explain the consequences for companies. The body distinguishes developers’ implementation requirements from operators’ configuration choices under S3 §§1.1, 1.4 and 2.4. It also attributes the urgency to AI research without claiming a successful attack. Whether any particular tunnel is affected depends on its configuration and negotiated exchange.",
+    "handoffCheck": "Pass. The fixed prompt uses https://ietf.si/2027-01/vpn-key-groups-and-post-quantum-migration/, matching the candidate’s month and slug. Its request for changes since the evidence date resolves to the displayed “Evidence as of Jan 2, 2027”. It requests named participants, their roles and a linked, dated primary source for each update. Retain the exact prompt for recheck alongside the revised copy.",
+    "revisionType": "substantive",
+    "requiredRecheckRoles": [
+      "ietf-critic",
+      "policy-critic",
+      "copy-critic"
+    ],
+    "rawResultSha256": "7f562b9bc3ec4eb8ec54561f36a5a0d11b5ba9e59e8911684e406ec66af87aa8"
+  },
+  "reviewedInputs": {
+    "candidateSha256": "2bbf0c14e66709a157e39bb5704e8a17f84101802f7f2d7d316db4bf8148e893",
+    "evidenceSha256": "6fed92e2506c974d1943f0ef8280e7ce1b5a5f424bdfdbc4c560841be86d13ec",
+    "claimMapSha256": "d0ace5bed8f594e32fb9ac1fe539b8ffc63bf040624057a9d0c5916ee3733d3d",
+    "handoffSha256": "a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef",
+    "slopcheckSha256": "a9912d5be3e1034678481845719de97da7b6d3f268d9a2aa13b55ed464e1ed94",
+    "reports": {
+      "ietf-critic": "8e81894f3c16c330d194c943f04968c34765e75e8fecdc3036cf9fb4bee4f8b2",
+      "policy-critic": "e1f7c684ac7be5209744e70b5b3f4abf3ea264d9d2a95e8c7f29f32a88ef52dd",
+      "copy-critic": "24c0033109008a9a5b47c974a7c13c3e705ed4f66601323e276fa5d186b712af"
+    }
+  },
+  "adjudications": [
+    {
+      "issueId": "policy-1",
+      "action": "modified",
+      "resultingWords": "Judgment, sentences 2–3. “On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.” Paragraph 1. “They urged faster migration to post-quantum cryptography.”",
+      "reason": "S1 limits its private-sector guidance to protecting sensitive information or systems. Its paragraphs beginning “In addition to practicing good cyber hygiene” and “Of the above” establish the migration goal, immediate mitigation and the distinct conditions on protective measures. The original sentence conveyed urgency accurately but omitted those conditions. The proposed correction is substantively supported. I retained both reconfiguration and updates from the primary text and moved the migration goal into the body to preserve the three-sentence judgment limit."
+    },
+    {
+      "issueId": "copy-1",
+      "action": "modified",
+      "resultingWords": "Judgment, sentences 2–3. “On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.”",
+      "reason": "S1 supports the proposed distinction between controls that eliminate exposure and additional protection pending configuration changes or updates. Unqualified “add safeguards immediately” could imply that indefinite reliance on unspecified safeguards satisfies the advice. I incorporated the sensitive-information scope from the same statement because the copy critic’s proposed wording still covered every private-sector use. The AI attribution remains in paragraph 1."
+    }
+  ],
+  "rechecks": {
+    "ietf-critic": "5a09053700322ce58e507b4ac73bac5694b3eff459ac4f73a0a912d5d6eb9231",
+    "policy-critic": "6306b953167823e2e56724337e91083d51febeb4e4ebe722f8b9b3faa978712a",
+    "copy-critic": "63808f3e3079af0cb374909076919119e8c8118b265c98030cd8373649f95917"
+  },
+  "rechecksReviewed": [
+    {
+      "role": "ietf-critic",
+      "disposition": "accept",
+      "note": "Confirmed the registry inference, implementation requirements, draft status and endpoint interoperability prerequisite. Adjudicated the optional clarification in ietf-1."
+    },
+    {
+      "role": "policy-critic",
+      "disposition": "accept",
+      "note": "Confirmed that policy-1 is resolved and that the revised scope, mitigation conditions, approval timelines and advisory authority are accurate. Adjudicated policy-2."
+    },
+    {
+      "role": "copy-critic",
+      "disposition": "accept",
+      "note": "Confirmed that copy-1 is resolved and that the revised copy and reader prompt are fit to publish. Adjudicated the first-time-reader concern in copy-2."
+    }
+  ],
+  "residuals": [
+    {
+      "issue": "ietf-1",
+      "action": "rejected",
+      "resultingWords": "Body, paragraph 1. “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "reason": "RFC 9395 §7, Table 4 and the following instruction support the proposed clarification. The existing sentence preserves the explicit comparison among three groups and identifies group 22 unambiguously. The opening already names the IKEv2 registry, and both passages cite the same reference, whose details identify the registry table. The document’s IKEv1 title does not undermine that explicit locator."
+    },
+    {
+      "issue": "policy-2",
+      "action": "rejected",
+      "resultingWords": "Body, paragraph 1. “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "reason": "The preceding sentence attributes the disallowance of all three groups to NIST. The retained sentence separately attributes the recorded deprecation to RFC 9395. Section 5 establishes that the RFC introduced no additional Diffie-Hellman deprecations, and Section 7 records the existing designation. The verb “lists” preserves that distinction. The proposed change adds no necessary qualification concerning authority or scope."
+    },
+    {
+      "issue": "copy-2",
+      "action": "rejected",
+      "resultingWords": "Body, paragraph 1. “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "reason": "The judgment introduces the registry label and identifies the two groups a filter would miss. The body supplies the remaining group and documentary basis. A reader can follow that comparison without prior knowledge of RFC numbering. Retaining “those three” and “group 22” makes the count and identifier explicit, while the proposed parenthetical citation would duplicate the attached reference."
+    }
+  ],
+  "slopcheck": [],
+  "slopcheckFinal": [],
+  "finalCheck": "Independently verified the candidate, handoff, evidence, claim-map and final slopcheck hashes against all three rechecks. The assembled headline, deck, judgment, two body paragraphs, four tags, five source records and reference details match my previous revision exactly. The reordered sources resolve to S1, S4, S2, S3 and S5. All 15 citations preserve their intended source assignments and have unique verbatim anchors in the correct fields. The body contains 150 whitespace-separated words and the judgment contains three sentences. Both slopcheck reports reproduce their respective candidate prose and contain no findings. On a standalone reading, the headline identifies VPN operators, the deck explains the numbered groups, and the opening explains why a registry-only check misses groups 23 and 24 and which private companies the agencies urged to act. The joint statement’s migration list and mitigation paragraph, together with RFC 9395 §7 Table 4, support that consequence. The body distinguishes implementation requirements, local configuration, NIST approval and the practical need for compatible endpoints. It makes no claim about deployment prevalence or a successful attack. Against items 3 and 19, the qualifications convey substantive distinctions without a staged reversal. Against item 21, document attribution identifies the source of specific requirements and the people responsible for implementation and configuration remain explicit. Against item 94, the closing sentence adds an interoperability prerequisite. The unchanged prompt uses the correct briefing URL and requests linked, dated primary sources for developments since the displayed January 2, 2027 evidence date. The separate registry and draft-history records remain documented through the supplied evidence metadata. No wording change is required. I would publish this exact copy.",
+  "finalDecision": {
+    "candidateSha256": "cc458f73913f608c70fc31e89df899e8c158dbc9711f00be818a4e126bba7b58",
+    "handoffSha256": "a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef"
+  },
+  "finalRawResultSha256": "d8f0d371cc03c97c8207da1003b31d5bd85e9dc3128e2c7b4c23f06101716de1",
+  "knownLimits": [
+    "The registry comparison establishes what a label-based check would miss. Current deployment, configuration and negotiation counts are unknown. RFC 8247’s observation about limited deployment dates to 2017.",
+    "The joint statement gives private-sector advice. NIST’s classifications describe approval for particular uses. The supplied records establish no general legal prohibition on private use.",
+    "The joint statement names no laboratory, describes no practical attack and reports no successful compromise of these groups. It cites no IETF document.",
+    "The agencies do not identify which compensating controls would eliminate exposure in any particular deployment.",
+    "NIST’s transition page can change. Its specific P-256 key-establishment condition permits an approved hybrid with another approved input after 2027.",
+    "The ML-KEM specification remains an Internet-Draft at the evidence cutoff. Publication approval does not establish product availability, interoperability or approval of a particular hybrid configuration.",
+    "The January 2 registry and publication-history checks are documented in the supplied evidence records. The underlying registry CSV and publication-history files were unavailable for independent inspection.",
+    "The reviewed slopcheck report contains no findings. I reviewed the revised prose against Claude-isms items 3, 19, 21 and 94. A fresh mechanical report and the three critics’ rechecks of the exact revised copy and unchanged handoff remain pending before acceptance."
+  ]
+}

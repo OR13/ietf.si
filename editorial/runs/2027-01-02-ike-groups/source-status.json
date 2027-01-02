@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2027-01-02",
+  "fetches": [
+    {
+      "file": "statement-1230.html",
+      "bytes": 86619,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "sha256": "e1786e1d220a55afac991c0ba6c7fda01ed4482fc95a6ae10238b30ee0bd4b18"
+    },
+    {
+      "file": "cisa-1230.html",
+      "bytes": 56739,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+      "sha256": "9268c7ade7af8c684f7fbfa27acd88a2763f38d68ace1bbd134fa9e4710cf34d"
+    },
+    {
+      "file": "mlkem-09.txt",
+      "bytes": 31307,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-ipsecme-ikev2-mlkem-09.txt",
+      "sha256": "f93e8c536b34ffe52dd6a281212b278a16573cbf532465ac473789e7951b155e"
+    },
+    {
+      "file": "rfc9395.txt",
+      "bytes": 16776,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9395.txt",
+      "sha256": "24b4079e09cc222e8353b31ba9cd4d80fbaf3fe1434884553df80e20f2e55b0a"
+    },
+    {
+      "file": "rfc8247.txt",
+      "bytes": 44739,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc8247.txt",
+      "sha256": "e1e6a86cfddcb2ebbe39ba1c2cf5516b8cb5f39fd0d53dea468a522a3b7a7250"
+    },
+    {
+      "file": "rfc8247.json",
+      "bytes": 1630,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc8247.json",
+      "sha256": "646f2d2e36e6c76761ffd001d1cff7339943de2c3b90bca4b05417fd8152efee"
+    },
+    {
+      "file": "rfc9395.json",
+      "bytes": 1204,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.rfc-editor.org/rfc/rfc9395.json",
+      "sha256": "6e4e7eb947ef3307f1023bacfc1b0fd78f896ff28e800d7b340bfd129d04e385"
+    },
+    {
+      "file": "iana-ikev2-parameters-8.csv",
+      "bytes": 2108,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://www.iana.org/assignments/ikev2-parameters/ikev2-parameters-8.csv",
+      "sha256": "6ed52232302455c17439d41318820a174079c6ee548b5a5e4f9b454b42d34f1b"
+    },
+    {
+      "file": "mlkem.dt.json",
+      "bytes": 5515,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-ipsecme-ikev2-mlkem/doc.json",
+      "sha256": "7740431f0713531b60709d62c853b1ea212ee7f31c2b87bd549891d45dc30ca9"
+    },
+    {
+      "file": "rfc8247.dt.json",
+      "bytes": 5978,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://datatracker.ietf.org/doc/rfc8247/doc.json",
+      "sha256": "4e7f0090624117a49cb6e57799a3506faf01f2303bdb29a66ff01ea732a2bfd4"
+    },
+    {
+      "file": "rfc9395.dt.json",
+      "bytes": 4998,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://datatracker.ietf.org/doc/rfc9395/doc.json",
+      "sha256": "33229bb1b174eabb71e7c47be207dc19b378c7deb8cd6cefa86b502b595efb4d"
+    },
+    {
+      "file": "nist-timelines.html",
+      "bytes": 340382,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+      "sha256": "e4a28360d1574b7f88e2eb45fb9ed7f0bad8d2e9a2a5ad621c35bf3856a17791"
+    },
+    {
+      "file": "mlkem-history.html",
+      "bytes": 152216,
+      "retrievedAt": "2027-01-02T14:15:51Z",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-ipsecme-ikev2-mlkem/history/",
+      "sha256": "d3d23bc35ad536108bb8b08181600b63c71c2fdc7b09a239a525fc90a0335091"
+    },
+    {
+      "file": "nist-transitions.html",
+      "bytes": 41998,
+      "retrievedAt": "2027-01-02T14:16:07Z",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "sha256": "487f86bddfe60ddc8338a34672c3aaf61461e844e466d413dcf5e7741893f978"
+    }
+  ],
+  "ietfStatus": {
+    "draft-ietf-ipsecme-ikev2-mlkem-09": {
+      "stream": "ietf",
+      "status": "Working group document of ipsecme (WG -00 approved 2025-05-01); approved by the IESG 2026-07-07 as a Proposed Standard; RFC Editor queue, first edit in progress since 2026-12-02; not published as an RFC",
+      "group": "ipsecme",
+      "area": "ietf-area:sec",
+      "checkedAt": "2027-01-02"
+    },
+    "rfc8247": {
+      "stream": "ietf",
+      "status": "Proposed Standard, September 2017; updated by RFC 9395; not obsoleted",
+      "group": "ipsecme",
+      "area": "ietf-area:sec",
+      "checkedAt": "2027-01-02"
+    },
+    "rfc9395": {
+      "stream": "ietf",
+      "status": "Proposed Standard, April 2023; no updating or obsoleting RFC listed",
+      "group": "ipsecme",
+      "area": "ietf-area:sec",
+      "checkedAt": "2027-01-02"
+    }
+  },
+  "policyStatus": {
+    "Joint statement, 2026-12-30": "Posted on nist.gov; advice to the private sector.",
+    "NIST transition timelines": "Rolling page; last updated 2026-12-30 as read on 2027-01-02."
+  },
+  "failures": [
+    {
+      "source": "NSA advisory (CSA) linked from the joint statement",
+      "note": "media.defense.gov returned HTTP 403; not read."
+    },
+    {
+      "source": "npm run refresh",
+      "note": "Two collector sources returned HTTP 403 on 2027-01-02; not used."
+    }
+  ]
+}

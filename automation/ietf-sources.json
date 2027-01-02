@@ -199,5 +199,24 @@
     "status": "published-rfc",
     "stream": "ietf",
     "checkedAt": "2027-01-01"
+  },
+  "draft-ietf-ipsecme-ikev2-mlkem-09": {
+    "area": "ietf-area:sec",
+    "status": "adopted-wg-draft",
+    "group": "ipsecme",
+    "stream": "ietf",
+    "checkedAt": "2027-01-02"
+  },
+  "rfc8247": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2027-01-02"
+  },
+  "rfc9395": {
+    "area": "ietf-area:sec",
+    "status": "published-rfc",
+    "stream": "ietf",
+    "checkedAt": "2027-01-02"
   }
 }

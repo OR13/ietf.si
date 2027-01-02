@@ -1,0 +1,20 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2027-01-02T14:23:34Z",
+  "input": {
+    "candidate": "final-candidate.json",
+    "candidateSha256": "cc458f73913f608c70fc31e89df899e8c158dbc9711f00be818a4e126bba7b58",
+    "proseSha256": "9bfc387bc57206961da8a7f24d5a8b03aa18d367eb89f544118915d2e350dedb",
+    "prose": "# Why VPN operators could miss two groups in the U.S. warning\n\nIKEv2 is a protocol that lets both ends of a virtual private network (VPN) tunnel agree on encryption keys. Numbered Diffie-Hellman groups specify the math for that exchange.\n\nVPN operators who exclude only groups marked “deprecated” in the IKEv2 registry would miss groups 23 and 24. On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.\n\nThe agencies cited mathematical findings from U.S. AI labs without reporting a successful attack. They urged faster migration to post-quantum cryptography. The National Institute of Standards and Technology (NIST) disallows all three groups for new keys. Of those three, RFC 9395 lists only group 22 as deprecated. In RFC 8247, the Internet Engineering Task Force (IETF) bars developers from implementing 22 and discourages implementing 23 and 24. Operators enable groups according to local policy.\n\nRFC 8247 requires support for group 14, which NIST accepts through 2028. It recommends supporting group 19 (P-256), which the agencies urge companies to replace quickly. NIST deprecated P-256 but permits it through 2027 with a risk assessment. Afterward, NIST allows it for new keys only in an approved combination with another approved method such as ML-KEM. An IETF draft describes quantum-resistant key exchange with ML-KEM alone or alongside Diffie-Hellman. Both ends must support the exchange.\n"
+  },
+  "exitCode": 0,
+  "findings": [],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

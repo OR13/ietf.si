@@ -1,0 +1,20 @@
+{
+  "tool": "slopcheck",
+  "version": "1.0.0",
+  "repository": "https://github.com/apchat-agent/claudisms-skill.git",
+  "commit": "5187b68dffe5e4ece1c7be1107c79ad7dd12df86",
+  "rulesPath": "slopcheck/rules/rules.toml",
+  "rulesSha256": "17a107a5ecd8c507f9827eee1385bd3dd3a602c2f57351929892bd1778a643cf",
+  "binarySha256": "eaaf9bfa54f72324b27a05634cc169c5a5dc8b2f39522d5ec425f3d061ee0812",
+  "minSeverity": "info",
+  "ranAt": "2027-01-02T14:19:17Z",
+  "input": {
+    "candidate": "candidate.json",
+    "candidateSha256": "2bbf0c14e66709a157e39bb5704e8a17f84101802f7f2d7d316db4bf8148e893",
+    "proseSha256": "df65247df80f545789aeaeb2586ec902eda3dc6e02adc162a79b6bf90ccff921",
+    "prose": "# Why a VPN registry check could miss two groups in the U.S. warning\n\nIKEv2 is a protocol that lets both ends of a virtual private network (VPN) tunnel agree on encryption keys. Numbered Diffie-Hellman groups specify the math for that exchange.\n\nVPN operators who exclude only groups marked “deprecated” in the official IKEv2 registry would miss groups 23 and 24. On December 30, 2026, five U.S. agencies urged private companies using either group or group 22 to switch to approved methods or add safeguards immediately. The agencies cited mathematical findings from U.S. AI labs without saying anyone had broken these groups.\n\nThe Internet Engineering Task Force (IETF) standard RFC 8247 leaves configuration to local policy. It bars developers from implementing group 22 and discourages implementing 23 and 24. Its update, RFC 9395, marks only 22 of the three as deprecated. The National Institute of Standards and Technology (NIST) disallows all three for establishing new keys.\n\nRFC 8247 requires support for group 14, which NIST accepts through 2028. It recommends supporting group 19 (P-256), which the agencies urge companies to replace quickly. NIST has deprecated P-256 but permits it with a risk assessment through 2027. After that, NIST allows it for new keys only in an approved combination with another approved method such as ML-KEM, a quantum-resistant key exchange. An IETF draft awaiting publication describes using ML-KEM alone or alongside Diffie-Hellman. Its approval for publication does not establish product support.\n"
+  },
+  "exitCode": 0,
+  "findings": [],
+  "note": "Each finding marks a candidate for the copy critic and editor to judge against the Claude-isms item it matches; it is not an error by itself."
+}

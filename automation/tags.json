@@ -256,6 +256,22 @@
       "kind": "ietf-rfc",
       "url": "https://www.rfc-editor.org/info/rfc10025",
       "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "ietf-rfc:8247",
+      "label": "RFC 8247",
+      "name": "Algorithm Implementation Requirements and Usage Guidance for the Internet Key Exchange Protocol Version 2 (IKEv2)",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc8247",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "ietf-rfc:9395",
+      "label": "RFC 9395",
+      "name": "Deprecation of the Internet Key Exchange Version 1 (IKEv1) Protocol and Obsoleted Algorithms",
+      "kind": "ietf-rfc",
+      "url": "https://www.rfc-editor.org/info/rfc9395",
+      "checkedAt": "2027-01-02"
     }
   ]
 }

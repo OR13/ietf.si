@@ -1,0 +1,187 @@
+{
+  "role": "editor",
+  "version": "2.4",
+  "disposition": "revise",
+  "summary": "The registry comparison holds. The revision restores the scope of the agencies’ advice, distinguishes temporary protection from controls that eliminate exposure, and explains the migration goal. It also makes explicit that both VPN endpoints must support the selected exchange. These substantive changes require rechecking. The body contains 150 words in two paragraphs, the judgment contains three sentences, and all 15 citation anchors occur exactly once in their designated fields.",
+  "inputCheck": "All three critic reports record identical SHA-256 hashes for all five inputs. I independently verified each against the local files. Candidate 2bbf0c14e66709a157e39bb5704e8a17f84101802f7f2d7d316db4bf8148e893, evidence 6fed92e2506c974d1943f0ef8280e7ce1b5a5f424bdfdbc4c560841be86d13ec, claim map d0ace5bed8f594e32fb9ac1fe539b8ffc63bf040624057a9d0c5916ee3733d3d, handoff a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef, slopcheck a9912d5be3e1034678481845719de97da7b6d3f268d9a2aa13b55ed464e1ed94. The reports identify distinct critic agents.",
+  "readerTest": "A reader can explain why operators protecting sensitive company information could overlook two key exchanges covered by the U.S. warning. The deck explains how VPN endpoints agree on keys. The words “exclude only groups marked ‘deprecated’” and “would miss groups 23 and 24” identify the precise limitation. S4 §7, Table 4 and its following instruction establish the registry distinction. S1’s accelerated migration list and immediate mitigation paragraph name all three groups and explain the consequences for companies. The body distinguishes developers’ implementation requirements from operators’ configuration choices under S3 §§1.1, 1.4 and 2.4. It also attributes the urgency to AI research without claiming a successful attack. Whether any particular tunnel is affected depends on its configuration and negotiated exchange.",
+  "handoffCheck": "Pass. The fixed prompt uses https://ietf.si/2027-01/vpn-key-groups-and-post-quantum-migration/, matching the candidate’s month and slug. Its request for changes since the evidence date resolves to the displayed “Evidence as of Jan 2, 2027”. It requests named participants, their roles and a linked, dated primary source for each update. Retain the exact prompt for recheck alongside the revised copy.",
+  "adjudications": [
+    {
+      "issueId": "policy-1",
+      "action": "modified",
+      "resultingWords": "Judgment, sentences 2–3. “On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.” Paragraph 1. “They urged faster migration to post-quantum cryptography.”",
+      "reason": "S1 limits its private-sector guidance to protecting sensitive information or systems. Its paragraphs beginning “In addition to practicing good cyber hygiene” and “Of the above” establish the migration goal, immediate mitigation and the distinct conditions on protective measures. The original sentence conveyed urgency accurately but omitted those conditions. The proposed correction is substantively supported. I retained both reconfiguration and updates from the primary text and moved the migration goal into the body to preserve the three-sentence judgment limit."
+    },
+    {
+      "issueId": "copy-1",
+      "action": "modified",
+      "resultingWords": "Judgment, sentences 2–3. “On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.”",
+      "reason": "S1 supports the proposed distinction between controls that eliminate exposure and additional protection pending configuration changes or updates. Unqualified “add safeguards immediately” could imply that indefinite reliance on unspecified safeguards satisfies the advice. I incorporated the sensitive-information scope from the same statement because the copy critic’s proposed wording still covered every private-sector use. The AI attribution remains in paragraph 1."
+    }
+  ],
+  "slopcheck": [],
+  "revisionType": "substantive",
+  "requiredRecheckRoles": [
+    "ietf-critic",
+    "policy-critic",
+    "copy-critic"
+  ],
+  "final": {
+    "headline": "Why VPN operators could miss two groups in the U.S. warning",
+    "deck": "IKEv2 is a protocol that lets both ends of a virtual private network (VPN) tunnel agree on encryption keys. Numbered Diffie-Hellman groups specify the math for that exchange.",
+    "judgment": "VPN operators who exclude only groups marked “deprecated” in the IKEv2 registry would miss groups 23 and 24. On December 30, 2026, five U.S. agencies urged immediate action by private companies using groups 22, 23 or 24 to protect sensitive information or systems. They advised switching to approved cryptography, using controls that eliminate exposure to attack or adding protection until companies can reconfigure or update their systems.",
+    "paragraph1": "The agencies cited mathematical findings from U.S. AI labs without reporting a successful attack. They urged faster migration to post-quantum cryptography. The National Institute of Standards and Technology (NIST) disallows all three groups for new keys. Of those three, RFC 9395 lists only group 22 as deprecated. In RFC 8247, the Internet Engineering Task Force (IETF) bars developers from implementing 22 and discourages implementing 23 and 24. Operators enable groups according to local policy.",
+    "paragraph2": "RFC 8247 requires support for group 14, which NIST accepts through 2028. It recommends supporting group 19 (P-256), which the agencies urge companies to replace quickly. NIST deprecated P-256 but permits it through 2027 with a risk assessment. Afterward, NIST allows it for new keys only in an approved combination with another approved method such as ML-KEM. An IETF draft describes quantum-resistant key exchange with ML-KEM alone or alongside Diffie-Hellman. Both ends must support the exchange.",
+    "tags": [
+      "us:nist",
+      "us:nsa",
+      "us:cisa",
+      "us:oncd"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "referenceDetails": "December 30, 2026. Opening two paragraphs, accelerated migration list, paragraphs beginning “In addition to practicing good cyber hygiene”, “Of the above” and “Elliptic curve cryptography”, and issuing agencies listed at the end."
+      },
+      {
+        "id": "S4",
+        "referenceDetails": "April 2023. Abstract, Section 5 and Section 7, Table 4 and the instruction immediately following it. IKEv2 key exchange registry status checked January 2, 2027."
+      },
+      {
+        "id": "S2",
+        "referenceDetails": "December 30, 2026 update. Introduction and Status definitions. Finite-field DH key establishment table and IKEv2 identifiers 14 and 22–24. ECDH table, identifier 19 and the P-256 condition for new key establishment. ML-KEM table, All uses."
+      },
+      {
+        "id": "S3",
+        "referenceDetails": "September 2017. Abstract and Sections 1, 1.1, 1.4 and 2.4, including endpoint negotiation, local security policy and the implementation requirements for groups 14, 19 and 22–24."
+      },
+      {
+        "id": "S5",
+        "referenceDetails": "draft-ietf-ipsecme-ikev2-mlkem-09, July 5, 2026. Abstract, Status of This Memo and Sections 1, 2, 2.1 and 3. Publication history records July 7 approval for publication as a Proposed Standard and December 2 entry into first editing, checked January 2, 2027."
+      }
+    ],
+    "citations": [
+      {
+        "field": "judgment",
+        "after": "would miss groups 23 and 24.",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "to protect sensitive information or systems.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "judgment",
+        "after": "until companies can reconfigure or update their systems.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "without reporting a successful attack.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "faster migration to post-quantum cryptography.",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "disallows all three groups for new keys.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "lists only group 22 as deprecated.",
+        "sources": [
+          "S4"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "discourages implementing 23 and 24.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "according to local policy.",
+        "sources": [
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "which NIST accepts through 2028.",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "which the agencies urge companies to replace quickly.",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "through 2027 with a risk assessment.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "another approved method such as ML-KEM.",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "with ML-KEM alone or alongside Diffie-Hellman.",
+        "sources": [
+          "S5"
+        ]
+      },
+      {
+        "field": "body",
+        "after": "Both ends must support the exchange.",
+        "sources": [
+          "S3",
+          "S5"
+        ]
+      }
+    ]
+  },
+  "knownLimits": [
+    "The registry comparison establishes what a label-based check would miss. Current deployment, configuration and negotiation counts are unknown. RFC 8247’s observation about limited deployment dates to 2017.",
+    "The joint statement gives private-sector advice. NIST’s classifications describe approval for particular uses. The supplied records establish no general legal prohibition on private use.",
+    "The joint statement names no laboratory, describes no practical attack and reports no successful compromise of these groups. It cites no IETF document.",
+    "The agencies do not identify which compensating controls would eliminate exposure in any particular deployment.",
+    "NIST’s transition page can change. Its specific P-256 key-establishment condition permits an approved hybrid with another approved input after 2027.",
+    "The ML-KEM specification remains an Internet-Draft at the evidence cutoff. Publication approval does not establish product availability, interoperability or approval of a particular hybrid configuration.",
+    "The January 2 registry and publication-history checks are documented in the supplied evidence records. The underlying registry CSV and publication-history files were unavailable for independent inspection.",
+    "The reviewed slopcheck report contains no findings. I reviewed the revised prose against Claude-isms items 3, 19, 21 and 94. A fresh mechanical report and the three critics’ rechecks of the exact revised copy and unchanged handoff remain pending before acceptance."
+  ]
+}

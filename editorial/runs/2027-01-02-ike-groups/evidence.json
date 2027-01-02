@@ -1,0 +1,184 @@
+{
+ "assignment": {
+  "question": "What do the December 30, 2026 U.S. joint statement, NIST's transition timelines, RFC 8247 (as updated by RFC 9395) and the IETF's ML-KEM draft for IKEv2 each say about the Diffie-Hellman groups that IKEv2 uses to agree on keys for encrypted tunnels such as VPNs, and what do the records together establish for the people who build and configure those tunnels?",
+  "audience": "Readers interested in both Internet standards and U.S. AI policy, without assuming they work for the IETF, a government body or a security team.",
+  "evidenceCutoff": "2027-01-02",
+  "window": "Current window 2026-12-19 to 2027-01-02; an older source is included only where it is operative and needed."
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "issuer": "Office of the Director of National Intelligence; Office of the National Cyber Director; National Security Agency; Cybersecurity and Infrastructure Security Agency; National Institute of Standards and Technology (NIST)",
+   "version": "Joint statement released December 30, 2026, as posted by NIST",
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "publication": "2026-12-30",
+   "retrievedAt": "2027-01-02T14:15:51Z",
+   "status": "Posted and current on 2027-01-02. Advice addressed to the private sector ('We are advising', 'we strongly encourage'), with a separate sentence for national security systems owners. It is not a rule or an order.",
+   "locator": "Whole statement",
+   "excerpts": [
+    "'mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography.'",
+    "'the US Government is providing the private sector with additional detailed guidance on the specific cryptographic algorithms used for securing sensitive information that should be prioritized for PQC migration'",
+    "Listed algorithms: 'DSA (Digital Signature Algorithm)'; 'Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)'; 'Elliptic Curve Pairing-based cryptography'; 'Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)'.",
+    "'Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately by configuring or updating to approved cryptography, implementing other compensating controls which eliminate exposure to adversary attack, and/or adding layers of protection until full configuration or updates can be implemented.'",
+    "'Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA.'",
+    "'Where needed as an interim step, industry should migrate to algorithms that remain approved in NIST’s revised cryptographic algorithm guidelines.'"
+   ],
+   "representation": "html",
+   "sha256": "e1786e1d220a55afac991c0ba6c7fda01ed4482fc95a6ae10238b30ee0bd4b18",
+   "bytesPath": ".state/candidates/2027-01-02-ike-groups/sources/statement-1230.html",
+   "additionalBytes": [
+    {
+     "representation": "CISA copy of the statement, HTML",
+     "sha256": "9268c7ade7af8c684f7fbfa27acd88a2763f38d68ace1bbd134fa9e4710cf34d",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/cisa-1230.html"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Cryptographic Algorithm Transitions: Transition Timelines",
+   "issuer": "National Institute of Standards and Technology (NIST), Computer Security Resource Center",
+   "version": "Page last updated December 30, 2026",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+   "publication": "2026-12-30",
+   "retrievedAt": "2027-01-02T14:15:51Z",
+   "status": "Current on 2027-01-02. A rolling page: NIST says it 'will update this page as it assesses new research results and risks.' It gives NIST's approval status for each algorithm and says its statuses and dates supersede the transition guidelines in SP 800-131A and NIST IR 8547.",
+   "locator": "Introduction; Status definitions; Key establishment tables: Elliptic curve (ECDH), Finite field (Finite-field DH), ML-KEM, with their IKEv2 key exchange identifiers",
+   "excerpts": [
+    "'Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed.' The finite-field table lists IKEv2 key exchange groups 22 (1024-bit), 23 and 24 (2048-bit) as 'FIPS 186-type parameters'. New key establishment with them: Disallowed.",
+    "IKEv2 group 14 is '2048-bit MODP Group', a safe-prime group. New key establishment with safe-prime groups of 2048 bits or more: 'Acceptable' through 2028, 'Deprecated from 2029', 'Disallowed' from 2033.",
+    "IKEv2 group 19 is '256-bit random ECP group', curve P-256. New key establishment with P-256: 'Deprecated' through 2027, 'Disallowed' after. Exception: it 'can still be one input to an approved composite (hybrid) key-establishment technique, such as one that combines it with ML-KEM, as long as another input comes from an approved key-establishment scheme.'",
+    "ML-KEM: 'All uses: Acceptable.' IKEv2 key exchange identifiers 35, 36 and 37 are listed for ml-kem-512, ml-kem-768 and ml-kem-1024. 'NIST recommends using ML-KEM-768 as the default parameter set'.",
+    "Definitions: Deprecated: 'May still be used in the specified manner but may present some level of security risk.' Disallowed: 'No longer allowed for the stated purpose.'"
+   ],
+   "representation": "html",
+   "sha256": "e4a28360d1574b7f88e2eb45fb9ed7f0bad8d2e9a2a5ad621c35bf3856a17791",
+   "bytesPath": ".state/candidates/2027-01-02-ike-groups/sources/nist-timelines.html",
+   "additionalBytes": [
+    {
+     "representation": "project overview HTML",
+     "sha256": "487f86bddfe60ddc8338a34672c3aaf61461e844e466d413dcf5e7741893f978",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/nist-transitions.html"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Algorithm Implementation Requirements and Usage Guidance for the Internet Key Exchange Protocol Version 2 (IKEv2) (RFC 8247)",
+   "issuer": "Internet Engineering Task Force (IETF), IP Security Maintenance and Extensions (ipsecme) working group",
+   "version": "RFC 8247, September 2017",
+   "url": "https://www.rfc-editor.org/rfc/rfc8247.html",
+   "publication": "2017-09",
+   "retrievedAt": "2027-01-02T14:15:51Z",
+   "status": "Published RFC, IETF stream, Proposed Standard. Updated by RFC 9395 (S4); not obsoleted. Checked 2027-01-02. Predates the current window; included because it is the operative IETF requirement list for these groups.",
+   "locator": "Sections 1.1, 1.3, 1.4 and 2.4",
+   "excerpts": [
+    "Section 2.4 table: group 14 MUST; group 19 SHOULD; group 22 MUST NOT; groups 23 and 24 SHOULD NOT.",
+    "Section 2.4: 'Groups 22, 23, and 24 are MODP groups with Prime Order Subgroups that are not safe primes. The seeds for these groups have not been publicly released, resulting in reduced trust in these groups. These groups were proposed as alternatives for groups 2 and 14 but never saw wide deployment.'",
+    "Section 2.4: 'Groups 23 and 24 have been demoted to SHOULD NOT and are expected to be further downgraded in the near future to MUST NOT.'",
+    "Section 2.4: 'Group 19 is widely implemented and considered secure'. (2017 text.)",
+    "Section 1.4: 'This document does not give any recommendations for the use of algorithms, it only gives implementation recommendations regarding implementations. The use of algorithms by a specific user is dictated by their own security policy requirements, which are outside the scope of this document.'"
+   ],
+   "representation": "text",
+   "sha256": "e1e6a86cfddcb2ebbe39ba1c2cf5516b8cb5f39fd0d53dea468a522a3b7a7250",
+   "bytesPath": ".state/candidates/2027-01-02-ike-groups/sources/rfc8247.txt",
+   "additionalBytes": [
+    {
+     "representation": "RFC Editor metadata JSON",
+     "sha256": "646f2d2e36e6c76761ffd001d1cff7339943de2c3b90bca4b05417fd8152efee",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/rfc8247.json"
+    },
+    {
+     "representation": "Datatracker metadata JSON",
+     "sha256": "4e7f0090624117a49cb6e57799a3506faf01f2303bdb29a66ff01ea732a2bfd4",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/rfc8247.dt.json"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "Deprecation of the Internet Key Exchange Version 1 (IKEv1) Protocol and Obsoleted Algorithms (RFC 9395)",
+   "issuer": "Internet Engineering Task Force (IETF), IP Security Maintenance and Extensions (ipsecme) working group",
+   "version": "RFC 9395, April 2023",
+   "url": "https://www.rfc-editor.org/rfc/rfc9395.html",
+   "publication": "2023-04",
+   "retrievedAt": "2027-01-02T14:15:51Z",
+   "status": "Published RFC, IETF stream, Proposed Standard. Updates RFC 8247. No updating or obsoleting RFC listed. Checked 2027-01-02. Predates the current window; included because it is the most recent RFC to update S3.",
+   "locator": "Sections 5 and 7",
+   "excerpts": [
+    "Section 5, algorithms this document deprecates: 'Diffie-Hellman groups: none'.",
+    "Section 7, Table 4: in the IANA registry of IKEv2 key exchange methods, groups 1 and 22 are marked 'DEPRECATED [RFC8247]'. 'All entries not mentioned here should receive no value in the new Status field.' Groups 23 and 24 are not mentioned. IANA's registry file, retrieved 2027-01-02, still shows no status value for 23 and 24."
+   ],
+   "representation": "text",
+   "sha256": "24b4079e09cc222e8353b31ba9cd4d80fbaf3fe1434884553df80e20f2e55b0a",
+   "bytesPath": ".state/candidates/2027-01-02-ike-groups/sources/rfc9395.txt",
+   "additionalBytes": [
+    {
+     "representation": "RFC Editor metadata JSON",
+     "sha256": "6e4e7eb947ef3307f1023bacfc1b0fd78f896ff28e800d7b340bfd129d04e385",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/rfc9395.json"
+    },
+    {
+     "representation": "Datatracker metadata JSON",
+     "sha256": "33229bb1b174eabb71e7c47be207dc19b378c7deb8cd6cefa86b502b595efb4d",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/rfc9395.dt.json"
+    },
+    {
+     "representation": "IANA IKEv2 Transform Type 4 registry CSV",
+     "sha256": "6ed52232302455c17439d41318820a174079c6ee548b5a5e4f9b454b42d34f1b",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/iana-ikev2-parameters-8.csv"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "title": "Post-quantum Key Exchange with ML-KEM in the Internet Key Exchange Protocol Version 2 (IKEv2)",
+   "issuer": "Internet Engineering Task Force (IETF), IP Security Maintenance and Extensions (ipsecme) working group",
+   "version": "draft-ietf-ipsecme-ikev2-mlkem-09, July 5, 2026",
+   "url": "https://datatracker.ietf.org/doc/html/draft-ietf-ipsecme-ikev2-mlkem-09",
+   "publication": "2026-07-05",
+   "retrievedAt": "2027-01-02T14:15:51Z",
+   "status": "Working group Internet-Draft, work in progress, not an RFC. The IESG approved it on July 7, 2026 for publication as a Proposed Standard; it is in the RFC Editor queue, where editing moved to 'In Progress (First Edit)' on December 2, 2026. Checked 2027-01-02.",
+   "locator": "Abstract; Sections 1, 2, 2.1 and 4",
+   "excerpts": [
+    "Abstract: 'This document specifies how to use ML-KEM by itself or as an additional key exchange in IKEv2 along with a traditional key exchange.'",
+    "Section 2.1: 'this document focuses on using ML-KEM as the second key exchange in a PQ/T Hybrid KEM scenario'. ML-KEM-512 'MAY be used in IKE_SA_INIT as a quantum-resistant-only key exchange.' Implementations 'transporting IKE over UDP and not performing Path MTU (PMTU) discovery SHOULD NOT use ML-KEM-768 or ML-KEM-1024 in the IKE_SA_INIT exchange on networks where the PMTU is unknown or restricted.'",
+    "Section 4 requests IKEv2 key exchange numbers 35, 36 and 37 for ml-kem-512, ml-kem-768 and ml-kem-1024. IANA has assigned them."
+   ],
+   "representation": "text",
+   "sha256": "f93e8c536b34ffe52dd6a281212b278a16573cbf532465ac473789e7951b155e",
+   "bytesPath": ".state/candidates/2027-01-02-ike-groups/sources/mlkem-09.txt",
+   "additionalBytes": [
+    {
+     "representation": "Datatracker metadata JSON",
+     "sha256": "7740431f0713531b60709d62c853b1ea212ee7f31c2b87bd549891d45dc30ca9",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/mlkem.dt.json"
+    },
+    {
+     "representation": "Datatracker history HTML",
+     "sha256": "d3d23bc35ad536108bb8b08181600b63c71c2fdc7b09a239a525fc90a0335091",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/mlkem-history.html"
+    },
+    {
+     "representation": "IANA IKEv2 Transform Type 4 registry CSV",
+     "sha256": "6ed52232302455c17439d41318820a174079c6ee548b5a5e4f9b454b42d34f1b",
+     "path": ".state/candidates/2027-01-02-ike-groups/sources/iana-ikev2-parameters-8.csv"
+    }
+   ]
+  }
+ ],
+ "evidenceLimits": [
+  "S1 does not describe the mathematical findings, name the laboratories, or say how practical an attack is. It does not say any of these groups has been broken.",
+  "S1 is advice to the private sector. S2 gives NIST's approval statuses. Neither, as supplied, states who is legally bound; do not claim a legal duty. NIST's 'disallowed' is a NIST approval status, not a ban on private use.",
+  "S1 names IKE groups 22, 23 and 24 as examples ('such as'). It does not cite RFC 8247 or any IETF document. That S1 and S3 list the same groups is a fact; that S1 relied on S3 is not established.",
+  "RFC 8247's reasons in 2017 (non-safe primes, unreleased seeds, size) are not the 2026 findings. S1 does not say the findings are related to those reasons.",
+  "RFC 8247 sets requirements for implementations and says it gives no recommendation on use (Section 1.4). In IETF usage SHOULD NOT is weaker than MUST NOT.",
+  "RFC 8247 says groups 22, 23 and 24 'never saw wide deployment' (as of 2017). No source here gives current deployment numbers.",
+  "For group 19 (P-256), S1 asks for a quick transition, not the immediate mitigation it asks for groups 22 to 24. NIST marks P-256 deprecated now and disallowed after December 31, 2027, except as one input to an approved hybrid.",
+  "S5 is approved but not yet published as an RFC. Its approval does not show that products support it.",
+  "The NSA advisory (CSA) that S1 links to returned HTTP 403 and was not read; the December 2, 2026 joint statement was not read either. Do not describe their contents beyond what S1 says.",
+  "S1 and S2 use 'SI' (super intelligence), the term federal agencies now use in place of 'artificial intelligence (AI)' under executive order 14434.",
+  "No IETF decision responding to the December 2026 statements was found; the search was limited to the ipsecme document list, the first page of the ipsec mailing list archive and the status pages listed here, all read on 2027-01-02."
+ ]
+}

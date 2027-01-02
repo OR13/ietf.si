@@ -1,0 +1,45 @@
+{
+  "role": "copy-critic",
+  "version": "2.4",
+  "agent": "codex-gpt-6.3-astra-copy-critic-01a2d6c4-e4e2-7f02-8eca-42fb468fc490",
+  "modelId": "gpt-6.3-astra",
+  "recheckOf": "copy-critic.json",
+  "inputs": {
+    "candidateSha256": "cc458f73913f608c70fc31e89df899e8c158dbc9711f00be818a4e126bba7b58",
+    "evidenceSha256": "6fed92e2506c974d1943f0ef8280e7ce1b5a5f424bdfdbc4c560841be86d13ec",
+    "claimMapSha256": "d0ace5bed8f594e32fb9ac1fe539b8ffc63bf040624057a9d0c5916ee3733d3d",
+    "handoffSha256": "a025ba883f2560cc7b996aac7f81e41aa0da989f9f665fe3044bed55379acaef",
+    "slopcheckSha256": "69689597e9ce2c33581c99b40c33eaead4986363c4b1b2a791f36c230984c3a0"
+  },
+  "rawResultSha256": "e24f66184f84bb00b89970b59cb70668e16f11c24c3dbb71b1f804155c9b9f22",
+  "startedAt": "2027-01-02T14:23:38Z",
+  "finishedAt": "2027-01-02T14:24:54Z",
+  "disposition": "accept",
+  "summary": "The substantive revision resolves copy-1. The briefing now distinguishes controls that eliminate exposure from temporary protection pending updates, and identifies the intended private-sector audience. The central judgment remains supported. One optional clarification would help readers unfamiliar with RFC numbering. The body is exactly 150 words.",
+  "checks": [
+    "Verified all five supplied hashes, the final checker’s prose hash and the correspondence between its input and the revised candidate. Read the editor’s dispositions and rechecked the supplied S1–S5 texts within the original evidence limits.",
+    "Headline and deck pass independently. The headline identifies the affected operators and preserves uncertainty. S3 §§1 and 2.4 support the explanations of endpoint negotiation and groups “identified by group number”.",
+    "Judgment sentence 1 passes. S1 names “IKE groups 22, 23 and 24”. S4 §7, Table 4, marks 22 “DEPRECATED [RFC8247]” and specifies that unmentioned entries “should receive no value in the new Status field.” The packet confirms the January 2 registry check. Actual deployment remains unquantified.",
+    "Judgment sentences 2–3 resolve copy-1. S1 addresses the private sector “when securing sensitive information or systems” and distinguishes controls that “eliminate exposure to adversary attack” from protection “until full configuration or updates can be implemented.” The date, five issuers, urgency and advisory language are accurate.",
+    "Body sentences 1–2 pass. S1 attributes the findings to “US frontier SI labs” and calls for “accelerated Post Quantum Cryptographic (PQC) migration”. The packet explains the AI terminology. The statement reports no successful attack.",
+    "Body sentences 3–6 pass. S2’s finite-field tables disallow new key establishment with groups 22–24. S4 §§5 and 7 support the narrower registry distinction. S3 §§1.1, 1.4 and 2.4 distinguish “MUST NOT” for 22 from “SHOULD NOT” for 23 and 24 and leave use to the user’s “own security policy requirements”.",
+    "Body sentences 7–8 pass. S3 §2.4 assigns 14 “MUST” and 19 “SHOULD”. S2 identifies group 14 as a safe-prime group “Acceptable through 2028” and group 19 as P-256. S1 says elliptic curve cryptography should be “quickly transitioned”. The recommendation to support group 19 belongs to RFC 8247.",
+    "Body sentences 9–10 pass. S2 requires relying parties to “carefully assess this risk” for deprecated algorithms. Its P-256 new key establishment condition permits an input to “an approved composite (hybrid) key-establishment technique” when another input comes from an approved scheme. Both approval conditions survive the revision.",
+    "Body sentences 11–12 pass. S5 §§1 and 2.1 describe ML-KEM alone or combined with traditional Diffie-Hellman, subject to exchange-specific restrictions. S3 §1 and S5 §3 support the interoperability requirement, including S5’s phrase “supported by both”. The closing sentence states a prerequisite without claiming that deployed products meet it.",
+    "First-time reader check passes overall. The deck explains VPNs, IKEv2 and numbered groups before the judgment uses them. The agencies, three groups, P-256, ML-KEM and both tunnel ends have intelligible referents. The first RFC reference could connect more directly to the registry. The subsequent references and source titles supply enough context to follow the argument.",
+    "All 15 citation anchors occur uniquely and use the correct reordered source indexes. The five titles, URLs and reference details match the packet. The separate registry and draft publication-history checks remain supported by packet metadata. All four agency tags are supported by S1.",
+    "The unchanged prompt identifies the correct article and uses its displayed January 2, 2027 evidence date. It requests subsequent developments, participant roles and linked dated primary sources.",
+    "The mechanical report contains no findings. Independent review against items 1–128 found no unearned contrast, padded qualifier, misleading count, repetitive conclusion or other tic requiring correction."
+  ],
+  "findings": [
+    {
+      "id": "copy-2",
+      "passage": "Body: “Of those three, RFC 9395 lists only group 22 as deprecated.”",
+      "finding": "RFC 9395 first appears without an explanation of its relationship to the registry. Readers unfamiliar with RFC numbering may briefly wonder whether this is a third classification system. The adjacent context and source list make the meaning recoverable.",
+      "evidence": "S4 §7, Table 4, “Transform Type 4 - Key Exchange Method Transform IDs”, and the instruction immediately following it establish the registry connection.",
+      "resolution": "Of those, only 22 carries the registry’s “deprecated” label (RFC 9395).",
+      "severity": "minor"
+    }
+  ],
+  "slopcheck": []
+}
